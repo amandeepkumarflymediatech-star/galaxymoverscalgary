@@ -1,7 +1,7 @@
 import { getAllRoutes, getPageBySlug, type RouteSummary } from '@/lib/pages';
 import { getSiteSettings } from '@/lib/settings';
 
-const SITE_URL = 'https://galaxymoverscalgary.ca';
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://galaxymoverscalgary.ca').replace(/\/+$/, '');
 
 export function buildDefaultRobotsTxt(): string {
   return [

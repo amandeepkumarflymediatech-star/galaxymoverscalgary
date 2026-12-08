@@ -27,10 +27,11 @@ export async function POST(request: Request) {
       );
     }
 
+    const maxMb = Number(process.env.MAX_UPLOAD_MB || 10);
     const bytes = Buffer.from(await file.arrayBuffer());
-    if (bytes.length > 10 * 1024 * 1024) {
+    if (bytes.length > maxMb * 1024 * 1024) {
       return NextResponse.json(
-        { ok: false, error: 'Image must be smaller than 10 MB.' },
+        { ok: false, error: `Image must be smaller than ${maxMb} MB.` },
         { status: 400 }
       );
     }

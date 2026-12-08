@@ -93,6 +93,9 @@ async function main() {
   const password = process.env.MYSQL_PASSWORD || '';
   const database = process.env.MYSQL_DATABASE || 'galaxymoverscalgary';
 
+  const useSsl = process.env.MYSQL_SSL === 'true';
+  const allowPublicKey = process.env.MYSQL_ALLOW_PUBLIC_KEY_RETRIEVAL !== 'false';
+
   const conn = process.env.DATABASE_URL
     ? await mysql.createConnection(process.env.DATABASE_URL)
     : await mysql.createConnection({
@@ -100,7 +103,8 @@ async function main() {
         port,
         user,
         password,
-        allowPublicKeyRetrieval: true,
+        allowPublicKeyRetrieval: allowPublicKey,
+        ...(useSsl ? { ssl: { rejectUnauthorized: false } } : {}),
         multipleStatements: true,
       });
 

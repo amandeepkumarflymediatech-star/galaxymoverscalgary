@@ -5,10 +5,11 @@ import { usePathname } from 'next/navigation';
 export default function WhatsAppFloat() {
   const pathname = usePathname();
   if (pathname?.startsWith('/admin')) return null;
+  const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '14036189052';
 
   return (
     <a
-      href="https://wa.me/14036189052"
+      href={`https://wa.me/${whatsappNumber}`}
       className="whatsapp-float"
       target="_blank"
       rel="noopener noreferrer"

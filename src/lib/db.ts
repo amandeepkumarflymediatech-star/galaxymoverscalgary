@@ -17,13 +17,17 @@ function getPoolConfig(): string | PoolOptions {
     return process.env.DATABASE_URL;
   }
 
+  const useSsl = process.env.MYSQL_SSL === 'true';
+  const allowPublicKey = process.env.MYSQL_ALLOW_PUBLIC_KEY_RETRIEVAL !== 'false';
+
   return {
     host: process.env.MYSQL_HOST || '127.0.0.1',
     port: Number(process.env.MYSQL_PORT || 3306),
     user: process.env.MYSQL_USER || 'root',
     password: process.env.MYSQL_PASSWORD || '',
     database: process.env.MYSQL_DATABASE || 'galaxymoverscalgary',
-    allowPublicKeyRetrieval: true,
+    allowPublicKeyRetrieval: allowPublicKey,
+    ...(useSsl ? { ssl: { rejectUnauthorized: false } } : {}),
     waitForConnections: true,
     connectionLimit: 10,
     queueLimit: 0,
