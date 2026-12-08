@@ -1,0 +1,1138 @@
+{
+  "url": "https://galaxymoverscalgary.ca/calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules/",
+  "finalUrl": "https://galaxymoverscalgary.ca/calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules/",
+  "route": "/calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules/",
+  "slug": "calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-11-26",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Calgary Condo Moving Checklist: Elevators, Parking & Building Rules | Galaxy Movers",
+    "description": "Use this Calgary condo moving checklist to plan elevator bookings, loading zones, parking, building rules, notice periods and moving-day access.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Moving Into a Calgary Condo? Plan Elevator Access, Loading Zones and Timing",
+      "description": "Avoid condo moving delays and fines by preparing elevator reservations, truck access, parking restrictions and building requirements before moving day.",
+      "image": "https://galaxymoverscalgary.ca/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Moving Into a Calgary Condo? Plan Elevator Access, Loading Zones and Timing",
+      "description": "Avoid condo moving delays and fines by preparing elevator reservations, truck access, parking restrictions and building requirements before moving day.",
+      "image": "https://galaxymoverscalgary.ca/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "headline": "Blog post title",
+            "author": {
+              "@type": "Organization",
+              "name": "Galaxy Movers Calgary"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Galaxy Movers Calgary"
+            },
+            "datePublished": "2026-10-17",
+            "description": "",
+            "image": ""
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What does elevator service mode mean?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "This setting locks the elevator for your move so the doors stay open and padded walls protect your furniture."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use the passenger elevator to move in my furniture?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No, because they are designed for people to use on a daily basis."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I have to pay if my mover truck is stuck in the parking garage?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, it's your fault; you didn't check the building's rules, but the moving company will pay if the truck driver makes a big mistake."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why do Calgary condos charge a fee when you just move in?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is called a non-refundable moving fee that pays for any damage during the move-in process."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I have to pay if I damage the walls by mistake when moving?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, even if it's a mistake, you are responsible for the damage you cause."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Calgary Condo Moving Checklist: Elevator Booking, Loading Zones and Building Rules",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Check the rules of the building.",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Book the elevator in advance.",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Related Articles",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Talk with a local moving team.",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "← Back to blog\nPractical moving guide\nMovers\n4 min read\nCalgary Condo Moving Checklist: Elevator Booking, Loading Zones and Building Rules\nThe move in or out of a condo can be different than a house-to-house move. Condos often share entrances, elevators, loading areas and building rules that residents must follow.\nThe move in or out of a condo can be different than a house-to-house move. Condos often share entrances, elevators, loading areas and building rules that residents must follow. A good condo Calgary moving checklist will keep you organized and help you avoid last-minute problems. Planning every step from booking the elevator to checking loading zones can make moving to a Calgary condo much smoother.\nBefore you start planning your move, there’s a question to be answered: why do you need a condo moving checklist? It helps you stay on top of important tasks before, during and after your move. In this blog, you will learn why planning these details is important for avoiding delays and making moving days less painful.\nBefore you even start packing, you have to review the condo moving checklist in Calgary guide to ensure you don't miss the building rules, parking, and have conflicts with the neighbours.\nCheck the rules of the building.\nBefore booking your movers, you have to contact your condo management team or building administrator about:\nApproved moving hours\nMoving days\nElevator booking requirements\nLoading and unloading areas\nParking restrictions\nInsurance requirements\nBuilding access for movers\nEvery building has its own requirements. It is important to know these rules before moving to avoid unexpected fees if you accidentally violate them.\nBook the elevator in advance.\nThis is the most vital step in a Calgary condo moving checklist: elevator booking, because most condo buildings won't allow you to move in large appliances using elevators without a reservation.\nIf you do not book in advance, you face hard consequences such as:-\nLocked elevators\nIn condo homes, you need to have a key that unlocks the elevator; you only get it after you book on time.\nYou have to pay heavy fines\nMoving heavy furniture using an unauthorized elevator can lead to steep condo fines.\nCheck the Landing zones and parking.\nYou have to find out where your moving truck is going to park and how long it is going to park there. If you do not plan this on time, you face these problems.\nThe truck may not fit.\nMany Calgary condo driveways and underground garages have low ceilings, so if your truck is tall, it cannot get close to the doors.\nBuilding rules and compliance\nFollowing Condo rules and regulations is essential because it saves you money, protects move-in day and keeps you on good terms with your neighbors.\nYou avoid fines\nCondo boards can charge you a hundred dollars in penalties if you damage a wall, block the hallway and move outside of allowed hours.\nYour move may not be stopped.\nIf you try to move in without permission, the building manager can simply stop your movers from entering, leaving you stranded outside with a full truck.\nYou get your deposit back.\nMost buildings make you pay a damage deposit before you move. Following the rules ensures you get all of that money back.\nIt prevents drama with the neighbours.\nNo one likes a new neighbor who blocks the parking lot or takes up the elevators all day without warning. Following the rules keeps everyone happy.\nWhen using a condo moving checklist Calgary guide checklist, avoiding these common mistakes will save you time, money, and stress on moving day:\nForgetting the notice period\nWhen moving into a Calgary condo, you need to book early because buildings often require a 2-to-4-week notice period to reserve a service elevator.\nIgnoring the parking height limit\nAssuming a standard moving truck will fit can leave your movers stuck on the street, far from the entrance because condo buildings have low ceilings.\nFailing to review the building rules\nIt can cost you a lot of money because if you violate the parking space rules, use the elevator without permission and disturb the neighbors, the building manager will be forced to pay a fine.\nOverpacking for a smaller space\nBringing heavy furniture into a small condo takes more time and costs you more money by the hour. It is much better to sell or give away extra items before you move.\nThe bottom line is that a successful condo move requires good communication, perfect timing, and strict adherence to building rules and regulations. It is important to communicate with the building manager about the elevator and parking space earlier to avoid penalties on the moving day. This can disrupt your entire moving process, causing unnecessary stress and draining your energy.\nTo save money from unnecessary problems, you have to book your elevator on time and review the rules so that the moving process can run smoothly. Galaxy Movers Calgary allows you to have no stress; there are no surprise fees, hidden charges and no compromise in safety towards your belongings. Expert Jagminder Bhangu and the team make sure to pack and unpack your belongings and handle them safely during the transit.\nFrequently Asked Questions\nWhat does elevator service mode mean?\nThis setting locks the elevator for your move so the doors stay open and padded walls protect your furniture.\nCan I use the passenger elevator to move in my furniture?\nNo, because they are designed for people to use on a daily basis.\nDo I have to pay if my mover truck is stuck in the parking garage?\nYes, it's your fault; you didn't check the building's rules, but the moving company will pay if the truck driver makes a big mistake.\nWhy do Calgary condos charge a fee when you just move in?\nIt is called a non-refundable moving fee that pays for any damage during the move-in process.\nDo I have to pay if I damage the walls by mistake when moving?\nYes, even if it's a mistake, you are responsible for the damage you cause.\nRelated Articles\nFlat-Rate vs Hourly Movers: Which Pricing Model Fits Your Calgary Move?\nHeavy Lifting Zero Damage: Your Ultimate Guide To Moving Home Gym Equipment Easily\nPlanning a move?\nTalk with a local moving team.\nTell us what you are moving and we will help you plan the next step.\nRequest a free quote ↗\n403-618-9052",
+  "contentHtml": "\n    <article class=\"blog-post\">\n        <header class=\"blog-post__header\">\n            <div class=\"home-container\">\n                <a class=\"blog-post__back\" href=\"/blog/\">← Back to blog</a>\n                <p class=\"blog-post__label\">Practical moving guide</p>\n                <div class=\"blog-card__meta\">\n                    <span>Movers</span>\n                    <span>4 min read</span>\n                </div>\n                <h1>Calgary Condo Moving Checklist: Elevator Booking, Loading Zones and Building Rules</h1>\n                <p class=\"blog-post__excerpt\">The move in or out of a condo can be different than a house-to-house move. Condos often share entrances, elevators, loading areas and building rules that residents must follow.</p>            </div>\n        </header>\n        <div class=\"blog-post__layout home-container\">\n            <div class=\"blog-post__main\">\n                <img class=\"blog-post__featured-image\" src=\"/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png\" alt=\"Calgary Condo Moving Checklist: Elevator Booking, Loading Zones and Building Rules\">                <div class=\"blog-rich-content\"><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">The move in or out of a condo can be different than a house-to-house move. Condos often share entrances, elevators, loading areas and building rules that residents must follow. A good </span><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">condo Calgary moving checklist </strong><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">will keep you organized and help you avoid last-minute problems. Planning every step from booking the elevator to checking loading zones can make moving to a Calgary condo much smoother.</span></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Before you start planning your move, there’s a question to be answered: why do you need a </span><u style=\"color: rgb(17, 85, 204); background-color: transparent;\"><a href=\"https://galaxymoverscalgary.ca/\" rel=\"noopener noreferrer\" target=\"_blank\">condo moving checklist</a></u><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">? It helps you stay on top of important tasks before, during and after your move. In this blog, you will learn why planning these details is important for avoiding delays and making moving days less painful.</span></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Before you even start packing, you have to review the </span><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">condo moving checklist in Calgary guide </strong><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">to</span><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\"> </strong><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">ensure you don't miss the building rules, parking, and have conflicts with the neighbours.</span></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">&nbsp;</span></p><h2><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Check the rules of the building.</strong></h2><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Before </span><span style=\"color: rgb(17, 85, 204); background-color: transparent;\">booking your movers</span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">, you have to contact your condo management team or building administrator about:</span></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Approved moving hours</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Moving days&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Elevator booking requirements</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Loading and unloading areas</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Parking restrictions</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Insurance requirements</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Building access for movers</span></li></ol><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Every building has its own requirements. It is important to know these rules before moving to avoid unexpected fees if you accidentally violate them.</span></p><p><br></p><h3><strong style=\"color: rgb(67, 67, 67); background-color: transparent;\">Book the elevator in advance.&nbsp;</strong></h3><p><br></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">This is the most vital step in a Calgary condo moving checklist: elevator booking, because most condo buildings won't allow you to move in large appliances using elevators without a reservation.&nbsp;&nbsp;</span></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">If you do not book in advance, you face hard consequences such as</span><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">:-</strong></p><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Locked elevators&nbsp;</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">In condo homes, you need to have a key that unlocks the elevator; you only get it after you book on time.&nbsp;</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">You have to pay heavy fines&nbsp;</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(17, 85, 204); background-color: transparent;\">Moving heavy furniture</span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\"> using an unauthorized elevator can lead to steep condo fines.</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Check the Landing zones and parking.&nbsp;</strong></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">You have to find out where your </span><span style=\"color: rgb(17, 85, 204); background-color: transparent;\">moving truck</span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\"> is going to park and how long it is going to park there. If you do not plan this on time, you face these problems.&nbsp;</span></p><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">The truck may not fit.&nbsp;</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Many Calgary condo driveways and underground garages have low ceilings, so if your truck is tall, it cannot get close to the doors.</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Building rules and compliance&nbsp;</strong></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Following Condo rules and regulations is essential because it saves you money, protects move-in day and keeps you on good terms with your neighbors.&nbsp;</span></p><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">You avoid fines&nbsp;</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Condo boards can charge you a hundred dollars in penalties if you damage a wall, block the hallway and move outside of allowed hours.</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Your move may not be stopped.</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">If you try to move in without permission, the building manager can simply stop your movers from entering, leaving you stranded outside with a full truck.&nbsp;</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">You get your deposit back.</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Most buildings make you pay a damage deposit before you move. Following the rules ensures you get all of that money back.</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">It prevents drama with the neighbours.</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">No one likes a new neighbor who blocks the parking lot or takes up the elevators all day without warning. Following the rules keeps everyone happy.</span></li></ol><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">When using a </span><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">condo moving checklist Calgary guide checklist</strong><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">, avoiding these common mistakes will save you time, money, and stress on moving day:</span></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Forgetting the notice period</strong></li></ol><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">When moving into a Calgary condo, you need to book early because buildings often require a 2-to-4-week notice period to reserve a service elevator.</span></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Ignoring the parking height limit&nbsp;</strong></li></ol><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Assuming a standard moving truck will fit can leave your movers stuck on the street, far from the entrance because condo buildings have low ceilings.</span></p><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Failing to review the building rules</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">It can cost you a lot of money because if you violate the parking space rules, use the elevator without permission and disturb the neighbors, the building manager will be forced to pay a fine.</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Overpacking for a smaller space</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Bringing heavy furniture into a small condo takes more time and costs you more money by the hour. It is much better to sell or give away extra items before you move.</span></li></ol><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">The bottom line is that a successful condo move requires good communication, perfect timing, and strict adherence to building rules and regulations. It is important to communicate with the building manager about the elevator and parking space earlier to avoid penalties on the moving day. This can disrupt your entire moving process, causing unnecessary stress and draining your energy.</span></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">To save money from unnecessary problems, you have to book your elevator on time and review the rules so that the moving process can run smoothly. </span><u style=\"color: rgb(17, 85, 204); background-color: transparent;\"><a href=\"https://galaxymoverscalgary.ca/\" rel=\"noopener noreferrer\" target=\"_blank\">Galaxy Movers Calgary</a></u><span style=\"color: rgb(14, 16, 26); background-color: transparent;\"> allows you to have no stress; there are no surprise fees, hidden charges and no compromise in safety towards your belongings. Expert Jagminder Bhangu and the team make sure to </span><span style=\"color: rgb(17, 85, 204); background-color: transparent;\">pack and unpack</span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\"> your belongings and handle them safely during the transit.</span></p></div>\n                                    <section class=\"blog-post__faqs\">\n                        <h2>Frequently Asked Questions</h2>\n                                                                                    <details>\n                                    <summary>What does elevator service mode mean?</summary>\n                                    <p>This setting locks the elevator for your move so the doors stay open and padded walls protect your furniture.</p>\n                                </details>\n                                                                                                                <details>\n                                    <summary>Can I use the passenger elevator to move in my furniture?</summary>\n                                    <p>No, because they are designed for people to use on a daily basis.</p>\n                                </details>\n                                                                                                                <details>\n                                    <summary>Do I have to pay if my mover truck is stuck in the parking garage?</summary>\n                                    <p>Yes, it's your fault; you didn't check the building's rules, but the moving company will pay if the truck driver makes a big mistake.</p>\n                                </details>\n                                                                                                                <details>\n                                    <summary>Why do Calgary condos charge a fee when you just move in?</summary>\n                                    <p>It is called a non-refundable moving fee that pays for any damage during the move-in process.</p>\n                                </details>\n                                                                                                                <details>\n                                    <summary>Do I have to pay if I damage the walls by mistake when moving?</summary>\n                                    <p>Yes, even if it's a mistake, you are responsible for the damage you cause.</p>\n                                </details>\n                                                                        </section>\n                                                                    <section class=\"blog-related\">\n                        <h2>Related Articles</h2>\n                        <div class=\"blog-related__grid\">\n                                                            <a class=\"blog-related__card\" href=\"/flat-rate-vs-hourly-movers-which-pricing-model-fits-your-calgary-move/\">\n                                                                            <img src=\"/images/uploads/blog/7006197059df14a9c869becfbf09b8de.png\" alt=\"Flat-Rate vs Hourly Movers: Which Pricing Model Fits Your Calgary Move?\" loading=\"lazy\">\n                                                                        <span>Flat-Rate vs Hourly Movers: Which Pricing Model Fits Your Calgary Move?</span>\n                                </a>\n                                                            <a class=\"blog-related__card\" href=\"/heavy-lifting-zero-damage-your-ultimate-guide-to-moving-home-gym-equipment-easil/\">\n                                                                            <img src=\"/images/uploads/blog/66c475a5dc7c9f6925ea465e774231cd.png\" alt=\"Heavy Lifting Zero Damage: Your Ultimate Guide To Moving Home Gym Equipment Easily\" loading=\"lazy\">\n                                                                        <span>Heavy Lifting Zero Damage: Your Ultimate Guide To Moving Home Gym Equipment Easily</span>\n                                </a>\n                                                    </div>\n                    </section>\n                            </div>\n            <aside class=\"blog-post__aside\">\n                <div class=\"blog-post__aside-card\">\n                    <span class=\"eyebrow\">Planning a move?</span>\n                    <h2>Talk with a local moving team.</h2>\n                    <p>Tell us what you are moving and we will help you plan the next step.</p>\n                    <a href=\"/contact-us/\" class=\"blog-post__aside-link\">Request a free quote <span aria-hidden=\"true\">↗</span></a>\n                    <a href=\"tel:4036189052\" class=\"blog-post__aside-phone\">403-618-9052</a>\n                </div>\n            </aside>\n        </div>\n    </article>\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png",
+      "localPath": "/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png",
+      "alt": "Calgary Condo Moving Checklist: Elevator Booking, Loading Zones and Building Rules",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": "blog-post__featured-image"
+    },
+    {
+      "src": "/images/uploads/blog/7006197059df14a9c869becfbf09b8de.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/uploads/blog/7006197059df14a9c869becfbf09b8de.png",
+      "localPath": "/images/uploads/blog/7006197059df14a9c869becfbf09b8de.png",
+      "alt": "Flat-Rate vs Hourly Movers: Which Pricing Model Fits Your Calgary Move?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/uploads/blog/66c475a5dc7c9f6925ea465e774231cd.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/uploads/blog/66c475a5dc7c9f6925ea465e774231cd.png",
+      "localPath": "/images/uploads/blog/66c475a5dc7c9f6925ea465e774231cd.png",
+      "alt": "Heavy Lifting Zero Damage: Your Ultimate Guide To Moving Home Gym Equipment Easily",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "← Back to blog",
+      "rel": null
+    },
+    {
+      "href": "https://galaxymoverscalgary.ca/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "condo moving checklist",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://galaxymoverscalgary.ca/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Galaxy Movers Calgary",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "/flat-rate-vs-hourly-movers-which-pricing-model-fits-your-calgary-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/flat-rate-vs-hourly-movers-which-pricing-model-fits-your-calgary-move/",
+      "text": "Flat-Rate vs Hourly Movers: Which Pricing Model Fits Your Calgary Move?",
+      "rel": null
+    },
+    {
+      "href": "/heavy-lifting-zero-damage-your-ultimate-guide-to-moving-home-gym-equipment-easil/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/heavy-lifting-zero-damage-your-ultimate-guide-to-moving-home-gym-equipment-easil/",
+      "text": "Heavy Lifting Zero Damage: Your Ultimate Guide To Moving Home Gym Equipment Easily",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Request a free quote ↗",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/blog.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/blog.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

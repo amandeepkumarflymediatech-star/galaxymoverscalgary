@@ -1,0 +1,1362 @@
+{
+  "url": "https://galaxymoverscalgary.ca/house-removal/",
+  "finalUrl": "https://galaxymoverscalgary.ca/house-removal/",
+  "route": "/house-removal/",
+  "slug": "house-removal",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "House Moving Calgary | Professional House Movers Alberta",
+    "description": "Galaxy Movers is a trusted house moving company in Calgary offering professional house shifting, home removals, and relocation moving services.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/house-removal/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/house-removal/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "House Moving Calgary | Professional House Movers Alberta",
+      "description": "Galaxy Movers is a trusted house moving company in Calgary offering professional house shifting, home removals, and relocation moving services.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "House Moving Calgary | Professional House Movers Alberta",
+      "description": "Galaxy Movers is a trusted house moving company in Calgary offering professional house shifting, home removals, and relocation moving services.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How can I track my belongings when the truck is on its way to the delivery location?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They send you a tracking link via a text message. You only have to use that link whenever you want to check your goods' whereabouts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you move clothes while they are still hanging in the closet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, there are tall wardrobe boxes where you can transfer your clothes on the cardboard hanger, and this is a good idea because no need to iron them when you move into your new home."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there any properties or appliances you cannot move?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Of course, there are types of materials we cannot move for security reasons, especially gas tanks and some foods that go bad easily."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What safety measures do you take to protect the properties when the weather changes instantly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We can never be stopped by weather conditions because we are fully prepared for different conditions. When it is raining, we use waterproof trucks, and when there is snow, we use trucks that can control the temperature needed at that time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you disassemble and reassemble my furniture?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When it is necessary to remove certain parts to make sure it can fit inside the truck, once you reach your final location, they put them back and arrange the room the way you want."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do wrapping materials cause the accumulation of moisture on the items that have been wrapped?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, we only wrap items that are dry, like kitchen glasses, to avoid breakage during bumps from bad roads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it a must to pack my boxes on my own?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, it is up to you to choose the full package where the movers do everything; all you need to focus on is getting inside your new home and paying them when the work is done."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you charge for my moving process?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The final costs are charged depending on the size of your home, the distance of the move, the number of moving strips and packing and unpacking services."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Effortless home moving in Calgary: Your journey starts here.",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "What makes us the most trusted moving partners?",
+      "id": null,
+      "className": "house-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Hardworking and skilled movers",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Solutions that fit your needs",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Simple and easy moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Customer happiness and trust",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Always ready to help",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Trusted transport services",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Factors that make us different from other services:",
+      "id": null,
+      "className": "house-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Benefits of choosing professionals and expert movers",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Fair price ranges",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Easy booking options",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "A team you can trust",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Quality tools and strong materials",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "We arrive on time",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Full moving services",
+      "id": null,
+      "className": "house-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Packing and unpacking",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Transporting",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Furniture removal",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "What makes us the right house removals for you?",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Why choose Galaxy Movers Calgary:",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions & Free Quote",
+      "id": null,
+      "className": "house-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Get an Instant House Move Quote",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Moving Work Completed In Calgary, AB",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "House Moving Company Calgary • Professional House Movers\nEffortless home moving in Calgary: Your journey starts here.\nBegin your journey with us: stress-free house moving in Calgary. We are here to help you, and moving to a new location should not be a stressful ordeal. The process of moving can not be difficult when Galaxy Movers Calgary is around you. We provide an easy way for you to stay free and know your belongings are in safe hands.\nGet Free Moving Quote\nCall (403) 618-9052\nTrusted Moving Partners\nWhat makes us the most trusted moving partners?\nBelieving in your moving partners allows you to have peace of mind whenever you work with us. We don't just lift your belongings; our professional house movers provide everything you need to make your move successful.\n01\nHardworking and skilled movers\nExperienced house movers handle your belongings with extra care and follow precautions to avoid breakages.\n02\nSolutions that fit your needs\nWe can make a special moving plan for your house or apartment.\n03\nSimple and easy moving\nYou no longer have to search for house movers near me. We offer convenient, local moving services right in your area.\n04\nCustomer happiness and trust\nOur moving crew are friendly. They are trained to talk with customers in a calm way, even if they are wrong, and we make sure to give them the information they need to know.\nWe complete our tasks on the given and agreed time and make sure our clients are aware of our whereabouts.\n05\nAlways ready to help\nOur customers can connect with us whenever they need assistance, and we provide anything they want to know.\nThis service is very important because it allows our customers to keep working with us because they already trust us.\n06\nTrusted transport services\nYour things are safe with us. We take care of all the loading, moving, and unloading for you.\nWhen we are on the way, our customers have a right to know where we are; even if they can track us, they need information at hand.\nEvery home size handled: Whether you live in a small one-bedroom residential apartment, a large five-bedroom house, or a crowded condo, the size is not a problem for the company. Our team is experienced in tackling any job and keeps your belongings safe.\nWhy Choose Us\nFactors that make us different from other services:\nWe work with our customers to the extent that they see us as their moving partners. In this field of moving, we have been working with different people, and that's why our customers see us as professional movers because they already trust us.\nBenefits of choosing professionals and expert movers\nFair price ranges\nThere are no surprise fees like sudden fuel surcharges, stairs fees, or extra taxes added to the final bill after the move is done.\nEasy booking options\nYou have the choice to choose what you want, and the moving time will do what you want.\nLifting heavy items only, the truck, and both loading and unloading.\nYou can decide the time you want us to move your property; even if you move over multiple days, we are okay with it.\nA team you can trust\nOur teams use polite language, and they can manage each and every item with care to avoid misunderstandings with customers.\nWhen a customer gets stressed or gets upset with their services, our movers are trained to remain humble and call the manager to resolve the issue.\nQuality tools and strong materials\nWe provide strong, clear plastic film used to hold moving blankets tight against furniture, keep cabinet doors closed, and protect fabric from dirt.\nOffer tall wardrobe boxes with hangers so clothes can be moved directly from the closet on their hangers without wrinkling.\nWe arrive on time\nOur trucks undergo strict maintenance and checkups to avoid breakdowns on the road. They will check how the engine is functioning, the brakes, and the tires to ensure they are fit for the road.\nA GPS will be installed on the truck so that customers can track their goods, which allows them to relax, and this makes us great professional house movers.\nComprehensive Moving Solutions\nFull moving services\nFrom meticulous room-by-room packing to careful disassembly and timely transport, our end-to-end relocation services ensure a smooth transition.\n01\nPacking and unpacking\nOur movers divide the labour using a room-by-room process of packing and unpacking your home to make it easy and quick.\n02\nTransporting\nOur moving crew ensures that the truck is secured enough so that the movement of the belongings can not damage them during the transport.\n03\nFurniture removal\nMovers use professional tools to carefully take apart large items that cannot fit through doorways or hallways intact, such as bed frames, large dining tables, sectional sofas, and desks.\nAt the new location, movers carry each item directly into the specific room you request them to arrange your property.\nWhat makes us the right house removals for you?\nWe are more than just a moving company, we are your house moving partners. We have years of experience in this sector. Our dedication to customer satisfaction made us a reputed house removals in Calgary.\nWhy choose Galaxy Movers Calgary:\nTransparent pricing: You will get fair pricing as per your needs with no hidden charges.\nFlexible scheduling: Provide service on your conditions with the customizable plan that fits your needs.\nExpert team: Skilled, friendly and polite movers who handle every item with care and precision.\nTools and materials: From solid box to protective padding, we use high-quality packing supplies.\nModern logistics: We provide timely delivery with our safe and modern vehicles. GPS is installed that helps you track your transfer.\nComprehensive coverage: Residential homes, condominiums, townhouses, and high-rise apartments across Calgary and surrounding areas.\nBook your home shifting services today:\nLet Galaxy Movers Calgary handle your next house move so that you can start new chapter of your life smoothly. Book now and find out we are the top choice for house removals and home shifting services in Calgary. Contact us now for the free quote and make your house moving service a fun.\nGet In Touch With Our Team\nGot Questions?\nFrequently Asked Questions & Free Quote\nClear answers to common questions about house removals, packing, pricing, and moving day in Calgary.\n1. How can I track my belongings when the truck is on its way to the delivery location?\n▼\nThey send you a tracking link via a text message. You only have to use that link whenever you want to check your goods' whereabouts.\n2. Can you move clothes while they are still hanging in the closet?\n▼\nYes, there are tall wardrobe boxes where you can transfer your clothes on the cardboard hanger, and this is a good idea because no need to iron them when you move into your new home.\n3. Are there any properties or appliances you cannot move?\n▼\nOf course, there are types of materials we cannot move for security reasons, especially gas tanks and some foods that go bad easily.\n4. What safety measures do you take to protect the properties when the weather changes instantly?\n▼\nWe can never be stopped by weather conditions because we are fully prepared for different conditions. When it is raining, we use waterproof trucks, and when there is snow, we use trucks that can control the temperature needed at that time.\n5. Do you disassemble and reassemble my furniture?\n▼\nWhen it is necessary to remove certain parts to make sure it can fit inside the truck, once you reach your final location, they put them back and arrange the room the way you want.\n6. Do wrapping materials cause the accumulation of moisture on the items that have been wrapped?\n▼\nNo, we only wrap items that are dry, like kitchen glasses, to avoid breakage during bumps from bad roads.\n7. Is it a must to pack my boxes on my own?\n▼\nNo, it is up to you to choose the full package where the movers do everything; all you need to focus on is getting inside your new home and paying them when the work is done.\n8. How do you charge for my moving process?\n▼\nThe final costs are charged depending on the size of your home, the distance of the move, the number of moving strips and packing and unpacking services.\nGet an Instant House Move Quote\nFill out this form and our home moving coordinator will get back to you with a free, accurate quote.\nCompany Website\nWebsite URL\nFax Number\nFull Name *\nEmail Address *\nPhone Number\nHome Size / Move Date\nMove Details (Addresses, packing needed) *\nRequest House Moving Quote\nRecent house removal work\nMoving Work Completed In Calgary, AB\nSee the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.\n01Loading with care\n02Protective handling\n03Prepared for transport\n04Long-distance support\n05Team on site\n01 / 05\n←\n→\n×\n←\n→",
+  "contentHtml": "\n\n    <!-- 1. HERO SECTION -->\n    <section class=\"house-hero\">\n        <div class=\"house-container\">\n            <div class=\"house-hero__grid\">\n                <div class=\"house-hero__content\">\n                    <span class=\"house-kicker\">House Moving Company Calgary • Professional House Movers</span>\n                    <h1>Effortless home moving in Calgary: Your journey starts here.</h1>\n                    <p class=\"house-hero__lead\">\n                        Begin your journey with us: stress-free house moving in Calgary. We are here to help you, and moving to a new location should not be a stressful ordeal. The process of moving can not be difficult when Galaxy Movers Calgary is around you. We provide an easy way for you to stay free and know your belongings are in safe hands.\n                    </p>\n                    <div class=\"house-hero__actions\">\n                        <a href=\"#house-quote\" class=\"house-btn-primary\">\n                            Get Free Moving Quote\n                            <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"7\" y1=\"17\" x2=\"17\" y2=\"7\"></line><polyline points=\"7 7 17 7 17 17\"></polyline></svg>\n                        </a>\n                        <a href=\"tel:4036189052\" class=\"house-btn-ghost\">\n                            <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                            Call (403) 618-9052\n                        </a>\n                    </div>\n                </div>\n                <div class=\"house-hero__visual\">\n                    <img src=\"/images/services/IMG_4987.JPG.jpeg\" alt=\"House moving services in Calgary\" width=\"1200\" height=\"800\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. H2: WHAT MAKES US THE MOST TRUSTED MOVING PARTNERS? -->\n    <section class=\"house-section house-section--soft\">\n        <div class=\"house-container\">\n            <div class=\"house-section-header\">\n                <span class=\"house-kicker\">Trusted Moving Partners</span>\n                <h2 class=\"house-heading\">What makes us the most trusted moving partners?</h2>\n                <p class=\"house-subheading\">\n                    Believing in your moving partners allows you to have peace of mind whenever you work with us. We don't just lift your belongings; our professional house movers provide everything you need to make your move successful.\n                </p>\n            </div>\n\n            <div class=\"house-grid-3\">\n                <div class=\"house-card\">\n                    <div class=\"house-card__icon\">01</div>\n                    <h3>Hardworking and skilled movers</h3>\n                    <p>Experienced house movers handle your belongings with extra care and follow precautions to avoid breakages.</p>\n                </div>\n\n                <div class=\"house-card\">\n                    <div class=\"house-card__icon\">02</div>\n                    <h3>Solutions that fit your needs</h3>\n                    <p>We can make a special moving plan for your house or apartment.</p>\n                </div>\n\n                <div class=\"house-card\">\n                    <div class=\"house-card__icon\">03</div>\n                    <h3>Simple and easy moving</h3>\n                    <p>You no longer have to search for house movers near me. We offer convenient, local moving services right in your area.</p>\n                </div>\n\n                <div class=\"house-card\">\n                    <div class=\"house-card__icon\">04</div>\n                    <h3>Customer happiness and trust</h3>\n                    <p>Our moving crew are friendly. They are trained to talk with customers in a calm way, even if they are wrong, and we make sure to give them the information they need to know.</p>\n                    <p>We complete our tasks on the given and agreed time and make sure our clients are aware of our whereabouts.</p>\n                </div>\n\n                <div class=\"house-card\">\n                    <div class=\"house-card__icon\">05</div>\n                    <h3>Always ready to help</h3>\n                    <p>Our customers can connect with us whenever they need assistance, and we provide anything they want to know.</p>\n                    <p>This service is very important because it allows our customers to keep working with us because they already trust us.</p>\n                </div>\n\n                <div class=\"house-card\">\n                    <div class=\"house-card__icon\">06</div>\n                    <h3>Trusted transport services</h3>\n                    <p>Your things are safe with us. We take care of all the loading, moving, and unloading for you.</p>\n                    <p>When we are on the way, our customers have a right to know where we are; even if they can track us, they need information at hand.</p>\n                </div>\n            </div>\n\n            <div class=\"house-note-box\">\n                <strong>Every home size handled:</strong> Whether you live in a small one-bedroom residential apartment, a large five-bedroom house, or a crowded condo, the size is not a problem for the company. Our team is experienced in tackling any job and keeps your belongings safe.\n            </div>\n        </div>\n    </section>\n\n    <!-- 3. H3: FACTORS THAT MAKE US DIFFERENT & BENEFITS -->\n    <section class=\"house-section house-section--white\">\n        <div class=\"house-container\">\n            <div class=\"house-section-header\">\n                <span class=\"house-kicker\">Why Choose Us</span>\n                <h2 class=\"house-heading\">Factors that make us different from other services:</h2>\n                <p class=\"house-subheading\">\n                    We work with our customers to the extent that they see us as their moving partners. In this field of moving, we have been working with different people, and that's why our customers see us as professional movers because they already trust us.\n                </p>\n                <h3 style=\"font-size: 1.25rem; font-weight: 600; color: #da0032; margin-top: 18px;\">Benefits of choosing professionals and expert movers</h3>\n            </div>\n\n            <div class=\"house-grid-3\">\n                <div class=\"house-card\">\n                    <h3>Fair price ranges</h3>\n                    <p>There are no surprise fees like sudden fuel surcharges, stairs fees, or extra taxes added to the final bill after the move is done.</p>\n                </div>\n\n                <div class=\"house-card\">\n                    <h3>Easy booking options</h3>\n                    <p>You have the choice to choose what you want, and the moving time will do what you want.</p>\n                    <p>Lifting heavy items only, the truck, and both loading and unloading.</p>\n                    <p>You can decide the time you want us to move your property; even if you move over multiple days, we are okay with it.</p>\n                </div>\n\n                <div class=\"house-card\">\n                    <h3>A team you can trust</h3>\n                    <p>Our teams use polite language, and they can manage each and every item with care to avoid misunderstandings with customers.</p>\n                    <p>When a customer gets stressed or gets upset with their services, our movers are trained to remain humble and call the manager to resolve the issue.</p>\n                </div>\n\n                <div class=\"house-card\">\n                    <h3>Quality tools and strong materials</h3>\n                    <p>We provide strong, clear plastic film used to hold moving blankets tight against furniture, keep cabinet doors closed, and protect fabric from dirt.</p>\n                    <p>Offer tall wardrobe boxes with hangers so clothes can be moved directly from the closet on their hangers without wrinkling.</p>\n                </div>\n\n                <div class=\"house-card\" style=\"grid-column: span 2;\">\n                    <h3>We arrive on time</h3>\n                    <p>Our trucks undergo strict maintenance and checkups to avoid breakdowns on the road. They will check how the engine is functioning, the brakes, and the tires to ensure they are fit for the road.</p>\n                    <p>A GPS will be installed on the truck so that customers can track their goods, which allows them to relax, and this makes us great professional house movers.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 4. H4: FULL MOVING SERVICES -->\n    <section class=\"house-section house-section--soft\">\n        <div class=\"house-container\">\n            <div class=\"house-section-header\">\n                <span class=\"house-kicker\">Comprehensive Moving Solutions</span>\n                <h2 class=\"house-heading\">Full moving services</h2>\n                <p class=\"house-subheading\">\n                    From meticulous room-by-room packing to careful disassembly and timely transport, our end-to-end relocation services ensure a smooth transition.\n                </p>\n            </div>\n\n            <div class=\"house-services-grid\">\n                <div class=\"house-service-box\">\n                    <div class=\"house-service-box__num\">01</div>\n                    <h3>Packing and unpacking</h3>\n                    <p>Our movers divide the labour using a room-by-room process of packing and unpacking your home to make it easy and quick.</p>\n                </div>\n\n                <div class=\"house-service-box\">\n                    <div class=\"house-service-box__num\">02</div>\n                    <h3>Transporting</h3>\n                    <p>Our moving crew ensures that the truck is secured enough so that the movement of the belongings can not damage them during the transport.</p>\n                </div>\n\n                <div class=\"house-service-box\">\n                    <div class=\"house-service-box__num\">03</div>\n                    <h3>Furniture removal</h3>\n                    <p>Movers use professional tools to carefully take apart large items that cannot fit through doorways or hallways intact, such as bed frames, large dining tables, sectional sofas, and desks.</p>\n                    <p>At the new location, movers carry each item directly into the specific room you request them to arrange your property.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 5. RETAINED CONTENT SECTION (Original Features & Details) -->\n    <section class=\"house-section house-section--white\">\n        <div class=\"house-container\">\n            <div class=\"house-retained-box\">\n                <h2>What makes us the right house removals for you?</h2>\n                <p style=\"color: #64748b; margin-bottom: 20px; font-size: 0.95rem;\">\n                    We are more than just a moving company, we are your house moving partners. We have years of experience in this sector. Our dedication to customer satisfaction made us a reputed house removals in Calgary.\n                </p>\n                <h3 style=\"font-size: 1.15rem; font-weight: 600; color: #071b4d; margin-bottom: 14px;\">Why choose Galaxy Movers Calgary:</h3>\n                <ul class=\"house-retained-list\">\n                    <li><strong>Transparent pricing:</strong> You will get fair pricing as per your needs with no hidden charges.</li>\n                    <li><strong>Flexible scheduling:</strong> Provide service on your conditions with the customizable plan that fits your needs.</li>\n                    <li><strong>Expert team:</strong> Skilled, friendly and polite movers who handle every item with care and precision.</li>\n                    <li><strong>Tools and materials:</strong> From solid box to protective padding, we use high-quality packing supplies.</li>\n                    <li><strong>Modern logistics:</strong> We provide timely delivery with our safe and modern vehicles. GPS is installed that helps you track your transfer.</li>\n                    <li><strong>Comprehensive coverage:</strong> Residential homes, condominiums, townhouses, and high-rise apartments across Calgary and surrounding areas.</li>\n                </ul>\n            </div>\n\n            <!-- CTA block from original page -->\n            <div class=\"house-retained-box\" style=\"background: linear-gradient(145deg, #071b4d 0%, #0d276b 100%); color: #ffffff; border: none;\">\n                <span class=\"house-kicker\" style=\"background: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.25);\">Book your home shifting services today:</span>\n                <p style=\"color: #cbd5e1; font-size: 0.95rem; line-height: 1.7; margin-top: 12px; margin-bottom: 16px;\">\n                    Let Galaxy Movers Calgary handle your next house move so that you can start new chapter of your life smoothly. Book now and find out we are the top choice for house removals and home shifting services in Calgary. Contact us now for the free quote and make your house moving service a fun.\n                </p>\n                <a href=\"#house-quote\" class=\"house-btn-primary\">\n                    Get In Touch With Our Team\n                    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </a>\n            </div>\n        </div>\n    </section>\n\n    <!-- 6. FAQS & QUOTE FORM (SIDE-BY-SIDE) -->\n    <section class=\"house-section house-section--soft\" id=\"house-quote\">\n        <div class=\"house-container\">\n            <div class=\"house-section-header\">\n                <span class=\"house-kicker\">Got Questions?</span>\n                <h2 class=\"house-heading\">Frequently Asked Questions &amp; Free Quote</h2>\n                <p class=\"house-subheading\">\n                    Clear answers to common questions about house removals, packing, pricing, and moving day in Calgary.\n                </p>\n            </div>\n\n            <div class=\"house-faq-form-grid\">\n                <!-- FAQs Column (Left) -->\n                <div class=\"house-faq-col\">\n                    <details class=\"house-faq-item\" open=\"\">\n                        <summary class=\"house-faq-summary\">\n                            <span>1. How can I track my belongings when the truck is on its way to the delivery location?</span>\n                            <span class=\"house-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"house-faq-content\">\n                            <p>They send you a tracking link via a text message. You only have to use that link whenever you want to check your goods' whereabouts.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"house-faq-item\">\n                        <summary class=\"house-faq-summary\">\n                            <span>2. Can you move clothes while they are still hanging in the closet?</span>\n                            <span class=\"house-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"house-faq-content\">\n                            <p>Yes, there are tall wardrobe boxes where you can transfer your clothes on the cardboard hanger, and this is a good idea because no need to iron them when you move into your new home.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"house-faq-item\">\n                        <summary class=\"house-faq-summary\">\n                            <span>3. Are there any properties or appliances you cannot move?</span>\n                            <span class=\"house-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"house-faq-content\">\n                            <p>Of course, there are types of materials we cannot move for security reasons, especially gas tanks and some foods that go bad easily.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"house-faq-item\">\n                        <summary class=\"house-faq-summary\">\n                            <span>4. What safety measures do you take to protect the properties when the weather changes instantly?</span>\n                            <span class=\"house-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"house-faq-content\">\n                            <p>We can never be stopped by weather conditions because we are fully prepared for different conditions. When it is raining, we use waterproof trucks, and when there is snow, we use trucks that can control the temperature needed at that time.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"house-faq-item\">\n                        <summary class=\"house-faq-summary\">\n                            <span>5. Do you disassemble and reassemble my furniture?</span>\n                            <span class=\"house-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"house-faq-content\">\n                            <p>When it is necessary to remove certain parts to make sure it can fit inside the truck, once you reach your final location, they put them back and arrange the room the way you want.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"house-faq-item\">\n                        <summary class=\"house-faq-summary\">\n                            <span>6. Do wrapping materials cause the accumulation of moisture on the items that have been wrapped?</span>\n                            <span class=\"house-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"house-faq-content\">\n                            <p>No, we only wrap items that are dry, like kitchen glasses, to avoid breakage during bumps from bad roads.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"house-faq-item\">\n                        <summary class=\"house-faq-summary\">\n                            <span>7. Is it a must to pack my boxes on my own?</span>\n                            <span class=\"house-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"house-faq-content\">\n                            <p>No, it is up to you to choose the full package where the movers do everything; all you need to focus on is getting inside your new home and paying them when the work is done.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"house-faq-item\">\n                        <summary class=\"house-faq-summary\">\n                            <span>8. How do you charge for my moving process?</span>\n                            <span class=\"house-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"house-faq-content\">\n                            <p>The final costs are charged depending on the size of your home, the distance of the move, the number of moving strips and packing and unpacking services.</p>\n                        </div>\n                    </details>\n                </div>\n\n                <!-- Quote Form Column (Right) -->\n                <div>\n                    <div class=\"house-form-card\">\n                        <h3>Get an Instant House Move Quote</h3>\n                        <p>Fill out this form and our home moving coordinator will get back to you with a free, accurate quote.</p>\n\n                        \n                        \n                        <form method=\"post\" action=\"#house-quote\">\n                            <!-- Anti-spam Honeypot & Timestamp -->\n                            <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                                <label for=\"company_website_url\">Company Website</label>\n                                <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"website_url\">Website URL</label>\n                                <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"fax_number\">Fax Number</label>\n                                <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                            </div>\n                            <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703782\">\n                            <div class=\"house-form-group\">\n                                <label for=\"house_name\">Full Name *</label>\n                                <input type=\"text\" id=\"house_name\" name=\"name\" required=\"\" value=\"\" placeholder=\"John Doe\">\n                            </div>\n                            <div class=\"house-form-group\">\n                                <label for=\"house_email\">Email Address *</label>\n                                <input type=\"email\" id=\"house_email\" name=\"email\" required=\"\" value=\"\" placeholder=\"john@example.com\">\n                            </div>\n                            <div class=\"house-form-group\">\n                                <label for=\"house_phone\">Phone Number</label>\n                                <input type=\"tel\" id=\"house_phone\" name=\"phone\" value=\"\" placeholder=\"(403) 000-0000\">\n                            </div>\n                            <div class=\"house-form-group\">\n                                <label for=\"house_subject\">Home Size / Move Date</label>\n                                <input type=\"text\" id=\"house_subject\" name=\"subject\" value=\"\" placeholder=\"e.g. 3 Bedroom House / End of month\">\n                            </div>\n                            <div class=\"house-form-group\">\n                                <label for=\"house_message\">Move Details (Addresses, packing needed) *</label>\n                                <textarea id=\"house_message\" name=\"message\" rows=\"3\" required=\"\" placeholder=\"From and to locations, special items, elevator access...\"></textarea>\n                            </div>\n                            <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" name=\"quote_submit\" class=\"house-form-btn\">\n                                Request House Moving Quote\n                                <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"22\" y1=\"2\" x2=\"11\" y2=\"13\"></line><polygon points=\"22 2 15 22 11 13 2 9 22 2\"></polygon></svg>\n                            </button>\n                        </form>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Work Gallery Showcase -->\n    \n<section class=\"license-gallery home-section\">\n    <div class=\"home-container\">\n        <div class=\"license-gallery__heading reveal\">\n            <div>\n                <p class=\"eyebrow\">Recent house removal work</p>\n                <h2>Moving Work Completed <span>In Calgary, AB</span></h2>\n            </div>\n            <p>See the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.</p>\n        </div>\n        <div class=\"license-gallery__carousel\" data-gallery=\"\">\n            <div class=\"license-gallery__viewport\">\n                <div class=\"license-gallery__grid\">\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-loading-truck.png\" alt=\"Galaxy Movers team loading a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"0\" aria-label=\"Open Loading with care photo\"></button>\n                            <figcaption><span>01</span>Loading with care</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/protected-furniture.png\" alt=\"Furniture protected with moving blankets inside a home\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"1\" aria-label=\"Open Protective handling photo\"></button>\n                            <figcaption><span>02</span>Protective handling</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/packed-home.png\" alt=\"Furniture and household items prepared for moving\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"2\" aria-label=\"Open Prepared for transport photo\"></button>\n                            <figcaption><span>03</span>Prepared for transport</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/long-distance-truck.png\" alt=\"Galaxy Movers long-distance moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"3\" aria-label=\"Open Long-distance support photo\"></button>\n                            <figcaption><span>04</span>Long-distance support</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-truck.png\" alt=\"Galaxy Movers team standing beside a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"4\" aria-label=\"Open Team on site photo\"></button>\n                            <figcaption><span>05</span>Team on site</figcaption>\n                        </figure>\n                                    </div>\n            </div>\n            <div class=\"license-gallery__controls\">\n                <p><span data-gallery-current=\"\">01</span> / 05</p>\n                <div>\n                    <button type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous work photos\">\n                        <span aria-hidden=\"true\">←</span>\n                    </button>\n                    <button type=\"button\" data-gallery-next=\"\" aria-label=\"Next work photos\">\n                        <span aria-hidden=\"true\">→</span>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>\n\n<div class=\"license-lightbox\" data-gallery-modal=\"\" hidden=\"\" aria-hidden=\"true\">\n    <div class=\"license-lightbox__backdrop\" data-gallery-close=\"\"></div>\n    <div class=\"license-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"gallery-lightbox-title\">\n        <button class=\"license-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--prev\" type=\"button\" data-gallery-modal-prev=\"\" aria-label=\"Previous image\">←</button>\n        <figure>\n            <img data-gallery-modal-image=\"\" src=\"\" alt=\"\">\n            <figcaption id=\"gallery-lightbox-title\" data-gallery-modal-caption=\"\"></figcaption>\n        </figure>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--next\" type=\"button\" data-gallery-modal-next=\"\" aria-label=\"Next image\">→</button>\n    </div>\n</div>\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/services/IMG_4987.JPG.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/services/IMG_4987.JPG.jpeg",
+      "localPath": "/images/services/IMG_4987.JPG.jpeg",
+      "alt": "House moving services in Calgary",
+      "title": null,
+      "width": "1200",
+      "height": "800",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/business-license/team-loading-truck.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/team-loading-truck.png",
+      "localPath": "/images/business-license/team-loading-truck.png",
+      "alt": "Galaxy Movers team loading a moving truck",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/protected-furniture.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/protected-furniture.png",
+      "localPath": "/images/business-license/protected-furniture.png",
+      "alt": "Furniture protected with moving blankets inside a home",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/packed-home.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/packed-home.png",
+      "localPath": "/images/business-license/packed-home.png",
+      "alt": "Furniture and household items prepared for moving",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/long-distance-truck.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/long-distance-truck.png",
+      "localPath": "/images/business-license/long-distance-truck.png",
+      "alt": "Galaxy Movers long-distance moving truck",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/team-truck.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/team-truck.png",
+      "localPath": "/images/business-license/team-truck.png",
+      "alt": "Galaxy Movers team standing beside a moving truck",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": null,
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": null,
+      "localPath": null,
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [
+    {
+      "id": null,
+      "className": null,
+      "action": "#house-quote",
+      "method": "post",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "company_website_url",
+          "id": "company_website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "website_url",
+          "id": "website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "fax_number",
+          "id": "fax_number",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "form_timestamp",
+          "id": null,
+          "type": "hidden",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "name",
+          "id": "house_name",
+          "type": "text",
+          "placeholder": "John Doe",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "email",
+          "id": "house_email",
+          "type": "email",
+          "placeholder": "john@example.com",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "phone",
+          "id": "house_phone",
+          "type": "tel",
+          "placeholder": "(403) 000-0000",
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "subject",
+          "id": "house_subject",
+          "type": "text",
+          "placeholder": "e.g. 3 Bedroom House / End of month",
+          "required": false
+        },
+        {
+          "tag": "textarea",
+          "name": "message",
+          "id": "house_message",
+          "type": null,
+          "placeholder": "From and to locations, special items, elevator access...",
+          "required": true
+        },
+        {
+          "tag": "button",
+          "name": "quote_submit",
+          "id": null,
+          "type": "submit",
+          "placeholder": null,
+          "required": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "#house-quote",
+      "text": "Get Free Moving Quote"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call (403) 618-9052"
+    },
+    {
+      "href": "#house-quote",
+      "text": "Get In Touch With Our Team"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/house-removal.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/house-removal.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

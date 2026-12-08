@@ -1,0 +1,195 @@
+{
+  "route": "/seniors-moving/",
+  "slug": "seniors-moving",
+  "url": "https://galaxymoverscalgary.ca/seniors-moving/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Seniors Moving Calgary | Senior Relocation Services Alberta",
+    "description": "The Galaxy Movers team specializes in expert senior relocation services in Calgary. We provide professional packing help and reliable senior movers near you.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/seniors-moving/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Seniors Moving Calgary | Senior Relocation Services Alberta",
+      "description": "The Galaxy Movers team specializes in expert senior relocation services in Calgary. We provide professional packing help and reliable senior movers near you.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Seniors Moving Calgary | Senior Relocation Services Alberta",
+      "description": "The Galaxy Movers team specializes in expert senior relocation services in Calgary. We provide professional packing help and reliable senior movers near you.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"service-page service-page--seniors\">\n    <section class=\"service-hero\">\n        <div class=\"home-container service-hero__grid\">\n            <div class=\"service-hero__content reveal\">\n                <p class=\"service-kicker\">SENIORS MOVING CALGARY</p>\n                <h1>Respectful senior moving services calgary</h1>\n                <p>Are you or your loved ones looking to relocate and exploring a more comfortable living arrangement? Our senior moving services combine junk removal with organized support at every step. At Galaxy Movers Calgary, the team helps seniors to restore their space with safety, dignity, and customer unique needs.</p>\n                <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n            </div>\n            <div class=\"service-hero__visual reveal reveal--delay\">\n                <img src=\"/images/general/professional-movers.png\" alt=\"Respectful senior moving services\" width=\"1024\" height=\"1024\">\n                <span class=\"service-hero__badge\" aria-hidden=\"true\">07</span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--light\">\n        <div class=\"home-container service-section__split\">\n            <div class=\"service-section__heading reveal\">\n                <p>We understand that these transitions are deeply personal and require care and respect. Hence, we provide customised solutions, including packing help for seniors and downsizing services for seniors. If you are searching for senior movers near me then you are at the right place.</p>\n                <h2>Why Choose our Senior Moving Company?</h2>\n                <p>When searching for senior movers near me or reliable moving companies for seniors, logistics is not enough. You need trust, confidence, and clarity. We offer moving support to seniors and their families, which includes:</p>\n            </div>\n            <div class=\"service-benefit-list reveal reveal--delay\">\n                <ul class=\"service-list\">\n                    <li><strong>Packing help for seniors:</strong> Calm, respectful assistance is provided in packing, organizing the stuff, personal effects, and delicate items.</li>\n                    <li><strong>Different senior relocation services:</strong> We understand that seniors require perfection. So, we provide uploading, unloading, furniture placement, transportation, and complete setup at your new place.</li>\n                    <li><strong>Emotional support:</strong> Our professionals are good listeners and friendly. They understand your attachment with your stuff and your memories. Hence, they know what the emotional journey can be.</li>\n                    <li><strong>Customized plans:</strong> Every move is unique. So, we have specific plans based on your needs. Whether you wanna move a complete home or just need help with heavy stuff. You are covered here.</li>\n                    <li><strong>Local and Interstate moves:</strong> As one of the #1 moving companies for seniors. We handle moves within the city and long-distance moves with same care and accuracy.</li>\n                    <li><strong>Downsizing services for seniors:</strong> Professional downsizing services are available to declutter effectively and respectfully.</li>\n                </ul>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--navy\">\n        <div class=\"home-container service-detail-grid\">\n            <div class=\"service-detail-grid__visual reveal\">\n            </div>\n            <div class=\"service-detail-grid__content reveal reveal--delay\">\n                <h2>Supporting seniors with grace:</h2>\n                <p>If you are discovering moving help for seniors for yourself or a family member, our gentle approach provides you a positive experience all way. With tailored senior moving services, you get what is important to you. We are known for trust, safety and emotional balance, so you can expect a healthy relation with us.</p>\n                <p>So are you searching for senior movers near me? Look no further. Your search finish at Galaxy Movers, Calgary. We treat you like a family and your stuff as our own. Contact us for caring move.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-cta service-cta--compact\">\n        <div class=\"home-container service-cta__inner reveal\">\n            <div>\n                <p class=\"service-kicker\">Contact Us</p>\n            </div>\n            <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n        </div>\n    </section>\n\n    \n<section class=\"license-gallery home-section\">\n    <div class=\"home-container\">\n        <div class=\"license-gallery__heading reveal\">\n            <div>\n                <p class=\"eyebrow\">Recent house removal work</p>\n                <h2>Moving Work Completed <span>In Calgary, AB</span></h2>\n            </div>\n            <p>See the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.</p>\n        </div>\n        <div class=\"license-gallery__carousel\" data-gallery=\"\">\n            <div class=\"license-gallery__viewport\">\n                <div class=\"license-gallery__grid\">\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-loading-truck.png\" alt=\"Galaxy Movers team loading a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"0\" aria-label=\"Open Loading with care photo\"></button>\n                            <figcaption><span>01</span>Loading with care</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/protected-furniture.png\" alt=\"Furniture protected with moving blankets inside a home\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"1\" aria-label=\"Open Protective handling photo\"></button>\n                            <figcaption><span>02</span>Protective handling</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/packed-home.png\" alt=\"Furniture and household items prepared for moving\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"2\" aria-label=\"Open Prepared for transport photo\"></button>\n                            <figcaption><span>03</span>Prepared for transport</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/long-distance-truck.png\" alt=\"Galaxy Movers long-distance moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"3\" aria-label=\"Open Long-distance support photo\"></button>\n                            <figcaption><span>04</span>Long-distance support</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-truck.png\" alt=\"Galaxy Movers team standing beside a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"4\" aria-label=\"Open Team on site photo\"></button>\n                            <figcaption><span>05</span>Team on site</figcaption>\n                        </figure>\n                                    </div>\n            </div>\n            <div class=\"license-gallery__controls\">\n                <p><span data-gallery-current=\"\">01</span> / 05</p>\n                <div>\n                    <button type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous work photos\">\n                        <span aria-hidden=\"true\">←</span>\n                    </button>\n                    <button type=\"button\" data-gallery-next=\"\" aria-label=\"Next work photos\">\n                        <span aria-hidden=\"true\">→</span>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>\n\n<div class=\"license-lightbox\" data-gallery-modal=\"\" hidden=\"\" aria-hidden=\"true\">\n    <div class=\"license-lightbox__backdrop\" data-gallery-close=\"\"></div>\n    <div class=\"license-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"gallery-lightbox-title\">\n        <button class=\"license-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--prev\" type=\"button\" data-gallery-modal-prev=\"\" aria-label=\"Previous image\">←</button>\n        <figure>\n            <img data-gallery-modal-image=\"\" src=\"\" alt=\"\">\n            <figcaption id=\"gallery-lightbox-title\" data-gallery-modal-caption=\"\"></figcaption>\n        </figure>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--next\" type=\"button\" data-gallery-modal-next=\"\" aria-label=\"Next image\">→</button>\n    </div>\n</div></main>",
+  "category": "residential"
+}

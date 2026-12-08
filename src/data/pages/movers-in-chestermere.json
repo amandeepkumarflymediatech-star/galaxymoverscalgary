@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-chestermere/",
+  "slug": "movers-in-chestermere",
+  "url": "https://galaxymoverscalgary.ca/movers-in-chestermere/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Chestermere Movers | Residential & Business Moving Services",
+    "description": "Need movers for your Chestermere relocation? Get a clear moving plan based on your inventory, property access, route and move date with Galaxy Movers Inc.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-chestermere/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-chestermere/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Chestermere Movers | Residential & Business Moving Services",
+      "description": "Need movers for your Chestermere relocation? Get a clear moving plan based on your inventory, property access, route and move date with Galaxy Movers Inc.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Chestermere Movers | Residential & Business Moving Services",
+      "description": "Need movers for your Chestermere relocation? Get a clear moving plan based on your inventory, property access, route and move date with Galaxy Movers Inc.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-chestermere.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-chestermere.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"chm-page\">\n\n    \n\n\n    <!-- HERO -->\n\n    <section class=\"chm-hero\">\n\n        <div class=\"chm-hero-inner\">\n\n            <div>\n\n                <span class=\"chm-hero-label\">\n                    Chestermere Moving Services\n                </span>\n\n                <h1>\n                    Professional Moving Services in Chestermere, AB\n                </h1>\n\n                <p class=\"chm-hero-text\">\n                    If you are planning a move to, from or within Chestermere,\n                    start with practical details rather than a long list of promises.\n                    A residential community just east of Calgary, with many moves\n                    connecting the two cities. Those details can change the crew time,\n                    loading plan and travel schedule.\n                </p>\n\n                <a href=\"/contact-us/\" class=\"chm-hero-btn\">\n                    Contact Galaxy Movers\n                </a>\n\n            </div>\n\n            <div class=\"chm-route-card\">\n\n                <small>Local &amp; Regional Moving</small>\n\n                <strong>\n                    Chestermere to Calgary and surrounding Alberta communities\n                </strong>\n\n                <p>\n                    Galaxy Movers Inc is based in Calgary and provides moving services\n                    for moves involving Chestermere. Availability depends on the route,\n                    date and crew schedule.\n                </p>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- INTRO -->\n\n    <section class=\"chm-intro\">\n\n        <div class=\"chm-container chm-intro-grid\">\n\n            <div class=\"chm-intro-image\">\n\n                <img src=\"/images/locations/movers-in-chestermere/residential-moving-chestermere-ab-02.jpg\" alt=\"Residential moving services in Chestermere AB\">\n\n            </div>\n\n            <div>\n\n                <span class=\"chm-kicker\">\n                    Moving in Chestermere\n                </span>\n\n                <h2>\n                    What Is Different About Your Chestermere Move?\n                </h2>\n\n                <p>\n                    Chestermere moves can involve more than simply loading furniture\n                    into a truck. Garages, basement furniture, outdoor pieces and\n                    larger household inventories can all affect the amount of work\n                    required.\n                </p>\n\n                <p>\n                    The exact Calgary destination, property layout, parking conditions\n                    and access to the building can also affect the moving plan.\n                </p>\n\n                <p>\n                    Planning these details before moving day helps create a more\n                    practical schedule for the crew and the customer.\n                </p>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- DIFFERENCE -->\n\n    <section class=\"chm-difference\">\n\n        <div class=\"chm-container\">\n\n            <div class=\"chm-section-head\">\n\n                <span class=\"chm-kicker\">\n                    Before Moving Day\n                </span>\n\n                <h2>\n                    Plan the Move Before the Truck Arrives\n                </h2>\n\n                <p>\n                    A few details can make a noticeable difference to the moving\n                    process. Consider these points before your scheduled moving day.\n                </p>\n\n            </div>\n\n            <div class=\"chm-difference-grid\">\n\n                <div class=\"chm-difference-item\">\n\n                    <div class=\"chm-difference-number\">01</div>\n\n                    <h3>Inventory</h3>\n\n                    <p>\n                        Know the main furniture, appliances, boxes and larger items\n                        that need to be moved.\n                    </p>\n\n                </div>\n\n                <div class=\"chm-difference-item\">\n\n                    <div class=\"chm-difference-number\">02</div>\n\n                    <h3>Property Access</h3>\n\n                    <p>\n                        Consider driveways, entrances, elevators, stairs and the\n                        distance from the truck to the property.\n                    </p>\n\n                </div>\n\n                <div class=\"chm-difference-item\">\n\n                    <div class=\"chm-difference-number\">03</div>\n\n                    <h3>Packing</h3>\n\n                    <p>\n                        Decide whether you need help with the complete property,\n                        selected rooms or fragile items.\n                    </p>\n\n                </div>\n\n                <div class=\"chm-difference-item\">\n\n                    <div class=\"chm-difference-number\">04</div>\n\n                    <h3>Building Rules</h3>\n\n                    <p>\n                        Confirm elevator bookings, parking requirements and any\n                        access restrictions before the moving date.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- REGIONAL -->\n\n    <section class=\"chm-regional\">\n\n        <div class=\"chm-container chm-regional-grid\">\n\n            <div>\n\n                <span class=\"chm-kicker\">\n                    Beyond Chestermere\n                </span>\n\n                <h2>\n                    When Your Move Goes Beyond Chestermere\n                </h2>\n\n                <p>\n                    Some Chestermere moves continue into Calgary or other nearby\n                    Alberta communities. The distance between addresses can affect\n                    travel time, fuel, crew scheduling and the overall delivery plan.\n                </p>\n\n                <p>\n                    Providing both pickup and delivery addresses allows the moving\n                    requirements to be considered more accurately.\n                </p>\n\n            </div>\n\n            <div class=\"chm-regional-points\">\n\n                <div class=\"chm-regional-point\">\n                    Calgary and surrounding communities\n                </div>\n\n                <div class=\"chm-regional-point\">\n                    Residential and business relocations\n                </div>\n\n                <div class=\"chm-regional-point\">\n                    Route and travel planning\n                </div>\n\n                <div class=\"chm-regional-point\">\n                    Crew and delivery scheduling\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- SERVICES -->\n\n    <section class=\"chm-services\">\n\n        <div class=\"chm-container\">\n\n            <div class=\"chm-section-head\">\n\n                <span class=\"chm-kicker\">\n                    Moving Support\n                </span>\n\n                <h2>\n                    What We Can Help You Move\n                </h2>\n\n                <p>\n                    Moving requirements can vary depending on the property,\n                    inventory and type of relocation. Services can be discussed\n                    according to the needs of your move.\n                </p>\n\n            </div>\n\n            <div class=\"chm-services-grid\">\n\n                <div class=\"chm-service\">\n\n                    <span>01</span>\n\n                    <h3>Residential Moving</h3>\n\n                    <p>\n                        Support for household moves involving homes, apartments,\n                        townhomes and other residential properties.\n                    </p>\n\n                </div>\n\n                <div class=\"chm-service\">\n\n                    <span>02</span>\n\n                    <h3>Business &amp; Office</h3>\n\n                    <p>\n                        Moving support for offices, business equipment, furniture\n                        and other workplace items.\n                    </p>\n\n                </div>\n\n                <div class=\"chm-service\">\n\n                    <span>03</span>\n\n                    <h3>Packing &amp; Protection</h3>\n\n                    <p>\n                        Packing and protective preparation can be discussed for\n                        complete properties or selected items.\n                    </p>\n\n                </div>\n\n                <div class=\"chm-service\">\n\n                    <span>04</span>\n\n                    <h3>Furniture &amp; Bulky Items</h3>\n\n                    <p>\n                        Larger furniture and awkward items can be considered when\n                        planning the moving crew and equipment.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- ACCESS -->\n\n    <section class=\"chm-access\">\n\n        <div class=\"chm-container chm-access-grid\">\n\n            <div class=\"chm-access-image\">\n\n                <img src=\"/images/locations/movers-in-chestermere/furniture-moving-chestermere-ab-04.jpg\" alt=\"Furniture moving in Chestermere AB\">\n\n            </div>\n\n            <div>\n\n                <span class=\"chm-kicker\">\n                    Access Planning\n                </span>\n\n                <h2>\n                    Parking, Stairs and Building Access\n                </h2>\n\n                <p>\n                    Access conditions can affect how long loading and unloading takes.\n                    Providing these details ahead of time gives the moving team a\n                    clearer picture of the work involved.\n                </p>\n\n                <div class=\"chm-access-list\">\n\n                    <div>\n                        Driveway and truck parking availability\n                    </div>\n\n                    <div>\n                        Stairs, elevators and long carrying distances\n                    </div>\n\n                    <div>\n                        Building or condo access requirements\n                    </div>\n\n                    <div>\n                        Destination access and move-in timing\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- GALLERY -->\n\n    <section class=\"chm-gallery\">\n\n        <div class=\"chm-container\">\n\n            <div class=\"chm-gallery-head\">\n\n                <div>\n\n                    <span class=\"chm-kicker\">\n                        Moving Gallery\n                    </span>\n\n                    <h2>\n                        Our Professional Movers in Chestermere\n                    </h2>\n\n                </div>\n\n                <p>\n                    A selection of moving-related images representing residential\n                    moving, furniture handling and moving services.\n                </p>\n\n            </div>\n\n            <div class=\"chm-slider\">\n\n                <div class=\"chm-slides\" id=\"chmSlides\">\n\n                    <div class=\"chm-slide\">\n                        <img src=\"/images/locations/movers-in-chestermere/moving-company-chestermere-ab-05.jpg\" alt=\"Moving company in Chestermere AB\">\n                    </div>\n\n                    <div class=\"chm-slide\">\n                        <img src=\"/images/locations/movers-in-chestermere/residential-moving-chestermere-ab-02.jpg\" alt=\"Residential movers in Chestermere\">\n                    </div>\n\n                    <div class=\"chm-slide\">\n                        <img src=\"/images/locations/movers-in-chestermere/furniture-moving-chestermere-ab-04.jpg\" alt=\"Furniture moving in Chestermere\">\n                    </div>\n\n                    <div class=\"chm-slide\">\n                        <img src=\"/images/locations/movers-in-chestermere/house-movers-chestermere-ab-03.jpg\" alt=\"House movers in Chestermere\">\n                    </div>\n\n                </div>\n\n            </div>\n\n            <div class=\"chm-slider-controls\">\n\n                <div class=\"chm-dots\">\n\n                    <span class=\"chm-dot active\" data-slide=\"0\"></span>\n                    <span class=\"chm-dot\" data-slide=\"1\"></span>\n                    <span class=\"chm-dot\" data-slide=\"2\"></span>\n                    <span class=\"chm-dot\" data-slide=\"3\"></span>\n\n                </div>\n\n                <div class=\"chm-slider-arrows\">\n\n                    <button class=\"chm-slider-btn\" id=\"chmPrev\" aria-label=\"Previous image\">\n                        ←\n                    </button>\n\n                    <button class=\"chm-slider-btn\" id=\"chmNext\" aria-label=\"Next image\">\n                        →\n                    </button>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- COST -->\n\n    <section class=\"chm-cost\">\n\n        <div class=\"chm-container chm-cost-grid\">\n\n            <div>\n\n                <span class=\"chm-kicker\">\n                    Moving Estimate\n                </span>\n\n                <h2>\n                    What Your Moving Quote Depends On\n                </h2>\n\n                <p class=\"chm-cost-intro\">\n                    The final moving cost can depend on several practical factors.\n                    Sharing accurate information about your move helps establish\n                    what is required.\n                </p>\n\n            </div>\n\n            <div class=\"chm-cost-items\">\n\n                <div class=\"chm-cost-item\">\n                    <strong>Furniture &amp; Boxes</strong>\n                    <span>\n                        The amount and size of furniture, appliances and boxes.\n                    </span>\n                </div>\n\n                <div class=\"chm-cost-item\">\n                    <strong>Access</strong>\n                    <span>\n                        Pickup and delivery access, parking, stairs and elevators.\n                    </span>\n                </div>\n\n                <div class=\"chm-cost-item\">\n                    <strong>Distance</strong>\n                    <span>\n                        The distance between pickup and delivery addresses.\n                    </span>\n                </div>\n\n                <div class=\"chm-cost-item\">\n                    <strong>Packing</strong>\n                    <span>\n                        Whether packing or protective preparation is required.\n                    </span>\n                </div>\n\n                <div class=\"chm-cost-item\">\n                    <strong>Special Items</strong>\n                    <span>\n                        Large, fragile, heavy or awkward items.\n                    </span>\n                </div>\n\n                <div class=\"chm-cost-item\">\n                    <strong>Timing</strong>\n                    <span>\n                        Moving date, building restrictions and access schedules.\n                    </span>\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- FAQ -->\n\n    <section class=\"chm-faq-new\">\n\n        <div class=\"chm-container\">\n\n            <div class=\"chm-faq-header\">\n\n                <div>\n\n                    <div class=\"chm-faq-eyebrow\">\n                        Questions &amp; Answers\n                    </div>\n\n                    <h2>\n                        Questions About Your Chestermere Move\n                    </h2>\n\n                </div>\n\n                <p class=\"chm-faq-header-text\">\n                    Before moving day, it helps to understand what information\n                    may be required for planning. Here are some common questions\n                    about moving services in Chestermere.\n                </p>\n\n            </div>\n\n            <div class=\"chm-faq-list\">\n\n                <div class=\"chm-faq-card\">\n\n                    <button class=\"chm-faq-question\" type=\"button\">\n\n                        <span class=\"chm-faq-number\">01</span>\n\n                        <strong>\n                            What should I send for your Chestermere moving quote?\n                        </strong>\n\n                        <span class=\"chm-faq-icon\"></span>\n\n                    </button>\n\n                    <div class=\"chm-faq-answer\">\n\n                        <div class=\"chm-faq-answer-inner\">\n                            Send both pickup and delivery addresses, your preferred\n                            moving date, property types, information about stairs\n                            or elevators, parking conditions, main furniture and\n                            appliances, and an estimate of the number of boxes or\n                            storage items.\n                        </div>\n\n                    </div>\n\n                </div>\n\n\n                <div class=\"chm-faq-card\">\n\n                    <button class=\"chm-faq-question\" type=\"button\">\n\n                        <span class=\"chm-faq-number\">02</span>\n\n                        <strong>\n                            Can you help with a move between Chestermere and another Alberta city?\n                        </strong>\n\n                        <span class=\"chm-faq-icon\"></span>\n\n                    </button>\n\n                    <div class=\"chm-faq-answer\">\n\n                        <div class=\"chm-faq-answer-inner\">\n                            Yes. Routes involving Calgary and nearby Alberta\n                            communities can be discussed. Service depends on the\n                            addresses, requested date, route and crew availability.\n                        </div>\n\n                    </div>\n\n                </div>\n\n\n                <div class=\"chm-faq-card\">\n\n                    <button class=\"chm-faq-question\" type=\"button\">\n\n                        <span class=\"chm-faq-number\">03</span>\n\n                        <strong>\n                            Do you provide packing help?\n                        </strong>\n\n                        <span class=\"chm-faq-icon\"></span>\n\n                    </button>\n\n                    <div class=\"chm-faq-answer\">\n\n                        <div class=\"chm-faq-answer-inner\">\n                            Packing assistance can be discussed depending on your\n                            requirements. This may include the complete property,\n                            selected rooms or specific fragile items.\n                        </div>\n\n                    </div>\n\n                </div>\n\n\n                <div class=\"chm-faq-card\">\n\n                    <button class=\"chm-faq-question\" type=\"button\">\n\n                        <span class=\"chm-faq-number\">04</span>\n\n                        <strong>\n                            What can make a Chestermere move take longer?\n                        </strong>\n\n                        <span class=\"chm-faq-icon\"></span>\n\n                    </button>\n\n                    <div class=\"chm-faq-answer\">\n\n                        <div class=\"chm-faq-answer-inner\">\n                            Stairs, unavailable elevators, parking limitations,\n                            long carrying distances, additional items and delayed\n                            destination access can all increase the time required\n                            for a move.\n                        </div>\n\n                    </div>\n\n                </div>\n\n\n                <div class=\"chm-faq-card\">\n\n                    <button class=\"chm-faq-question\" type=\"button\">\n\n                        <span class=\"chm-faq-number\">05</span>\n\n                        <strong>\n                            Which boxes are used for moving?\n                        </strong>\n\n                        <span class=\"chm-faq-icon\"></span>\n\n                    </button>\n\n                    <div class=\"chm-faq-answer\">\n\n                        <div class=\"chm-faq-answer-inner\">\n                            Double-walled corrugated moving boxes can be used in\n                            different sizes depending on the items being packed and\n                            the weight they need to support.\n                        </div>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- FINAL CTA -->\n\n    <section class=\"chm-final-cta\">\n\n        <div class=\"chm-container chm-final-cta-inner\">\n\n            <div>\n\n                <div class=\"chm-final-label\">\n                    Ready When You Are\n                </div>\n\n                <h2>\n                    Plan Your Chestermere Move With Galaxy Movers\n                </h2>\n\n                <p>\n                    Share your moving details with our team and discuss the\n                    pickup, delivery, access requirements and schedule for your move.\n                </p>\n\n            </div>\n\n            <div class=\"chm-final-action\">\n\n                <div class=\"chm-final-action-box\">\n\n                    <span>Start Your Move</span>\n\n                    <strong>\n                        Tell us about your moving requirements.\n                    </strong>\n\n                    <a href=\"/contact-us/\" class=\"chm-final-btn\">\n                        Contact Us\n                    </a>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =========================================================\n         REUSABLE MOVING QUOTE FORM\n         ========================================================= -->\n\n    \n\n\n</main>",
+  "category": "location"
+}

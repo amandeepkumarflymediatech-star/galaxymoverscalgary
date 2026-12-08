@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-whitecourt/",
+  "slug": "movers-in-whitecourt",
+  "url": "https://galaxymoverscalgary.ca/movers-in-whitecourt/",
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Movers in Whitecourt | Commercial & Residential Movers - Galaxy Movers",
+    "description": "Make your next move effortless with our Movers in Whitecourt. We provide local and long distance moving services at affordable prices.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-whitecourt/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-whitecourt/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Movers in Whitecourt | Commercial & Residential Movers - Galaxy Movers",
+      "description": "Make your next move effortless with our Movers in Whitecourt. We provide local and long distance moving services at affordable prices.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Movers in Whitecourt | Commercial & Residential Movers - Galaxy Movers",
+      "description": "Make your next move effortless with our Movers in Whitecourt. We provide local and long distance moving services at affordable prices.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-whitecourt.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-whitecourt.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": true,
+  "contentHtml": "<main class=\"location-story\">\n    <section class=\"story-hero story-hero--whitecourt\">\n        <div class=\"story-container story-hero__content\">\n            <div class=\"story-kicker\">Galaxy Movers Calgary: Trusted Name For Moving Services</div>\n            <h1>Movers in Whitecourt</h1>\n            <p class=\"story-hero__lead\">We at Galaxy Movers Calgary have the experience of past years in the industry. Our movers in Whitecourt provide you with affordable and stress-free services.</p>\n            <a class=\"story-button\" href=\"/contact-us/\">Contact Us</a>\n        </div>\n    </section>\n\n    <section class=\"story-section\">\n        <div class=\"story-container\">\n            <div class=\"story-copy\"><p>We at Galaxy Movers Calgary have the experience of past years in the industry. Our movers in Whitecourt provide you with affordable and stress-free services. Along with this, we also provide services in other sectors, such as commercial, residential and long-distance moving. We pay the proper attention to each and every small detail when it comes to packing and unpacking, assembling of furniture, loading and unloading, handling the delicate items with safety and secure transport services while moving the items to their new destination. The best thing is that we offer transparent pricing without any hidden charges. We also offer flexible scheduling and complete customer support. You will be completely satisfied after taking our services.</p></div>\n            <div class=\"story-section__heading\" style=\"margin-top:48px\"><h2>Superior Commercial Moving Services</h2></div>\n            <div class=\"story-copy\"><p>If you are looking for commercial movers in Whitecourt, then undoubtedly, you can completely trust our movers. We provide proper planning and a proper team of professional experts who can understand the challenges and overcome them during the commercial relocation. If you want to set up your business in the new location within the same city or in another city, we make the complete transition smoother than you expect. Our unique selling proposition is that we specialize in reliable and efficient commercial moving services. We have the experience right from relocating the small offices, corporate spaces, libraries, shops and warehouses. Therefore, the complete relocation process is smooth and hassle-free. No worries, we handle your business in an expert manner irrespective of scale or complexity.</p></div>\n        </div>\n    </section>\n\n    <section class=\"story-quote\"><div class=\"story-container story-quote__inner\"><div><h2>request a free quote</h2></div><div><form class=\"story-form\" action=\"\" method=\"post\">\n                            <!-- Anti-spam Honeypot & Timestamp -->\n                            <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                                <label for=\"company_website_url\">Company Website</label>\n                                <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"website_url\">Website URL</label>\n                                <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"fax_number\">Fax Number</label>\n                                <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                            </div>\n                            <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703781\"><input type=\"hidden\" name=\"quote_form\" value=\"1\"><label>Name<input name=\"name\" type=\"text\" value=\"\" required=\"\"></label><label>Date<input name=\"date\" type=\"date\" value=\"\"></label><label>Phone<input name=\"phone\" type=\"tel\" value=\"\"></label><label>Email<input name=\"email\" type=\"email\" value=\"\" required=\"\"></label><label>Pickup Address<input name=\"pickup_address\" type=\"text\" value=\"\"></label><label>Drop-off Address<input name=\"dropoff_address\" type=\"text\" value=\"\"></label><label>Move Type<select name=\"move_type\"><option value=\"\">Move Type</option><option value=\"Residential\">Residential</option><option value=\"Commercial\">Commercial</option><option value=\"Long-distance\">Long-distance</option></select></label><label class=\"full\">Comments<textarea name=\"comments\"></textarea></label><div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button class=\"story-button\" type=\"submit\">request a free quote</button></form></div></div></section>\n\n    <section class=\"story-section story-section--light\"><div class=\"story-container\"><div class=\"story-media\"><figure><img src=\"/images/locations/movers-in-whitecourt/whitecourt-movers-1.png\" alt=\"Happy movers packing boxes for a move in Whitecourt.\"><figcaption>Happy movers packing boxes for a move in Whitecourt.</figcaption></figure></div><div class=\"story-copy\" style=\"margin-top:34px\"><p>So, engage with us now for the best long-distance moving services. We will provide the quotation for the services you want to take. The key points to choose us for these services are:</p></div><div class=\"story-list\" style=\"margin-top:22px\"><li>Experienced team</li><li>Protection and care</li><li>Round-the-clock service</li><li>Transparent Pricing</li></div></div></section>\n\n    <section class=\"story-section\"><div class=\"story-container\"><div class=\"story-section__heading\"><h2>Valuable And Affordable Long-Distance Moving Services</h2></div><div class=\"story-copy\"><p>We can help you provide the best long-distance moving services compared to others. We have a year of experience when it comes to long-distance movers in Whitecourt because we provide the services that make the move stress-free and efficient. The best part is that we provide you with the exact date of moving and arriving at your destination, which means you can shift to a new location in a short period of time without any complications. If you want your long-distance move to be stress-free, then Galaxy Movers Calgary is the best choice. We are a team of experienced and trained professionals who handle this process in a well-planned manner. You will also get the customized services as per your needs.</p></div></div></section>\n\n    <section class=\"story-section story-section--light\"><div class=\"story-container\"><div class=\"story-section__heading\"><h2>How Are We Unique From Others?</h2></div><div class=\"story-feature-grid\"><article class=\"story-feature\"><h3>Transparent Pricing:</h3><p>We provide competitive rates to the customers, which offer complete transparency. Along with that, our team provides exceptional services as the best movers in Whitecourt and makes sure that the whole process is handled with care and efficiency.</p></article><article class=\"story-feature\"><h3>Security:</h3><p>If you have planned to get the services from Galaxy Movers Calgary, then be assured that you will get complete peace of mind and proper security. No item will be misplaced or lost with the support of skilled professionals as a helping hand.</p></article><article class=\"story-feature\"><h3>24/7 Support:</h3><p>The process of moving can be quite stressful, so we offer 24/7 support to the customers in case of any problem they may face. We have a support team that is trained to handle such problems.</p></article><article class=\"story-feature\"><h3>Price Match Quotes:</h3><p>Once the customers get in touch with us through email or call, we provide them with the quote, and we try to fix it. Therefore, you are getting the best services at affordable prices.</p></article><article class=\"story-feature\"><h3>Honest Service:</h3><p>We provide customized solutions to customers that can meet their requirements. For instance, if you need packing and delivery services, then you can engage with us. Also, we prefer transparent communication and fair practices so you can trust our services.</p></article><article class=\"story-feature\"><h3>Years Of Experience:</h3><p>We have years of experience in the industry and make sure that your experience on moving day will be completely smooth. So our team keeps everything well organized in the proper way, from packing to loading, so that your move becomes stress-free and efficient.</p></article></div></div></section>\n\n    <section class=\"story-section story-section--light\"><div class=\"story-container story-faq\"><div class=\"story-section__heading\"><h2>FAQ’s</h2></div><details><summary>How does your team handle the office furniture?</summary><div class=\"story-faq__answer\">In the relocation process, the team first reassembled it so that it would be easy to carry. With such planning, we make sure that the office furniture will be handled without any trouble.</div></details><details><summary>How do you provide safety in terms of preventing loss or damage?</summary><div class=\"story-faq__answer\">Our team is licensed and insured in terms of providing safety to your delicate belongings. We will cover all the losses if your essentials get damaged.</div></details><details><summary>How do your professionals provide packing services?</summary><div class=\"story-faq__answer\">While providing the packing services, special materials are used for packing, such as bubble wrap, to protect the belongings.</div></details><details><summary>Are storage solutions also included in moving services?</summary><div class=\"story-faq__answer\">Yes, storage solutions are also included in moving services with the aim of storing your items in a secure place to deliver them at an appropriate time.</div></details></div></section>\n    <section class=\"story-final\"><div class=\"story-container story-final__inner\"><h2>Galaxy Movers Calgary: Trusted Name For Moving Services</h2><a class=\"story-button\" href=\"/contact-us/\">Contact Us</a></div></section>\n</main>",
+  "category": "location"
+}

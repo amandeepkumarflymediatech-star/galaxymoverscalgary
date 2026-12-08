@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-coaldale/",
+  "slug": "movers-in-coaldale",
+  "url": "https://galaxymoverscalgary.ca/movers-in-coaldale/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Movers in Coaldale AB | Trusted Local Moving Company",
+    "description": "Looking for movers in Coaldale? Galaxy Movers handles residential, commercial and long distance relocations with reliable service and competitive rates.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-coaldale/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-coaldale/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Movers in Coaldale AB | Trusted Local Moving Company",
+      "description": "Looking for movers in Coaldale? Galaxy Movers handles residential, commercial and long distance relocations with reliable service and competitive rates.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Movers in Coaldale AB | Trusted Local Moving Company",
+      "description": "Looking for movers in Coaldale? Galaxy Movers handles residential, commercial and long distance relocations with reliable service and competitive rates.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-coaldale.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-coaldale.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"coaldale-page\">\n\n\n    <!-- =====================================================\n         HERO\n    ====================================================== -->\n\n    <section class=\"coaldale-hero\">\n\n        <div class=\"coaldale-container\">\n\n            <div class=\"coaldale-hero-grid\">\n\n                <div class=\"coaldale-hero-content\">\n\n                    <div class=\"coaldale-hero-label\">\n                        Movers in Coaldale\n                    </div>\n\n                    <h1>\n                        Move With\n                        <span>Confidence.</span>\n                    </h1>\n\n                    <p class=\"coaldale-hero-description\">\n                        Moving your belongings from one place to another\n                        can feel daunting. With the professionals at\n                        Galaxy Movers Calgary, your residential,\n                        commercial and long-distance move can be handled\n                        with careful planning and practical support.\n                    </p>\n\n                    <div class=\"coaldale-hero-actions\">\n\n                        <a href=\"/contact-us/\" class=\"coaldale-btn coaldale-btn-red\">\n                            Get Free Quote\n                        </a>\n\n                        <a href=\"#packing-tips\" class=\"coaldale-btn coaldale-btn-dark\" style=\"border:1px solid rgba(255,255,255,.3);\">\n                            Packing Tips\n                        </a>\n\n                    </div>\n\n                </div>\n\n\n                <div class=\"coaldale-hero-image\">\n\n                    <img src=\"/images/locations/movers-in-coaldale/moving-company-coaldale-ab-05-scaled.jpg\" alt=\"Professional movers in Coaldale\">\n\n                    <div class=\"coaldale-hero-number\">\n                        PROFESSIONAL<br>\n                        MOVING<br>\n                        SUPPORT\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         INTRO BAR\n    ====================================================== -->\n\n    <section class=\"coaldale-intro-bar\">\n\n        <div class=\"coaldale-container\">\n\n            <div class=\"coaldale-intro-bar-grid\">\n\n                <p>\n                    From careful packing and loading to transportation\n                    and placement, Galaxy Movers Calgary is available\n                    to help make your move more organised.\n                </p>\n\n                <div class=\"coaldale-intro-stat\">\n                    <strong>\n                        Residential · Commercial · Long Distance\n                    </strong>\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         ABOUT\n    ====================================================== -->\n\n    <section class=\"coaldale-about\">\n\n        <div class=\"coaldale-container\">\n\n            <div class=\"coaldale-about-grid\">\n\n                <div class=\"coaldale-about-side\">\n\n                    <span class=\"coaldale-eyebrow\">\n                        Galaxy Movers Calgary\n                    </span>\n\n                    <h2>\n                        Moving your belongings with care.\n                    </h2>\n\n                </div>\n\n\n                <div class=\"coaldale-about-content\">\n\n                    <p>\n                        When you choose a professional\n                        <a href=\"/\">\n                            moving company\n                        </a>,\n                        you can reduce the stress involved in moving\n                        your belongings. Professional movers help with\n                        the organisation, handling and transportation\n                        of your items so they can be moved to their\n                        destination carefully.\n                    </p>\n\n                    <p>\n                        Galaxy Movers Calgary provides residential\n                        moving, business moving and long-distance\n                        moving services. Our team works with different\n                        types of belongings and uses appropriate\n                        equipment and moving techniques according to\n                        the requirements of each relocation.\n                    </p>\n\n                    <p>\n                        For business relocations, white-glove B2B\n                        services can provide additional attention to\n                        equipment such as computers and other valuable\n                        office belongings.\n                    </p>\n\n                    <div class=\"coaldale-about-note\">\n                        <strong>\n                            Careful handling starts before the truck\n                            leaves your property.\n                        </strong>\n                        <br>\n                        Proper packing, secure loading and systematic\n                        placement all contribute to a more organised\n                        moving process.\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PACKING TIPS\n    ====================================================== -->\n\n    <section class=\"coaldale-packing\" id=\"packing-tips\">\n\n        <div class=\"coaldale-container\">\n\n            <div class=\"coaldale-packing-header\">\n\n                <span class=\"coaldale-eyebrow\">\n                    Useful Packing Tips\n                </span>\n\n                <h2 class=\"coaldale-heading\">\n                    Protect your precious belongings before moving day.\n                </h2>\n\n                <p class=\"coaldale-text\">\n                    Packing correctly is one of the most important\n                    stages of moving. These simple practices can help\n                    organise and protect delicate and valuable items.\n                </p>\n\n            </div>\n\n\n            <div class=\"coaldale-packing-grid\">\n\n\n                <!-- TIP 01 -->\n\n                <article class=\"coaldale-tip\">\n\n                    <div class=\"coaldale-tip-number\">\n                        01\n                    </div>\n\n                    <h3>\n                        Choose The Right Packaging Material\n                    </h3>\n\n                    <p>\n                        Packing paper and bubble wrap are useful choices\n                        when protecting delicate items. Wrap each piece\n                        individually with packing paper to help prevent\n                        scratches and add additional material for\n                        shock absorption.\n                    </p>\n\n                </article>\n\n\n                <!-- TIP 02 -->\n\n                <article class=\"coaldale-tip\">\n\n                    <div class=\"coaldale-tip-number\">\n                        02\n                    </div>\n\n                    <h3>\n                        Special Cartons For Special Items\n                    </h3>\n\n                    <p>\n                        Some belongings need more than a standard box.\n                        Dish packs, mirror boxes and speciality containers\n                        are designed for items that need additional\n                        protection during transportation.\n                    </p>\n\n                </article>\n\n\n                <!-- TIP 03 -->\n\n                <article class=\"coaldale-tip\">\n\n                    <div class=\"coaldale-tip-number\">\n                        03\n                    </div>\n\n                    <h3>\n                        Pack And Secure Things Properly\n                    </h3>\n\n                    <p>\n                        Create a solid base inside your carton and place\n                        heavier belongings carefully. Properly securing\n                        the contents can help reduce unnecessary movement\n                        during transportation.\n                    </p>\n\n                </article>\n\n\n                <!-- TIP 04 -->\n\n                <article class=\"coaldale-tip\">\n\n                    <div class=\"coaldale-tip-number\">\n                        04\n                    </div>\n\n                    <h3>\n                        Use Clear Fragile Labels\n                    </h3>\n\n                    <p>\n                        Clearly label cartons containing fragile items.\n                        Marking boxes as \"FRAGILE\" and indicating the\n                        correct direction helps movers identify boxes\n                        requiring additional care.\n                    </p>\n\n                </article>\n\n\n                <!-- TIP 05 -->\n\n                <article class=\"coaldale-tip\">\n\n                    <div class=\"coaldale-tip-number\">\n                        05\n                    </div>\n\n                    <h3>\n                        Add Layers For Expensive Items\n                    </h3>\n\n                    <p>\n                        Valuable belongings can receive additional\n                        protection with layers of packing paper, foam\n                        padding and bubble wrap. Extra layers can help\n                        cushion the items during handling.\n                    </p>\n\n                </article>\n\n\n                <!-- TIP 06 -->\n\n                <article class=\"coaldale-tip\">\n\n                    <div class=\"coaldale-tip-number\">\n                        06\n                    </div>\n\n                    <h3>\n                        Plan The Placement Of Goods\n                    </h3>\n\n                    <p>\n                        Loading is just as important as packing. Our\n                        experienced movers understand how different\n                        belongings should be positioned inside the\n                        vehicle for systematic transportation.\n                    </p>\n\n                </article>\n\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         WHITE GLOVE\n    ====================================================== -->\n\n    <section class=\"coaldale-special\">\n\n        <div class=\"coaldale-container\">\n\n            <div class=\"coaldale-special-grid\">\n\n\n                <div class=\"coaldale-special-image\">\n\n                    <img src=\"/images/locations/movers-in-coaldale/local-moving-services-coaldale-ab-02-scaled.jpg\" alt=\"Local moving services in Coaldale\">\n\n                </div>\n\n\n                <div class=\"coaldale-special-content\">\n\n                    <span class=\"coaldale-eyebrow\">\n                        Business Moving\n                    </span>\n\n                    <h2>\n                        White-Glove B2B Moving Support\n                    </h2>\n\n                    <p>\n                        Business relocations often involve valuable\n                        equipment and technology that require careful\n                        handling. Our team can provide practical moving\n                        support for businesses that need additional\n                        attention during their relocation.\n                    </p>\n\n                    <div class=\"coaldale-special-list\">\n\n                        <div class=\"coaldale-special-item\">\n                            Careful equipment handling\n                        </div>\n\n                        <div class=\"coaldale-special-item\">\n                            Office relocation support\n                        </div>\n\n                        <div class=\"coaldale-special-item\">\n                            Computer and technology handling\n                        </div>\n\n                        <div class=\"coaldale-special-item\">\n                            Organised loading and transportation\n                        </div>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CONCLUSION\n    ====================================================== -->\n\n    <section class=\"coaldale-conclusion\">\n\n        <div class=\"coaldale-container\">\n\n            <div class=\"coaldale-conclusion-grid\">\n\n                <div>\n\n                    <span class=\"coaldale-eyebrow\">\n                        A Smoother Moving Experience\n                    </span>\n\n                    <h2>\n                        Move with greater peace of mind.\n                    </h2>\n\n                </div>\n\n\n                <div>\n\n                    <p>\n                        Precisely moving your things can help reduce the\n                        risk of damage and make the relocation process\n                        more organised.\n                    </p>\n\n                    <p>\n                        If you are moving with Galaxy Movers Calgary in\n                        Coaldale, our team is available to help with the\n                        practical aspects of your move. Our expert\n                        Jagminder Bhangu focuses on careful handling and\n                        organised moving support.\n                    </p>\n\n                    <a href=\"/contact-us/\" class=\"coaldale-btn coaldale-btn-red\">\n                        Contact Us\n                    </a>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FAQ\n    ====================================================== -->\n\n    <section class=\"coaldale-faq\">\n\n        <div class=\"coaldale-container\">\n\n            <div class=\"coaldale-faq-grid\">\n\n\n                <div class=\"coaldale-faq-left\">\n\n                    <span class=\"coaldale-eyebrow\">\n                        FAQ\n                    </span>\n\n                    <h2 class=\"coaldale-heading\">\n                        Questions before your move?\n                    </h2>\n\n                    <p class=\"coaldale-text\">\n                        Here are answers to some common questions about\n                        storage and our moving team.\n                    </p>\n\n                </div>\n\n\n                <div class=\"coaldale-faq-list\">\n\n\n                    <details class=\"coaldale-faq-item\">\n\n                        <summary>\n                            Which storage units are better for wooden furniture?\n                        </summary>\n\n                        <div class=\"coaldale-faq-answer\">\n                            For wooden furniture, climate-controlled\n                            storage units can be used to help maintain\n                            suitable conditions for your belongings.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"coaldale-faq-item\">\n\n                        <summary>\n                            Are your workers background-verified and trained?\n                        </summary>\n\n                        <div class=\"coaldale-faq-answer\">\n                            Yes. Our workers are trained and verified to\n                            provide moving assistance and handle belongings\n                            with appropriate care.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"coaldale-faq-item\">\n\n                        <summary>\n                            Do you provide residential moving services?\n                        </summary>\n\n                        <div class=\"coaldale-faq-answer\">\n                            Yes. Galaxy Movers Calgary provides residential\n                            moving services as well as commercial and\n                            long-distance moving support.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"coaldale-faq-item\">\n\n                        <summary>\n                            Do you provide business moving services?\n                        </summary>\n\n                        <div class=\"coaldale-faq-answer\">\n                            Yes. Business and office relocations are part\n                            of the services provided, including support for\n                            equipment and other office belongings.\n                        </div>\n\n                    </details>\n\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROJECT CAROUSEL\n    ====================================================== -->\n\n    <section class=\"coaldale-projects\">\n\n        <div class=\"coaldale-container\">\n\n\n            <div class=\"coaldale-project-heading\">\n\n                <div>\n\n                    <span class=\"coaldale-eyebrow\">\n                        Recent Work\n                    </span>\n\n                    <h2>\n                        Professional Moving Projects<br>\n                        in Coaldale\n                    </h2>\n\n                </div>\n\n                <p>\n                    View selected Coaldale moving jobs and see how our\n                    crew uses practical experience, proper equipment\n                    and careful handling throughout the relocation.\n                </p>\n\n            </div>\n\n\n            <div class=\"coaldale-carousel\">\n\n                <div class=\"coaldale-carousel-window\">\n\n                    <div class=\"coaldale-carousel-track\" id=\"coaldaleCarouselTrack\">\n\n\n                        <!-- PROJECT 01 -->\n\n                        <div class=\"coaldale-project-slide\">\n\n                            <img src=\"/images/locations/movers-in-coaldale/moving-company-coaldale-ab-05-scaled.jpg\" alt=\"Two movers packing furniture in Coaldale\">\n\n                            <div class=\"coaldale-project-overlay\">\n\n                                <div class=\"coaldale-project-caption\">\n\n                                    <div>\n\n                                        <small>\n                                            Coaldale Project 01\n                                        </small>\n\n                                        <h3>\n                                            Furniture Moving\n                                        </h3>\n\n                                    </div>\n\n                                    <span>\n                                        →\n                                    </span>\n\n                                </div>\n\n                            </div>\n\n                        </div>\n\n\n                        <!-- PROJECT 02 -->\n\n                        <div class=\"coaldale-project-slide\">\n\n                            <img src=\"/images/locations/movers-in-coaldale/local-moving-services-coaldale-ab-02-scaled.jpg\" alt=\"Local moving services in Coaldale\">\n\n                            <div class=\"coaldale-project-overlay\">\n\n                                <div class=\"coaldale-project-caption\">\n\n                                    <div>\n\n                                        <small>\n                                            Coaldale Project 02\n                                        </small>\n\n                                        <h3>\n                                            Local Moving Services\n                                        </h3>\n\n                                    </div>\n\n                                    <span>\n                                        →\n                                    </span>\n\n                                </div>\n\n                            </div>\n\n                        </div>\n\n\n                        <!-- PROJECT 03 -->\n\n                        <div class=\"coaldale-project-slide\">\n\n                            <img src=\"/images/locations/movers-in-coaldale/house-movers-coaldale-ab-04.jpg\" alt=\"Moving supplies and equipment in Coaldale\">\n\n                            <div class=\"coaldale-project-overlay\">\n\n                                <div class=\"coaldale-project-caption\">\n\n                                    <div>\n\n                                        <small>\n                                            Coaldale Project 03\n                                        </small>\n\n                                        <h3>\n                                            Moving Equipment &amp; Supplies\n                                        </h3>\n\n                                    </div>\n\n                                    <span>\n                                        →\n                                    </span>\n\n                                </div>\n\n                            </div>\n\n                        </div>\n\n\n                        <!-- PROJECT 04 -->\n\n                        <div class=\"coaldale-project-slide\">\n\n                            <img src=\"/images/locations/movers-in-coaldale/residential-moving-coaldale-ab-03.jpg\" alt=\"Moving team loading furniture and boxes in Coaldale\">\n\n                            <div class=\"coaldale-project-overlay\">\n\n                                <div class=\"coaldale-project-caption\">\n\n                                    <div>\n\n                                        <small>\n                                            Coaldale Project 04\n                                        </small>\n\n                                        <h3>\n                                            Residential Moving\n                                        </h3>\n\n                                    </div>\n\n                                    <span>\n                                        →\n                                    </span>\n\n                                </div>\n\n                            </div>\n\n                        </div>\n\n\n                    </div>\n\n                </div>\n\n\n                <!-- PREVIOUS -->\n\n                <button type=\"button\" class=\"coaldale-carousel-arrow coaldale-prev\" id=\"coaldalePrev\" aria-label=\"Previous project\">\n                    ❮\n                </button>\n\n\n                <!-- NEXT -->\n\n                <button type=\"button\" class=\"coaldale-carousel-arrow coaldale-next\" id=\"coaldaleNext\" aria-label=\"Next project\">\n                    ❯\n                </button>\n\n\n                <!-- DOTS -->\n\n                <div class=\"coaldale-dots\">\n\n                    <button type=\"button\" class=\"coaldale-dot active\" data-slide=\"0\" aria-label=\"Project 1\">\n                    </button>\n\n                    <button type=\"button\" class=\"coaldale-dot\" data-slide=\"1\" aria-label=\"Project 2\">\n                    </button>\n\n                    <button type=\"button\" class=\"coaldale-dot\" data-slide=\"2\" aria-label=\"Project 3\">\n                    </button>\n\n                    <button type=\"button\" class=\"coaldale-dot\" data-slide=\"3\" aria-label=\"Project 4\">\n                    </button>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL CTA\n    ====================================================== -->\n\n    <section class=\"coaldale-final\">\n\n        <div class=\"coaldale-container\">\n\n            <div class=\"coaldale-final-box\">\n\n                <div class=\"coaldale-final-content\">\n\n                    <h2>\n                        Your Stress-Free Move Starts With Galaxy Movers Calgary\n                    </h2>\n\n                    <p>\n                        Planning a move in Coaldale? Get in touch with\n                        Galaxy Movers Calgary to discuss your moving\n                        requirements and receive support from our team.\n                    </p>\n\n                    <a href=\"/contact-us/\" class=\"coaldale-btn\">\n                        Get Free Quote Now\n                    </a>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n</div>",
+  "category": "location"
+}

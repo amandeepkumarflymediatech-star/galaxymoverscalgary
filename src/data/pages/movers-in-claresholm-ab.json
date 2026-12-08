@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-claresholm-ab/",
+  "slug": "movers-in-claresholm-ab",
+  "url": "https://galaxymoverscalgary.ca/movers-in-claresholm-ab/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Movers in Claresholm AB | Professional Moving Company",
+    "description": "Choose movers in Claresholm AB for residential, commercial and long distance moving. Work with an experienced moving company serving Southern Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-claresholm-ab/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-claresholm-ab/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Movers in Claresholm AB | Professional Moving Company",
+      "description": "Choose movers in Claresholm AB for residential, commercial and long distance moving. Work with an experienced moving company serving Southern Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Movers in Claresholm AB | Professional Moving Company",
+      "description": "Choose movers in Claresholm AB for residential, commercial and long distance moving. Work with an experienced moving company serving Southern Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-claresholm-ab.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-claresholm-ab.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"claresholm-page\">\n\n  <!-- =====================================================\n       HERO / TITLE\n  ====================================================== -->\n\n  <section class=\"claresholm-hero\">\n\n    <div class=\"claresholm-container\">\n\n      <div class=\"claresholm-hero-content\">\n\n        <div class=\"claresholm-eyebrow\">\n          Movers in Claresholm AB\n        </div>\n\n        <h1>\n          Local and Long-Distance Movers in Claresholm AB\n        </h1>\n\n        <p>\n          Searching for experienced local and long-distance movers in Claresholm AB? Galaxy Movers Calgary provides reliable moving services designed to help homeowners and businesses relocate safely throughout Alberta.\n        </p>\n\n        <div class=\"claresholm-buttons\">\n\n          <a class=\"claresholm-btn claresholm-btn-white\" href=\"/contact-us/\">\n            Contact Us\n          </a>\n\n          <a class=\"claresholm-btn claresholm-btn-outline\" href=\"/movers-in-claresholm-ab/#\">\n            Get Free Quote\n          </a>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       INTRO\n  ====================================================== -->\n\n  <section class=\"claresholm-intro\">\n\n    <div class=\"claresholm-container\">\n\n      <div class=\"claresholm-intro-grid\">\n\n        <div>\n\n          <div class=\"claresholm-label\">\n            Moving in Claresholm\n          </div>\n\n          <h2>\n            Reliable Moving Support For Homes &amp; Businesses\n          </h2>\n\n        </div>\n\n        <div class=\"claresholm-intro-copy\">\n\n          <p>\n            Claresholm is a growing Alberta community with a strong residential and commercial presence. Our experienced movers help customers relocate efficiently with careful transportation and organized moving support.\n          </p>\n\n          <p>\n            We carefully handle furniture, electronics, appliances, fragile items, and office equipment during every move.\n          </p>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       SERVICES\n  ====================================================== -->\n\n  <section class=\"claresholm-services\">\n\n    <div class=\"claresholm-container\">\n\n      <div class=\"claresholm-services-head\">\n\n        <div>\n\n          <div class=\"claresholm-label\">\n            Our Services\n          </div>\n\n          <h2>\n            Our Claresholm Moving Services\n          </h2>\n\n        </div>\n\n        <p>\n          We provide organized moving support for residential, commercial, local, and long-distance relocations.\n        </p>\n\n      </div>\n\n\n      <div class=\"claresholm-services-list\">\n\n        <div class=\"claresholm-service\">\n\n          <div class=\"claresholm-service-number\">\n            01\n          </div>\n\n          <h3>\n            Residential Relocation\n          </h3>\n\n          <div class=\"claresholm-service-arrow\">\n            →\n          </div>\n\n        </div>\n\n\n        <div class=\"claresholm-service\">\n\n          <div class=\"claresholm-service-number\">\n            02\n          </div>\n\n          <h3>\n            Commercial Moving\n          </h3>\n\n          <div class=\"claresholm-service-arrow\">\n            →\n          </div>\n\n        </div>\n\n\n        <div class=\"claresholm-service\">\n\n          <div class=\"claresholm-service-number\">\n            03\n          </div>\n\n          <h3>\n            Local Moving Support\n          </h3>\n\n          <div class=\"claresholm-service-arrow\">\n            →\n          </div>\n\n        </div>\n\n\n        <div class=\"claresholm-service\">\n\n          <div class=\"claresholm-service-number\">\n            04\n          </div>\n\n          <h3>\n            Long-Distance Transportation\n          </h3>\n\n          <div class=\"claresholm-service-arrow\">\n            →\n          </div>\n\n        </div>\n\n\n        <div class=\"claresholm-service\">\n\n          <div class=\"claresholm-service-number\">\n            05\n          </div>\n\n          <h3>\n            Packing &amp; Unpacking Services\n          </h3>\n\n          <div class=\"claresholm-service-arrow\">\n            →\n          </div>\n\n        </div>\n\n\n        <div class=\"claresholm-service\">\n\n          <div class=\"claresholm-service-number\">\n            06\n          </div>\n\n          <h3>\n            Furniture Moving\n          </h3>\n\n          <div class=\"claresholm-service-arrow\">\n            →\n          </div>\n\n        </div>\n\n\n        <div class=\"claresholm-service\">\n\n          <div class=\"claresholm-service-number\">\n            07\n          </div>\n\n          <h3>\n            Office Relocation\n          </h3>\n\n          <div class=\"claresholm-service-arrow\">\n            →\n          </div>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       PROFESSIONAL TEAM\n  ====================================================== -->\n\n  <section class=\"claresholm-team\">\n\n    <div class=\"claresholm-container\">\n\n      <div class=\"claresholm-team-grid\">\n\n        <div class=\"claresholm-team-image\"></div>\n\n        <div class=\"claresholm-team-content\">\n\n          <div class=\"claresholm-label\">\n            Professional Moving Team\n          </div>\n\n          <h2>\n            Organized Moving From Start To Finish\n          </h2>\n\n          <p>\n            At Galaxy Movers Calgary, our movers focus on customer satisfaction and organized relocation planning.\n          </p>\n\n          <ul class=\"claresholm-why\">\n\n            <li>\n              Skilled movers\n            </li>\n\n            <li>\n              Reliable transportation methods\n            </li>\n\n            <li>\n              Affordable moving solutions\n            </li>\n\n            <li>\n              Safe loading techniques\n            </li>\n\n            <li>\n              Personalized moving support\n            </li>\n\n          </ul>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       QUOTE STRIP\n  ====================================================== -->\n\n  <section class=\"claresholm-quote\">\n\n    <div class=\"claresholm-container\">\n\n      <div class=\"claresholm-quote-inner\">\n\n        <div>\n\n          <h2>\n            Ready To Plan Your Claresholm Move?\n          </h2>\n\n          <p>\n            Request a free quote and discuss your moving requirements with our team.\n          </p>\n\n        </div>\n\n        <a class=\"claresholm-btn claresholm-btn-white\" href=\"/movers-in-claresholm-ab/#\">\n          Request Free Quote\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       ORGANIZED RELOCATION\n  ====================================================== -->\n\n  <section class=\"claresholm-relocation\">\n\n    <div class=\"claresholm-container\">\n\n      <div class=\"claresholm-relocation-grid\">\n\n        <div class=\"claresholm-relocation-content\">\n\n          <div class=\"claresholm-label\">\n            Organized Relocation Solutions\n          </div>\n\n          <h2>\n            Moving Support That Keeps Your Relocation Organized\n          </h2>\n\n          <p>\n            Whether you are moving locally within Claresholm or relocating to another Alberta city, our movers work efficiently to help simplify the moving process.\n          </p>\n\n          <p>\n            We understand the importance of dependable scheduling and careful transportation during every relocation.\n          </p>\n\n          <a class=\"claresholm-btn\" style=\"background:#C71111;color:#fff!important;margin-top:8px;\" href=\"/contact-us/\">\n            Contact Us Today\n          </a>\n\n        </div>\n\n        <div class=\"claresholm-relocation-image\"></div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       CONTACT\n  ====================================================== -->\n\n  <section class=\"claresholm-contact\">\n\n    <div class=\"claresholm-container\">\n\n      <div class=\"claresholm-contact-box\">\n\n        <div class=\"claresholm-contact-content\">\n\n          <h2>\n            Contact Us Today\n          </h2>\n\n          <p>\n            Choose Galaxy Movers Calgary for dependable moving services in Claresholm AB.\n          </p>\n\n        </div>\n\n        <a class=\"claresholm-btn claresholm-btn-white\" href=\"/contact-us/\">\n          Contact Galaxy Movers\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       PROJECT GALLERY\n  ====================================================== -->\n\n  <section class=\"claresholm-projects\">\n\n    <div class=\"claresholm-container\">\n\n      <div class=\"claresholm-projects-head\">\n\n        <div>\n\n          <div class=\"claresholm-label\">\n            Recent Local Moves\n          </div>\n\n          <h2>\n            Moving Projects Completed Across Claresholm\n          </h2>\n\n        </div>\n\n        <div class=\"claresholm-controls\">\n\n          <button type=\"button\" class=\"claresholm-arrow claresholm-prev\" aria-label=\"Previous project\">\n            ←\n          </button>\n\n          <button type=\"button\" class=\"claresholm-arrow claresholm-next\" aria-label=\"Next project\">\n            →\n          </button>\n\n        </div>\n\n      </div>\n\n\n      <div class=\"claresholm-slider\">\n\n        <div class=\"claresholm-track\">\n\n\n          <!-- SLIDE 1 -->\n\n          <div class=\"claresholm-slide\">\n\n            <img src=\"/images/locations/movers-in-claresholm-ab/moving-services-claresholm-ab-03-scaled.jpg\" alt=\"Moving services in Claresholm AB\" loading=\"lazy\">\n\n            <div class=\"claresholm-caption\">\n\n              <span>\n                Local Moving Services\n              </span>\n\n              <small>\n                01 / 04\n              </small>\n\n            </div>\n\n          </div>\n\n\n          <!-- SLIDE 2 -->\n\n          <div class=\"claresholm-slide\">\n\n            <img src=\"/images/locations/movers-in-claresholm-ab/professional-movers-claresholm-ab-05.jpg\" alt=\"Professional movers in Claresholm AB\" loading=\"lazy\">\n\n            <div class=\"claresholm-caption\">\n\n              <span>\n                Professional Movers\n              </span>\n\n              <small>\n                02 / 04\n              </small>\n\n            </div>\n\n          </div>\n\n\n          <!-- SLIDE 3 -->\n\n          <div class=\"claresholm-slide\">\n\n            <img src=\"/images/locations/movers-in-claresholm-ab/residential-movers-claresholm-ab-02-scaled.jpg\" alt=\"Residential movers in Claresholm AB\" loading=\"lazy\">\n\n            <div class=\"claresholm-caption\">\n\n              <span>\n                Residential Moving\n              </span>\n\n              <small>\n                03 / 04\n              </small>\n\n            </div>\n\n          </div>\n\n\n          <!-- SLIDE 4 -->\n\n          <div class=\"claresholm-slide\">\n\n            <img src=\"/images/locations/movers-in-claresholm-ab/house-moving-claresholm-ab-04.jpg\" alt=\"House moving in Claresholm AB\" loading=\"lazy\">\n\n            <div class=\"claresholm-caption\">\n\n              <span>\n                House Moving\n              </span>\n\n              <small>\n                04 / 04\n              </small>\n\n            </div>\n\n          </div>\n\n\n        </div>\n\n      </div>\n\n\n      <div class=\"claresholm-dots\">\n\n        <button type=\"button\" class=\"claresholm-dot active\" aria-label=\"Project 1\"></button>\n\n        <button type=\"button\" class=\"claresholm-dot\" aria-label=\"Project 2\"></button>\n\n        <button type=\"button\" class=\"claresholm-dot\" aria-label=\"Project 3\"></button>\n\n        <button type=\"button\" class=\"claresholm-dot\" aria-label=\"Project 4\"></button>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       FINAL CTA\n  ====================================================== -->\n\n  <section class=\"claresholm-final\">\n\n    <div class=\"claresholm-container\">\n\n      <div class=\"claresholm-final-inner\">\n\n        <h2>\n          Your Stress-Free Move Starts With Galaxy Movers Calgary\n        </h2>\n\n        <p>\n          Get dependable moving support for your next residential or commercial relocation in Claresholm AB.\n        </p>\n\n        <a class=\"claresholm-btn claresholm-btn-white\" href=\"/contact-us/\">\n          Get Free Quote Now\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n</div>",
+  "category": "location"
+}

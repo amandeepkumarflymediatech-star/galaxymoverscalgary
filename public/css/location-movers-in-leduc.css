@@ -1,0 +1,810 @@
+/* =========================================================
+   LEDUC MOVING PAGE
+   Unique classes for this page only
+   ========================================================= */
+
+.leduc-move-page {
+    --lm-red: #C71111;
+    --lm-red-dark: #9f0d0d;
+    --lm-black: #111111;
+    --lm-text: #4b4b4b;
+    --lm-light: #f7f7f7;
+    --lm-border: #e7e7e7;
+    --lm-white: #ffffff;
+
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--lm-text);
+    background: #fff;
+    line-height: 1.7;
+    overflow: hidden;
+}
+
+.leduc-move-page *,
+.leduc-move-page *::before,
+.leduc-move-page *::after {
+    box-sizing: border-box;
+}
+
+.leduc-move-page h1,
+.leduc-move-page h2,
+.leduc-move-page h3,
+.leduc-move-page h4,
+.leduc-move-page h5,
+.leduc-move-page h6 {
+    font-family: inherit;
+    color: var(--lm-black);
+    margin: 0;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.leduc-move-page p {
+    margin: 0 0 18px;
+}
+
+.leduc-move-page a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.leduc-move-page img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.leduc-hero-wrap {
+    padding: 30px 20px 0;
+}
+
+.leduc-hero {
+    max-width: 1180px;
+    min-height: 330px;
+    margin: 0 auto;
+    padding: 60px;
+    border-radius: 24px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(115deg, rgba(199,17,17,.98), rgba(159,13,13,.93)),
+        url("/images/locations/movers-in-leduc/2149103448.jpg") center/cover;
+}
+
+.leduc-hero::after {
+    content: "";
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 50%;
+    right: -100px;
+    top: -110px;
+}
+
+.leduc-hero-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+}
+
+.leduc-hero-label {
+    display: inline-block;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,.4);
+    padding: 6px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: .7px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.leduc-hero h1 {
+    color: #fff;
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 600;
+    letter-spacing: -.7px;
+    margin-bottom: 14px;
+}
+
+.leduc-hero p {
+    color: rgba(255,255,255,.9);
+    font-size: 17px;
+    max-width: 680px;
+    margin: 0;
+}
+
+/* =========================================================
+   COMMON
+   ========================================================= */
+
+.leduc-section {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 82px 20px;
+}
+
+.leduc-kicker {
+    color: var(--lm-red);
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1.4px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.leduc-section-title {
+    font-size: clamp(27px, 3vw, 38px);
+    font-weight: 600;
+    letter-spacing: -.3px;
+    margin-bottom: 20px;
+}
+
+.leduc-copy {
+    font-size: 16px;
+    color: var(--lm-text);
+}
+
+/* =========================================================
+   INTRO / OPENING
+   ========================================================= */
+
+.leduc-opening {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.leduc-opening-text {
+    max-width: 670px;
+}
+
+.leduc-opening-card {
+    background: var(--lm-light);
+    border-radius: 20px;
+    padding: 32px;
+    border-left: 4px solid var(--lm-red);
+}
+
+.leduc-opening-card strong {
+    display: block;
+    color: var(--lm-black);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.leduc-opening-card span {
+    display: block;
+    font-size: 14px;
+    color: #666;
+}
+
+/* =========================================================
+   CTA BUTTONS
+   ========================================================= */
+
+.leduc-btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 26px;
+}
+
+.leduc-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .25s ease;
+}
+
+.leduc-btn-primary {
+    background: var(--lm-red);
+    color: #fff !important;
+}
+
+.leduc-btn-primary:hover {
+    background: var(--lm-red-dark);
+    transform: translateY(-2px);
+}
+
+.leduc-btn-outline {
+    border: 1px solid #d5d5d5;
+    color: var(--lm-black) !important;
+    background: #fff;
+}
+
+.leduc-btn-outline:hover {
+    border-color: var(--lm-red);
+    color: var(--lm-red) !important;
+}
+
+/* =========================================================
+   COMMERCIAL PROCESS
+   ========================================================= */
+
+.leduc-process-section {
+    background: #fafafa;
+    max-width: none;
+}
+
+.leduc-process-inner {
+    max-width: 1120px;
+    margin: auto;
+    padding: 82px 20px;
+}
+
+.leduc-process-intro {
+    max-width: 730px;
+    margin-bottom: 42px;
+}
+
+.leduc-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.leduc-process-card {
+    background: #fff;
+    border: 1px solid var(--lm-border);
+    border-radius: 18px;
+    padding: 30px;
+    position: relative;
+    transition: .25s ease;
+}
+
+.leduc-process-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(199,17,17,.35);
+    box-shadow: 0 14px 35px rgba(0,0,0,.06);
+}
+
+.leduc-process-number {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--lm-red);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.leduc-process-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.leduc-process-card p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+/* =========================================================
+   ACCESS SECTION
+   ========================================================= */
+
+.leduc-access {
+    margin-top: 32px;
+    padding: 28px 30px;
+    border-radius: 15px;
+    background: #fff;
+    border: 1px solid var(--lm-border);
+}
+
+.leduc-access h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.leduc-access p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* =========================================================
+   IMAGE + CHOOSE US
+   ========================================================= */
+
+.leduc-feature {
+    display: grid;
+    grid-template-columns: .95fr 1.05fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.leduc-feature-image {
+    border-radius: 20px;
+    overflow: hidden;
+    min-height: 470px;
+}
+
+.leduc-feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.leduc-feature-content h2 {
+    font-size: clamp(27px, 3vw, 37px);
+    margin-bottom: 18px;
+}
+
+.leduc-feature-content > p {
+    font-size: 15px;
+}
+
+.leduc-benefit {
+    padding: 18px 0 18px 22px;
+    border-left: 2px solid #ddd;
+    margin-top: 12px;
+}
+
+.leduc-benefit strong {
+    color: var(--lm-black);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.leduc-benefit p {
+    font-size: 14px;
+    margin: 0;
+    color: #666;
+}
+
+/* =========================================================
+   SERVICES
+   ========================================================= */
+
+.leduc-services {
+    background: var(--lm-black);
+    color: #fff;
+    max-width: none;
+}
+
+.leduc-services-inner {
+    max-width: 1120px;
+    margin: auto;
+    padding: 82px 20px;
+}
+
+.leduc-services h2 {
+    color: #fff;
+    font-size: clamp(27px, 3vw, 38px);
+    margin-bottom: 18px;
+}
+
+.leduc-services-intro {
+    max-width: 780px;
+    color: rgba(255,255,255,.72);
+    margin-bottom: 42px;
+}
+
+.leduc-service-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.leduc-service-card {
+    padding: 28px;
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 17px;
+    background: rgba(255,255,255,.04);
+}
+
+.leduc-service-card h3 {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.leduc-service-card p {
+    color: rgba(255,255,255,.68);
+    font-size: 14px;
+    margin: 0;
+}
+
+
+
+/* =========================================================
+   VERSATILE TEAM IMAGE SECTION
+   ========================================================= */
+
+.leduc-team {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.leduc-team-image {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.leduc-team-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+.leduc-team-copy h2 {
+    font-size: clamp(27px, 3vw, 37px);
+    margin-bottom: 18px;
+}
+
+.leduc-team-copy p {
+    font-size: 15px;
+}
+
+.leduc-highlight {
+    margin-top: 24px;
+    padding: 20px 22px;
+    background: #f8f8f8;
+    border-radius: 13px;
+    border-left: 3px solid var(--lm-red);
+}
+
+.leduc-highlight strong {
+    font-weight: 600;
+    color: var(--lm-black);
+}
+
+/* =========================================================
+   FAQ
+   ========================================================= */
+
+.leduc-faq-area {
+    background: #f7f7f7;
+    max-width: none;
+}
+
+.leduc-faq-inner {
+    max-width: 900px;
+    margin: auto;
+    padding: 82px 20px;
+}
+
+.leduc-faq-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.leduc-faq-heading h2 {
+    font-size: clamp(27px, 3vw, 37px);
+}
+
+.leduc-faq-item {
+    background: #fff;
+    border: 1px solid var(--lm-border);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.leduc-faq-question {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    padding: 20px 23px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+    cursor: pointer;
+    color: var(--lm-black);
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.leduc-faq-icon {
+    flex: 0 0 auto;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--lm-red);
+    transition: .25s ease;
+}
+
+.leduc-faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .35s ease;
+}
+
+.leduc-faq-answer-inner {
+    padding: 0 23px 21px;
+    color: #666;
+    font-size: 14px;
+}
+
+.leduc-faq-item.active .leduc-faq-icon {
+    transform: rotate(45deg);
+    background: var(--lm-red);
+    color: #fff;
+}
+
+/* =========================================================
+   PROJECTS
+   ========================================================= */
+
+.leduc-projects {
+    max-width: 1120px;
+    margin: auto;
+    padding: 82px 20px;
+}
+
+.leduc-project-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.leduc-project-heading h2 {
+    font-size: clamp(27px, 3vw, 37px);
+}
+
+.leduc-gallery {
+    position: relative;
+}
+
+.leduc-gallery-window {
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.leduc-gallery-track {
+    display: flex;
+    transition: transform .55s ease;
+}
+
+.leduc-gallery-slide {
+    min-width: 100%;
+    position: relative;
+    aspect-ratio: 16 / 8;
+    background: #eee;
+}
+
+.leduc-gallery-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.leduc-gallery-arrow {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,.95);
+    color: var(--lm-black);
+    box-shadow: 0 5px 20px rgba(0,0,0,.15);
+    cursor: pointer;
+    font-size: 20px;
+    transition: .2s ease;
+}
+
+.leduc-gallery-arrow:hover {
+    background: var(--lm-red);
+    color: #fff;
+}
+
+.leduc-gallery-prev {
+    left: 18px;
+}
+
+.leduc-gallery-next {
+    right: 18px;
+}
+
+.leduc-gallery-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.leduc-gallery-dot {
+    width: 8px;
+    height: 8px;
+    border: 0;
+    border-radius: 50%;
+    padding: 0;
+    background: #d2d2d2;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.leduc-gallery-dot.active {
+    width: 25px;
+    border-radius: 10px;
+    background: var(--lm-red);
+}
+
+/* =========================================================
+   FINAL CTA
+   ========================================================= */
+
+.leduc-final {
+    padding: 0 20px 80px;
+}
+
+.leduc-final-box {
+    max-width: 1120px;
+    margin: auto;
+    padding: 55px 60px;
+    border-radius: 22px;
+    background: var(--lm-red);
+    text-align: center;
+}
+
+.leduc-final-box h2 {
+    color: #fff;
+    font-size: clamp(26px, 3vw, 36px);
+    margin-bottom: 13px;
+}
+
+.leduc-final-box p {
+    color: rgba(255,255,255,.88);
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.leduc-final-btn {
+    display: inline-flex;
+    background: #fff;
+    color: var(--lm-red) !important;
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .25s ease;
+}
+
+.leduc-final-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+    .leduc-hero {
+        padding: 45px 35px;
+    }
+
+    .leduc-opening,
+    .leduc-feature,
+    .leduc-team {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .leduc-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .leduc-service-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .leduc-service-card:last-child {
+        grid-column: auto;
+    }
+
+    .leduc-feature-image {
+        min-height: 380px;
+    }
+}
+
+@media (max-width: 600px) {
+    .leduc-hero-wrap {
+        padding: 15px 12px 0;
+    }
+
+    .leduc-hero {
+        min-height: 330px;
+        padding: 35px 24px;
+        border-radius: 17px;
+    }
+
+    .leduc-hero h1 {
+        font-size: 30px;
+    }
+
+    .leduc-hero p {
+        font-size: 15px;
+    }
+
+    .leduc-section,
+    .leduc-process-inner,
+    .leduc-services-inner,
+    .leduc-faq-inner,
+    .leduc-projects {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .leduc-section-title,
+    .leduc-feature-content h2,
+    .leduc-team-copy h2,
+    .leduc-services h2 {
+        font-size: 27px;
+    }
+
+    .leduc-opening-card {
+        padding: 24px;
+    }
+
+    .leduc-feature-image {
+        min-height: 300px;
+    }
+
+    .leduc-team-image img {
+        height: 320px;
+    }
+
+    .leduc-gallery-slide {
+        aspect-ratio: 4 / 3;
+    }
+
+    .leduc-gallery-arrow {
+        width: 38px;
+        height: 38px;
+    }
+
+    .leduc-gallery-prev {
+        left: 10px;
+    }
+
+    .leduc-gallery-next {
+        right: 10px;
+    }
+
+    .leduc-final {
+        padding: 0 12px 55px;
+    }
+
+    .leduc-final-box {
+        padding: 42px 22px;
+        border-radius: 17px;
+    }
+
+    .leduc-btn-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .leduc-btn {
+        width: 100%;
+    }
+}

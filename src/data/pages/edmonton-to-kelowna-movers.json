@@ -1,0 +1,261 @@
+{
+  "route": "/edmonton-to-kelowna-movers/",
+  "slug": "edmonton-to-kelowna-movers",
+  "url": "https://galaxymoverscalgary.ca/edmonton-to-kelowna-movers/",
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Edmonton to Kelowna Movers | Okanagan Valley Moving",
+    "description": "Relocating from Edmonton to the Okanagan Valley? Galaxy Movers provides direct moving services from Edmonton to Kelowna, Vernon, and Penticton. We navigate mountain passes safely to deliver your belongings to wine country.",
+    "keywords": null,
+    "robots": "noindex, nofollow",
+    "canonical": "https://galaxymoverscalgary.ca/edmonton-to-kelowna-movers/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/edmonton-to-kelowna-movers/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Edmonton to Kelowna Movers | Alberta to Okanagan Valley Relocation",
+      "description": "Relocating from Edmonton to the Okanagan Valley? Galaxy Movers provides direct moving services from Edmonton to Kelowna, Vernon, and Penticton. We navigate mountain passes safely to deliver your belongings to wine country.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/long-distance-canada.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Edmonton to Kelowna Movers | Alberta to Okanagan Valley Relocation",
+      "description": "Relocating from Edmonton to the Okanagan Valley? Galaxy Movers provides direct moving services from Edmonton to Kelowna, Vernon, and Penticton. We navigate mountain passes safely to deliver your belongings to wine country.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/long-distance-canada.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does a move from Edmonton to Kelowna take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Direct transit is typically completed in 2 business days from the loading date in Edmonton."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you handle the steep Okanagan Connector in winter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our drivers carry commercial chains and monitor road reports constantly to ensure safe, incident-free transport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you deliver to hillside or steep lakeside driveways in Kelowna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We are experienced with Kelowna topography and utilize appropriate ramp and dolly configurations for steep driveways."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide packing for fragile items and artwork?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We offer specialized packing, timber crating, and heavy padding for fine art, mirrors, and glassware."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What Canadian payment methods do you accept?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We accept Visa, Mastercard, American Express, Interac e-Transfer, certified bank drafts, and cash."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is transit insurance included on mountain routes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Standard cargo transit insurance is included, with extended full-replacement valuation available upon request."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you move upright or grand pianos between Edmonton and Kelowna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We are equipped with heavy piano boards, hydraulic liftgates, and specialized padding for uprights and grand pianos."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/interprovincial-routes.css"
+  ],
+  "pageJs": [
+    "/js/interprovincial-routes.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": true,
+  "contentHtml": "<!-- Scoped dedicated stylesheet for Interprovincial Route Pages -->\n\n\n<main class=\"route-page\">\n\n    <!-- HERO SECTION (LAYOUT A: MOUNTAIN CORRIDOR) -->\n    <section class=\"route-hero-a\">\n        <div class=\"route-container\">\n            <div class=\"route-hero-a-grid\">\n                <div>\n                    <span class=\"route-pill-badge\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"3\" width=\"15\" height=\"13\"></rect><polygon points=\"16 8 20 8 23 11 23 16 16 16 16 8\"></polygon><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg> Alberta to Okanagan Valley Express</span>\n                    <h1 class=\"route-hero-title\">Seamless Moving Services from Edmonton to Kelowna</h1>\n                    <p class=\"route-hero-desc\">Relocating from Edmonton to the Okanagan Valley? Galaxy Movers provides direct moving services from Edmonton to Kelowna, Vernon, and Penticton. We navigate mountain passes safely to deliver your belongings to wine country.</p>\n                    <div class=\"route-hero-actions\">\n                        <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-primary\">\n                            Get Free Route Quote <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                        <a href=\"tel:4036189052\" class=\"btn-gmc btn-gmc-outline\">\n                            <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg> (403) 618-9052\n                        </a>\n                    </div>\n                </div>\n                <div>\n                    <div class=\"route-specs-card\">\n                        <div class=\"route-specs-header\">\n                            <span style=\"color: #f43f5e;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg></span>\n                            <h3>Route Logistics Overview</h3>\n                        </div>\n                        <div class=\"route-specs-list\">\n                            <div class=\"route-spec-item\">\n                                <span class=\"route-spec-label\">Departure Origin</span>\n                                <span class=\"route-spec-val\">Edmonton <small style=\"display:block; color:#94a3b8; font-weight:normal; font-size:0.75rem;\">Edmonton, St. Albert, Sherwood Park, Leduc</small></span>\n                            </div>\n                            <div class=\"route-spec-item\">\n                                <span class=\"route-spec-label\">Destination</span>\n                                <span class=\"route-spec-val\">Kelowna <small style=\"display:block; color:#94a3b8; font-weight:normal; font-size:0.75rem;\">Kelowna, West Kelowna, Vernon, Penticton, Okanagan</small></span>\n                            </div>\n                            <div class=\"route-spec-item\">\n                                <span class=\"route-spec-label\">Highway Distance</span>\n                                <span class=\"route-spec-val\">900 km</span>\n                            </div>\n                            <div class=\"route-spec-item\">\n                                <span class=\"route-spec-label\">Transit Timeline</span>\n                                <span class=\"route-spec-val\">2 Business Days</span>\n                            </div>\n                            <div class=\"route-spec-item\">\n                                <span class=\"route-spec-label\">Primary Corridor</span>\n                                <span class=\"route-spec-val\">Hwy 2 South to Hwy 1 / Okanagan Connector (Hwy 97C)</span>\n                            </div>\n                            <div class=\"route-spec-item\">\n                                <span class=\"route-spec-label\">Driver Updates</span>\n                                <span class=\"route-spec-val\" style=\"color: #10b981; display: inline-flex; align-items: center; gap: 4px;\">\n                                    <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg> Daily GPS Tracking\n                                </span>\n                            </div>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. TRUST STATS BAR -->\n    <section class=\"route-trust-bar\">\n        <div class=\"route-container\">\n            <div class=\"route-trust-grid\">\n                <div class=\"route-trust-item\">\n                    <div class=\"route-trust-icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path><polyline points=\"9 12 11 14 15 10\"></polyline></svg></div>\n                    <div>\n                        <div class=\"route-trust-title\">100% Insured &amp; Bonded</div>\n                        <div class=\"route-trust-sub\">Full cargo transit protection</div>\n                    </div>\n                </div>\n                <div class=\"route-trust-item\">\n                    <div class=\"route-trust-icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><polygon points=\"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2\"></polygon></svg></div>\n                    <div>\n                        <div class=\"route-trust-title\">4.9/5 Star Rating</div>\n                        <div class=\"route-trust-sub\">Over 5,000 successful moves</div>\n                    </div>\n                </div>\n                <div class=\"route-trust-item\">\n                    <div class=\"route-trust-icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg></div>\n                    <div>\n                        <div class=\"route-trust-title\">Guaranteed Schedules</div>\n                        <div class=\"route-trust-sub\">Fixed pickup &amp; delivery window</div>\n                    </div>\n                </div>\n                <div class=\"route-trust-item\">\n                    <div class=\"route-trust-icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"1\" x2=\"12\" y2=\"23\"></line><path d=\"M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"></path></svg></div>\n                    <div>\n                        <div class=\"route-trust-title\">Flat-Rate Pricing</div>\n                        <div class=\"route-trust-sub\">No unexpected fuel surcharges</div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 3. ROUTE OVERVIEW SECTION (UNIQUE HEADLINE & PARAGRAPH) -->\n    <section class=\"route-section\">\n        <div class=\"route-container\">\n            <div class=\"route-split-grid\">\n                <div>\n                    <span class=\"route-eyebrow\">Direct Long-Distance Transit</span>\n                    <h2 class=\"route-heading\">Fast 48-Hour Transit to the Okanagan Valley</h2>\n                    <p class=\"route-lead\" style=\"margin-bottom: 20px;\">\n                        Connecting Edmonton directly with Kelowna and the Okanagan Valley via Highway 2 and the Okanagan Connector (Hwy 97C), our direct moving trucks provide fast 2-day delivery with zero intermediate warehouse handling.\n                    </p>\n                    <ul style=\"list-style: none; padding: 0; margin: 0 0 24px;\">\n<li style=\"display: flex; gap: 10px; margin-bottom: 12px; align-items: flex-start;\"><span style=\"color: #10b981; flex-shrink: 0; margin-top: 2px;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg></span><span>Direct highway route via Hwy 2 and the Okanagan Connector (Hwy 97C)</span></li>\n<li style=\"display: flex; gap: 10px; margin-bottom: 12px; align-items: flex-start;\"><span style=\"color: #10b981; flex-shrink: 0; margin-top: 2px;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg></span><span>Fast 48-hour delivery timeline between Edmonton and Kelowna</span></li>\n<li style=\"display: flex; gap: 10px; margin-bottom: 12px; align-items: flex-start;\"><span style=\"color: #10b981; flex-shrink: 0; margin-top: 2px;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg></span><span>Specialized care for delicate wine collections, art, and patio furniture</span></li>\n<li style=\"display: flex; gap: 10px; margin-bottom: 12px; align-items: flex-start;\"><span style=\"color: #10b981; flex-shrink: 0; margin-top: 2px;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg></span><span>Experience with hillside and lakeside access in the Okanagan</span></li>\n\n                    </ul>\n                    <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-primary\">\n                        Get Your Custom Moving Plan <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                    </a>\n                </div>\n                <div>\n                    <div class=\"route-image-wrap\">\n                        <img src=\"/images/services/long-distance-moving-photo.webp\" alt=\"Fast 48-Hour Transit to the Okanagan Valley\">\n                        <div class=\"route-image-tag\">Direct Highway Linehaul • 900 km</div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- MID-PAGE CTA BANNER 1 (RED ACCENT BAR WITH CONCISE HEADLINE) -->\n    <section class=\"route-container\" style=\"padding: 10px 0;\">\n        <div class=\"route-cta-banner-red\">\n            <div>\n                <h3>Planning Your Move from Edmonton to Kelowna?</h3>\n                <p>Lock in your preferred moving date early with our all-inclusive, binding flat-rate pricing. Zero hidden fuel surcharges.</p>\n            </div>\n            <div class=\"route-cta-banner-actions\">\n                <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-white\">Instant Online Estimate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg></a>\n                <a href=\"tel:4036189052\" class=\"btn-gmc btn-gmc-outline\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg> (403) 618-9052</a>\n            </div>\n        </div>\n    </section>\n\n    <!-- 4. SERVICES SWIPEABLE CAROUSEL (3 CARDS PER ROW ON DESKTOP, TOUCH SWIPE ON MOBILE) -->\n    <section class=\"route-section route-section-alt\">\n        <div class=\"route-container\">\n            <div class=\"route-section-header\">\n                <span class=\"route-eyebrow\">Comprehensive Relocation</span>\n                <h2 class=\"route-heading\">Tailored Moving Services for Edmonton to Kelowna Moves</h2>\n                <p class=\"route-lead\">Everything you need for a secure, organized transition without lifting a finger.</p>\n            </div>\n\n            <div class=\"route-carousel-wrap\">\n                <div class=\"route-carousel-container\">\n                    <div class=\"route-carousel-track\">\n                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path><polyline points=\"9 22 9 12 15 12 15 22\"></polyline></svg></div>\n                        <h3>Residential &amp; House Relocation</h3>\n                        <p>Complete packing, furniture disassembly, transit across 900 km, and room-by-room reassembly in your new Kelowna home.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"3\" width=\"15\" height=\"13\"></rect><polygon points=\"16 8 20 8 23 11 23 16 16 16 16 8\"></polygon><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg></div>\n                        <h3>Dedicated Single-Truck Transit</h3>\n                        <p>Exclusive trailer space with no depot cross-docking or third-party freight transfers. Your belongings stay safely on one moving van.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\" ry=\"2\"></rect><line x1=\"9\" y1=\"22\" x2=\"9\" y2=\"22.01\"></line><line x1=\"15\" y1=\"22\" x2=\"15\" y2=\"22.01\"></line><line x1=\"9\" y1=\"6\" x2=\"9\" y2=\"6.01\"></line><line x1=\"15\" y1=\"6\" x2=\"15\" y2=\"6.01\"></line><line x1=\"9\" y1=\"10\" x2=\"9\" y2=\"10.01\"></line><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"10.01\"></line><line x1=\"9\" y1=\"14\" x2=\"9\" y2=\"14.01\"></line><line x1=\"15\" y1=\"14\" x2=\"15\" y2=\"14.01\"></line><line x1=\"9\" y1=\"18\" x2=\"9\" y2=\"18.01\"></line><line x1=\"15\" y1=\"18\" x2=\"15\" y2=\"18.01\"></line></svg></div>\n                        <h3>Condo &amp; High-Rise Logistics</h3>\n                        <p>We manage elevator reservations, loading dock rules, and provide $5,000,000 commercial liability certificates for property managers.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path><polyline points=\"9 12 11 14 15 10\"></polyline></svg></div>\n                        <h3>Climate-Controlled Cargo Care</h3>\n                        <p>Insulated trailers protecting sensitive furniture, fine woods, musical instruments, and electronics through changing provincial temperatures.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"16.5\" y1=\"9.4\" x2=\"7.5\" y2=\"4.21\"></line><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"></polyline><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"></line></svg></div>\n                        <h3>Specialty Furniture &amp; Piano Moving</h3>\n                        <p>Trained crews equipped with heavy-duty piano boards, hydraulic liftgates, and reinforced strapping for heavy and fragile goods.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg></div>\n                        <h3>Guaranteed Delivery Schedule</h3>\n                        <p>Fixed delivery commitments to help you coordinate key handovers, flights, and home closing dates with complete peace of mind.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>\n                    </div>\n                </div>\n\n                <!-- Carousel Navigation Controls -->\n                <div class=\"route-carousel-controls\">\n                    <button class=\"route-carousel-btn route-carousel-prev\" type=\"button\" aria-label=\"Previous service slide\">\n                        <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n                    </button>\n                    <div class=\"route-carousel-dots\"></div>\n                    <button class=\"route-carousel-btn route-carousel-next\" type=\"button\" aria-label=\"Next service slide\">\n                        <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 5. 4-STEP MOVING WORKFLOW (UNIQUE HEADLINE) -->\n    <section class=\"route-section\">\n        <div class=\"route-container\">\n            <div class=\"route-section-header\">\n                <span class=\"route-eyebrow\">Our Moving Protocol</span>\n                <h2 class=\"route-heading\">Your 48-Hour Move to the Okanagan</h2>\n                <p class=\"route-lead\">Step-by-step transparency from your initial estimate to final furniture assembly.</p>\n            </div>\n            <div class=\"route-timeline-grid\">\n                <div class=\"route-step-card\">\n                    <span class=\"route-step-num\">1</span>\n                    <h3>Custom Quote &amp; Plan</h3>\n                    <p>We review your inventory, calculate volume and weight, and deliver a binding flat-rate estimate with guaranteed transit windows.</p>\n                </div>\n                <div class=\"route-step-card\">\n                    <span class=\"route-step-num\">2</span>\n                    <h3>Professional Packing</h3>\n                    <p>Our trained crew disassembles furniture, protects electronics, and wraps mattresses and sofas in heavy-duty quilted pads.</p>\n                </div>\n                <div class=\"route-step-card\">\n                    <span class=\"route-step-num\">3</span>\n                    <h3>Direct Highway Transit</h3>\n                    <p>Your shipment travels securely via Hwy 2 South to Hwy 1 / Okanagan Connector (Hwy 97C) with real-time GPS tracking and regular driver check-ins.</p>\n                </div>\n                <div class=\"route-step-card\">\n                    <span class=\"route-step-num\">4</span>\n                    <h3>Delivery &amp; Setup</h3>\n                    <p>We unload room-by-room, reassemble all bed frames and tables, and remove any leftover packing debris.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- MID-PAGE CTA BANNER 2 (DARK LOGISTICS STRIP WITH CONCISE HEADLINE) -->\n    <section class=\"route-container\" style=\"padding: 10px 0;\">\n        <div class=\"route-cta-banner-dark\">\n            <div>\n                <span class=\"route-eyebrow\" style=\"color: #f43f5e;\">Direct Highway Linehaul</span>\n                <h3>Direct Highway Linehaul via Okanagan Connector</h3>\n                <p>Estimated transit time is 2 business days. Your goods stay safely locked on one dedicated moving van from loading to final delivery.</p>\n            </div>\n            <div style=\"text-align: right;\">\n                <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-primary\" style=\"margin-bottom: 8px; width: 100%;\">\n                    Check Route Availability <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </a>\n                <span style=\"font-size: 0.84rem; color: #94a3b8; display: block;\">No obligation • 100% Free Virtual Estimate</span>\n            </div>\n        </div>\n    </section>\n\n    <!-- 6. INTERACTIVE ROUTE QUOTE FORM -->\n    <section class=\"route-section route-section-alt\" id=\"route-quote\">\n        <div class=\"route-container\" style=\"max-width: 860px;\">\n            <div class=\"route-quote-card\">\n                <div class=\"route-quote-header\">\n                    <span class=\"route-eyebrow\">Get In Touch</span>\n                    <h3>Request Your Edmonton to Kelowna Moving Quote</h3>\n                    <p>Fill out the details below. Our relocation coordinator will get back to you within 30 minutes with an all-inclusive estimate.</p>\n                </div>\n\n                \n                \n                <form method=\"POST\" action=\"#route-quote\">\n                    <!-- Anti-spam Honeypot & Timestamp -->\n                    <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                        <label for=\"company_website_url\">Company Website</label>\n                        <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                        <label for=\"fax_number\">Fax Number</label>\n                        <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                    </div>\n                    <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703788\">\n                    <div class=\"route-form-grid\">\n                        <div class=\"route-form-group\">\n                            <label for=\"q_name\">Full Name *</label>\n                            <input type=\"text\" id=\"q_name\" name=\"name\" required=\"\" value=\"\" placeholder=\"John Doe\">\n                        </div>\n                        <div class=\"route-form-group\">\n                            <label for=\"q_phone\">Phone Number *</label>\n                            <input type=\"tel\" id=\"q_phone\" name=\"phone\" required=\"\" value=\"\" placeholder=\"(403) 000-0000\">\n                        </div>\n                        <div class=\"route-form-group route-form-full\">\n                            <label for=\"q_email\">Email Address *</label>\n                            <input type=\"email\" id=\"q_email\" name=\"email\" required=\"\" value=\"\" placeholder=\"john@example.com\">\n                        </div>\n                        <div class=\"route-form-group route-form-full\">\n                            <label for=\"q_subject\">Moving Size &amp; Target Date</label>\n                            <input type=\"text\" id=\"q_subject\" name=\"subject\" value=\"\" placeholder=\"e.g. 2-Bedroom Home / Target Date: Next Month\">\n                        </div>\n                        <div class=\"route-form-group route-form-full\">\n                            <label for=\"q_message\">Move Details (Pickup &amp; Delivery Addresses, Heavy Items, Packing Needed) *</label>\n                            <textarea id=\"q_message\" name=\"message\" rows=\"3\" required=\"\" placeholder=\"Tell us about your inventory, stairs, elevators, piano, or vehicle transport needs...\"></textarea>\n                        </div>\n                    </div>\n                    <div style=\"margin-top: 20px;\">\n                        <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" name=\"quote_submit\" class=\"route-form-btn\">\n                            Get Free Guaranteed Quote <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </button>\n                    </div>\n                </form>\n            </div>\n        </div>\n    </section>\n\n    <!-- 7. FREQUENTLY ASKED QUESTIONS (7 EXPANDED FAQS) -->\n    <section class=\"route-section\">\n        <div class=\"route-container\">\n            <div class=\"route-section-header\">\n                <span class=\"route-eyebrow\">Clear Answers</span>\n                <h2 class=\"route-heading\">Frequently Asked Questions</h2>\n                <p class=\"route-lead\">Everything you should know about booking your move from Edmonton to Kelowna.</p>\n            </div>\n            <div class=\"route-faq-list\">\n            <details class=\"route-faq-item\">\n                <summary>\n                    <span>How long does a move from Edmonton to Kelowna take?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Direct transit is typically completed in 2 business days from the loading date in Edmonton.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>How do you handle the steep Okanagan Connector in winter?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Our drivers carry commercial chains and monitor road reports constantly to ensure safe, incident-free transport.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>Can you deliver to hillside or steep lakeside driveways in Kelowna?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Yes. We are experienced with Kelowna topography and utilize appropriate ramp and dolly configurations for steep driveways.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>Do you provide packing for fragile items and artwork?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Yes. We offer specialized packing, timber crating, and heavy padding for fine art, mirrors, and glassware.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>What Canadian payment methods do you accept?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>We accept Visa, Mastercard, American Express, Interac e-Transfer, certified bank drafts, and cash.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>Is transit insurance included on mountain routes?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Yes. Standard cargo transit insurance is included, with extended full-replacement valuation available upon request.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>Can you move upright or grand pianos between Edmonton and Kelowna?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Yes. We are equipped with heavy piano boards, hydraulic liftgates, and specialized padding for uprights and grand pianos.</p>\n            </details>\n            </div>\n        </div>\n    </section>\n\n    <!-- 8. FINAL HIGH-CONVERTING CLOSING CTA (CONCISE PUNCHY HEADLINE) -->\n    <section class=\"route-final-cta\">\n        <div class=\"route-container\">\n            <div class=\"route-final-box\">\n                <h2>Ready to Move to Kelowna &amp; The Okanagan?</h2>\n                <p>Contact Galaxy Movers Calgary today to schedule your virtual moving estimate and secure your moving dates.</p>\n                <div style=\"display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;\">\n                    <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-primary\" style=\"font-size: 0.96rem; padding: 14px 28px;\">\n                        Lock In Your Move Date <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                    </a>\n                    <a href=\"tel:4036189052\" class=\"btn-gmc btn-gmc-outline\" style=\"font-size: 0.96rem; padding: 14px 28px;\">\n                        <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg> Call (403) 618-9052\n                    </a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n</main>\n\n<!-- FAQ Schema JSON-LD -->",
+  "category": "corridor"
+}

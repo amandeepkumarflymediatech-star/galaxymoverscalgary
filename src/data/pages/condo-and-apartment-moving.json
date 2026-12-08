@@ -1,0 +1,195 @@
+{
+  "route": "/condo-and-apartment-moving/",
+  "slug": "condo-and-apartment-moving",
+  "url": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Condo & Apartment Movers Calgary | Apartment Moving Services",
+    "description": "Your trusted condo and apartment movers in Calgary. Galaxy Movers offers affordable residential moving services with expert care. Call us now",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Condo & Apartment Movers Calgary | Apartment Moving Services",
+      "description": "Your trusted condo and apartment movers in Calgary. Galaxy Movers offers affordable residential moving services with expert care. Call us now",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Condo & Apartment Movers Calgary | Apartment Moving Services",
+      "description": "Your trusted condo and apartment movers in Calgary. Galaxy Movers offers affordable residential moving services with expert care. Call us now",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"service-page service-page--condo\">\n    <section class=\"service-hero\">\n        <div class=\"home-container service-hero__grid\">\n            <div class=\"service-hero__content reveal\">\n                <p class=\"service-kicker\">CONDO AND APARTMENT SERVICES CALGARY</p>\n                <h1>Condo and Apartment moving made simple in calgary</h1>\n                <p>Moving to a new condo or apartment can be challenging but with the right partner, the process becomes smooth and enjoyable. Our expert team specializes in apartment moving services and condo moving services designed for residential spaces of any size and layout. Whether you are moving to the next street or across the city, our professional apartment movers and condo movers are here to help. We will make you relax so that you can focus on your excitement for your new home.</p>\n                <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n            </div>\n            <div class=\"service-hero__visual reveal reveal--delay\">\n                <img src=\"/images/general/mover-with-furniture.png\" alt=\"Condo and apartment moving services in Calgary\" width=\"1024\" height=\"1024\">\n                <span class=\"service-hero__badge\" aria-hidden=\"true\">12</span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--light\">\n        <div class=\"home-container service-section__split\">\n            <div class=\"service-section__heading reveal\">\n                <h2>Why choose Galaxy movers Calgary for your apartment or condo moving?</h2>\n                <p>Selecting the top condo moving company is vital for seamless move. Our trusted movers deliver individualized solutions as per your needs. The reason why many clients rely on us:</p>\n            </div>\n            <div class=\"service-benefit-list reveal reveal--delay\">\n                <ul class=\"service-list\">\n                    <li>Skilled residential moving team trained in apartment and condo relocations.</li>\n                    <li>Affordable and transparent pricing with no additional cost.</li>\n                    <li>Use of high-quality materials to protect your belongings.</li>\n                    <li>Proven expertise handling tight spaces, elevators and parking issues.</li>\n                    <li>Licenced, verified and highly professional team.</li>\n                    <li>Flexible scheduling and customized moving quotes to suit your needs.</li>\n                    <li>Friendly, professional and customer focused service</li>\n                </ul>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--navy\">\n        <div class=\"home-container service-detail-grid\">\n            <div class=\"service-detail-grid__visual reveal\">\n            </div>\n            <div class=\"service-detail-grid__content reveal reveal--delay\">\n                <h2>Comprehensive services are provided to cover every aspect of your move, which includes,</h2>\n                <ul class=\"service-list\">\n                    <li>Packing and inventory management</li>\n                    <li>Disassemble and reassemble the furniture</li>\n                    <li>Setup of a new home as per your needs.</li>\n                    <li>Safe transportation of your valuables</li>\n                </ul>\n                <p>Whether you need condo movers, apartment movers or full apartment movers, Our Galaxy Movers Calgary team carries expertise and credibility in every move. As, customer satisfaction is our priority.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--light\">\n        <div class=\"home-container service-section__heading service-section__heading--narrow reveal\">\n            <h2>Start your moving journey now!</h2>\n            <p>With the earned reputation built on trust and satisfaction, we make the residential moves smoother than ever. Find out why local residents prioritize us for apartment moving services and condo moving services. Ready to make your move? Contact us today for a free quote and see how a condo moving company can make the difference. Let us handle your move from start to finish. So that you can focus on settling into a new place.</p>\n        </div>\n    </section>\n\n    <section class=\"service-cta service-cta--compact\">\n        <div class=\"home-container service-cta__inner reveal\">\n            <div>\n                <p class=\"service-kicker\">Contact Us</p>\n            </div>\n            <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n        </div>\n    </section>\n\n    \n<section class=\"license-gallery home-section\">\n    <div class=\"home-container\">\n        <div class=\"license-gallery__heading reveal\">\n            <div>\n                <p class=\"eyebrow\">Recent house removal work</p>\n                <h2>Moving Work Completed <span>In Calgary, AB</span></h2>\n            </div>\n            <p>See the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.</p>\n        </div>\n        <div class=\"license-gallery__carousel\" data-gallery=\"\">\n            <div class=\"license-gallery__viewport\">\n                <div class=\"license-gallery__grid\">\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-loading-truck.png\" alt=\"Galaxy Movers team loading a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"0\" aria-label=\"Open Loading with care photo\"></button>\n                            <figcaption><span>01</span>Loading with care</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/protected-furniture.png\" alt=\"Furniture protected with moving blankets inside a home\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"1\" aria-label=\"Open Protective handling photo\"></button>\n                            <figcaption><span>02</span>Protective handling</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/packed-home.png\" alt=\"Furniture and household items prepared for moving\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"2\" aria-label=\"Open Prepared for transport photo\"></button>\n                            <figcaption><span>03</span>Prepared for transport</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/long-distance-truck.png\" alt=\"Galaxy Movers long-distance moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"3\" aria-label=\"Open Long-distance support photo\"></button>\n                            <figcaption><span>04</span>Long-distance support</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-truck.png\" alt=\"Galaxy Movers team standing beside a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"4\" aria-label=\"Open Team on site photo\"></button>\n                            <figcaption><span>05</span>Team on site</figcaption>\n                        </figure>\n                                    </div>\n            </div>\n            <div class=\"license-gallery__controls\">\n                <p><span data-gallery-current=\"\">01</span> / 05</p>\n                <div>\n                    <button type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous work photos\">\n                        <span aria-hidden=\"true\">←</span>\n                    </button>\n                    <button type=\"button\" data-gallery-next=\"\" aria-label=\"Next work photos\">\n                        <span aria-hidden=\"true\">→</span>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>\n\n<div class=\"license-lightbox\" data-gallery-modal=\"\" hidden=\"\" aria-hidden=\"true\">\n    <div class=\"license-lightbox__backdrop\" data-gallery-close=\"\"></div>\n    <div class=\"license-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"gallery-lightbox-title\">\n        <button class=\"license-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--prev\" type=\"button\" data-gallery-modal-prev=\"\" aria-label=\"Previous image\">←</button>\n        <figure>\n            <img data-gallery-modal-image=\"\" src=\"\" alt=\"\">\n            <figcaption id=\"gallery-lightbox-title\" data-gallery-modal-caption=\"\"></figcaption>\n        </figure>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--next\" type=\"button\" data-gallery-modal-next=\"\" aria-label=\"Next image\">→</button>\n    </div>\n</div></main>",
+  "category": "residential"
+}

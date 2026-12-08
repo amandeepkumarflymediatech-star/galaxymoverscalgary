@@ -1,0 +1,199 @@
+{
+  "route": "/commercial-moving/",
+  "slug": "commercial-moving",
+  "url": "https://galaxymoverscalgary.ca/commercial-moving/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Commercial Moving in Calgary, Alberta | Office Movers Near Me - Galaxy Movers",
+    "description": "Contact us if you're looking for the best commercial moving in Calgary. Galaxy Movers offers skilled commercial movers who handle your business relocation with care and professionalism.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/commercial-moving/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Commercial Moving in Calgary, Alberta | Office Movers Near Me - Galaxy Movers",
+      "description": "Contact us if you're looking for the best commercial moving in Calgary. Galaxy Movers offers skilled commercial movers who handle your business relocation with care and professionalism.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Commercial Moving in Calgary, Alberta | Office Movers Near Me - Galaxy Movers",
+      "description": "Contact us if you're looking for the best commercial moving in Calgary. Galaxy Movers offers skilled commercial movers who handle your business relocation with care and professionalism.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/cross-country-moving.css"
+  ],
+  "pageJs": [
+    "/js/cross-country-moving.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"cross-country-page\">\n    <section class=\"factory-hero\"><img src=\"/images/services/commercial-moving-photo.webp\" alt=\"Commercial Moving In Calgary\"><div class=\"factory-hero-overlay\"></div><div class=\"factory-container factory-hero-content\"><div class=\"factory-hero-inner\"><div class=\"factory-hero-label\"><span></span>Commercial &amp; Office Relocation Specialists</div><h1>Commercial Moving <span>In Calgary</span></h1><p>Professional commercial moving solutions for offices, corporate spaces, shops, warehouses and libraries.</p></div></div></section>\n    <section class=\"factory-intro\"><div class=\"factory-container\"><div class=\"factory-intro-heading\"><div class=\"factory-label\">Commercial Moving Services</div><h2 class=\"factory-heading\">Top Class Commercial Moving Services in Calgary</h2></div><div class=\"factory-intro-content\"><div class=\"factory-highlight\">If you are looking out for commercial moving services in Calgary, AB then look no further than Galaxy Movers Calgary. We can provide you with professional expertise, meticulous planning as well as a good team who can understand various challenges when it comes to commercial relocation. So, if you are looking to move within the same city or in a different city, we can make sure that smooth transition for the complete commercial activity is done.</div><p>Our USP is that we are specialized in reliable and efficient commercial moving in Calgary, CA. Thus, we have extensive experience right from relocating corporate spaces, small offices, shop, warehouses and libraries. Hence, the complete relocation process is hassle free and smooth. Lastly, we can handle your business in an expert manner irrespective of the complexity or scale.</p></div></div></section>\n    <section class=\"factory-services\"><div class=\"factory-container\"><div class=\"factory-section-top\"><div><div class=\"factory-label\">Why Choose Us</div><h2 class=\"factory-heading\">Why choose us for commercial moving services in Calgary?</h2></div><p class=\"factory-section-description\">Key advantages of partnering with Galaxy Movers Calgary for commercial moves</p></div><div class=\"factory-service-grid\">\n        <article class=\"factory-service\"><div class=\"factory-service-number\">01</div><h3>Specialized Moving Tools</h3><p>We tend to have specialized moving tools which very well assists us for relocation from one place to another.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">02</div><h3>Assembly Expertise</h3><p>We are having proper expertise when it comes to disassembling or assembling of goods.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">03</div><h3>Varied Truck Sizes</h3><p>We are having truck of different sizes such that unnecessary space is not present.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">04</div><h3>Accredited &amp; Insured</h3><p>Every service offered by us is accredited and insured. So, you won’t have to worry regarding confirmation.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">05</div><h3>Reasonable Pricing</h3><p>The best part about our organization is that we offer reasonable pricing to our customers and thus ensure that commercial moving is not very expensive.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">06</div><h3>Accurate Packing &amp; Transparent Billing</h3><p>All your valuables would be packed with complete accuracy. Also, we offer transparent billing and hence we don’t charge anything extra.</p></article>\n    </div></div></section>\n    <section class=\"factory-process\"><div class=\"factory-container factory-process-grid\"><div><div class=\"factory-label\">Commercial Relocation</div><h2 class=\"factory-heading\">A smooth transition<br>for your business</h2><p class=\"factory-process-description\">We have extensive experience right from relocating corporate spaces, small offices, shop, warehouses and libraries. Hence, the complete relocation process is hassle free and smooth.</p><div class=\"factory-steps\"><div class=\"factory-step\"><span>✓</span>Specialized Moving Tools</div><div class=\"factory-step\"><span>✓</span>Assembly Expertise</div><div class=\"factory-step\"><span>✓</span>Varied Truck Sizes</div><div class=\"factory-step\"><span>✓</span>Accredited &amp; Insured</div></div></div><div class=\"factory-process-box\"><small>Commercial Moving</small><h3>Reliable and efficient commercial moving in Calgary.</h3><p>Our team can handle your business in an expert manner irrespective of the complexity or scale. We provide professional expertise, meticulous planning as well as a good team who can understand various challenges when it comes to commercial relocation.</p></div></div></section>\n    <section class=\"factory-cta\"><div class=\"factory-container\"><div class=\"factory-cta-inner\"><div><h2>Connect with us today for commercial moving services in Calgary</h2><p>It is recommended that you contact us today if you are looking to avail commercial moving services in Calgary. Our team of expert can provide you with secure, efficient and hassle free service as per the need of your business.</p></div><a href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">→</span></a></div></div></section>\n    <section class=\"factory-showcase\"><div class=\"factory-container\"><div class=\"factory-showcase-top\"><div><div class=\"factory-label\">Portfolio &amp; Showcase</div><h2 class=\"factory-heading\">Recent Commercial Moving Work Completed Showcase</h2><p>By Trusted Moving Company in Calgary, AB</p></div><div class=\"factory-controls\"><button type=\"button\" id=\"factoryPrev\" aria-label=\"Previous showcase image\">←</button><button type=\"button\" id=\"factoryNext\" aria-label=\"Next showcase image\">→</button></div></div><div class=\"factory-carousel\" aria-live=\"polite\">\n        <article class=\"factory-slide active\"><img src=\"/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg\" alt=\"Commercial relocation and setup\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Specialized Equipment</span><h3>Commercial Relocation &amp; Setup</h3><p>Meticulous planning and specialized tools for seamless commercial transitions.</p></div></article>\n        <article class=\"factory-slide\"><img src=\"/images/gallery/04-calgary-area-galaxy-movers-work-1.jpeg\" alt=\"Office space relocation\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Corporate &amp; Office</span><h3>Office Space Relocation</h3><p>Extensive experience relocating small offices, corporate spaces, and shops.</p></div></article>\n        <article class=\"factory-slide\"><img src=\"/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg\" alt=\"Large scale commercial move\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Warehouse &amp; Retail</span><h3>Large Scale Commercial Moves</h3><p>Handling complex warehouse, library, and retail business relocations across Calgary.</p></div></article>\n        <article class=\"factory-slide\"><img src=\"/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg\" alt=\"Accurate packing and safe transport\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Accredited &amp; Insured</span><h3>Accurate Packing &amp; Safe Transport</h3><p>Valuables packed with complete accuracy, supported by transparent billing.</p></div></article>\n        <article class=\"factory-slide\"><img src=\"/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg\" alt=\"Hassle-free commercial transition\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Reasonable Rates</span><h3>Hassle-Free Transition</h3><p>Optimized truck sizes and efficient crews to keep commercial moving affordable.</p></div></article>\n    </div><div class=\"factory-dots\" aria-label=\"Showcase slides\"><button type=\"button\" class=\"factory-dot active\" data-slide=\"0\" aria-label=\"Showcase slide 1\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"1\" aria-label=\"Showcase slide 2\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"2\" aria-label=\"Showcase slide 3\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"3\" aria-label=\"Showcase slide 4\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"4\" aria-label=\"Showcase slide 5\"></button></div></div></section>\n</main>",
+  "category": "business"
+}

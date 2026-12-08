@@ -1,0 +1,1111 @@
+[
+  {
+    "route": "/",
+    "slug": "index",
+    "lastmod": "2026-11-23",
+    "title": "Best Movers in Calgary | Local Calgary Moving Company",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "core"
+  },
+  {
+    "route": "/about-us/",
+    "slug": "about-us",
+    "lastmod": "2026-11-16",
+    "title": "Packers and Movers in Canada | Local Moving Company Canada",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "core"
+  },
+  {
+    "route": "/alberta-to-ontario-movers/",
+    "slug": "alberta-to-ontario-movers",
+    "lastmod": "2026-12-05",
+    "title": "Alberta to Ontario Movers | Seamless Interprovincial Relocation",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/antique-and-art-moving/",
+    "slug": "antique-and-art-moving",
+    "lastmod": "2026-09-24",
+    "title": "Antique and Art Moving Calgary | Antique Movers Near Me",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/appliances-moving/",
+    "slug": "appliances-moving",
+    "lastmod": "2026-10-15",
+    "title": "Appliances Moving Calgary | Washing Machine & Fridge Movers",
+    "hasPageCss": true,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers-2/",
+    "slug": "are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers-2",
+    "lastmod": "2026-09-24",
+    "title": "Commercial Relocation Made Easy with Expert Moving Services",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post",
+    "viewCount": 1
+  },
+  {
+    "route": "/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers/",
+    "slug": "are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers",
+    "lastmod": "2026-09-24",
+    "title": "Here’s Why Hiring Commercial Movers Is a Game-Changer",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "corridor"
+  },
+  {
+    "route": "/blog/",
+    "slug": "blog",
+    "lastmod": "2026-09-24",
+    "title": "Blogs - Galaxy Movers Calgary",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-index"
+  },
+  {
+    "route": "/blog/?category=Movers",
+    "slug": "blog__category_Movers",
+    "lastmod": null,
+    "title": "Blogs - Galaxy Movers Calgary",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-index"
+  },
+  {
+    "route": "/blog/?page=1",
+    "slug": "blog__page_1",
+    "lastmod": null,
+    "title": "Blogs - Galaxy Movers Calgary",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-index"
+  },
+  {
+    "route": "/blog/?page=2",
+    "slug": "blog__page_2",
+    "lastmod": null,
+    "title": "Blogs - Galaxy Movers Calgary",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-index"
+  },
+  {
+    "route": "/blog/?page=3",
+    "slug": "blog__page_3",
+    "lastmod": null,
+    "title": "Blogs - Galaxy Movers Calgary",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-index"
+  },
+  {
+    "route": "/brampton-to-calgary-movers/",
+    "slug": "brampton-to-calgary-movers",
+    "lastmod": "2026-12-05",
+    "title": "Brampton to Calgary Movers | Ontario to Alberta Relocation",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/business-factory-move/",
+    "slug": "business-factory-move",
+    "lastmod": "2026-09-24",
+    "title": "Business Factory Mover Calgary | Local Movers Near Me",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "business"
+  },
+  {
+    "route": "/business-license/",
+    "slug": "business-license",
+    "lastmod": "2026-09-24",
+    "title": "Licensed & Insured Movers Calgary - Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "core"
+  },
+  {
+    "route": "/calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules/",
+    "slug": "calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules",
+    "lastmod": "2026-11-26",
+    "title": "Calgary Condo Moving Checklist: Elevators, Parking & Building Rules | Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/calgary-to-brampton-movers/",
+    "slug": "calgary-to-brampton-movers",
+    "lastmod": "2026-12-05",
+    "title": "Calgary to Brampton Movers | Trusted Interprovincial Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/calgary-to-ottawa-movers/",
+    "slug": "calgary-to-ottawa-movers",
+    "lastmod": "2026-12-05",
+    "title": "Calgary to Ottawa Movers | Alberta to Ontario Capital Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/calgary-to-regina-movers/",
+    "slug": "calgary-to-regina-movers",
+    "lastmod": "2026-12-05",
+    "title": "Calgary to Regina Movers | Fast Alberta to Saskatchewan Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/calgary-to-surrey-movers/",
+    "slug": "calgary-to-surrey-movers",
+    "lastmod": "2026-12-05",
+    "title": "Calgary to Surrey Movers | Fast Mountain Route Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/calgary-to-toronto-movers/",
+    "slug": "calgary-to-toronto-movers",
+    "lastmod": "2026-12-05",
+    "title": "Calgary to Toronto Movers | Trusted Interprovincial Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/calgary-to-victoria-movers/",
+    "slug": "calgary-to-victoria-movers",
+    "lastmod": "2026-12-05",
+    "title": "Calgary to Victoria Movers | Island & Mountain Moving Experts",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/calgary-to-winnipeg-movers/",
+    "slug": "calgary-to-winnipeg-movers",
+    "lastmod": "2026-12-05",
+    "title": "Calgary to Winnipeg Movers | Direct Prairie Route Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/commercial-moving/",
+    "slug": "commercial-moving",
+    "lastmod": "2026-09-24",
+    "title": "Commercial Moving in Calgary, Alberta | Office Movers Near Me - Galaxy Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "business"
+  },
+  {
+    "route": "/condo-and-apartment-moving/",
+    "slug": "condo-and-apartment-moving",
+    "lastmod": "2026-09-24",
+    "title": "Condo & Apartment Movers Calgary | Apartment Moving Services",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/contact-us/",
+    "slug": "contact-us",
+    "lastmod": "2026-12-05",
+    "title": "Contact Us - Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "core"
+  },
+  {
+    "route": "/cross-country-moving/",
+    "slug": "cross-country-moving",
+    "lastmod": "2026-09-24",
+    "title": "Cross Country Moving Service Calgary | Expert Movers Alberta",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "long-distance"
+  },
+  {
+    "route": "/dealing-with-move-in-dates-delayed-how-temporary-storage-offers-a-quick-solution/",
+    "slug": "dealing-with-move-in-dates-delayed-how-temporary-storage-offers-a-quick-solution",
+    "lastmod": "2026-11-26",
+    "title": "Temporary Storage Between Moves in Calgary | Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/edmonton-to-kelowna-movers/",
+    "slug": "edmonton-to-kelowna-movers",
+    "lastmod": "2026-12-05",
+    "title": "Edmonton to Kelowna Movers | Okanagan Valley Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/edmonton-to-toronto-movers/",
+    "slug": "edmonton-to-toronto-movers",
+    "lastmod": "2026-12-05",
+    "title": "Edmonton to Toronto Movers | Direct Interprovincial Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/edmonton-to-vancouver-movers/",
+    "slug": "edmonton-to-vancouver-movers",
+    "lastmod": "2026-12-05",
+    "title": "Edmonton to Vancouver Movers | Mountain Route Specialists",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/employee-relocation/",
+    "slug": "employee-relocation",
+    "lastmod": "2026-09-24",
+    "title": "Employee Relocation Calgary | Corporate Relocation Services",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "long-distance"
+  },
+  {
+    "route": "/flat-rate-vs-hourly-movers-which-pricing-model-fits-your-calgary-move/",
+    "slug": "flat-rate-vs-hourly-movers-which-pricing-model-fits-your-calgary-move",
+    "lastmod": "2026-11-26",
+    "title": "Flat-Rate vs Hourly Movers: Which Pricing Model Fits Your Calgary Move?",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post",
+    "viewCount": 1
+  },
+  {
+    "route": "/floor-plan-before-moving-how-doorway-stairwell-measurements-help-in-quick-moves/",
+    "slug": "floor-plan-before-moving-how-doorway-stairwell-measurements-help-in-quick-moves",
+    "lastmod": "2026-11-26",
+    "title": "Floor Plan Before Moving: How Doorway & Stairwell Measurements Help in Quick Moves",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/furniture-transportation/",
+    "slug": "furniture-transportation",
+    "lastmod": "2026-09-24",
+    "title": "Furniture Transportation & Relocation Services Calgary, AB",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/get-a-free-quote/",
+    "slug": "get-a-free-quote",
+    "lastmod": "2026-12-05",
+    "title": "Get a Free Moving Quote | Guaranteed Flat Rates | Galaxy Movers Calgary",
+    "hasPageCss": true,
+    "hasPageJs": false,
+    "category": "core"
+  },
+  {
+    "route": "/heavy-lifting-zero-damage-your-ultimate-guide-to-moving-home-gym-equipment-easil/",
+    "slug": "heavy-lifting-zero-damage-your-ultimate-guide-to-moving-home-gym-equipment-easil",
+    "lastmod": "2026-11-26",
+    "title": "How to Move Home Gym Equipment Safely in Calgary | Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/house-removal/",
+    "slug": "house-removal",
+    "lastmod": "2026-12-05",
+    "title": "House Moving Calgary | Professional House Movers Alberta",
+    "hasPageCss": true,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/how-are-movers-helpful-in-transporting-items-from-one-place-to-another-read-to-know-more/",
+    "slug": "how-are-movers-helpful-in-transporting-items-from-one-place-to-another-read-to-know-more",
+    "lastmod": "2026-09-24",
+    "title": "Benefits of Hiring Professional Movers for Safe Relocation",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/how-can-house-removal-services-help-you-out-during-the-move/",
+    "slug": "how-can-house-removal-services-help-you-out-during-the-move",
+    "lastmod": "2026-09-24",
+    "title": "How can House Removal Services Help You Out During the Move?",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/how-do-professionals-help-in-moving-commercial-gym-equipment-safely/",
+    "slug": "how-do-professionals-help-in-moving-commercial-gym-equipment-safely",
+    "lastmod": "2026-09-24",
+    "title": "Safe Relocation of Commercial Gym Equipment by Experts",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/how-does-eco-friendly-junk-removal-benefit-the-environment/",
+    "slug": "how-does-eco-friendly-junk-removal-benefit-the-environment",
+    "lastmod": "2026-11-26",
+    "title": "How Does Eco-Friendly Junk Removal Benefit The Environment?",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/how-experts-ease-the-hassle-of-moving-washers-and-dryers/",
+    "slug": "how-experts-ease-the-hassle-of-moving-washers-and-dryers",
+    "lastmod": "2026-09-24",
+    "title": "How Professionals Safely Move Washers and Dryers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/how-to-design-the-most-effective-checklist-for-a-stress-free-residential-move/",
+    "slug": "how-to-design-the-most-effective-checklist-for-a-stress-free-residential-move",
+    "lastmod": "2026-09-24",
+    "title": "Ultimate Checklist for a Stress-Free Residential Move",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/how-to-find-the-best-furniture-movers-for-your-next-big-move/",
+    "slug": "how-to-find-the-best-furniture-movers-for-your-next-big-move",
+    "lastmod": "2026-09-24",
+    "title": "How to Find the Best Furniture Movers for Your Next Big Move",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/how-to-move-house-efficiently-plan-pack-and-relocate-with-ease/",
+    "slug": "how-to-move-house-efficiently-plan-pack-and-relocate-with-ease",
+    "lastmod": "2026-09-24",
+    "title": "How to Move House Efficiently: Plan and Relocate with Ease",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/installation-and-removal-of-furniture/",
+    "slug": "installation-and-removal-of-furniture",
+    "lastmod": "2026-09-24",
+    "title": "Furniture Removal & Installation Service in Calgary, Alberta",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "business"
+  },
+  {
+    "route": "/insurance-and-policy-claims/",
+    "slug": "insurance-and-policy-claims",
+    "lastmod": "2026-09-24",
+    "title": "Insurance & Policy Claim - Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "core"
+  },
+  {
+    "route": "/interprovincial-moving/",
+    "slug": "interprovincial-moving",
+    "lastmod": "2026-09-24",
+    "title": "Professional Interprovincial Moving & Movers Calgary Alberta",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "long-distance"
+  },
+  {
+    "route": "/it-and-computer-equipment-moving/",
+    "slug": "it-and-computer-equipment-moving",
+    "lastmod": "2026-09-24",
+    "title": "IT Equipment Moving Calgary | Computer Movers Alberta",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "business"
+  },
+  {
+    "route": "/junk-removal/",
+    "slug": "junk-removal",
+    "lastmod": "2026-12-05",
+    "title": "Junk Removal Service Calgary | Trash & Garbage Removal AB",
+    "hasPageCss": true,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/locations/",
+    "slug": "locations",
+    "lastmod": "2026-11-16",
+    "title": "Moving Company Locations in Calgary, Alberta | Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "core"
+  },
+  {
+    "route": "/long-distance-movers-in-red-deer/",
+    "slug": "long-distance-movers-in-red-deer",
+    "lastmod": "2026-11-16",
+    "title": "Long Distance Movers Red Deer AB | Galaxy Movers Inc",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/long-distance-moving-and-packing/",
+    "slug": "long-distance-moving-and-packing",
+    "lastmod": "2026-12-05",
+    "title": "Best Long Distance Moving Company & Movers Calgary, Alberta",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "long-distance"
+  },
+  {
+    "route": "/manpower-only/",
+    "slug": "manpower-only",
+    "lastmod": "2026-10-12",
+    "title": "Manpower Services for Moving Calgary | Local Moving Helpers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/movers-in-airdrie/",
+    "slug": "movers-in-airdrie",
+    "lastmod": "2026-12-05",
+    "title": "Moving Company Serving Airdrie, AB | Galaxy Movers Inc",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-athabasca/",
+    "slug": "movers-in-athabasca",
+    "lastmod": "2026-11-16",
+    "title": "Movers in Athabasca | Long Distance Home & Commercial Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-banff/",
+    "slug": "movers-in-banff",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Banff AB | Local & Long Distance Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-barrhead/",
+    "slug": "movers-in-barrhead",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Barrhead AB | Residential & Commercial Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-beaumont/",
+    "slug": "movers-in-beaumont",
+    "lastmod": "2026-11-16",
+    "title": "Movers in Beaumont | Commercial & Residential Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-bonnyville/",
+    "slug": "movers-in-bonnyville",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Bonnyville AB | Trusted Long Distance Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-brooks/",
+    "slug": "movers-in-brooks",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Brooks | Local & Long Distance Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-camrose/",
+    "slug": "movers-in-camrose",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Camrose | Residential & Long Distance Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-canmore-ab/",
+    "slug": "movers-in-canmore-ab",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Canmore | Residential & Office Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-cardston/",
+    "slug": "movers-in-cardston",
+    "lastmod": "2026-11-16",
+    "title": "Movers in Cardston AB | Trusted Local Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-carstairs-ab/",
+    "slug": "movers-in-carstairs-ab",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Carstairs | Local & Commercial Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-castor/",
+    "slug": "movers-in-castor",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Castor AB | Affordable Long Distance Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-chestermere/",
+    "slug": "movers-in-chestermere",
+    "lastmod": "2026-11-16",
+    "title": "Chestermere Movers | Residential & Business Moving Services",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-claresholm-ab/",
+    "slug": "movers-in-claresholm-ab",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Claresholm AB | Professional Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-coaldale/",
+    "slug": "movers-in-coaldale",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Coaldale AB | Trusted Local Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-coalhurst/",
+    "slug": "movers-in-coalhurst",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Coalhurst | Residential & Commercial Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-cochrane/",
+    "slug": "movers-in-cochrane",
+    "lastmod": "2026-11-16",
+    "title": "Movers in Cochrane AB | Home & Commercial Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-cold-lake/",
+    "slug": "movers-in-cold-lake",
+    "lastmod": "2026-11-16",
+    "title": "Top Movers in Cold Lake AB | Long Distance Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-coronation/",
+    "slug": "movers-in-coronation",
+    "lastmod": "2026-11-16",
+    "title": "#1 Movers in Coronation AB | Affordable Moving Services",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-crossfield/",
+    "slug": "movers-in-crossfield",
+    "lastmod": "2026-11-16",
+    "title": "Trusted Movers in Crossfield | Local & Long Distance Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-high-river/",
+    "slug": "movers-in-high-river",
+    "lastmod": "2026-11-16",
+    "title": "Movers in High River | Long Distance & House Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-langdon-ab/",
+    "slug": "movers-in-langdon-ab",
+    "lastmod": "2026-11-16",
+    "title": "Movers in Langdon AB | Cheapest Home & Commercial Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-leduc/",
+    "slug": "movers-in-leduc",
+    "lastmod": "2026-11-16",
+    "title": "Movers in Leduc | Cheapest Commercial & Long Distance Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-lethbridge-ab/",
+    "slug": "movers-in-lethbridge-ab",
+    "lastmod": "2026-11-16",
+    "title": "#1 Movers in Lethbridge | Commercial & Long Distance Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-nanton-ab/",
+    "slug": "movers-in-nanton-ab",
+    "lastmod": "2026-11-16",
+    "title": "Movers in Nanton | Reliable Commercial & Residential Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-okotoks/",
+    "slug": "movers-in-okotoks",
+    "lastmod": "2026-11-16",
+    "title": "Best Movers in Okotoks | #1 Moving Company | Galaxy Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-red-deer-ab/",
+    "slug": "movers-in-red-deer-ab",
+    "lastmod": "2026-12-05",
+    "title": "Movers in Red Deer | Local Moving Company Red Deer",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-spruce-grove/",
+    "slug": "movers-in-spruce-grove",
+    "lastmod": "2026-11-16",
+    "title": "Movers in Spruce Grove | Local Home & Commercial Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-st-albert/",
+    "slug": "movers-in-st-albert",
+    "lastmod": "2026-11-16",
+    "title": "Movers in St. Albert AB | Long Distance Moving Services",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-strathmore/",
+    "slug": "movers-in-strathmore",
+    "lastmod": "2026-11-16",
+    "title": "Movers in Strathmore AB | Cheapest Local Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-sylvan-lake-ab/",
+    "slug": "movers-in-sylvan-lake-ab",
+    "lastmod": "2026-12-05",
+    "title": "Movers in Sylvan Lake AB | Trusted Commercial Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-vulcan/",
+    "slug": "movers-in-vulcan",
+    "lastmod": "2026-12-05",
+    "title": "Best Movers in Vulcan | Local Home & Commercial Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-wainwright/",
+    "slug": "movers-in-wainwright",
+    "lastmod": "2026-12-05",
+    "title": "Movers in Wainwright, AB | Residential & Commercial",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-westlock/",
+    "slug": "movers-in-westlock",
+    "lastmod": "2026-12-05",
+    "title": "Movers in Westlock, AB | Local & Long Distance Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-wetaskiwin/",
+    "slug": "movers-in-wetaskiwin",
+    "lastmod": "2026-12-05",
+    "title": "Best Movers in Wetaskiwin | Affordable Commercial & Residential Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/movers-in-whitecourt/",
+    "slug": "movers-in-whitecourt",
+    "lastmod": "2026-12-05",
+    "title": "Best Movers in Whitecourt | Commercial & Residential Movers - Galaxy Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/moving-insurance-in-canada-released-value-replacement-coverage-and-what-to-ask-y/",
+    "slug": "moving-insurance-in-canada-released-value-replacement-coverage-and-what-to-ask-y",
+    "lastmod": "2026-11-26",
+    "title": "Moving Coverage in Canada: Valuation vs Insurance | Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/need-movers-asap-how-to-find-last-minute-movers-in-calgary/",
+    "slug": "need-movers-asap-how-to-find-last-minute-movers-in-calgary",
+    "lastmod": "2026-09-24",
+    "title": "Need Movers ASAP? How to Find Last-Minute Movers in Calgary",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/office-furniture-moving/",
+    "slug": "office-furniture-moving",
+    "lastmod": "2026-09-24",
+    "title": "Best Office Furniture Removal Company & Moving Calgary, AB",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "business"
+  },
+  {
+    "route": "/office-relocations/",
+    "slug": "office-relocations",
+    "lastmod": "2026-09-24",
+    "title": "Office Relocations Calgary | Reliable Office Movers Alberta",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "business"
+  },
+  {
+    "route": "/ontario-to-alberta-movers/",
+    "slug": "ontario-to-alberta-movers",
+    "lastmod": "2026-12-05",
+    "title": "Ontario to Alberta Movers | Dedicated Cross-Canada Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/ottawa-to-edmonton-movers/",
+    "slug": "ottawa-to-edmonton-movers",
+    "lastmod": "2026-12-05",
+    "title": "Ottawa to Edmonton Movers | Long-Distance Relocation",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/packaging-materials/",
+    "slug": "packaging-materials",
+    "lastmod": "2026-09-24",
+    "title": "Packing Material Supplies Calgary, Alberta - Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/packers-and-movers-in-edmonton/",
+    "slug": "packers-and-movers-in-edmonton",
+    "lastmod": "2026-12-05",
+    "title": "Best Movers in Edmonton | Home & Commercial Moving Company",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "location"
+  },
+  {
+    "route": "/photo-gallery/",
+    "slug": "photo-gallery",
+    "lastmod": "2026-09-24",
+    "title": "Photo Gallery - Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "core"
+  },
+  {
+    "route": "/piano-moving/",
+    "slug": "piano-moving",
+    "lastmod": "2026-12-05",
+    "title": "Professional Piano Moving & Movers Calgary, Alberta",
+    "hasPageCss": true,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/saskatoon-to-vancouver-movers/",
+    "slug": "saskatoon-to-vancouver-movers",
+    "lastmod": "2026-12-05",
+    "title": "Saskatoon to Vancouver Movers | West Coast Moving Specialists",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/school-moving-and-public-areas-moving/",
+    "slug": "school-moving-and-public-areas-moving",
+    "lastmod": "2026-09-24",
+    "title": "School Moving Calgary | Public Areas Moving Services Alberta",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "business"
+  },
+  {
+    "route": "/seniors-moving/",
+    "slug": "seniors-moving",
+    "lastmod": "2026-09-24",
+    "title": "Seniors Moving Calgary | Senior Relocation Services Alberta",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/storage-services/",
+    "slug": "storage-services",
+    "lastmod": "2026-09-24",
+    "title": "Storage Services Calgary | Self Storage Facility Near Me",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/student-moving/",
+    "slug": "student-moving",
+    "lastmod": "2026-09-24",
+    "title": "Student Moving Calgary | Student Relocation Services Alberta",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "residential"
+  },
+  {
+    "route": "/testimonials/",
+    "slug": "testimonials",
+    "lastmod": "2026-09-24",
+    "title": "Customer Review & Testimonials - Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "core"
+  },
+  {
+    "route": "/top-10-moving-companies-in-calgary/",
+    "slug": "top-10-moving-companies-in-calgary",
+    "lastmod": "2026-09-24",
+    "title": "Top 10 Moving Companies in Calgary for Stress-Free Moves",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/toronto-to-edmonton-movers/",
+    "slug": "toronto-to-edmonton-movers",
+    "lastmod": "2026-12-05",
+    "title": "Toronto to Edmonton Movers | Westbound Moving Specialists",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/transportation-of-items/",
+    "slug": "transportation-of-items",
+    "lastmod": "2026-09-24",
+    "title": "Heavy Hauling Services Calgary | Machinery & Equipment Movers",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "business"
+  },
+  {
+    "route": "/vancouver-to-calgary-movers/",
+    "slug": "vancouver-to-calgary-movers",
+    "lastmod": "2026-12-05",
+    "title": "Vancouver to Calgary Movers | Mountain Route Specialists",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/vancouver-to-toronto-movers/",
+    "slug": "vancouver-to-toronto-movers",
+    "lastmod": "2026-12-05",
+    "title": "Vancouver to Toronto Movers | Coast-to-Coast Relocation",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/what-are-different-types-of-boxes-that-are-used-by-professional-movers-and-packe/",
+    "slug": "what-are-different-types-of-boxes-that-are-used-by-professional-movers-and-packe",
+    "lastmod": "2026-09-26",
+    "title": "Different Type Of Boxes That Are Used By Professional Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/what-are-the-main-challenges-in-safely-moving-a-piano/",
+    "slug": "what-are-the-main-challenges-in-safely-moving-a-piano",
+    "lastmod": "2026-09-24",
+    "title": "What Are The Main Challenges in Safely Moving A Piano?",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/what-hacks-can-i-use-when-packing-my-clothes-for-a-move/",
+    "slug": "what-hacks-can-i-use-when-packing-my-clothes-for-a-move",
+    "lastmod": "2026-09-24",
+    "title": "5 Packing Hacks to Pack Clothes for a Move | Galaxy Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/what-questions-should-you-ask-before-booking-interstate-movers/",
+    "slug": "what-questions-should-you-ask-before-booking-interstate-movers",
+    "lastmod": "2026-09-24",
+    "title": "Questions Should You Ask Before Booking Interstate Movers",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "corridor"
+  },
+  {
+    "route": "/what-should-you-look-for-when-hiring-a-moving-company-for-long-distance-moves/",
+    "slug": "what-should-you-look-for-when-hiring-a-moving-company-for-long-distance-moves",
+    "lastmod": "2026-11-26",
+    "title": "Planning For Long Distance Move - Here's Things To Check",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/which-factors-can-affect-your-moving-process-read-on-to-learn-how-to-prevent-them/",
+    "slug": "which-factors-can-affect-your-moving-process-read-on-to-learn-how-to-prevent-them",
+    "lastmod": "2026-09-24",
+    "title": "Key Factors That Can Disrupt Your Move and How to Stay Ahead",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out-2/",
+    "slug": "which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out-2",
+    "lastmod": "2026-09-24",
+    "title": "Top Moving Services in Edmonton That Make Move Effortless",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out/",
+    "slug": "which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out",
+    "lastmod": "2026-09-24",
+    "title": "Discover the Must-Have Services for a Stress-Free Move",
+    "hasPageCss": false,
+    "hasPageJs": false,
+    "category": "blog-post"
+  },
+  {
+    "route": "/white-gloves-service-for-b2b/",
+    "slug": "white-gloves-service-for-b2b",
+    "lastmod": "2026-09-24",
+    "title": "B2B White Glove Moving & Delivery Service Calgary, Alberta",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "business"
+  },
+  {
+    "route": "/winnipeg-to-calgary-movers/",
+    "slug": "winnipeg-to-calgary-movers",
+    "lastmod": "2026-12-05",
+    "title": "Winnipeg to Calgary Movers | Fast Prairie Route Relocation",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  },
+  {
+    "route": "/winnipeg-to-toronto-movers/",
+    "slug": "winnipeg-to-toronto-movers",
+    "lastmod": "2026-12-05",
+    "title": "Winnipeg to Toronto Movers | Reliable Long-Distance Moving",
+    "hasPageCss": true,
+    "hasPageJs": true,
+    "category": "corridor"
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "route": "/transportation-of-items/",
+  "slug": "transportation-of-items",
+  "url": "https://galaxymoverscalgary.ca/transportation-of-items/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Heavy Hauling Services Calgary | Machinery & Equipment Movers",
+    "description": "Galaxy Movers provides heavy hauling services in Calgary and also offers specialized machinery and equipment relocation. Call us now",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/transportation-of-items/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Heavy Hauling Services Calgary | Machinery & Equipment Movers",
+      "description": "Galaxy Movers provides heavy hauling services in Calgary and also offers specialized machinery and equipment relocation. Call us now",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Heavy Hauling Services Calgary | Machinery & Equipment Movers",
+      "description": "Galaxy Movers provides heavy hauling services in Calgary and also offers specialized machinery and equipment relocation. Call us now",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/long-distance-service.css"
+  ],
+  "pageJs": [
+    "/js/long-distance-service.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"long-distance-service-page\">\n    <section class=\"service-page-hero\">\n        <img src=\"/images/services/long-distance-moving-photo.webp\" alt=\"Transportation of items in Calgary\">\n        <div class=\"service-page-hero-overlay\"></div>\n        <div class=\"service-page-hero-content\">\n            <h1>Transportation of items movers Calgary</h1>\n        </div>\n    </section>\n\n    <div class=\"service-page-container service-content\">\n        <section class=\"service-intro-card\">\n            <div class=\"service-badge\"><span class=\"service-badge-mark\" aria-hidden=\"true\">↗</span>Reliable Calgary Transportation Services</div>\n            <h2>Hassle free Transportation of items in Calgary</h2>\n            <div class=\"service-copy\">\n                <p>You need to pay a lot of attention to details if you are looking to transport small as well as big items. If the transportation of items in Calgary is done on your own, then the process would be quite stressful and would need a lot of efforts.</p>\n                <p>Other than this, we at Galaxy Movers Calgary can provide you with best in class delivery and moving service such that you won’t have to worry about anything.</p>\n            </div>\n        </section>\n\n        <section class=\"service-factors\">\n            <div class=\"service-section-heading\">\n                <h2>Why choose us for transportation of items in Calgary?</h2>\n                <p>Professional, customer-centric, and efficient item transport solutions</p>\n            </div>\n            <div class=\"service-factor-grid\">\n                <article class=\"service-factor-card\"><div class=\"service-icon\" aria-hidden=\"true\">✓</div><h3>Experienced Team</h3><p>We are backed with a very experienced team who can help you with transportation and relocation needs. Thus, you can trust upon us that all your belongings would reach to the destination of your choice without any issues.</p></article>\n                <article class=\"service-factor-card\"><div class=\"service-icon service-icon--dark\" aria-hidden=\"true\">♥</div><h3>Customer Satisfaction</h3><p>We at Galaxy Movers Calgary are quite customer centric and we will make sure that your entire relocation process is hassle free which includes packing, transporting as well as unpacking. In this way, you would be getting a very perfect experience with us.</p></article>\n                <article class=\"service-factor-card\"><div class=\"service-icon\" aria-hidden=\"true\">↗</div><h3>Efficient and Fast Process</h3><p>At our organization, we are quite proud of the fact that we provide our customers with efficient and quick process. We make sure that the transportation of items is handled in quite a swift manner without any disruptions or delays.</p></article>\n                <article class=\"service-factor-card\"><div class=\"service-icon service-icon--dark\" aria-hidden=\"true\">$</div><h3>Competitive Pricing</h3><p>If we talk about the transportation of items, then pricing plays a very important role. We were well understanding this aspect and hence we provide our customers with transparent and competitive pricing. Hence, relocation can be planned with a lot of confidence.</p></article>\n            </div>\n        </section>\n\n        <section class=\"service-conclusion-card\">\n            <div class=\"service-icon\" aria-hidden=\"true\">✓</div>\n            <h2>Avail Safe transportation of items in Calgary</h2>\n            <p>If you are looking for safe transportation of items in Calgary CA, then Galaxy Movers Calgary should be your ultimate choice. We make use of best in class packing materials such that the move can be made safe and secure. So, avail our services now if you are looking to transport the items.</p>\n        </section>\n\n        <section class=\"service-showcase\" data-service-carousel=\"\" aria-label=\"Transportation of items showcase\">\n            <div class=\"service-showcase-heading\">\n                <div><span class=\"service-kicker\">Portfolio Showcase</span><h2>Recent Transportation of Items Showcase</h2><p>by Trusted Moving Company in Calgary, AB</p></div>\n                <div class=\"service-carousel-controls\"><button type=\"button\" data-carousel-prev=\"\" aria-label=\"Previous slide\">←</button><button type=\"button\" data-carousel-next=\"\" aria-label=\"Next slide\">→</button></div>\n            </div>\n            <div class=\"service-carousel-frame\" aria-live=\"polite\">\n                <article class=\"service-slide active\"><img src=\"/images/gallery/01-Calgary-movers-work.jpeg\" alt=\"Transportation of Items Calgary 1\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Item Transportation</span><h3>Safe Transportation of Items in Calgary</h3><p>Hassle-free moving for small and big items with experienced handling.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/16-calgary-area-galaxy-movers-work.jpeg\" alt=\"Transportation of Items Calgary 2\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Expert Handling</span><h3>Best In Class Packing &amp; Delivery</h3><p>Attention to detail ensuring every item reaches its destination safely.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/12-galaxy-movers-work-in-calgary.jpeg\" alt=\"Transportation of Items Calgary 3\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Efficient Logistics</span><h3>Swift &amp; Disruption-Free Moves</h3><p>Quick execution designed to prevent delays and give you complete confidence.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/09-galaxy-movers-work-in-calgary-2.jpeg\" alt=\"Transportation of Items Calgary 4\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Full Service</span><h3>Packing, Transport &amp; Unpacking</h3><p>Comprehensive customer-centric service for total peace of mind.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg\" alt=\"Transportation of Items Calgary 5\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Competitive Pricing</span><h3>Transparent &amp; Competitive Rates</h3><p>Affordable relocation planning backed by Galaxy Movers Calgary.</p></div></article>\n            </div>\n            <div class=\"service-carousel-dots\" aria-label=\"Transportation slides\">\n                <button type=\"button\" class=\"service-carousel-dot active\" aria-label=\"Go to slide 1\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 2\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 3\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 4\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 5\"></button>\n            </div>\n        </section>\n    </div>\n</main>",
+  "category": "business"
+}

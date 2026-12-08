@@ -1,0 +1,1233 @@
+{
+  "url": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+  "finalUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+  "route": "/get-a-free-quote/",
+  "slug": "get-a-free-quote",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Get a Free Moving Quote | Guaranteed Flat Rates | Galaxy Movers Calgary",
+    "description": "Request a free, no-obligation moving quote from Galaxy Movers Calgary. Fast 30-minute estimates for local and long-distance moving with zero hidden fees.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Get a Free Moving Quote | Galaxy Movers Calgary",
+      "description": "Accurate, transparent moving quotes for local and interprovincial relocations. Get your free estimate in 30 minutes.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-moving-truck.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Get a Free Moving Quote | Galaxy Movers Calgary",
+      "description": "Accurate, transparent moving quotes for local and interprovincial relocations. Get your free estimate in 30 minutes.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-moving-truck.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How accurate will my online moving quote be?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our online quotes are binding and highly accurate when based on your complete inventory. For larger homes or long-distance moves, we can conduct a quick 10-minute virtual video walkthrough."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there any hidden fees or extra fuel surcharges?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. Every Galaxy Movers Calgary estimate is all-inclusive, covering fuel, commercial equipment, blankets, floor runners, and crew labor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance should I request a moving quote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We recommend requesting a quote 2 to 4 weeks before your target moving date, although short-notice bookings can also be accommodated."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What payment methods do you accept?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We accept Visa, Mastercard, American Express, Interac e-Transfer, certified bank drafts, and cash."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Get a Free Guaranteed Moving Quote",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Your Contact Information",
+      "id": null,
+      "className": "quote-section-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Move Details & Locations",
+      "id": null,
+      "className": "quote-section-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Additional Services Needed (Optional)",
+      "id": null,
+      "className": "quote-section-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Inventory Notes & Special Instructions",
+      "id": null,
+      "className": "quote-section-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Need an Immediate Quote Over the Phone?",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Binding Flat Pricing",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "100% Insured & WCB",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Punctual Arrival",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Careful Protection",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions About Moving Quotes",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Fast 30-Minute Response • No Obligation\nGet a Free Guaranteed Moving Quote\nAccurate, transparent pricing for local moves in Calgary & Alberta and direct interprovincial relocations across Canada. Zero hidden fees, guaranteed.\nWCB Alberta Covered & Licensed\nFixed Binding Flat Rates\n4.9/5 Star Rating (5,000+ Moves)\nCompany Website\nWebsite URL\nFax Number\n1\nYour Contact Information\nFull Name *\nPhone Number *\nEmail Address *\n2\nMove Details & Locations\nType of Move *\nLocal Calgary & Area Move\nAlberta Provincial Move\nLong-Distance / Cross-Canada Move\nCommercial & Office Relocation\nStorage & Moving Package\nProperty / Move Size *\nStudio / 1-Bedroom Apartment\n2-Bedroom Home or Condo\n3 to 4-Bedroom House\nLarge Estate / 5+ Bedrooms\nCommercial Office Space\nA Few Large Items Only\nMoving From (City, Community or Postal Code) *\nMoving To (City, Community or Postal Code) *\nTarget Moving Date\n3\nAdditional Services Needed (Optional)\nFull Packing & Boxes\nFurniture Assembly\nUpright / Grand Piano\nHeavy Safe / Gym Equip\nVehicle Transport\nWarehouse Storage Needed\n4\nInventory Notes & Special Instructions\nSpecial Items, Stairs, Elevators, or Specific Timing Needs\nRequest Guaranteed Free Quote\n🔒 Your personal details are 100% confidential. We never share or sell your information.\nNeed an Immediate Quote Over the Phone?\nSpeak directly with our Calgary dispatch desk for an instant verbal estimate.\nCall (403) 618-9052\nBinding Flat Pricing\nNo unexpected fuel escalations, mileage add-ons, or surprise stair fees on moving day.\n100% Insured & WCB\nFull cargo transit valuation and licensed Alberta crews for total peace of mind.\nPunctual Arrival\nGuaranteed arrival windows with active dispatch communication on moving day.\nCareful Protection\nQuilted furniture pads, shrink wrap, mattress bags, and floor runners standard.\nFrequently Asked Questions About Moving Quotes\nClear, straightforward answers about how we estimate and price your move.\nHow accurate will my online moving quote be?\nOur online quotes are binding and highly accurate when based on your complete inventory. For larger 3+ bedroom homes or interprovincial relocations, we can also conduct a quick 10-minute virtual video walkthrough to confirm all details.\nAre there any hidden fees or extra fuel surcharges?\nNever. Every Galaxy Movers Calgary estimate is all-inclusive. Quoted prices include fuel, commercial truck equipment, blankets, floor runners, mattress bags, and professional crew labor with zero surprise add-ons.\nHow far in advance should I request a moving quote?\nWe recommend requesting a quote 2 to 4 weeks before your target moving date, especially during month-ends and the busy summer season (May to September). However, we also accommodate short-notice and next-day moves when truck availability permits.\nWhat payment methods do you accept?\nWe accept all standard Canadian payment options: Visa, Mastercard, American Express, Interac e-Transfer, certified bank drafts, and cash. Official receipts and itemized invoices are provided for all moves.\nCan I change or reschedule my move date after getting a quote?\nYes. We understand closing dates and possession times can shift. You can reschedule your move date with 48 hours notice at no penalty, subject to truck calendar availability.",
+  "contentHtml": "\n\n    <!-- 1. HERO HEADER -->\n    <section class=\"quote-hero\">\n        <div class=\"quote-container\">\n            <span class=\"quote-pill-badge\">\n                <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path><polyline points=\"9 12 11 14 15 10\"></polyline></svg>\n                Fast 30-Minute Response • No Obligation\n            </span>\n            <h1>Get a Free Guaranteed Moving Quote</h1>\n            <p>\n                Accurate, transparent pricing for local moves in Calgary &amp; Alberta and direct interprovincial relocations across Canada. Zero hidden fees, guaranteed.\n            </p>\n            <div class=\"quote-trust-strip\">\n                <span class=\"quote-trust-pill\">\n                    <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    WCB Alberta Covered &amp; Licensed\n                </span>\n                <span class=\"quote-trust-pill\">\n                    <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    Fixed Binding Flat Rates\n                </span>\n                <span class=\"quote-trust-pill\">\n                    <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    4.9/5 Star Rating (5,000+ Moves)\n                </span>\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. MAIN QUOTE FORM SECTION -->\n    <section class=\"quote-container quote-main-section\">\n        <div class=\"quote-card\">\n\n            \n            \n            <form method=\"POST\" action=\"/get-a-free-quote/\">\n\n                <!-- Anti-spam Honeypot fields (hidden off-screen from humans, traps bots) -->\n                <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                    <label for=\"company_website_url\">Company Website</label>\n                    <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                    <label for=\"website_url\">Website URL</label>\n                    <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                    <label for=\"fax_number\">Fax Number</label>\n                    <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                </div>\n\n                <!-- Anti-spam submission speed timestamp -->\n                <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703777\">\n\n                <!-- Step 1: Contact Information -->\n                <div class=\"quote-section-divider\">\n                    <span class=\"quote-section-num\">1</span>\n                    <h3 class=\"quote-section-title\">Your Contact Information</h3>\n                </div>\n\n                <div class=\"quote-form-grid-3\">\n                    <div class=\"quote-form-group\">\n                        <label for=\"q_name\">Full Name *</label>\n                        <input type=\"text\" id=\"q_name\" name=\"name\" required=\"\" value=\"\" placeholder=\"e.g. Sarah Jenkins\">\n                    </div>\n                    <div class=\"quote-form-group\">\n                        <label for=\"q_phone\">Phone Number *</label>\n                        <input type=\"tel\" id=\"q_phone\" name=\"phone\" required=\"\" value=\"\" placeholder=\"e.g. (403) 000-0000\">\n                    </div>\n                    <div class=\"quote-form-group\">\n                        <label for=\"q_email\">Email Address *</label>\n                        <input type=\"email\" id=\"q_email\" name=\"email\" required=\"\" value=\"\" placeholder=\"e.g. sarah@example.ca\">\n                    </div>\n                </div>\n\n                <!-- Step 2: Move Type & Locations -->\n                <div class=\"quote-section-divider\">\n                    <span class=\"quote-section-num\">2</span>\n                    <h3 class=\"quote-section-title\">Move Details &amp; Locations</h3>\n                </div>\n\n                <div class=\"quote-form-grid\">\n                    <div class=\"quote-form-group\">\n                        <label for=\"q_move_type\">Type of Move *</label>\n                        <select id=\"q_move_type\" name=\"move_type\">\n                            <option value=\"Local Calgary &amp; Area Moving\">Local Calgary &amp; Area Move</option>\n                            <option value=\"Alberta Provincial Move (Edmonton, Red Deer, Lethbridge, etc.)\">Alberta Provincial Move</option>\n                            <option value=\"Long-Distance Interprovincial Move (Across Canada)\">Long-Distance / Cross-Canada Move</option>\n                            <option value=\"Commercial &amp; Office Relocation\">Commercial &amp; Office Relocation</option>\n                            <option value=\"Storage &amp; Moving Package\">Storage &amp; Moving Package</option>\n                        </select>\n                    </div>\n\n                    <div class=\"quote-form-group\">\n                        <label for=\"q_home_size\">Property / Move Size *</label>\n                        <select id=\"q_home_size\" name=\"home_size\">\n                            <option value=\"Studio / 1-Bedroom Apartment\">Studio / 1-Bedroom Apartment</option>\n                            <option value=\"2-Bedroom Home / Condo\" selected=\"\">2-Bedroom Home or Condo</option>\n                            <option value=\"3-4 Bedroom House\">3 to 4-Bedroom House</option>\n                            <option value=\"Large Estate (5+ Bedrooms)\">Large Estate / 5+ Bedrooms</option>\n                            <option value=\"Commercial Office Space\">Commercial Office Space</option>\n                            <option value=\"A Few Heavy Items Only\">A Few Large Items Only</option>\n                        </select>\n                    </div>\n\n                    <div class=\"quote-form-group\">\n                        <label for=\"q_pickup\">Moving From (City, Community or Postal Code) *</label>\n                        <input type=\"text\" id=\"q_pickup\" name=\"pickup_location\" required=\"\" value=\"\" placeholder=\"e.g. Calgary NW or Toronto, ON\">\n                    </div>\n\n                    <div class=\"quote-form-group\">\n                        <label for=\"q_delivery\">Moving To (City, Community or Postal Code) *</label>\n                        <input type=\"text\" id=\"q_delivery\" name=\"delivery_location\" required=\"\" value=\"\" placeholder=\"e.g. Airdrie, AB or Vancouver, BC\">\n                    </div>\n\n                    <div class=\"quote-form-group quote-form-full\">\n                        <label for=\"q_date\">Target Moving Date</label>\n                        <input type=\"date\" id=\"q_date\" name=\"move_date\" min=\"2026-12-08\" value=\"\">\n                    </div>\n                </div>\n\n                <!-- Step 3: Optional Add-on Services -->\n                <div class=\"quote-section-divider\">\n                    <span class=\"quote-section-num\">3</span>\n                    <h3 class=\"quote-section-title\">Additional Services Needed (Optional)</h3>\n                </div>\n\n                <div class=\"quote-checkbox-grid\">\n                    <label class=\"quote-checkbox-label\">\n                        <input type=\"checkbox\" name=\"services[]\" value=\"Full Packing Services\">\n                        Full Packing &amp; Boxes\n                    </label>\n                    <label class=\"quote-checkbox-label\">\n                        <input type=\"checkbox\" name=\"services[]\" value=\"Furniture Disassembly &amp; Assembly\">\n                        Furniture Assembly\n                    </label>\n                    <label class=\"quote-checkbox-label\">\n                        <input type=\"checkbox\" name=\"services[]\" value=\"Piano Moving\">\n                        Upright / Grand Piano\n                    </label>\n                    <label class=\"quote-checkbox-label\">\n                        <input type=\"checkbox\" name=\"services[]\" value=\"Heavy Safe or Gym Equipment\">\n                        Heavy Safe / Gym Equip\n                    </label>\n                    <label class=\"quote-checkbox-label\">\n                        <input type=\"checkbox\" name=\"services[]\" value=\"Vehicle Transport\">\n                        Vehicle Transport\n                    </label>\n                    <label class=\"quote-checkbox-label\">\n                        <input type=\"checkbox\" name=\"services[]\" value=\"Storage in Transit Needed\">\n                        Warehouse Storage Needed\n                    </label>\n                </div>\n\n                <!-- Step 4: Additional Inventory Notes -->\n                <div class=\"quote-section-divider\">\n                    <span class=\"quote-section-num\">4</span>\n                    <h3 class=\"quote-section-title\">Inventory Notes &amp; Special Instructions</h3>\n                </div>\n\n                <div class=\"quote-form-group\" style=\"margin-bottom: 24px;\">\n                    <label for=\"q_notes\">Special Items, Stairs, Elevators, or Specific Timing Needs</label>\n                    <textarea id=\"q_notes\" name=\"notes\" rows=\"3\" placeholder=\"Tell us about stairs, freight elevator bookings, fragile glass/marble, or any special requests...\"></textarea>\n                </div>\n\n                <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" name=\"submit_quote_request\" class=\"quote-submit-btn\">\n                    Request Guaranteed Free Quote\n                    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </button>\n\n                <p style=\"text-align: center; font-size: 0.82rem; color: #94a3b8; margin: 16px 0 0;\">\n                    🔒 Your personal details are 100% confidential. We never share or sell your information.\n                </p>\n\n            </form>\n\n        </div>\n\n        <!-- Direct Phone Call Strip -->\n        <div class=\"quote-call-strip\">\n            <div>\n                <h3>Need an Immediate Quote Over the Phone?</h3>\n                <p>Speak directly with our Calgary dispatch desk for an instant verbal estimate.</p>\n            </div>\n            <a href=\"tel:4036189052\" class=\"quote-call-btn\">\n                <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                Call (403) 618-9052\n            </a>\n        </div>\n\n        <!-- 4 Value Proposition Cards -->\n        <div class=\"quote-values-grid\">\n            <div class=\"quote-value-card\">\n                <div class=\"quote-value-icon\">\n                    <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"12\" y1=\"1\" x2=\"12\" y2=\"23\"></line><path d=\"M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"></path></svg>\n                </div>\n                <h3>Binding Flat Pricing</h3>\n                <p>No unexpected fuel escalations, mileage add-ons, or surprise stair fees on moving day.</p>\n            </div>\n            <div class=\"quote-value-card\">\n                <div class=\"quote-value-icon\">\n                    <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path><polyline points=\"9 12 11 14 15 10\"></polyline></svg>\n                </div>\n                <h3>100% Insured &amp; WCB</h3>\n                <p>Full cargo transit valuation and licensed Alberta crews for total peace of mind.</p>\n            </div>\n            <div class=\"quote-value-card\">\n                <div class=\"quote-value-icon\">\n                    <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                </div>\n                <h3>Punctual Arrival</h3>\n                <p>Guaranteed arrival windows with active dispatch communication on moving day.</p>\n            </div>\n            <div class=\"quote-value-card\">\n                <div class=\"quote-value-icon\">\n                    <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"></polyline><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"></line></svg>\n                </div>\n                <h3>Careful Protection</h3>\n                <p>Quilted furniture pads, shrink wrap, mattress bags, and floor runners standard.</p>\n            </div>\n        </div>\n\n        <!-- Quote FAQs -->\n        <div class=\"quote-faqs-section\">\n            <div class=\"quote-faqs-header\">\n                <h2>Frequently Asked Questions About Moving Quotes</h2>\n                <p>Clear, straightforward answers about how we estimate and price your move.</p>\n            </div>\n\n            <details class=\"quote-faq-item\">\n                <summary>How accurate will my online moving quote be?</summary>\n                <p>Our online quotes are binding and highly accurate when based on your complete inventory. For larger 3+ bedroom homes or interprovincial relocations, we can also conduct a quick 10-minute virtual video walkthrough to confirm all details.</p>\n            </details>\n\n            <details class=\"quote-faq-item\">\n                <summary>Are there any hidden fees or extra fuel surcharges?</summary>\n                <p>Never. Every Galaxy Movers Calgary estimate is all-inclusive. Quoted prices include fuel, commercial truck equipment, blankets, floor runners, mattress bags, and professional crew labor with zero surprise add-ons.</p>\n            </details>\n\n            <details class=\"quote-faq-item\">\n                <summary>How far in advance should I request a moving quote?</summary>\n                <p>We recommend requesting a quote 2 to 4 weeks before your target moving date, especially during month-ends and the busy summer season (May to September). However, we also accommodate short-notice and next-day moves when truck availability permits.</p>\n            </details>\n\n            <details class=\"quote-faq-item\">\n                <summary>What payment methods do you accept?</summary>\n                <p>We accept all standard Canadian payment options: Visa, Mastercard, American Express, Interac e-Transfer, certified bank drafts, and cash. Official receipts and itemized invoices are provided for all moves.</p>\n            </details>\n\n            <details class=\"quote-faq-item\">\n                <summary>Can I change or reschedule my move date after getting a quote?</summary>\n                <p>Yes. We understand closing dates and possession times can shift. You can reschedule your move date with 48 hours notice at no penalty, subject to truck calendar availability.</p>\n            </details>\n        </div>\n\n    </section>\n\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [
+    {
+      "id": null,
+      "className": null,
+      "action": "/get-a-free-quote/",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "company_website_url",
+          "id": "company_website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "website_url",
+          "id": "website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "fax_number",
+          "id": "fax_number",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "form_timestamp",
+          "id": null,
+          "type": "hidden",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "name",
+          "id": "q_name",
+          "type": "text",
+          "placeholder": "e.g. Sarah Jenkins",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "phone",
+          "id": "q_phone",
+          "type": "tel",
+          "placeholder": "e.g. (403) 000-0000",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "email",
+          "id": "q_email",
+          "type": "email",
+          "placeholder": "e.g. sarah@example.ca",
+          "required": true
+        },
+        {
+          "tag": "select",
+          "name": "move_type",
+          "id": "q_move_type",
+          "type": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "select",
+          "name": "home_size",
+          "id": "q_home_size",
+          "type": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "pickup_location",
+          "id": "q_pickup",
+          "type": "text",
+          "placeholder": "e.g. Calgary NW or Toronto, ON",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "delivery_location",
+          "id": "q_delivery",
+          "type": "text",
+          "placeholder": "e.g. Airdrie, AB or Vancouver, BC",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "move_date",
+          "id": "q_date",
+          "type": "date",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "services[]",
+          "id": null,
+          "type": "checkbox",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "services[]",
+          "id": null,
+          "type": "checkbox",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "services[]",
+          "id": null,
+          "type": "checkbox",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "services[]",
+          "id": null,
+          "type": "checkbox",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "services[]",
+          "id": null,
+          "type": "checkbox",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "services[]",
+          "id": null,
+          "type": "checkbox",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "textarea",
+          "name": "notes",
+          "id": "q_notes",
+          "type": null,
+          "placeholder": "Tell us about stairs, freight elevator bookings, fragile glass/marble, or any special requests...",
+          "required": false
+        },
+        {
+          "tag": "button",
+          "name": "submit_quote_request",
+          "id": null,
+          "type": "submit",
+          "placeholder": null,
+          "required": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call (403) 618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/quote-page.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/quote-page.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

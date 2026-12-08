@@ -1,0 +1,202 @@
+{
+  "route": "/blog/?category=Movers",
+  "slug": "blog__category_Movers",
+  "url": "https://galaxymoverscalgary.ca/blog/?category=Movers",
+  "lastmod": null,
+  "seo": {
+    "lang": "en-CA",
+    "title": "Blogs - Galaxy Movers Calgary",
+    "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/blog/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/blog/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Blogs - Galaxy Movers Calgary",
+      "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Blogs - Galaxy Movers Calgary",
+      "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Blogs - Galaxy Movers Calgary",
+        "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+        "url": "https://galaxymoverscalgary.ca/blog/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"blog-page\">\n    <section class=\"blog-hero\">\n        <div class=\"home-container\">\n            <p class=\"eyebrow\">Galaxy Movers Calgary</p>\n            <h1>Moving Advice That<br><span>Helps You Plan Better.</span></h1>\n            <p>Practical guidance for packing, relocation, storage, and moving with more confidence.</p>\n            <div class=\"blog-hero__stats\" aria-label=\"Blog highlights\">\n                <span><strong>3</strong> practical guides</span>\n                <span><strong>Calgary</strong> local expertise</span>\n                <span><strong>24/7</strong> moving support</span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"blog-listing home-section\">\n        <div class=\"home-container\">\n            <div class=\"blog-listing__toolbar\">\n                <div>\n                    <p class=\"eyebrow\">From our team</p>\n                    <h2>Latest articles</h2>\n                    <p class=\"blog-listing__summary\">Straightforward tips for the move ahead, from first box to final room.</p>\n                </div>\n                                    <nav class=\"blog-category-nav\" aria-label=\"Blog categories\">\n                            <a class=\"\" href=\"/blog/\">All</a>\n                                                    <a class=\"is-active\" href=\"/blog/?category=Movers\">Movers</a>\n                                            </nav>\n                            </div>\n\n                                                <article class=\"blog-featured\">\n                        <a class=\"blog-featured__image\" href=\"/flat-rate-vs-hourly-movers-which-pricing-model-fits-your-calgary-move/\">\n                                                            <img src=\"/images/uploads/blog/7006197059df14a9c869becfbf09b8de.png\" alt=\"Flat-Rate vs Hourly Movers: Which Pricing Model Fits Your Calgary Move?\">\n                                                    </a>\n                        <div class=\"blog-featured__body\">\n                            <div class=\"blog-card__meta\">\n                                <span>Featured guide</span>\n                                <span>Movers</span>\n                            </div>\n                            <h3><a href=\"/flat-rate-vs-hourly-movers-which-pricing-model-fits-your-calgary-move/\">Flat-Rate vs Hourly Movers: Which Pricing Model Fits Your Calgary Move?</a></h3>\n                            <p>Compare hourly and flat-rate moving pricing in Calgary, including how home size, distance, access, packing and extra services can affect the final cost.</p>\n                            <div class=\"blog-featured__footer\">\n                                <span>1 min read · Nov 13, 2026</span>\n                                <a class=\"blog-card__link\" href=\"/flat-rate-vs-hourly-movers-which-pricing-model-fits-your-calgary-move/\">Open guide <span aria-hidden=\"true\">↗</span></a>\n                            </div>\n                        </div>\n                    </article>\n                                                    <div class=\"blog-grid\">\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules/\">\n                                                                            <img src=\"/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png\" alt=\"Calgary Condo Moving Checklist: Elevator Booking, Loading Zones and Building Rules\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Movers</span>\n                                        <span>4 min read</span>\n                                    </div>\n                                    <h3><a href=\"/calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules/\">Calgary Condo Moving Checklist: Elevator Booking, Loading Zones and Building Rules</a></h3>\n                                    <p>The move in or out of a condo can be different than a house-to-house move. Condos often share entrances, elevators, loading areas and building rules that residents must follow.</p>\n                                    <a class=\"blog-card__link\" href=\"/calgary-condo-moving-checklist-elevator-booking-loading-zones-and-building-rules/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/heavy-lifting-zero-damage-your-ultimate-guide-to-moving-home-gym-equipment-easil/\">\n                                                                            <img src=\"/images/uploads/blog/66c475a5dc7c9f6925ea465e774231cd.png\" alt=\"Heavy Lifting Zero Damage: Your Ultimate Guide To Moving Home Gym Equipment Easily\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Movers</span>\n                                        <span>5 min read</span>\n                                    </div>\n                                    <h3><a href=\"/heavy-lifting-zero-damage-your-ultimate-guide-to-moving-home-gym-equipment-easil/\">Heavy Lifting Zero Damage: Your Ultimate Guide To Moving Home Gym Equipment Easily</a></h3>\n                                    <p>Moving your home gym to a new place? It can be a difficult task- power racks, dumbbell sets; you already know the value of that investment, whether you are shifting your home to a new location or just changing the current place of your gym equipment at your home.</p>\n                                    <a class=\"blog-card__link\" href=\"/heavy-lifting-zero-damage-your-ultimate-guide-to-moving-home-gym-equipment-easil/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                            </div>\n                                                    </div>\n    </section>\n</main>",
+  "category": "blog-index"
+}

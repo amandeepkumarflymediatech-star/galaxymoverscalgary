@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-langdon-ab/",
+  "slug": "movers-in-langdon-ab",
+  "url": "https://galaxymoverscalgary.ca/movers-in-langdon-ab/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Langdon AB | Cheapest Home & Commercial Movers",
+    "description": "Hire professional movers in Langdon AB for household, office and commercial relocations, with long distance moving services available across Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-langdon-ab/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-langdon-ab/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Langdon AB | Cheapest Home & Commercial Movers",
+      "description": "Hire professional movers in Langdon AB for household, office and commercial relocations, with long distance moving services available across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Langdon AB | Cheapest Home & Commercial Movers",
+      "description": "Hire professional movers in Langdon AB for household, office and commercial relocations, with long distance moving services available across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-langdon-ab.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-langdon-ab.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"langdon-page\">\n\n  <!-- =====================================================\n       HERO\n  ====================================================== -->\n\n  <section class=\"langdon-hero\">\n\n    <div class=\"langdon-hero-image\"></div>\n\n    <div class=\"langdon-hero-inner\">\n\n      <div class=\"langdon-hero-content\">\n\n        <div class=\"langdon-hero-label\">\n          Movers in Langdon AB\n        </div>\n\n        <h1>\n          Local and Long-Distance Movers in Langdon AB\n        </h1>\n\n        <p class=\"langdon-hero-description\">\n          Need trusted local and long-distance movers in Langdon AB? Galaxy Movers Calgary offers professional moving services designed to simplify every relocation for homeowners, renters, and businesses across Alberta.\n        </p>\n\n        <div class=\"langdon-hero-actions\">\n\n          <a href=\"/contact-us/\" class=\"langdon-button langdon-button-red\">\n            Contact Us\n          </a>\n\n          <a href=\"/movers-in-langdon-ab/#\" class=\"langdon-button langdon-button-white\">\n            Request a Free Quote\n          </a>\n\n        </div>\n\n      </div>\n\n      <div class=\"langdon-hero-stamp\">\n        Reliable<br>\n        Moving<br>\n        Support\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       INTRODUCTION\n  ====================================================== -->\n\n  <section class=\"langdon-introduction\">\n\n    <div class=\"langdon-container\">\n\n      <div class=\"langdon-intro-layout\">\n\n        <div>\n\n          <div class=\"langdon-intro-label\">\n            Moving In Langdon\n          </div>\n\n          <h2 class=\"langdon-intro-title\">\n            A Reliable Moving Partner for Growing Langdon\n          </h2>\n\n        </div>\n\n        <div class=\"langdon-intro-copy\">\n\n          <p>\n            Langdon continues to grow as more families and businesses move to the area for its community atmosphere and convenient location near Calgary.\n          </p>\n\n          <p>\n            Our experienced movers provide dependable moving support tailored to local and long-distance relocations.\n          </p>\n\n          <div class=\"langdon-intro-location\">\n            From household relocations to business moves, we provide organized support designed around your specific moving requirements.\n          </div>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       SERVICES\n  ====================================================== -->\n\n  <section class=\"langdon-services\">\n\n    <div class=\"langdon-container\">\n\n      <div class=\"langdon-services-header\">\n\n        <div class=\"langdon-services-heading\">\n\n          <div class=\"langdon-services-label\">\n            What We Offer\n          </div>\n\n          <h2>\n            Professional Moving Services in Langdon\n          </h2>\n\n        </div>\n\n        <p class=\"langdon-services-intro\">\n          We carefully transport household items, electronics, appliances, furniture, office equipment, and valuable belongings using safe transportation methods.\n        </p>\n\n      </div>\n\n\n      <div class=\"langdon-services-grid\">\n\n\n        <div class=\"langdon-service\">\n\n          <span class=\"langdon-service-number\">\n            SERVICE 01\n          </span>\n\n          <h3>\n            Local Moving\n          </h3>\n\n          <span class=\"langdon-service-arrow\">\n            ↗\n          </span>\n\n        </div>\n\n\n        <div class=\"langdon-service\">\n\n          <span class=\"langdon-service-number\">\n            SERVICE 02\n          </span>\n\n          <h3>\n            Long-Distance Moving\n          </h3>\n\n          <span class=\"langdon-service-arrow\">\n            ↗\n          </span>\n\n        </div>\n\n\n        <div class=\"langdon-service\">\n\n          <span class=\"langdon-service-number\">\n            SERVICE 03\n          </span>\n\n          <h3>\n            Residential Relocation\n          </h3>\n\n          <span class=\"langdon-service-arrow\">\n            ↗\n          </span>\n\n        </div>\n\n\n        <div class=\"langdon-service\">\n\n          <span class=\"langdon-service-number\">\n            SERVICE 04\n          </span>\n\n          <h3>\n            Commercial Moving\n          </h3>\n\n          <span class=\"langdon-service-arrow\">\n            ↗\n          </span>\n\n        </div>\n\n\n        <div class=\"langdon-service\">\n\n          <span class=\"langdon-service-number\">\n            SERVICE 05\n          </span>\n\n          <h3>\n            Packing &amp; Unpacking\n          </h3>\n\n          <span class=\"langdon-service-arrow\">\n            ↗\n          </span>\n\n        </div>\n\n\n        <div class=\"langdon-service\">\n\n          <span class=\"langdon-service-number\">\n            SERVICE 06\n          </span>\n\n          <h3>\n            Furniture Transportation\n          </h3>\n\n          <span class=\"langdon-service-arrow\">\n            ↗\n          </span>\n\n        </div>\n\n\n        <div class=\"langdon-service\">\n\n          <span class=\"langdon-service-number\">\n            SERVICE 07\n          </span>\n\n          <h3>\n            Office Moving Services\n          </h3>\n\n          <span class=\"langdon-service-arrow\">\n            ↗\n          </span>\n\n        </div>\n\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       QUOTE STRIP\n  ====================================================== -->\n\n  <section class=\"langdon-quote-strip\">\n\n    <div class=\"langdon-container\">\n\n      <div class=\"langdon-quote-inner\">\n\n        <div>\n\n          <h2>\n            Ready to Plan Your Langdon Move?\n          </h2>\n\n          <p>\n            Request a free quote and discuss your local or long-distance relocation with Galaxy Movers Calgary.\n          </p>\n\n        </div>\n\n        <a href=\"/movers-in-langdon-ab/#\" class=\"langdon-button langdon-button-white\">\n          Request Free Quote\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       WHY CHOOSE US\n  ====================================================== -->\n\n  <section class=\"langdon-benefits\">\n\n    <div class=\"langdon-container\">\n\n      <div class=\"langdon-benefits-layout\">\n\n        <div class=\"langdon-benefits-image\"></div>\n\n\n        <div class=\"langdon-benefits-content\">\n\n          <div class=\"langdon-benefits-label\">\n            Why Choose Us?\n          </div>\n\n          <h2>\n            Why Langdon Residents Choose Us\n          </h2>\n\n          <p>\n            At Galaxy Movers Calgary, we focus on delivering organized moving services backed by professionalism and customer-focused support.\n          </p>\n\n\n          <ul class=\"langdon-benefit-list\">\n\n            <li>\n              <span class=\"langdon-benefit-icon\">✓</span>\n              Experienced movers\n            </li>\n\n            <li>\n              <span class=\"langdon-benefit-icon\">✓</span>\n              Reliable moving schedules\n            </li>\n\n            <li>\n              <span class=\"langdon-benefit-icon\">✓</span>\n              Affordable pricing\n            </li>\n\n            <li>\n              <span class=\"langdon-benefit-icon\">✓</span>\n              Secure transportation\n            </li>\n\n            <li>\n              <span class=\"langdon-benefit-icon\">✓</span>\n              Personalized moving solutions\n            </li>\n\n          </ul>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       RESIDENTIAL & COMMERCIAL\n  ====================================================== -->\n\n  <section class=\"langdon-relocation\">\n\n    <div class=\"langdon-container\">\n\n      <div class=\"langdon-relocation-grid\">\n\n        <div class=\"langdon-relocation-content\">\n\n          <div class=\"langdon-relocation-label\">\n            Residential &amp; Commercial Relocation\n          </div>\n\n          <h2>\n            Organized Support From Packing To Unloading\n          </h2>\n\n          <p>\n            Whether you are moving into a newly built home or relocating a business, our movers provide organized support from packing and loading to transportation and unloading.\n          </p>\n\n          <p>\n            We understand that every move is unique, which is why we offer flexible moving solutions tailored to your specific needs.\n          </p>\n\n          <div class=\"langdon-relocation-highlight\">\n            Our team works around your moving requirements to help keep the relocation process organized and efficient.\n          </div>\n\n        </div>\n\n\n        <div class=\"langdon-relocation-image\"></div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       BOOK YOUR MOVE\n  ====================================================== -->\n\n  <section class=\"langdon-booking\">\n\n    <div class=\"langdon-container\">\n\n      <div class=\"langdon-booking-box\">\n\n        <div>\n\n          <h2>\n            Book Your Move Today\n          </h2>\n\n          <p>\n            Contact Galaxy Movers Calgary today for dependable moving services in Langdon AB.\n          </p>\n\n        </div>\n\n        <a href=\"/contact-us/\" class=\"langdon-button langdon-button-red\">\n          Contact Us\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       PROJECT GALLERY\n  ====================================================== -->\n\n  <section class=\"langdon-projects\">\n\n    <div class=\"langdon-container\">\n\n      <div class=\"langdon-project-heading\">\n\n        <div>\n\n          <div class=\"langdon-project-label\">\n            Local Moving Work Across Langdon\n          </div>\n\n          <h2>\n            Recent Moving Projects in Langdon\n          </h2>\n\n        </div>\n\n\n        <div class=\"langdon-slider-controls\">\n\n          <button type=\"button\" class=\"langdon-slider-button langdon-slider-prev\" aria-label=\"Previous project\">\n            ←\n          </button>\n\n          <button type=\"button\" class=\"langdon-slider-button langdon-slider-next\" aria-label=\"Next project\">\n            →\n          </button>\n\n        </div>\n\n      </div>\n\n\n      <div class=\"langdon-slider-window\">\n\n        <div class=\"langdon-slider-track\">\n\n\n          <!-- PROJECT 1 -->\n\n          <div class=\"langdon-project-slide\">\n\n            <img src=\"/images/locations/movers-in-langdon-ab/local-movers-langdon-ab-01-scaled.jpg\" alt=\"Local movers in Langdon AB\" loading=\"lazy\">\n\n            <div class=\"langdon-project-meta\">\n\n              <strong>\n                Local Movers in Langdon\n              </strong>\n\n              <span>\n                01 / 04\n              </span>\n\n            </div>\n\n          </div>\n\n\n          <!-- PROJECT 2 -->\n\n          <div class=\"langdon-project-slide\">\n\n            <img src=\"/images/locations/movers-in-langdon-ab/moving-company-langdon-ab-06.jpg\" alt=\"Moving company in Langdon AB\" loading=\"lazy\">\n\n            <div class=\"langdon-project-meta\">\n\n              <strong>\n                Moving Company in Langdon\n              </strong>\n\n              <span>\n                02 / 04\n              </span>\n\n            </div>\n\n          </div>\n\n\n          <!-- PROJECT 3 -->\n\n          <div class=\"langdon-project-slide\">\n\n            <img src=\"/images/locations/movers-in-langdon-ab/professional-moving-services-langdon-ab-04-scaled.jpg\" alt=\"Professional moving services in Langdon AB\" loading=\"lazy\">\n\n            <div class=\"langdon-project-meta\">\n\n              <strong>\n                Professional Moving Services\n              </strong>\n\n              <span>\n                03 / 04\n              </span>\n\n            </div>\n\n          </div>\n\n\n          <!-- PROJECT 4 -->\n\n          <div class=\"langdon-project-slide\">\n\n            <img src=\"/images/locations/movers-in-langdon-ab/residential-moving-langdon-ab-02-scaled.jpg\" alt=\"Residential moving in Langdon AB\" loading=\"lazy\">\n\n            <div class=\"langdon-project-meta\">\n\n              <strong>\n                Residential Moving\n              </strong>\n\n              <span>\n                04 / 04\n              </span>\n\n            </div>\n\n          </div>\n\n\n        </div>\n\n      </div>\n\n\n      <div class=\"langdon-slider-dots\">\n\n        <button type=\"button\" class=\"langdon-slider-dot active\" aria-label=\"Go to project 1\"></button>\n\n        <button type=\"button\" class=\"langdon-slider-dot\" aria-label=\"Go to project 2\"></button>\n\n        <button type=\"button\" class=\"langdon-slider-dot\" aria-label=\"Go to project 3\"></button>\n\n        <button type=\"button\" class=\"langdon-slider-dot\" aria-label=\"Go to project 4\"></button>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       FINAL CTA\n  ====================================================== -->\n\n  <section class=\"langdon-final\">\n\n    <div class=\"langdon-container\">\n\n      <div class=\"langdon-final-content\">\n\n        <h2>\n          Your Stress-Free Move Starts With Galaxy Movers Calgary\n        </h2>\n\n        <p>\n          Get dependable moving support for your next residential or commercial relocation in Langdon AB.\n        </p>\n\n        <a href=\"/contact-us/\" class=\"langdon-button langdon-button-white\">\n          Get Free Quote Now\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n</div>",
+  "category": "location"
+}

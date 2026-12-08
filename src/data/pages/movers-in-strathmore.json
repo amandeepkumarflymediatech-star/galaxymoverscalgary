@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-strathmore/",
+  "slug": "movers-in-strathmore",
+  "url": "https://galaxymoverscalgary.ca/movers-in-strathmore/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Strathmore AB | Cheapest Local Moving Company",
+    "description": "Professional movers in Strathmore for residential, commercial and long distance moves. Plan your relocation with an experienced Alberta moving company.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-strathmore/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-strathmore/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Strathmore AB | Cheapest Local Moving Company",
+      "description": "Professional movers in Strathmore for residential, commercial and long distance moves. Plan your relocation with an experienced Alberta moving company.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Strathmore AB | Cheapest Local Moving Company",
+      "description": "Professional movers in Strathmore for residential, commercial and long distance moves. Plan your relocation with an experienced Alberta moving company.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-strathmore.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-strathmore.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"strathmore-page\">\n\n    <!-- =====================================================\n         HERO\n    ====================================================== -->\n\n    <section class=\"strathmore-hero\">\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-hero-grid\">\n\n                <div class=\"strathmore-hero-content\">\n\n                    <div class=\"strathmore-eyebrow\">\n                        Moving Services in Strathmore\n                    </div>\n\n                    <h1 class=\"strathmore-title\">\n                        Trusted Strathmore Movers\n                    </h1>\n\n                    <p class=\"strathmore-hero-intro\">\n                        Welcome to Strathmore's professional moving experience.\n                        Galaxy Movers provides reliable, organized and stress-free\n                        moving services for families and businesses moving to,\n                        within or from Strathmore.\n                    </p>\n\n                    <p class=\"strathmore-hero-intro\">\n                        From local residential moves to long-distance relocations,\n                        our experienced team focuses on careful handling,\n                        professional packing and dependable transportation.\n                    </p>\n\n                    <div class=\"strathmore-hero-actions\">\n\n                        <a href=\"/contact-us/\" class=\"strathmore-primary-btn\">\n                            Contact Us\n                        </a>\n\n                        <a href=\"#strathmore-services\" class=\"strathmore-secondary-btn\">\n                            Explore Services\n                        </a>\n\n                    </div>\n\n                </div>\n\n                <div class=\"strathmore-hero-visual\">\n\n                    <img src=\"/images/locations/movers-in-strathmore/IMG_4995.JPG.jpeg\" alt=\"Professional movers handling boxes during a move in Strathmore\">\n\n                    <div class=\"strathmore-hero-tag\">\n                        <strong>Local knowledge. Careful handling.</strong>\n                        <span>\n                            Practical moving support designed around your home,\n                            business and moving schedule.\n                        </span>\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- =====================================================\n         RED INTRO BAND\n    ====================================================== -->\n\n    <section class=\"strathmore-intro-band\">\n\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-intro-row\">\n\n                <p>\n                    Our goal is simple: take the physical workload and moving-day\n                    logistics off your shoulders so you can concentrate on the\n                    next stage of your move.\n                </p>\n\n                <div class=\"strathmore-intro-number\">\n                    01\n                    <small>Plan your move</small>\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         WHY CHOOSE US\n    ====================================================== -->\n\n    <section class=\"strathmore-why\">\n\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-why-grid\">\n\n                <div class=\"strathmore-why-left\">\n\n                    <div class=\"strathmore-eyebrow\">\n                        Why Galaxy Movers\n                    </div>\n\n                    <h2 class=\"strathmore-heading\">\n                        Moving support built around your needs\n                    </h2>\n\n                    <p>\n                        Every move has its own challenges. A family relocation,\n                        apartment move and commercial move all require different\n                        levels of preparation and coordination.\n                    </p>\n\n                </div>\n\n\n                <div class=\"strathmore-benefits\">\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">01</span>\n\n                        <h3>\n                            Local expertise\n                        </h3>\n\n                        <p>\n                            Our familiarity with Strathmore and surrounding\n                            communities helps us approach local moves with\n                            practical planning and preparation.\n                        </p>\n\n                    </article>\n\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">02</span>\n\n                        <h3>\n                            Licensed and insured\n                        </h3>\n\n                        <p>\n                            We operate as a licensed and insured moving company,\n                            giving customers added confidence when arranging\n                            their relocation.\n                        </p>\n\n                    </article>\n\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">03</span>\n\n                        <h3>\n                            Trained moving teams\n                        </h3>\n\n                        <p>\n                            Our movers are trained to handle packing, wrapping,\n                            loading and transportation with attention to fragile\n                            and valuable belongings.\n                        </p>\n\n                    </article>\n\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">04</span>\n\n                        <h3>\n                            Clear pricing\n                        </h3>\n\n                        <p>\n                            We focus on transparent moving arrangements so you\n                            can understand the services being planned before\n                            moving day.\n                        </p>\n\n                    </article>\n\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">05</span>\n\n                        <h3>\n                            Flexible scheduling\n                        </h3>\n\n                        <p>\n                            We work around your preferred schedule wherever\n                            possible, helping reduce disruption to your home\n                            or business.\n                        </p>\n\n                    </article>\n\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">06</span>\n\n                        <h3>\n                            Careful handling\n                        </h3>\n\n                        <p>\n                            Furniture, boxes and delicate belongings are\n                            handled carefully throughout the loading and\n                            transportation process.\n                        </p>\n\n                    </article>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         SERVICES\n    ====================================================== -->\n\n    <section class=\"strathmore-services\" id=\"strathmore-services\">\n\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-services-head\">\n\n                <div>\n                    <div class=\"strathmore-eyebrow\">\n                        What We Do\n                    </div>\n\n                    <h2 class=\"strathmore-heading\">\n                        Moving services for homes and businesses\n                    </h2>\n                </div>\n\n                <div>\n                    <p>\n                        Choose the level of support that fits your relocation,\n                        from basic transportation to complete packing and\n                        unpacking assistance.\n                    </p>\n                </div>\n\n            </div>\n\n\n            <div class=\"strathmore-service-list\">\n\n                <article class=\"strathmore-service-card\">\n\n                    <div class=\"strathmore-service-icon\">\n                        01\n                    </div>\n\n                    <h3>\n                        Residential Moving\n                    </h3>\n\n                    <p>\n                        Moving an apartment, condo or family home? Our team can\n                        assist with packing, loading, transportation and\n                        unloading while taking care of your household belongings.\n                    </p>\n\n                </article>\n\n\n                <article class=\"strathmore-service-card\">\n\n                    <div class=\"strathmore-service-icon\">\n                        02\n                    </div>\n\n                    <h3>\n                        Commercial Moving\n                    </h3>\n\n                    <p>\n                        Office and business relocations are organized around\n                        practical schedules to help minimize unnecessary\n                        downtime and disruption.\n                    </p>\n\n                </article>\n\n\n                <article class=\"strathmore-service-card\">\n\n                    <div class=\"strathmore-service-icon\">\n                        03\n                    </div>\n\n                    <h3>\n                        Packing &amp; Unpacking\n                    </h3>\n\n                    <p>\n                        Save time with professional packing support using\n                        appropriate materials for furniture, fragile items,\n                        household belongings and other possessions.\n                    </p>\n\n                </article>\n\n\n                <article class=\"strathmore-service-card\">\n\n                    <div class=\"strathmore-service-icon\">\n                        04\n                    </div>\n\n                    <h3>\n                        Long-Distance Moves\n                    </h3>\n\n                    <p>\n                        Planning a relocation beyond Strathmore? We can help\n                        coordinate the physical moving process for longer\n                        residential and commercial relocations.\n                    </p>\n\n                </article>\n\n\n                <article class=\"strathmore-service-card\">\n\n                    <div class=\"strathmore-service-icon\">\n                        05\n                    </div>\n\n                    <h3>\n                        Furniture Handling\n                    </h3>\n\n                    <p>\n                        Large and awkward furniture requires careful movement.\n                        Our team can assist with handling, loading and\n                        transportation of heavier household pieces.\n                    </p>\n\n                </article>\n\n\n                <article class=\"strathmore-service-card\">\n\n                    <div class=\"strathmore-service-icon\">\n                        06\n                    </div>\n\n                    <h3>\n                        Specialty Items\n                    </h3>\n\n                    <p>\n                        Delicate, unusually shaped or valuable belongings can\n                        receive additional attention during preparation and\n                        transportation.\n                    </p>\n\n                </article>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         MOVING PROCESS\n    ====================================================== -->\n\n    <section class=\"strathmore-process\">\n\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-process-intro\">\n\n                <div class=\"strathmore-eyebrow\">\n                    The Moving Process\n                </div>\n\n                <h2 class=\"strathmore-heading\">\n                    A simpler way to approach moving day\n                </h2>\n\n                <p>\n                    Good preparation can make a major difference. Our moving\n                    process focuses on understanding your requirements before\n                    the crew begins lifting and loading.\n                </p>\n\n            </div>\n\n\n            <div class=\"strathmore-process-grid\">\n\n                <div class=\"strathmore-step\">\n\n                    <div class=\"strathmore-step-num\">\n                        01\n                    </div>\n\n                    <h3>\n                        Tell us about the move\n                    </h3>\n\n                    <p>\n                        Share your moving locations, preferred date, property\n                        type and the services you require.\n                    </p>\n\n                </div>\n\n\n                <div class=\"strathmore-step\">\n\n                    <div class=\"strathmore-step-num\">\n                        02\n                    </div>\n\n                    <h3>\n                        Prepare the belongings\n                    </h3>\n\n                    <p>\n                        Items can be organized and packed before the crew\n                        arrives, or professional packing assistance can be\n                        arranged.\n                    </p>\n\n                </div>\n\n\n                <div class=\"strathmore-step\">\n\n                    <div class=\"strathmore-step-num\">\n                        03\n                    </div>\n\n                    <h3>\n                        Load with care\n                    </h3>\n\n                    <p>\n                        Furniture, boxes and other belongings are prepared and\n                        loaded for transportation according to the move.\n                    </p>\n\n                </div>\n\n\n                <div class=\"strathmore-step\">\n\n                    <div class=\"strathmore-step-num\">\n                        04\n                    </div>\n\n                    <h3>\n                        Settle into the new place\n                    </h3>\n\n                    <p>\n                        Once the shipment reaches its destination, belongings\n                        can be unloaded and additional arranged services\n                        completed.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         STORY / FEATURE SECTION\n    ====================================================== -->\n\n    <section class=\"strathmore-story\">\n\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-story-layout\">\n\n                <div class=\"strathmore-story-image\">\n\n                    <img src=\"/images/locations/movers-in-strathmore/IMG_4995.JPG.jpeg\" alt=\"Couple preparing their belongings during a move\">\n\n                </div>\n\n\n                <div class=\"strathmore-story-content\">\n\n                    <div>\n\n                        <div class=\"strathmore-eyebrow\">\n                            Your Move, Your Schedule\n                        </div>\n\n                        <h2 class=\"strathmore-heading\">\n                            Let the heavy work stay with us\n                        </h2>\n\n                        <p>\n                            Moving can quickly become overwhelming when packing,\n                            lifting, transportation and everyday responsibilities\n                            all have to happen at the same time.\n                        </p>\n\n                        <p>\n                            Galaxy Movers helps families and businesses manage\n                            the physical side of the relocation so there is less\n                            to organize on moving day.\n                        </p>\n\n                        <p>\n                            From carefully wrapping belongings to moving\n                            furniture through doorways and loading the vehicle,\n                            our team focuses on the practical details that keep\n                            your move organized.\n                        </p>\n\n                        <span class=\"strathmore-story-note\">\n                            Professional help from pickup to destination\n                        </span>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL INFORMATION\n    ====================================================== -->\n\n    <section class=\"strathmore-why\">\n\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-why-grid\">\n\n                <div class=\"strathmore-why-left\">\n\n                    <div class=\"strathmore-eyebrow\">\n                        Moving With Confidence\n                    </div>\n\n                    <h2 class=\"strathmore-heading\">\n                        The details matter on moving day\n                    </h2>\n\n                    <p>\n                        A successful relocation is not only about getting from\n                        one address to another. Access, packing, furniture,\n                        timing and communication can all influence the experience.\n                    </p>\n\n                </div>\n\n\n                <div class=\"strathmore-benefits\">\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">01</span>\n\n                        <h3>\n                            Protect your belongings\n                        </h3>\n\n                        <p>\n                            Use suitable packing materials and keep fragile\n                            belongings clearly identified before loading begins.\n                        </p>\n\n                    </article>\n\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">02</span>\n\n                        <h3>\n                            Plan access\n                        </h3>\n\n                        <p>\n                            Tell the moving team about stairs, elevators,\n                            parking restrictions and narrow entrances in advance.\n                        </p>\n\n                    </article>\n\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">03</span>\n\n                        <h3>\n                            Keep essentials nearby\n                        </h3>\n\n                        <p>\n                            Keep important documents, medication, chargers and\n                            first-night essentials accessible during your move.\n                        </p>\n\n                    </article>\n\n\n                    <article class=\"strathmore-benefit\">\n\n                        <span class=\"strathmore-benefit-index\">04</span>\n\n                        <h3>\n                            Communicate early\n                        </h3>\n\n                        <p>\n                            Mention unusual furniture, delicate belongings or\n                            special requirements before moving day.\n                        </p>\n\n                    </article>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FAQ\n    ====================================================== -->\n\n    <section class=\"strathmore-faq\">\n\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-faq-layout\">\n\n                <div class=\"strathmore-faq-intro\">\n\n                    <div class=\"strathmore-eyebrow\">\n                        FAQs\n                    </div>\n\n                    <h2 class=\"strathmore-heading\">\n                        Questions before your move?\n                    </h2>\n\n                    <p>\n                        Here are some common questions customers ask when\n                        planning a move in or around Strathmore.\n                    </p>\n\n                </div>\n\n\n                <div class=\"strathmore-faq-list\">\n\n                    <details class=\"strathmore-faq-item\">\n\n                        <summary>\n                            How far in advance should I book my move?\n                        </summary>\n\n                        <div class=\"strathmore-faq-answer\">\n\n                            <p>\n                                We recommend booking at least two to four weeks\n                                in advance, especially during busy summer months,\n                                so your preferred moving date can be considered.\n                            </p>\n\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"strathmore-faq-item\">\n\n                        <summary>\n                            Do you charge extra for stairs?\n                        </summary>\n\n                        <div class=\"strathmore-faq-answer\">\n\n                            <p>\n                                Galaxy Movers focuses on transparent pricing.\n                                Stairs, elevators and challenging access points\n                                should be discussed when arranging the move so\n                                the requirements can be considered properly.\n                            </p>\n\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"strathmore-faq-item\">\n\n                        <summary>\n                            What should I do to prepare for the movers?\n                        </summary>\n\n                        <div class=\"strathmore-faq-answer\">\n\n                            <p>\n                                Pack smaller personal belongings where possible,\n                                label your boxes clearly and separate anything\n                                that is not being moved. Full packing assistance\n                                can also be discussed in advance.\n                            </p>\n\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"strathmore-faq-item\">\n\n                        <summary>\n                            Do you provide packing materials?\n                        </summary>\n\n                        <div class=\"strathmore-faq-answer\">\n\n                            <p>\n                                Professional packing support and appropriate\n                                packing materials can be arranged depending on\n                                the requirements of your move.\n                            </p>\n\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"strathmore-faq-item\">\n\n                        <summary>\n                            Do you provide commercial moving services?\n                        </summary>\n\n                        <div class=\"strathmore-faq-answer\">\n\n                            <p>\n                                Yes. Galaxy Movers provides commercial and office\n                                moving support for businesses that need help\n                                relocating furniture, equipment and other\n                                workplace belongings.\n                            </p>\n\n                        </div>\n\n                    </details>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROJECT GALLERY\n    ====================================================== -->\n\n    <section class=\"strathmore-gallery\">\n\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-gallery-head\">\n\n                <div>\n\n                    <div class=\"strathmore-eyebrow\">\n                        Recent Projects\n                    </div>\n\n                    <h2 class=\"strathmore-heading\">\n                        Real work by our Strathmore moving team\n                    </h2>\n\n                </div>\n\n                <p>\n                    Explore a few examples of moving work featuring furniture\n                    handling, loading and practical relocation support.\n                </p>\n\n            </div>\n\n\n            <div class=\"strathmore-carousel\">\n\n                <div class=\"strathmore-track\" id=\"strathmoreTrack\">\n\n                    <div class=\"strathmore-slide\">\n\n                        <img src=\"/images/locations/movers-in-strathmore/professional-moving-company-strathmore-ab-01-scaled.jpg\" alt=\"Professional moving company in Strathmore\">\n\n                        <div class=\"strathmore-slide-caption\">\n                            Professional moving services in Strathmore\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"strathmore-slide\">\n\n                        <img src=\"/images/locations/movers-in-strathmore/residential-moving-strathmore-ab-03.jpg\" alt=\"Residential moving services in Strathmore\">\n\n                        <div class=\"strathmore-slide-caption\">\n                            Residential moving support\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"strathmore-slide\">\n\n                        <img src=\"/images/locations/movers-in-strathmore/furniture-moving-strathmore-ab-06-scaled.jpg\" alt=\"Furniture moving services in Strathmore\">\n\n                        <div class=\"strathmore-slide-caption\">\n                            Furniture moving and handling\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"strathmore-slide\">\n\n                        <img src=\"/images/locations/movers-in-strathmore/house-movers-strathmore-ab-04.jpg\" alt=\"House movers in Strathmore\">\n\n                        <div class=\"strathmore-slide-caption\">\n                            House moving services\n                        </div>\n\n                    </div>\n\n                </div>\n\n\n                <button type=\"button\" class=\"strathmore-carousel-control strathmore-prev\" id=\"strathmorePrev\" aria-label=\"Previous image\">\n                    ←\n                </button>\n\n\n                <button type=\"button\" class=\"strathmore-carousel-control strathmore-next\" id=\"strathmoreNext\" aria-label=\"Next image\">\n                    →\n                </button>\n\n            </div>\n\n\n            <div class=\"strathmore-dots\">\n\n                <button type=\"button\" class=\"strathmore-dot active\" data-slide=\"0\" aria-label=\"Go to slide 1\">\n                </button>\n\n                <button type=\"button\" class=\"strathmore-dot\" data-slide=\"1\" aria-label=\"Go to slide 2\">\n                </button>\n\n                <button type=\"button\" class=\"strathmore-dot\" data-slide=\"2\" aria-label=\"Go to slide 3\">\n                </button>\n\n                <button type=\"button\" class=\"strathmore-dot\" data-slide=\"3\" aria-label=\"Go to slide 4\">\n                </button>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL CTA\n    ====================================================== -->\n\n    <section class=\"strathmore-final\">\n\n        <div class=\"strathmore-wrap\">\n\n            <div class=\"strathmore-final-inner\">\n\n                <div>\n\n                    <div class=\"strathmore-eyebrow\">\n                        Start Your Move\n                    </div>\n\n                    <h2>\n                        Your stress-free move starts with Galaxy Movers Calgary\n                    </h2>\n\n                </div>\n\n\n                <a href=\"/contact-us/\" class=\"strathmore-final-btn\">\n                    Get Free Quote Now\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n</main>",
+  "category": "location"
+}

@@ -1,0 +1,3305 @@
+[
+  {
+    "url": "https://galaxymoverscalgary.ca/assets/reviews/homestars.jpg",
+    "localPath": "public/assets/reviews/homestars.jpg",
+    "nextPublicPath": "/assets/reviews/homestars.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 7950,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/assets/reviews/trustpilot.png",
+    "localPath": "public/assets/reviews/trustpilot.png",
+    "nextPublicPath": "/assets/reviews/trustpilot.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 11240,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/assets/reviews/yellow-pages.png",
+    "localPath": "public/assets/reviews/yellow-pages.png",
+    "nextPublicPath": "/assets/reviews/yellow-pages.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 7303,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/assets/reviews/yelp.png",
+    "localPath": "public/assets/reviews/yelp.png",
+    "nextPublicPath": "/assets/reviews/yelp.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 14644,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/appliances-moving.css",
+    "localPath": "public/css/appliances-moving.css",
+    "nextPublicPath": "/css/appliances-moving.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 21635,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/blog.css",
+    "localPath": "public/css/blog.css",
+    "nextPublicPath": "/css/blog.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 18282,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/cross-country-moving.css",
+    "localPath": "public/css/cross-country-moving.css",
+    "nextPublicPath": "/css/cross-country-moving.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 11645,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/house-removal.css",
+    "localPath": "public/css/house-removal.css",
+    "nextPublicPath": "/css/house-removal.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 10394,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/interprovincial-routes.css",
+    "localPath": "public/css/interprovincial-routes.css",
+    "nextPublicPath": "/css/interprovincial-routes.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 20647,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/junk-removal.css",
+    "localPath": "public/css/junk-removal.css",
+    "nextPublicPath": "/css/junk-removal.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 10328,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-coalhurst.css",
+    "localPath": "public/css/location-coalhurst.css",
+    "nextPublicPath": "/css/location-coalhurst.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 14551,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-cold-lake.css",
+    "localPath": "public/css/location-cold-lake.css",
+    "nextPublicPath": "/css/location-cold-lake.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 21181,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-coronation.css",
+    "localPath": "public/css/location-coronation.css",
+    "nextPublicPath": "/css/location-coronation.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 10816,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-crossfield.css",
+    "localPath": "public/css/location-crossfield.css",
+    "nextPublicPath": "/css/location-crossfield.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 21422,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-long-distance-movers-in-red-deer.css",
+    "localPath": "public/css/location-long-distance-movers-in-red-deer.css",
+    "nextPublicPath": "/css/location-long-distance-movers-in-red-deer.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 24664,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-airdrie.css",
+    "localPath": "public/css/location-movers-in-airdrie.css",
+    "nextPublicPath": "/css/location-movers-in-airdrie.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 20194,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-athabasca.css",
+    "localPath": "public/css/location-movers-in-athabasca.css",
+    "nextPublicPath": "/css/location-movers-in-athabasca.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 17939,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-banff.css",
+    "localPath": "public/css/location-movers-in-banff.css",
+    "nextPublicPath": "/css/location-movers-in-banff.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 18993,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-barrhead.css",
+    "localPath": "public/css/location-movers-in-barrhead.css",
+    "nextPublicPath": "/css/location-movers-in-barrhead.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 19382,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-beaumont.css",
+    "localPath": "public/css/location-movers-in-beaumont.css",
+    "nextPublicPath": "/css/location-movers-in-beaumont.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 18709,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-bonnyville.css",
+    "localPath": "public/css/location-movers-in-bonnyville.css",
+    "nextPublicPath": "/css/location-movers-in-bonnyville.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 17659,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-brooks.css",
+    "localPath": "public/css/location-movers-in-brooks.css",
+    "nextPublicPath": "/css/location-movers-in-brooks.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 16901,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-camrose.css",
+    "localPath": "public/css/location-movers-in-camrose.css",
+    "nextPublicPath": "/css/location-movers-in-camrose.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 20356,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-canmore-ab.css",
+    "localPath": "public/css/location-movers-in-canmore-ab.css",
+    "nextPublicPath": "/css/location-movers-in-canmore-ab.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 18435,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-cardston.css",
+    "localPath": "public/css/location-movers-in-cardston.css",
+    "nextPublicPath": "/css/location-movers-in-cardston.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 17865,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-carstairs-ab.css",
+    "localPath": "public/css/location-movers-in-carstairs-ab.css",
+    "nextPublicPath": "/css/location-movers-in-carstairs-ab.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 14451,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-castor.css",
+    "localPath": "public/css/location-movers-in-castor.css",
+    "nextPublicPath": "/css/location-movers-in-castor.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 16145,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-chestermere.css",
+    "localPath": "public/css/location-movers-in-chestermere.css",
+    "nextPublicPath": "/css/location-movers-in-chestermere.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 21853,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-claresholm-ab.css",
+    "localPath": "public/css/location-movers-in-claresholm-ab.css",
+    "nextPublicPath": "/css/location-movers-in-claresholm-ab.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 15236,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-coaldale.css",
+    "localPath": "public/css/location-movers-in-coaldale.css",
+    "nextPublicPath": "/css/location-movers-in-coaldale.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 17411,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-cochrane.css",
+    "localPath": "public/css/location-movers-in-cochrane.css",
+    "nextPublicPath": "/css/location-movers-in-cochrane.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 13461,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-high-river.css",
+    "localPath": "public/css/location-movers-in-high-river.css",
+    "nextPublicPath": "/css/location-movers-in-high-river.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 14638,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-langdon-ab.css",
+    "localPath": "public/css/location-movers-in-langdon-ab.css",
+    "nextPublicPath": "/css/location-movers-in-langdon-ab.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 17253,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-leduc.css",
+    "localPath": "public/css/location-movers-in-leduc.css",
+    "nextPublicPath": "/css/location-movers-in-leduc.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 15021,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-lethbridge-ab.css",
+    "localPath": "public/css/location-movers-in-lethbridge-ab.css",
+    "nextPublicPath": "/css/location-movers-in-lethbridge-ab.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 17554,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-nanton-ab.css",
+    "localPath": "public/css/location-movers-in-nanton-ab.css",
+    "nextPublicPath": "/css/location-movers-in-nanton-ab.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 13827,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-okotoks.css",
+    "localPath": "public/css/location-movers-in-okotoks.css",
+    "nextPublicPath": "/css/location-movers-in-okotoks.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 9076,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-red-deer-ab.css",
+    "localPath": "public/css/location-movers-in-red-deer-ab.css",
+    "nextPublicPath": "/css/location-movers-in-red-deer-ab.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 15946,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-spruce-grove.css",
+    "localPath": "public/css/location-movers-in-spruce-grove.css",
+    "nextPublicPath": "/css/location-movers-in-spruce-grove.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 21603,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-st-albert.css",
+    "localPath": "public/css/location-movers-in-st-albert.css",
+    "nextPublicPath": "/css/location-movers-in-st-albert.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 17001,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-strathmore.css",
+    "localPath": "public/css/location-movers-in-strathmore.css",
+    "nextPublicPath": "/css/location-movers-in-strathmore.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 19131,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-sylvan-lake-ab.css",
+    "localPath": "public/css/location-movers-in-sylvan-lake-ab.css",
+    "nextPublicPath": "/css/location-movers-in-sylvan-lake-ab.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 14760,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-vulcan.css",
+    "localPath": "public/css/location-movers-in-vulcan.css",
+    "nextPublicPath": "/css/location-movers-in-vulcan.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 7595,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-wainwright.css",
+    "localPath": "public/css/location-movers-in-wainwright.css",
+    "nextPublicPath": "/css/location-movers-in-wainwright.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 7595,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-westlock.css",
+    "localPath": "public/css/location-movers-in-westlock.css",
+    "nextPublicPath": "/css/location-movers-in-westlock.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 8811,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-wetaskiwin.css",
+    "localPath": "public/css/location-movers-in-wetaskiwin.css",
+    "nextPublicPath": "/css/location-movers-in-wetaskiwin.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 8811,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-movers-in-whitecourt.css",
+    "localPath": "public/css/location-movers-in-whitecourt.css",
+    "nextPublicPath": "/css/location-movers-in-whitecourt.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 7595,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/location-packers-and-movers-in-edmonton.css",
+    "localPath": "public/css/location-packers-and-movers-in-edmonton.css",
+    "nextPublicPath": "/css/location-packers-and-movers-in-edmonton.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 15918,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/long-distance-service.css",
+    "localPath": "public/css/long-distance-service.css",
+    "nextPublicPath": "/css/long-distance-service.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 18714,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/piano-moving.css",
+    "localPath": "public/css/piano-moving.css",
+    "nextPublicPath": "/css/piano-moving.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 10026,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/quote-page.css",
+    "localPath": "public/css/quote-page.css",
+    "nextPublicPath": "/css/quote-page.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 10086,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/responsive.css",
+    "localPath": "public/css/responsive.css",
+    "nextPublicPath": "/css/responsive.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 13376,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/css/style.css",
+    "localPath": "public/css/style.css",
+    "nextPublicPath": "/css/style.css",
+    "status": 200,
+    "contentType": "text/css; charset=UTF-8",
+    "bytes": 161478,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/aboutus/IMG_4954.ARW",
+    "localPath": "public/images/aboutus/IMG_4954.ARW",
+    "nextPublicPath": "/images/aboutus/IMG_4954.ARW",
+    "status": 200,
+    "contentType": "text/plain; charset=UTF-8",
+    "bytes": 6682727,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/aboutus/IMG_4994.JPG.jpeg",
+    "localPath": "public/images/aboutus/IMG_4994.JPG.jpeg",
+    "nextPublicPath": "/images/aboutus/IMG_4994.JPG.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 4928334,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/aboutus/IMG_5006.JPG.jpeg",
+    "localPath": "public/images/aboutus/IMG_5006.JPG.jpeg",
+    "nextPublicPath": "/images/aboutus/IMG_5006.JPG.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 6987940,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/business-license/long-distance-truck.png",
+    "localPath": "public/images/business-license/long-distance-truck.png",
+    "nextPublicPath": "/images/business-license/long-distance-truck.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 266267,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/business-license/packed-home.png",
+    "localPath": "public/images/business-license/packed-home.png",
+    "nextPublicPath": "/images/business-license/packed-home.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 328825,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/business-license/protected-furniture.png",
+    "localPath": "public/images/business-license/protected-furniture.png",
+    "nextPublicPath": "/images/business-license/protected-furniture.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 366786,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/business-license/team-loading-truck.png",
+    "localPath": "public/images/business-license/team-loading-truck.png",
+    "nextPublicPath": "/images/business-license/team-loading-truck.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 371327,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/business-license/team-truck.png",
+    "localPath": "public/images/business-license/team-truck.png",
+    "nextPublicPath": "/images/business-license/team-truck.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 354330,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/01-Calgary-movers-work.jpeg",
+    "localPath": "public/images/gallery/01-Calgary-movers-work.jpeg",
+    "nextPublicPath": "/images/gallery/01-Calgary-movers-work.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 138932,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg",
+    "localPath": "public/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg",
+    "nextPublicPath": "/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 123039,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/03-Calgary-movers-work-4.jpeg",
+    "localPath": "public/images/gallery/03-Calgary-movers-work-4.jpeg",
+    "nextPublicPath": "/images/gallery/03-Calgary-movers-work-4.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 118147,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/04-calgary-area-galaxy-movers-work-1.jpeg",
+    "localPath": "public/images/gallery/04-calgary-area-galaxy-movers-work-1.jpeg",
+    "nextPublicPath": "/images/gallery/04-calgary-area-galaxy-movers-work-1.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 153695,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/05-house-Calgary-galaxy-movers-work-3.jpeg",
+    "localPath": "public/images/gallery/05-house-Calgary-galaxy-movers-work-3.jpeg",
+    "nextPublicPath": "/images/gallery/05-house-Calgary-galaxy-movers-work-3.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 198085,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/06-Calgary-galaxy-movers-area-wor1.jpeg",
+    "localPath": "public/images/gallery/06-Calgary-galaxy-movers-area-wor1.jpeg",
+    "nextPublicPath": "/images/gallery/06-Calgary-galaxy-movers-area-wor1.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 193273,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/07-galaxy-movers-work-2.jpeg",
+    "localPath": "public/images/gallery/07-galaxy-movers-work-2.jpeg",
+    "nextPublicPath": "/images/gallery/07-galaxy-movers-work-2.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 90494,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/08-Calgary-movers-work-5.jpeg",
+    "localPath": "public/images/gallery/08-Calgary-movers-work-5.jpeg",
+    "nextPublicPath": "/images/gallery/08-Calgary-movers-work-5.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 58740,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/09-galaxy-movers-work-in-calgary-2.jpeg",
+    "localPath": "public/images/gallery/09-galaxy-movers-work-in-calgary-2.jpeg",
+    "nextPublicPath": "/images/gallery/09-galaxy-movers-work-in-calgary-2.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 126025,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg",
+    "localPath": "public/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg",
+    "nextPublicPath": "/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 152966,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/11-Calgary-galaxy-movers-work.jpeg",
+    "localPath": "public/images/gallery/11-Calgary-galaxy-movers-work.jpeg",
+    "nextPublicPath": "/images/gallery/11-Calgary-galaxy-movers-work.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 195259,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/12-galaxy-movers-work-in-calgary.jpeg",
+    "localPath": "public/images/gallery/12-galaxy-movers-work-in-calgary.jpeg",
+    "nextPublicPath": "/images/gallery/12-galaxy-movers-work-in-calgary.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 145517,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/13-Calgary-galaxy-movers-work-1-scaled.jpeg",
+    "localPath": "public/images/gallery/13-Calgary-galaxy-movers-work-1-scaled.jpeg",
+    "nextPublicPath": "/images/gallery/13-Calgary-galaxy-movers-work-1-scaled.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 311853,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/14-galaxy-movers-work-3.jpeg",
+    "localPath": "public/images/gallery/14-galaxy-movers-work-3.jpeg",
+    "nextPublicPath": "/images/gallery/14-galaxy-movers-work-3.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 170745,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/15-Calgary-movers-work-3.jpeg",
+    "localPath": "public/images/gallery/15-Calgary-movers-work-3.jpeg",
+    "nextPublicPath": "/images/gallery/15-Calgary-movers-work-3.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 125903,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/16-calgary-area-galaxy-movers-work.jpeg",
+    "localPath": "public/images/gallery/16-calgary-area-galaxy-movers-work.jpeg",
+    "nextPublicPath": "/images/gallery/16-calgary-area-galaxy-movers-work.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 179459,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/17-Calgary-galaxy-movers-area-work-3.jpeg",
+    "localPath": "public/images/gallery/17-Calgary-galaxy-movers-area-work-3.jpeg",
+    "nextPublicPath": "/images/gallery/17-Calgary-galaxy-movers-area-work-3.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 124770,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/18-house-Calgary-galaxy-movers-work-1.jpeg",
+    "localPath": "public/images/gallery/18-house-Calgary-galaxy-movers-work-1.jpeg",
+    "nextPublicPath": "/images/gallery/18-house-Calgary-galaxy-movers-work-1.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 141857,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg",
+    "localPath": "public/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg",
+    "nextPublicPath": "/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 211037,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/20-Calgary-galaxy-movers-area-work.jpeg",
+    "localPath": "public/images/gallery/20-Calgary-galaxy-movers-area-work.jpeg",
+    "nextPublicPath": "/images/gallery/20-Calgary-galaxy-movers-area-work.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 162280,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg",
+    "localPath": "public/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg",
+    "nextPublicPath": "/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 264611,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/22-Calgary-galaxy-movers-work-3.jpeg",
+    "localPath": "public/images/gallery/22-Calgary-galaxy-movers-work-3.jpeg",
+    "nextPublicPath": "/images/gallery/22-Calgary-galaxy-movers-work-3.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 147965,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/23-galaxy-movers-work.jpeg",
+    "localPath": "public/images/gallery/23-galaxy-movers-work.jpeg",
+    "nextPublicPath": "/images/gallery/23-galaxy-movers-work.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 212024,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/24-galaxy-movers-work-in-calgary-3.jpeg",
+    "localPath": "public/images/gallery/24-galaxy-movers-work-in-calgary-3.jpeg",
+    "nextPublicPath": "/images/gallery/24-galaxy-movers-work-in-calgary-3.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 68022,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/25-house-Calgary-galaxy-movers-work.jpeg",
+    "localPath": "public/images/gallery/25-house-Calgary-galaxy-movers-work.jpeg",
+    "nextPublicPath": "/images/gallery/25-house-Calgary-galaxy-movers-work.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 88852,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/26-Calgary-galaxy-movers-work-2.jpeg",
+    "localPath": "public/images/gallery/26-Calgary-galaxy-movers-work-2.jpeg",
+    "nextPublicPath": "/images/gallery/26-Calgary-galaxy-movers-work-2.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 49112,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/27-Calgary-galaxy-movers-area-work-2-scaled.jpeg",
+    "localPath": "public/images/gallery/27-Calgary-galaxy-movers-area-work-2-scaled.jpeg",
+    "nextPublicPath": "/images/gallery/27-Calgary-galaxy-movers-area-work-2-scaled.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 356939,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/28-galaxy-movers-work-in-calgary-4.jpeg",
+    "localPath": "public/images/gallery/28-galaxy-movers-work-in-calgary-4.jpeg",
+    "nextPublicPath": "/images/gallery/28-galaxy-movers-work-in-calgary-4.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 133711,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/gallery/29-Calgary-movers-work-2.jpeg",
+    "localPath": "public/images/gallery/29-Calgary-movers-work-2.jpeg",
+    "nextPublicPath": "/images/gallery/29-Calgary-movers-work-2.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 151069,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/general/mover-with-furniture.png",
+    "localPath": "public/images/general/mover-with-furniture.png",
+    "nextPublicPath": "/images/general/mover-with-furniture.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1499006,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/general/on-time-delivery.png",
+    "localPath": "public/images/general/on-time-delivery.png",
+    "nextPublicPath": "/images/general/on-time-delivery.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1370517,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/general/professional-movers.png",
+    "localPath": "public/images/general/professional-movers.png",
+    "nextPublicPath": "/images/general/professional-movers.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1568036,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/general/safe-secure.png",
+    "localPath": "public/images/general/safe-secure.png",
+    "nextPublicPath": "/images/general/safe-secure.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1548767,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/hero/hero-moving-truck.png",
+    "localPath": "public/images/hero/hero-moving-truck.png",
+    "nextPublicPath": "/images/hero/hero-moving-truck.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1357039,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+    "localPath": "public/images/hero/hero-professional-mover.png",
+    "nextPublicPath": "/images/hero/hero-professional-mover.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1114619,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/hero/IMG_5016.JPG.jpeg",
+    "localPath": "public/images/hero/IMG_5016.JPG.jpeg",
+    "nextPublicPath": "/images/hero/IMG_5016.JPG.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 16252928,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/hero/long-distance-canada.png",
+    "localPath": "public/images/hero/long-distance-canada.png",
+    "nextPublicPath": "/images/hero/long-distance-canada.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1421077,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coalhurst/hero.jpg",
+    "localPath": "public/images/locations/coalhurst/hero.jpg",
+    "nextPublicPath": "/images/locations/coalhurst/hero.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 76642,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coalhurst/house-moving-coalhurst-ab-03.jpg",
+    "localPath": "public/images/locations/coalhurst/house-moving-coalhurst-ab-03.jpg",
+    "nextPublicPath": "/images/locations/coalhurst/house-moving-coalhurst-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 180022,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coalhurst/local-movers-coalhurst-ab-01.jpg",
+    "localPath": "public/images/locations/coalhurst/local-movers-coalhurst-ab-01.jpg",
+    "nextPublicPath": "/images/locations/coalhurst/local-movers-coalhurst-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 145311,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coalhurst/moving-company-coalhurst-ab-05.jpg",
+    "localPath": "public/images/locations/coalhurst/moving-company-coalhurst-ab-05.jpg",
+    "nextPublicPath": "/images/locations/coalhurst/moving-company-coalhurst-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 160141,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coalhurst/residential-moving-coalhurst-ab-02.jpg",
+    "localPath": "public/images/locations/coalhurst/residential-moving-coalhurst-ab-02.jpg",
+    "nextPublicPath": "/images/locations/coalhurst/residential-moving-coalhurst-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 140565,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/cold-lake/house-moving-cold-lake-ab-04.jpg",
+    "localPath": "public/images/locations/cold-lake/house-moving-cold-lake-ab-04.jpg",
+    "nextPublicPath": "/images/locations/cold-lake/house-moving-cold-lake-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 161141,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/cold-lake/moving-company-cold-lake-ab-01.jpg",
+    "localPath": "public/images/locations/cold-lake/moving-company-cold-lake-ab-01.jpg",
+    "nextPublicPath": "/images/locations/cold-lake/moving-company-cold-lake-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 242712,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/cold-lake/professional-movers-cold-lake-ab-05.jpg",
+    "localPath": "public/images/locations/cold-lake/professional-movers-cold-lake-ab-05.jpg",
+    "nextPublicPath": "/images/locations/cold-lake/professional-movers-cold-lake-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 244882,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/cold-lake/residential-moving-cold-lake-ab-03.jpg",
+    "localPath": "public/images/locations/cold-lake/residential-moving-cold-lake-ab-03.jpg",
+    "nextPublicPath": "/images/locations/cold-lake/residential-moving-cold-lake-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 177123,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coronation/hero.jpg",
+    "localPath": "public/images/locations/coronation/hero.jpg",
+    "nextPublicPath": "/images/locations/coronation/hero.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 76642,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coronation/house-moving-services-coronation-ab-01.jpg",
+    "localPath": "public/images/locations/coronation/house-moving-services-coronation-ab-01.jpg",
+    "nextPublicPath": "/images/locations/coronation/house-moving-services-coronation-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 204279,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coronation/local-movers-coronation-ab-02.jpg",
+    "localPath": "public/images/locations/coronation/local-movers-coronation-ab-02.jpg",
+    "nextPublicPath": "/images/locations/coronation/local-movers-coronation-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 283004,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coronation/moving-company-coronation-ab-05.jpg",
+    "localPath": "public/images/locations/coronation/moving-company-coronation-ab-05.jpg",
+    "nextPublicPath": "/images/locations/coronation/moving-company-coronation-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 205826,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/coronation/professional-movers-coronation-ab-04.jpg",
+    "localPath": "public/images/locations/coronation/professional-movers-coronation-ab-04.jpg",
+    "nextPublicPath": "/images/locations/coronation/professional-movers-coronation-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 176794,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/crossfield/house-moving-crossfield-ab-04.jpg",
+    "localPath": "public/images/locations/crossfield/house-moving-crossfield-ab-04.jpg",
+    "nextPublicPath": "/images/locations/crossfield/house-moving-crossfield-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 183568,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/crossfield/local-movers-crossfield-ab-02.jpg",
+    "localPath": "public/images/locations/crossfield/local-movers-crossfield-ab-02.jpg",
+    "nextPublicPath": "/images/locations/crossfield/local-movers-crossfield-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 161041,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/crossfield/moving-company-crossfield-ab-05.jpg",
+    "localPath": "public/images/locations/crossfield/moving-company-crossfield-ab-05.jpg",
+    "nextPublicPath": "/images/locations/crossfield/moving-company-crossfield-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 192207,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/crossfield/professional-moving-services-crossfield-ab-01.jpg",
+    "localPath": "public/images/locations/crossfield/professional-moving-services-crossfield-ab-01.jpg",
+    "nextPublicPath": "/images/locations/crossfield/professional-moving-services-crossfield-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 291860,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/full-shot-people-logistic-center-1-1024x625.jpg",
+    "localPath": "public/images/locations/long-distance-movers-in-red-deer/full-shot-people-logistic-center-1-1024x625.jpg",
+    "nextPublicPath": "/images/locations/long-distance-movers-in-red-deer/full-shot-people-logistic-center-1-1024x625.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 68264,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg",
+    "localPath": "public/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg",
+    "nextPublicPath": "/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 208580,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg",
+    "localPath": "public/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg",
+    "nextPublicPath": "/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 201466,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg",
+    "localPath": "public/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg",
+    "nextPublicPath": "/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 109423,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg",
+    "localPath": "public/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg",
+    "nextPublicPath": "/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 109423,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/two-movers-carry-boxes-things-with-flowers-concept-moving-1-1024x601.jpg",
+    "localPath": "public/images/locations/long-distance-movers-in-red-deer/two-movers-carry-boxes-things-with-flowers-concept-moving-1-1024x601.jpg",
+    "nextPublicPath": "/images/locations/long-distance-movers-in-red-deer/two-movers-carry-boxes-things-with-flowers-concept-moving-1-1024x601.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 5527782,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/calgary-to-airdrie-moving-service-04-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-airdrie/calgary-to-airdrie-moving-service-04-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-airdrie/calgary-to-airdrie-moving-service-04-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 236191,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/local-moving-services-airdrie-ab-03-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-airdrie/local-moving-services-airdrie-ab-03-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-airdrie/local-moving-services-airdrie-ab-03-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 126166,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/moving-company-airdrie-ab-05-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-airdrie/moving-company-airdrie-ab-05-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-airdrie/moving-company-airdrie-ab-05-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 179107,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/professional-movers-airdrie-ab-01-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-airdrie/professional-movers-airdrie-ab-01-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-airdrie/professional-movers-airdrie-ab-01-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 173115,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/shift.jpeg",
+    "localPath": "public/images/locations/movers-in-airdrie/shift.jpeg",
+    "nextPublicPath": "/images/locations/movers-in-airdrie/shift.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 365391,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-athabasca/close-up-delivery-woman-holding-pack-1-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-athabasca/close-up-delivery-woman-holding-pack-1-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-athabasca/close-up-delivery-woman-holding-pack-1-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 245580,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-athabasca/furniture-moving-athabasca-ab-04-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-athabasca/furniture-moving-athabasca-ab-04-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-athabasca/furniture-moving-athabasca-ab-04-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 175143,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-athabasca/lovely-woman-packing-things-1-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-athabasca/lovely-woman-packing-things-1-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-athabasca/lovely-woman-packing-things-1-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 365391,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-athabasca/moving-company-athabasca-ab-05-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-athabasca/moving-company-athabasca-ab-05-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-athabasca/moving-company-athabasca-ab-05-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 103814,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-athabasca/professional-movers-athabasca-ab-01-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-athabasca/professional-movers-athabasca-ab-01-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-athabasca/professional-movers-athabasca-ab-01-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 247207,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-athabasca/residential-moving-athabasca-ab-02-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-athabasca/residential-moving-athabasca-ab-02-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-athabasca/residential-moving-athabasca-ab-02-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 212602,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-banff/local-movers-banff-ab-04-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-banff/local-movers-banff-ab-04-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-banff/local-movers-banff-ab-04-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 179107,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-banff/moving-services-banff-alberta-01-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-banff/moving-services-banff-alberta-01-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-banff/moving-services-banff-alberta-01-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 167184,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-banff/professional-movers-banff-ab-02-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-banff/professional-movers-banff-ab-02-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-banff/professional-movers-banff-ab-02-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 179952,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-banff/residential-moving-banff-ab-03-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-banff/residential-moving-banff-ab-03-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-banff/residential-moving-banff-ab-03-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 188890,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-barrhead/furniture-moving-barrhead-ab-04-2-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-barrhead/furniture-moving-barrhead-ab-04-2-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-barrhead/furniture-moving-barrhead-ab-04-2-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 181961,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-barrhead/happy-young-couple-new-house-moving-boxes-stacked-cardboard-boxes-rental-apartment-1-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-barrhead/happy-young-couple-new-house-moving-boxes-stacked-cardboard-boxes-rental-apartment-1-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-barrhead/happy-young-couple-new-house-moving-boxes-stacked-cardboard-boxes-rental-apartment-1-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 36563,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-barrhead/local-moving-services-barrhead-ab-02-2-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-barrhead/local-moving-services-barrhead-ab-02-2-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-barrhead/local-moving-services-barrhead-ab-02-2-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 222912,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-barrhead/moving-company-barrhead-ab-05-2-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-barrhead/moving-company-barrhead-ab-05-2-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-barrhead/moving-company-barrhead-ab-05-2-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 112087,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-barrhead/professional-movers-barrhead-ab-01-1-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-barrhead/professional-movers-barrhead-ab-01-1-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-barrhead/professional-movers-barrhead-ab-01-1-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 142047,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-barrhead/woman-holding-cardboard-box-with-plants-1-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-barrhead/woman-holding-cardboard-box-with-plants-1-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-barrhead/woman-holding-cardboard-box-with-plants-1-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 39597,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-beaumont/house-moving-beaumont-ab-03-1-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-beaumont/house-moving-beaumont-ab-03-1-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-beaumont/house-moving-beaumont-ab-03-1-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 232371,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-beaumont/IMG_4945.ARW",
+    "localPath": "public/images/locations/movers-in-beaumont/IMG_4945.ARW",
+    "nextPublicPath": "/images/locations/movers-in-beaumont/IMG_4945.ARW",
+    "status": 200,
+    "contentType": "text/plain; charset=UTF-8",
+    "bytes": 5410124,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-beaumont/moving-company-beaumont-ab-05-1-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-beaumont/moving-company-beaumont-ab-05-1-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-beaumont/moving-company-beaumont-ab-05-1-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 71654,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-beaumont/professional-moving-services-beaumont-ab-04-1-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-beaumont/professional-moving-services-beaumont-ab-04-1-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-beaumont/professional-moving-services-beaumont-ab-04-1-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 104442,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-beaumont/residential-moving-company-beaumont-ab-01-1-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-beaumont/residential-moving-company-beaumont-ab-01-1-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-beaumont/residential-moving-company-beaumont-ab-01-1-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 115143,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-beaumont/walking-forward-with-boxes-young-couple-with-dog-are-moving-new-home-1-1024x681.jpg",
+    "localPath": "public/images/locations/movers-in-beaumont/walking-forward-with-boxes-young-couple-with-dog-are-moving-new-home-1-1024x681.jpg",
+    "nextPublicPath": "/images/locations/movers-in-beaumont/walking-forward-with-boxes-young-couple-with-dog-are-moving-new-home-1-1024x681.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 35349,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-bonnyville/house-moving-services-bonnyville-ab-04-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-bonnyville/house-moving-services-bonnyville-ab-04-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-bonnyville/house-moving-services-bonnyville-ab-04-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 108710,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-bonnyville/moving-company-bonnyville-ab-03-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-bonnyville/moving-company-bonnyville-ab-03-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-bonnyville/moving-company-bonnyville-ab-03-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 101332,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-bonnyville/professional-movers-bonnyville-ab-05-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-bonnyville/professional-movers-bonnyville-ab-05-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-bonnyville/professional-movers-bonnyville-ab-05-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 118142,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 94494,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-brooks/house-movers-brooks-ab-04-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-brooks/house-movers-brooks-ab-04-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-brooks/house-movers-brooks-ab-04-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 126728,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-brooks/local-moving-services-brooks-ab-03-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-brooks/local-moving-services-brooks-ab-03-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-brooks/local-moving-services-brooks-ab-03-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 117633,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-brooks/moving-company-brooks-ab-01-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-brooks/moving-company-brooks-ab-01-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-brooks/moving-company-brooks-ab-01-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 92266,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-brooks/professional-movers-doing-home-relocation-2-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-brooks/professional-movers-doing-home-relocation-2-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-brooks/professional-movers-doing-home-relocation-2-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 470929,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-brooks/professional-moving-brooks-ab-05-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-brooks/professional-moving-brooks-ab-05-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-brooks/professional-moving-brooks-ab-05-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 170740,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-camrose/front-view-delivery-man-with-packagaes-1-1024x576.jpg",
+    "localPath": "public/images/locations/movers-in-camrose/front-view-delivery-man-with-packagaes-1-1024x576.jpg",
+    "nextPublicPath": "/images/locations/movers-in-camrose/front-view-delivery-man-with-packagaes-1-1024x576.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 39484,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-camrose/house-moving-camrose-ab-04-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-camrose/house-moving-camrose-ab-04-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-camrose/house-moving-camrose-ab-04-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 126273,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-camrose/moving-services-camrose-ab-01-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-camrose/moving-services-camrose-ab-01-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-camrose/moving-services-camrose-ab-01-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 133236,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-camrose/professional-movers-camrose-ab-05-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-camrose/professional-movers-camrose-ab-05-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-camrose/professional-movers-camrose-ab-05-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 100751,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-camrose/residential-movers-camrose-ab-02-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-camrose/residential-movers-camrose-ab-02-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-camrose/residential-movers-camrose-ab-02-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 99469,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-canmore-ab/house-movers-canmore-ab-04-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-canmore-ab/house-movers-canmore-ab-04-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-canmore-ab/house-movers-canmore-ab-04-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 146630,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-canmore-ab/local-moving-services-canmore-ab-02-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-canmore-ab/local-moving-services-canmore-ab-02-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-canmore-ab/local-moving-services-canmore-ab-02-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 188295,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-canmore-ab/man-delivering-boxes-house-move-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-canmore-ab/man-delivering-boxes-house-move-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-canmore-ab/man-delivering-boxes-house-move-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 234438,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-canmore-ab/professional-movers-canmore-ab-01-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-canmore-ab/professional-movers-canmore-ab-01-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-canmore-ab/professional-movers-canmore-ab-01-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 194252,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-canmore-ab/professional-movers-doing-home-relocation-1-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-canmore-ab/professional-movers-doing-home-relocation-1-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-canmore-ab/professional-movers-doing-home-relocation-1-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 299514,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-canmore-ab/residential-moving-canmore-ab-03-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-canmore-ab/residential-moving-canmore-ab-03-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-canmore-ab/residential-moving-canmore-ab-03-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 125187,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-cardston/2149103448.jpg",
+    "localPath": "public/images/locations/movers-in-cardston/2149103448.jpg",
+    "nextPublicPath": "/images/locations/movers-in-cardston/2149103448.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 76642,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-cardston/house-movers-cardston-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-cardston/house-movers-cardston-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-cardston/house-movers-cardston-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 197965,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-cardston/local-moving-services-cardston-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-cardston/local-moving-services-cardston-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-cardston/local-moving-services-cardston-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 126566,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-cardston/moving-company-cardston-ab-05.jpg",
+    "localPath": "public/images/locations/movers-in-cardston/moving-company-cardston-ab-05.jpg",
+    "nextPublicPath": "/images/locations/movers-in-cardston/moving-company-cardston-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 203398,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-cardston/residential-movers-cardston-ab-01.jpg",
+    "localPath": "public/images/locations/movers-in-cardston/residential-movers-cardston-ab-01.jpg",
+    "nextPublicPath": "/images/locations/movers-in-cardston/residential-movers-cardston-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 131849,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-carstairs-ab/2149103448.jpg",
+    "localPath": "public/images/locations/movers-in-carstairs-ab/2149103448.jpg",
+    "nextPublicPath": "/images/locations/movers-in-carstairs-ab/2149103448.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 76642,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-carstairs-ab/front-view-delivery-men-job-concept-1-1024x576.jpg",
+    "localPath": "public/images/locations/movers-in-carstairs-ab/front-view-delivery-men-job-concept-1-1024x576.jpg",
+    "nextPublicPath": "/images/locations/movers-in-carstairs-ab/front-view-delivery-men-job-concept-1-1024x576.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 100269,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-carstairs-ab/house-movers-carstairs-ab-01.jpg",
+    "localPath": "public/images/locations/movers-in-carstairs-ab/house-movers-carstairs-ab-01.jpg",
+    "nextPublicPath": "/images/locations/movers-in-carstairs-ab/house-movers-carstairs-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 159726,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-carstairs-ab/local-moving-services-carstairs-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-carstairs-ab/local-moving-services-carstairs-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-carstairs-ab/local-moving-services-carstairs-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 110085,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-carstairs-ab/professional-movers-carstairs-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-carstairs-ab/professional-movers-carstairs-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-carstairs-ab/professional-movers-carstairs-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 97855,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-carstairs-ab/residential-moving-carstairs-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-carstairs-ab/residential-moving-carstairs-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-carstairs-ab/residential-moving-carstairs-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 110536,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-castor/2149103448.jpg",
+    "localPath": "public/images/locations/movers-in-castor/2149103448.jpg",
+    "nextPublicPath": "/images/locations/movers-in-castor/2149103448.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 76642,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-castor/house-moving-castor-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-castor/house-moving-castor-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-castor/house-moving-castor-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 129699,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-castor/moving-company-castor-ab-05.jpg",
+    "localPath": "public/images/locations/movers-in-castor/moving-company-castor-ab-05.jpg",
+    "nextPublicPath": "/images/locations/movers-in-castor/moving-company-castor-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 65593,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-castor/moving-services-castor-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-castor/moving-services-castor-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-castor/moving-services-castor-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 119524,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-castor/residential-moving-castor-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-castor/residential-moving-castor-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-castor/residential-moving-castor-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 118534,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-chestermere/furniture-moving-chestermere-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-chestermere/furniture-moving-chestermere-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-chestermere/furniture-moving-chestermere-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 175102,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-chestermere/house-movers-chestermere-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-chestermere/house-movers-chestermere-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-chestermere/house-movers-chestermere-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 134379,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-chestermere/moving-company-chestermere-ab-05.jpg",
+    "localPath": "public/images/locations/movers-in-chestermere/moving-company-chestermere-ab-05.jpg",
+    "nextPublicPath": "/images/locations/movers-in-chestermere/moving-company-chestermere-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 146997,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-chestermere/residential-moving-chestermere-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-chestermere/residential-moving-chestermere-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-chestermere/residential-moving-chestermere-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 115767,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-claresholm-ab/2149103448.jpg",
+    "localPath": "public/images/locations/movers-in-claresholm-ab/2149103448.jpg",
+    "nextPublicPath": "/images/locations/movers-in-claresholm-ab/2149103448.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 76642,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-claresholm-ab/happy-manual-worker-using-touchpad-while-communicating-with-his-coworker-organizing-package-delivery-1-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-claresholm-ab/happy-manual-worker-using-touchpad-while-communicating-with-his-coworker-organizing-package-delivery-1-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-claresholm-ab/happy-manual-worker-using-touchpad-while-communicating-with-his-coworker-organizing-package-delivery-1-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 31073,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-claresholm-ab/house-moving-claresholm-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-claresholm-ab/house-moving-claresholm-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-claresholm-ab/house-moving-claresholm-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 170319,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-claresholm-ab/man-woman-with-boxes-1-1024x684.jpg",
+    "localPath": "public/images/locations/movers-in-claresholm-ab/man-woman-with-boxes-1-1024x684.jpg",
+    "nextPublicPath": "/images/locations/movers-in-claresholm-ab/man-woman-with-boxes-1-1024x684.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 56861,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-claresholm-ab/moving-services-claresholm-ab-03-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-claresholm-ab/moving-services-claresholm-ab-03-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-claresholm-ab/moving-services-claresholm-ab-03-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 329609,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-claresholm-ab/professional-movers-claresholm-ab-05.jpg",
+    "localPath": "public/images/locations/movers-in-claresholm-ab/professional-movers-claresholm-ab-05.jpg",
+    "nextPublicPath": "/images/locations/movers-in-claresholm-ab/professional-movers-claresholm-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 170784,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-claresholm-ab/residential-movers-claresholm-ab-02-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-claresholm-ab/residential-movers-claresholm-ab-02-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-claresholm-ab/residential-movers-claresholm-ab-02-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 400729,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-coaldale/house-movers-coaldale-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-coaldale/house-movers-coaldale-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-coaldale/house-movers-coaldale-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 73234,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-coaldale/local-moving-services-coaldale-ab-02-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-coaldale/local-moving-services-coaldale-ab-02-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-coaldale/local-moving-services-coaldale-ab-02-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 276540,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-coaldale/moving-company-coaldale-ab-05-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-coaldale/moving-company-coaldale-ab-05-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-coaldale/moving-company-coaldale-ab-05-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 206362,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-coaldale/residential-moving-coaldale-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-coaldale/residential-moving-coaldale-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-coaldale/residential-moving-coaldale-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 234181,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-cochrane/house-movers-cochrane-ab-01.jpg",
+    "localPath": "public/images/locations/movers-in-cochrane/house-movers-cochrane-ab-01.jpg",
+    "nextPublicPath": "/images/locations/movers-in-cochrane/house-movers-cochrane-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 174982,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-cochrane/moving-company-cochrane-ab-05.jpg",
+    "localPath": "public/images/locations/movers-in-cochrane/moving-company-cochrane-ab-05.jpg",
+    "nextPublicPath": "/images/locations/movers-in-cochrane/moving-company-cochrane-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 58046,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-cochrane/professional-movers-cochrane-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-cochrane/professional-movers-cochrane-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-cochrane/professional-movers-cochrane-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 156284,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-cochrane/residential-moving-cochrane-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-cochrane/residential-moving-cochrane-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-cochrane/residential-moving-cochrane-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 105428,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-high-river/house-movers-high-river-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-high-river/house-movers-high-river-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-high-river/house-movers-high-river-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 205826,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-high-river/moving-company-high-river-ab-05.jpg",
+    "localPath": "public/images/locations/movers-in-high-river/moving-company-high-river-ab-05.jpg",
+    "nextPublicPath": "/images/locations/movers-in-high-river/moving-company-high-river-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 176794,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-high-river/moving-services-high-river-ab-01.jpg",
+    "localPath": "public/images/locations/movers-in-high-river/moving-services-high-river-ab-01.jpg",
+    "nextPublicPath": "/images/locations/movers-in-high-river/moving-services-high-river-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 208580,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-high-river/residential-moving-high-river-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-high-river/residential-moving-high-river-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-high-river/residential-moving-high-river-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 201466,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-high-river/river.jpeg",
+    "localPath": "public/images/locations/movers-in-high-river/river.jpeg",
+    "nextPublicPath": "/images/locations/movers-in-high-river/river.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 245368,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-langdon-ab/local-movers-langdon-ab-01-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-langdon-ab/local-movers-langdon-ab-01-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-langdon-ab/local-movers-langdon-ab-01-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 230775,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-langdon-ab/moving-company-langdon-ab-06.jpg",
+    "localPath": "public/images/locations/movers-in-langdon-ab/moving-company-langdon-ab-06.jpg",
+    "nextPublicPath": "/images/locations/movers-in-langdon-ab/moving-company-langdon-ab-06.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 291860,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-langdon-ab/parcel-courier-1024x574.jpg",
+    "localPath": "public/images/locations/movers-in-langdon-ab/parcel-courier-1024x574.jpg",
+    "nextPublicPath": "/images/locations/movers-in-langdon-ab/parcel-courier-1024x574.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 44155,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-langdon-ab/portrait-movers-holding-box-smiling-isolated-white-backgro-1024x713.jpg",
+    "localPath": "public/images/locations/movers-in-langdon-ab/portrait-movers-holding-box-smiling-isolated-white-backgro-1024x713.jpg",
+    "nextPublicPath": "/images/locations/movers-in-langdon-ab/portrait-movers-holding-box-smiling-isolated-white-backgro-1024x713.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 6987940,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-langdon-ab/professional-moving-services-langdon-ab-04-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-langdon-ab/professional-moving-services-langdon-ab-04-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-langdon-ab/professional-moving-services-langdon-ab-04-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 279843,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-langdon-ab/residential-moving-langdon-ab-02-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-langdon-ab/residential-moving-langdon-ab-02-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-langdon-ab/residential-moving-langdon-ab-02-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 206362,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-leduc/2149103448.jpg",
+    "localPath": "public/images/locations/movers-in-leduc/2149103448.jpg",
+    "nextPublicPath": "/images/locations/movers-in-leduc/2149103448.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 76642,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-leduc/house-moving-leduc-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-leduc/house-moving-leduc-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-leduc/house-moving-leduc-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 170131,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-leduc/local-moving-services-leduc-ab-01.jpg",
+    "localPath": "public/images/locations/movers-in-leduc/local-moving-services-leduc-ab-01.jpg",
+    "nextPublicPath": "/images/locations/movers-in-leduc/local-moving-services-leduc-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 203638,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-leduc/professional-movers-leduc-ab-04-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-leduc/professional-movers-leduc-ab-04-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-leduc/professional-movers-leduc-ab-04-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 276540,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-leduc/residential-movers-leduc-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-leduc/residential-movers-leduc-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-leduc/residential-movers-leduc-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 172081,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-lethbridge-ab/happy-couple-moving-together-carrying-boxes-design-space-1-1024x576.jpg",
+    "localPath": "public/images/locations/movers-in-lethbridge-ab/happy-couple-moving-together-carrying-boxes-design-space-1-1024x576.jpg",
+    "nextPublicPath": "/images/locations/movers-in-lethbridge-ab/happy-couple-moving-together-carrying-boxes-design-space-1-1024x576.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 245580,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-lethbridge-ab/house-moving-lethbridge-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-lethbridge-ab/house-moving-lethbridge-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-lethbridge-ab/house-moving-lethbridge-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 210888,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-lethbridge-ab/local-moving-services-lethbridge-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-lethbridge-ab/local-moving-services-lethbridge-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-lethbridge-ab/local-moving-services-lethbridge-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 330783,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-lethbridge-ab/movers-new-house-2-1-1024x765.jpg",
+    "localPath": "public/images/locations/movers-in-lethbridge-ab/movers-new-house-2-1-1024x765.jpg",
+    "nextPublicPath": "/images/locations/movers-in-lethbridge-ab/movers-new-house-2-1-1024x765.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 126919,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-lethbridge-ab/moving-company-lethbridge-ab-05.jpg",
+    "localPath": "public/images/locations/movers-in-lethbridge-ab/moving-company-lethbridge-ab-05.jpg",
+    "nextPublicPath": "/images/locations/movers-in-lethbridge-ab/moving-company-lethbridge-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 209074,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-lethbridge-ab/residential-movers-lethbridge-ab-01.jpg",
+    "localPath": "public/images/locations/movers-in-lethbridge-ab/residential-movers-lethbridge-ab-01.jpg",
+    "nextPublicPath": "/images/locations/movers-in-lethbridge-ab/residential-movers-lethbridge-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 180811,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-nanton-ab/2149103448.jpg",
+    "localPath": "public/images/locations/movers-in-nanton-ab/2149103448.jpg",
+    "nextPublicPath": "/images/locations/movers-in-nanton-ab/2149103448.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 76642,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-nanton-ab/happy-couple-having-fun-laughing-unpacking-boxes-moving-day-1-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-nanton-ab/happy-couple-having-fun-laughing-unpacking-boxes-moving-day-1-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-nanton-ab/happy-couple-having-fun-laughing-unpacking-boxes-moving-day-1-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 41799,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-nanton-ab/happy-young-couple-packing-cardboard-boxes-relocation-1-1024x683.jpg",
+    "localPath": "public/images/locations/movers-in-nanton-ab/happy-young-couple-packing-cardboard-boxes-relocation-1-1024x683.jpg",
+    "nextPublicPath": "/images/locations/movers-in-nanton-ab/happy-young-couple-packing-cardboard-boxes-relocation-1-1024x683.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 41828,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-nanton-ab/local-movers-nanton-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-nanton-ab/local-movers-nanton-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-nanton-ab/local-movers-nanton-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 268957,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-nanton-ab/moving-company-nanton-ab-05-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-nanton-ab/moving-company-nanton-ab-05-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-nanton-ab/moving-company-nanton-ab-05-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 251074,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-nanton-ab/professional-movers-nanton-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-nanton-ab/professional-movers-nanton-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-nanton-ab/professional-movers-nanton-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 78337,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-nanton-ab/residential-moving-nanton-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-nanton-ab/residential-moving-nanton-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-nanton-ab/residential-moving-nanton-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 185627,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-okotoks/house-moving-okotoks-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-okotoks/house-moving-okotoks-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-okotoks/house-moving-okotoks-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 244882,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-okotoks/moving-company-okotoks-ab-01.jpg",
+    "localPath": "public/images/locations/movers-in-okotoks/moving-company-okotoks-ab-01.jpg",
+    "nextPublicPath": "/images/locations/movers-in-okotoks/moving-company-okotoks-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 174982,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-okotoks/professional-movers-okotoks-ab-05.jpg",
+    "localPath": "public/images/locations/movers-in-okotoks/professional-movers-okotoks-ab-05.jpg",
+    "nextPublicPath": "/images/locations/movers-in-okotoks/professional-movers-okotoks-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 177123,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-okotoks/residential-movers-okotoks-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-okotoks/residential-movers-okotoks-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-okotoks/residential-movers-okotoks-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 170784,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-red-deer-ab/local-moving-services-red-deer-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-red-deer-ab/local-moving-services-red-deer-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-red-deer-ab/local-moving-services-red-deer-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 208580,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-red-deer-ab/long-distance-movers-red-deer-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-red-deer-ab/long-distance-movers-red-deer-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-red-deer-ab/long-distance-movers-red-deer-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 201466,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-red-deer-ab/movers-red-deer-ab-01.jpg",
+    "localPath": "public/images/locations/movers-in-red-deer-ab/movers-red-deer-ab-01.jpg",
+    "nextPublicPath": "/images/locations/movers-in-red-deer-ab/movers-red-deer-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 109423,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-red-deer-ab/residential-moving-red-deer-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-red-deer-ab/residential-moving-red-deer-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-red-deer-ab/residential-moving-red-deer-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 205826,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-spruce-grove/house-movers-spruce-grove-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-spruce-grove/house-movers-spruce-grove-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-spruce-grove/house-movers-spruce-grove-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 108354,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-spruce-grove/IMG_4880.ARW",
+    "localPath": "public/images/locations/movers-in-spruce-grove/IMG_4880.ARW",
+    "nextPublicPath": "/images/locations/movers-in-spruce-grove/IMG_4880.ARW",
+    "status": 200,
+    "contentType": "text/plain; charset=UTF-8",
+    "bytes": 5037183,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-spruce-grove/moving-company-spruce-grove-ab-05.jpg",
+    "localPath": "public/images/locations/movers-in-spruce-grove/moving-company-spruce-grove-ab-05.jpg",
+    "nextPublicPath": "/images/locations/movers-in-spruce-grove/moving-company-spruce-grove-ab-05.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 113941,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-spruce-grove/residential-moving-spruce-grove-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-spruce-grove/residential-moving-spruce-grove-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-spruce-grove/residential-moving-spruce-grove-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 150325,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-spruce-grove/trusted-movers-spruce-grove-ab-01-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-spruce-grove/trusted-movers-spruce-grove-ab-01-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-spruce-grove/trusted-movers-spruce-grove-ab-01-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 264402,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-st-albert/home-movers-st-albert-ab-01.jpg",
+    "localPath": "public/images/locations/movers-in-st-albert/home-movers-st-albert-ab-01.jpg",
+    "nextPublicPath": "/images/locations/movers-in-st-albert/home-movers-st-albert-ab-01.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 137642,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-st-albert/local-moving-services-st-albert-ab-02.jpg",
+    "localPath": "public/images/locations/movers-in-st-albert/local-moving-services-st-albert-ab-02.jpg",
+    "nextPublicPath": "/images/locations/movers-in-st-albert/local-moving-services-st-albert-ab-02.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 32558,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-st-albert/professional-movers-st-albert-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-st-albert/professional-movers-st-albert-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-st-albert/professional-movers-st-albert-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 139533,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-st-albert/residential-moving-st-albert-ab-03-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-st-albert/residential-moving-st-albert-ab-03-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-st-albert/residential-moving-st-albert-ab-03-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 386442,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-strathmore/furniture-moving-strathmore-ab-06-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-strathmore/furniture-moving-strathmore-ab-06-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-strathmore/furniture-moving-strathmore-ab-06-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 106565,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-strathmore/house-movers-strathmore-ab-04.jpg",
+    "localPath": "public/images/locations/movers-in-strathmore/house-movers-strathmore-ab-04.jpg",
+    "nextPublicPath": "/images/locations/movers-in-strathmore/house-movers-strathmore-ab-04.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 170131,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-strathmore/IMG_4995.JPG.jpeg",
+    "localPath": "public/images/locations/movers-in-strathmore/IMG_4995.JPG.jpeg",
+    "nextPublicPath": "/images/locations/movers-in-strathmore/IMG_4995.JPG.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 5322926,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-strathmore/professional-moving-company-strathmore-ab-01-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-strathmore/professional-moving-company-strathmore-ab-01-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-strathmore/professional-moving-company-strathmore-ab-01-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 403897,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-strathmore/residential-moving-strathmore-ab-03.jpg",
+    "localPath": "public/images/locations/movers-in-strathmore/residential-moving-strathmore-ab-03.jpg",
+    "nextPublicPath": "/images/locations/movers-in-strathmore/residential-moving-strathmore-ab-03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 256858,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-sylvan-lake-ab/local-moving-services-sylvan-lake-ab-02-1.jpg",
+    "localPath": "public/images/locations/movers-in-sylvan-lake-ab/local-moving-services-sylvan-lake-ab-02-1.jpg",
+    "nextPublicPath": "/images/locations/movers-in-sylvan-lake-ab/local-moving-services-sylvan-lake-ab-02-1.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 209074,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-sylvan-lake-ab/moving-company-sylvan-lake-ab-05-1.jpg",
+    "localPath": "public/images/locations/movers-in-sylvan-lake-ab/moving-company-sylvan-lake-ab-05-1.jpg",
+    "nextPublicPath": "/images/locations/movers-in-sylvan-lake-ab/moving-company-sylvan-lake-ab-05-1.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 55313,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-sylvan-lake-ab/professional-movers-sylvan-lake-ab-04-1.jpg",
+    "localPath": "public/images/locations/movers-in-sylvan-lake-ab/professional-movers-sylvan-lake-ab-04-1.jpg",
+    "nextPublicPath": "/images/locations/movers-in-sylvan-lake-ab/professional-movers-sylvan-lake-ab-04-1.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 140699,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-sylvan-lake-ab/residential-movers-sylvan-lake-ab-01-1-scaled.jpg",
+    "localPath": "public/images/locations/movers-in-sylvan-lake-ab/residential-movers-sylvan-lake-ab-01-1-scaled.jpg",
+    "nextPublicPath": "/images/locations/movers-in-sylvan-lake-ab/residential-movers-sylvan-lake-ab-01-1-scaled.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 239958,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-vulcan/vulcan-movers-1.png",
+    "localPath": "public/images/locations/movers-in-vulcan/vulcan-movers-1.png",
+    "nextPublicPath": "/images/locations/movers-in-vulcan/vulcan-movers-1.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 713405,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-vulcan/vulcan-movers-2.png",
+    "localPath": "public/images/locations/movers-in-vulcan/vulcan-movers-2.png",
+    "nextPublicPath": "/images/locations/movers-in-vulcan/vulcan-movers-2.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 845781,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-wainwright/wainwright-movers-1.png",
+    "localPath": "public/images/locations/movers-in-wainwright/wainwright-movers-1.png",
+    "nextPublicPath": "/images/locations/movers-in-wainwright/wainwright-movers-1.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 314852,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-westlock/westlock-movers-1.png",
+    "localPath": "public/images/locations/movers-in-westlock/westlock-movers-1.png",
+    "nextPublicPath": "/images/locations/movers-in-westlock/westlock-movers-1.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 543610,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-westlock/westlock-movers-2.png",
+    "localPath": "public/images/locations/movers-in-westlock/westlock-movers-2.png",
+    "nextPublicPath": "/images/locations/movers-in-westlock/westlock-movers-2.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 528700,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-wetaskiwin/wetaskiwin-movers-1.png",
+    "localPath": "public/images/locations/movers-in-wetaskiwin/wetaskiwin-movers-1.png",
+    "nextPublicPath": "/images/locations/movers-in-wetaskiwin/wetaskiwin-movers-1.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 543610,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-wetaskiwin/wetaskiwin-movers-2.png",
+    "localPath": "public/images/locations/movers-in-wetaskiwin/wetaskiwin-movers-2.png",
+    "nextPublicPath": "/images/locations/movers-in-wetaskiwin/wetaskiwin-movers-2.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 528700,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/movers-in-whitecourt/whitecourt-movers-1.png",
+    "localPath": "public/images/locations/movers-in-whitecourt/whitecourt-movers-1.png",
+    "nextPublicPath": "/images/locations/movers-in-whitecourt/whitecourt-movers-1.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 845781,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/long-distance-movers-edmonton-ab-04-1-1024x768.jpg",
+    "localPath": "public/images/locations/packers-and-movers-in-edmonton/long-distance-movers-edmonton-ab-04-1-1024x768.jpg",
+    "nextPublicPath": "/images/locations/packers-and-movers-in-edmonton/long-distance-movers-edmonton-ab-04-1-1024x768.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 83064,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/moving-company-edmonton-ab-05-1.jpg",
+    "localPath": "public/images/locations/packers-and-movers-in-edmonton/moving-company-edmonton-ab-05-1.jpg",
+    "nextPublicPath": "/images/locations/packers-and-movers-in-edmonton/moving-company-edmonton-ab-05-1.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 204990,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/moving-project-edmonton-ab-09-1.jpg",
+    "localPath": "public/images/locations/packers-and-movers-in-edmonton/moving-project-edmonton-ab-09-1.jpg",
+    "nextPublicPath": "/images/locations/packers-and-movers-in-edmonton/moving-project-edmonton-ab-09-1.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 208580,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/moving-services-edmonton-ab-06-1.jpg",
+    "localPath": "public/images/locations/packers-and-movers-in-edmonton/moving-services-edmonton-ab-06-1.jpg",
+    "nextPublicPath": "/images/locations/packers-and-movers-in-edmonton/moving-services-edmonton-ab-06-1.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 79825,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/moving-team-edmonton-ab-08-1.jpg",
+    "localPath": "public/images/locations/packers-and-movers-in-edmonton/moving-team-edmonton-ab-08-1.jpg",
+    "nextPublicPath": "/images/locations/packers-and-movers-in-edmonton/moving-team-edmonton-ab-08-1.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 205826,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+    "localPath": "public/images/logo/galaxy-movers-logo.png",
+    "nextPublicPath": "/images/logo/galaxy-movers-logo.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 9184,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/box-shifting.ARW",
+    "localPath": "public/images/services/box-shifting.ARW",
+    "nextPublicPath": "/images/services/box-shifting.ARW",
+    "status": 200,
+    "contentType": "text/plain; charset=UTF-8",
+    "bytes": 5530618,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/commercial-moving-photo.webp",
+    "localPath": "public/images/services/commercial-moving-photo.webp",
+    "nextPublicPath": "/images/services/commercial-moving-photo.webp",
+    "status": 200,
+    "contentType": "image/webp",
+    "bytes": 12878,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/furniture-transportation.png",
+    "localPath": "public/images/services/furniture-transportation.png",
+    "nextPublicPath": "/images/services/furniture-transportation.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1416224,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/IMG_4878.ARW",
+    "localPath": "public/images/services/IMG_4878.ARW",
+    "nextPublicPath": "/images/services/IMG_4878.ARW",
+    "status": 200,
+    "contentType": "text/plain; charset=UTF-8",
+    "bytes": 6992738,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/IMG_4986.jpeg",
+    "localPath": "public/images/services/IMG_4986.jpeg",
+    "nextPublicPath": "/images/services/IMG_4986.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 5922765,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/IMG_4987.JPG.jpeg",
+    "localPath": "public/images/services/IMG_4987.JPG.jpeg",
+    "nextPublicPath": "/images/services/IMG_4987.JPG.jpeg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 6079672,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/long-distance-moving-photo.webp",
+    "localPath": "public/images/services/long-distance-moving-photo.webp",
+    "nextPublicPath": "/images/services/long-distance-moving-photo.webp",
+    "status": 200,
+    "contentType": "image/webp",
+    "bytes": 16450,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/packing-materials.png",
+    "localPath": "public/images/services/packing-materials.png",
+    "nextPublicPath": "/images/services/packing-materials.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1673765,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/piano-moving.png",
+    "localPath": "public/images/services/piano-moving.png",
+    "nextPublicPath": "/images/services/piano-moving.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1700253,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/residential-home-move.jpg",
+    "localPath": "public/images/services/residential-home-move.jpg",
+    "nextPublicPath": "/images/services/residential-home-move.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 144836,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/services/storage-services.png",
+    "localPath": "public/images/services/storage-services.png",
+    "nextPublicPath": "/images/services/storage-services.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1486375,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/12fbc3fb3e69dc9dda024db5eefe519b.jpg",
+    "localPath": "public/images/uploads/blog/12fbc3fb3e69dc9dda024db5eefe519b.jpg",
+    "nextPublicPath": "/images/uploads/blog/12fbc3fb3e69dc9dda024db5eefe519b.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 56658,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/16510aa18739927c0f90eabcd8d0fbcb.jpg",
+    "localPath": "public/images/uploads/blog/16510aa18739927c0f90eabcd8d0fbcb.jpg",
+    "nextPublicPath": "/images/uploads/blog/16510aa18739927c0f90eabcd8d0fbcb.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 58009,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/1905b4adb088ea914289dd25d0690bb7.jpg",
+    "localPath": "public/images/uploads/blog/1905b4adb088ea914289dd25d0690bb7.jpg",
+    "nextPublicPath": "/images/uploads/blog/1905b4adb088ea914289dd25d0690bb7.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 53364,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/1dec616671a2005e4cfb6fd0886a362e.jpg",
+    "localPath": "public/images/uploads/blog/1dec616671a2005e4cfb6fd0886a362e.jpg",
+    "nextPublicPath": "/images/uploads/blog/1dec616671a2005e4cfb6fd0886a362e.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 49416,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/4731b4ad5fccd15b420020cd030372c7.jpg",
+    "localPath": "public/images/uploads/blog/4731b4ad5fccd15b420020cd030372c7.jpg",
+    "nextPublicPath": "/images/uploads/blog/4731b4ad5fccd15b420020cd030372c7.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 55994,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/4da8d2ee35a83607377b32c059e38435.png",
+    "localPath": "public/images/uploads/blog/4da8d2ee35a83607377b32c059e38435.png",
+    "nextPublicPath": "/images/uploads/blog/4da8d2ee35a83607377b32c059e38435.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1659992,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/66c475a5dc7c9f6925ea465e774231cd.png",
+    "localPath": "public/images/uploads/blog/66c475a5dc7c9f6925ea465e774231cd.png",
+    "nextPublicPath": "/images/uploads/blog/66c475a5dc7c9f6925ea465e774231cd.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 2192548,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/69a6aab3a99e70ec6a7384667ac35f36.jpg",
+    "localPath": "public/images/uploads/blog/69a6aab3a99e70ec6a7384667ac35f36.jpg",
+    "nextPublicPath": "/images/uploads/blog/69a6aab3a99e70ec6a7384667ac35f36.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 30958,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/7006197059df14a9c869becfbf09b8de.png",
+    "localPath": "public/images/uploads/blog/7006197059df14a9c869becfbf09b8de.png",
+    "nextPublicPath": "/images/uploads/blog/7006197059df14a9c869becfbf09b8de.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1685900,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/7247a8043ccc04a77e95a823f4335546.jpg",
+    "localPath": "public/images/uploads/blog/7247a8043ccc04a77e95a823f4335546.jpg",
+    "nextPublicPath": "/images/uploads/blog/7247a8043ccc04a77e95a823f4335546.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 54009,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/77f51792b66df8d849cd09475a4affcc.jpg",
+    "localPath": "public/images/uploads/blog/77f51792b66df8d849cd09475a4affcc.jpg",
+    "nextPublicPath": "/images/uploads/blog/77f51792b66df8d849cd09475a4affcc.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 54784,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/82ade6b5c5716be2f20c8338af583d03.jpg",
+    "localPath": "public/images/uploads/blog/82ade6b5c5716be2f20c8338af583d03.jpg",
+    "nextPublicPath": "/images/uploads/blog/82ade6b5c5716be2f20c8338af583d03.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 55569,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/9118ae15c3574bf291dc2958bdf1340a.jpg",
+    "localPath": "public/images/uploads/blog/9118ae15c3574bf291dc2958bdf1340a.jpg",
+    "nextPublicPath": "/images/uploads/blog/9118ae15c3574bf291dc2958bdf1340a.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 26240,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/9e68888604bf9766937ca44b526f9084.png",
+    "localPath": "public/images/uploads/blog/9e68888604bf9766937ca44b526f9084.png",
+    "nextPublicPath": "/images/uploads/blog/9e68888604bf9766937ca44b526f9084.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 2003074,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/9f42c6cbaccaac6880a79afc105d078b.png",
+    "localPath": "public/images/uploads/blog/9f42c6cbaccaac6880a79afc105d078b.png",
+    "nextPublicPath": "/images/uploads/blog/9f42c6cbaccaac6880a79afc105d078b.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1485490,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/a14ce320ede6e6e4e90d4e13d218289a.jpg",
+    "localPath": "public/images/uploads/blog/a14ce320ede6e6e4e90d4e13d218289a.jpg",
+    "nextPublicPath": "/images/uploads/blog/a14ce320ede6e6e4e90d4e13d218289a.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 51392,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/b74d65796318e0893b1622f4755b3c67.jpg",
+    "localPath": "public/images/uploads/blog/b74d65796318e0893b1622f4755b3c67.jpg",
+    "nextPublicPath": "/images/uploads/blog/b74d65796318e0893b1622f4755b3c67.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 22199,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/b842fd539de357144050d127dfcfe62a.jpg",
+    "localPath": "public/images/uploads/blog/b842fd539de357144050d127dfcfe62a.jpg",
+    "nextPublicPath": "/images/uploads/blog/b842fd539de357144050d127dfcfe62a.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 63189,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png",
+    "localPath": "public/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png",
+    "nextPublicPath": "/images/uploads/blog/bfc85b8876a212c2293df2899c6efb5b.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 1960219,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/c59c0120a0ed41f8c166403325de8207.jpg",
+    "localPath": "public/images/uploads/blog/c59c0120a0ed41f8c166403325de8207.jpg",
+    "nextPublicPath": "/images/uploads/blog/c59c0120a0ed41f8c166403325de8207.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 52190,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/d28f4fdfcd3524b23b32fa3eddc57ab5.jpg",
+    "localPath": "public/images/uploads/blog/d28f4fdfcd3524b23b32fa3eddc57ab5.jpg",
+    "nextPublicPath": "/images/uploads/blog/d28f4fdfcd3524b23b32fa3eddc57ab5.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 51392,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/e049d30502bf4b00e892934c36dcca64.jpg",
+    "localPath": "public/images/uploads/blog/e049d30502bf4b00e892934c36dcca64.jpg",
+    "nextPublicPath": "/images/uploads/blog/e049d30502bf4b00e892934c36dcca64.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 56116,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/e527bb4b91c7e04f34ed57d2c8df3e2f.jpg",
+    "localPath": "public/images/uploads/blog/e527bb4b91c7e04f34ed57d2c8df3e2f.jpg",
+    "nextPublicPath": "/images/uploads/blog/e527bb4b91c7e04f34ed57d2c8df3e2f.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 54991,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/eeeed23c56c50c3fc5232afcdaf3576f.jpg",
+    "localPath": "public/images/uploads/blog/eeeed23c56c50c3fc5232afcdaf3576f.jpg",
+    "nextPublicPath": "/images/uploads/blog/eeeed23c56c50c3fc5232afcdaf3576f.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 21243,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/f2e8d6007602d51235295b86c11ae0be.jpg",
+    "localPath": "public/images/uploads/blog/f2e8d6007602d51235295b86c11ae0be.jpg",
+    "nextPublicPath": "/images/uploads/blog/f2e8d6007602d51235295b86c11ae0be.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 61026,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/images/uploads/blog/f39941f4919321b7e36c14e0dff35666.jpg",
+    "localPath": "public/images/uploads/blog/f39941f4919321b7e36c14e0dff35666.jpg",
+    "nextPublicPath": "/images/uploads/blog/f39941f4919321b7e36c14e0dff35666.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 22950,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/cross-country-moving.js",
+    "localPath": "public/js/cross-country-moving.js",
+    "nextPublicPath": "/js/cross-country-moving.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 1962,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/interprovincial-routes.js",
+    "localPath": "public/js/interprovincial-routes.js",
+    "nextPublicPath": "/js/interprovincial-routes.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 5378,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-coalhurst.js",
+    "localPath": "public/js/location-coalhurst.js",
+    "nextPublicPath": "/js/location-coalhurst.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 3946,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-cold-lake.js",
+    "localPath": "public/js/location-cold-lake.js",
+    "nextPublicPath": "/js/location-cold-lake.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 1760,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-coronation.js",
+    "localPath": "public/js/location-coronation.js",
+    "nextPublicPath": "/js/location-coronation.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2925,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-crossfield.js",
+    "localPath": "public/js/location-crossfield.js",
+    "nextPublicPath": "/js/location-crossfield.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 1697,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-long-distance-movers-in-red-deer.js",
+    "localPath": "public/js/location-long-distance-movers-in-red-deer.js",
+    "nextPublicPath": "/js/location-long-distance-movers-in-red-deer.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2094,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-airdrie.js",
+    "localPath": "public/js/location-movers-in-airdrie.js",
+    "nextPublicPath": "/js/location-movers-in-airdrie.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 4628,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-athabasca.js",
+    "localPath": "public/js/location-movers-in-athabasca.js",
+    "nextPublicPath": "/js/location-movers-in-athabasca.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 4211,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-banff.js",
+    "localPath": "public/js/location-movers-in-banff.js",
+    "nextPublicPath": "/js/location-movers-in-banff.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 1794,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-barrhead.js",
+    "localPath": "public/js/location-movers-in-barrhead.js",
+    "nextPublicPath": "/js/location-movers-in-barrhead.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 1779,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-beaumont.js",
+    "localPath": "public/js/location-movers-in-beaumont.js",
+    "nextPublicPath": "/js/location-movers-in-beaumont.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 1708,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-bonnyville.js",
+    "localPath": "public/js/location-movers-in-bonnyville.js",
+    "nextPublicPath": "/js/location-movers-in-bonnyville.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2172,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-brooks.js",
+    "localPath": "public/js/location-movers-in-brooks.js",
+    "nextPublicPath": "/js/location-movers-in-brooks.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 4211,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-camrose.js",
+    "localPath": "public/js/location-movers-in-camrose.js",
+    "nextPublicPath": "/js/location-movers-in-camrose.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2305,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-canmore-ab.js",
+    "localPath": "public/js/location-movers-in-canmore-ab.js",
+    "nextPublicPath": "/js/location-movers-in-canmore-ab.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 3537,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-cardston.js",
+    "localPath": "public/js/location-movers-in-cardston.js",
+    "nextPublicPath": "/js/location-movers-in-cardston.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 4337,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-carstairs-ab.js",
+    "localPath": "public/js/location-movers-in-carstairs-ab.js",
+    "nextPublicPath": "/js/location-movers-in-carstairs-ab.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 3235,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-castor.js",
+    "localPath": "public/js/location-movers-in-castor.js",
+    "nextPublicPath": "/js/location-movers-in-castor.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 4347,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-chestermere.js",
+    "localPath": "public/js/location-movers-in-chestermere.js",
+    "nextPublicPath": "/js/location-movers-in-chestermere.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2340,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-claresholm-ab.js",
+    "localPath": "public/js/location-movers-in-claresholm-ab.js",
+    "nextPublicPath": "/js/location-movers-in-claresholm-ab.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2368,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-coaldale.js",
+    "localPath": "public/js/location-movers-in-coaldale.js",
+    "nextPublicPath": "/js/location-movers-in-coaldale.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2006,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-cochrane.js",
+    "localPath": "public/js/location-movers-in-cochrane.js",
+    "nextPublicPath": "/js/location-movers-in-cochrane.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 3972,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-high-river.js",
+    "localPath": "public/js/location-movers-in-high-river.js",
+    "nextPublicPath": "/js/location-movers-in-high-river.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 4661,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-langdon-ab.js",
+    "localPath": "public/js/location-movers-in-langdon-ab.js",
+    "nextPublicPath": "/js/location-movers-in-langdon-ab.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2908,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-leduc.js",
+    "localPath": "public/js/location-movers-in-leduc.js",
+    "nextPublicPath": "/js/location-movers-in-leduc.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 3251,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-lethbridge-ab.js",
+    "localPath": "public/js/location-movers-in-lethbridge-ab.js",
+    "nextPublicPath": "/js/location-movers-in-lethbridge-ab.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 3202,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-nanton-ab.js",
+    "localPath": "public/js/location-movers-in-nanton-ab.js",
+    "nextPublicPath": "/js/location-movers-in-nanton-ab.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2254,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-okotoks.js",
+    "localPath": "public/js/location-movers-in-okotoks.js",
+    "nextPublicPath": "/js/location-movers-in-okotoks.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2975,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-red-deer-ab.js",
+    "localPath": "public/js/location-movers-in-red-deer-ab.js",
+    "nextPublicPath": "/js/location-movers-in-red-deer-ab.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 1635,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-spruce-grove.js",
+    "localPath": "public/js/location-movers-in-spruce-grove.js",
+    "nextPublicPath": "/js/location-movers-in-spruce-grove.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 3175,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-st-albert.js",
+    "localPath": "public/js/location-movers-in-st-albert.js",
+    "nextPublicPath": "/js/location-movers-in-st-albert.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2024,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-strathmore.js",
+    "localPath": "public/js/location-movers-in-strathmore.js",
+    "nextPublicPath": "/js/location-movers-in-strathmore.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2024,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-sylvan-lake-ab.js",
+    "localPath": "public/js/location-movers-in-sylvan-lake-ab.js",
+    "nextPublicPath": "/js/location-movers-in-sylvan-lake-ab.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2624,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-vulcan.js",
+    "localPath": "public/js/location-movers-in-vulcan.js",
+    "nextPublicPath": "/js/location-movers-in-vulcan.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 303,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-wainwright.js",
+    "localPath": "public/js/location-movers-in-wainwright.js",
+    "nextPublicPath": "/js/location-movers-in-wainwright.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 303,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-westlock.js",
+    "localPath": "public/js/location-movers-in-westlock.js",
+    "nextPublicPath": "/js/location-movers-in-westlock.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 303,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-wetaskiwin.js",
+    "localPath": "public/js/location-movers-in-wetaskiwin.js",
+    "nextPublicPath": "/js/location-movers-in-wetaskiwin.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 303,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-movers-in-whitecourt.js",
+    "localPath": "public/js/location-movers-in-whitecourt.js",
+    "nextPublicPath": "/js/location-movers-in-whitecourt.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 303,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/location-packers-and-movers-in-edmonton.js",
+    "localPath": "public/js/location-packers-and-movers-in-edmonton.js",
+    "nextPublicPath": "/js/location-packers-and-movers-in-edmonton.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2656,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/long-distance-service.js",
+    "localPath": "public/js/long-distance-service.js",
+    "nextPublicPath": "/js/long-distance-service.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2583,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/main.js",
+    "localPath": "public/js/main.js",
+    "nextPublicPath": "/js/main.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 12577,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/js/testimonials-carousel.js",
+    "localPath": "public/js/testimonials-carousel.js",
+    "nextPublicPath": "/js/testimonials-carousel.js",
+    "status": 200,
+    "contentType": "application/x-javascript; charset=UTF-8",
+    "bytes": 2414,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_100_1_YU41RkJsI_0u1OoQNeIGOQ.jpg",
+    "localPath": "public/u can use imae/imgi_100_1_YU41RkJsI_0u1OoQNeIGOQ.jpg",
+    "nextPublicPath": "/u can use imae/imgi_100_1_YU41RkJsI_0u1OoQNeIGOQ.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 93892,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_20_GalaxyMoverscalgary-Work-rtit0nqyde5ogecwbz066y1h5qjtz0kfx90w6ei3uk.jpg",
+    "localPath": "public/u can use imae/imgi_20_GalaxyMoverscalgary-Work-rtit0nqyde5ogecwbz066y1h5qjtz0kfx90w6ei3uk.jpg",
+    "nextPublicPath": "/u can use imae/imgi_20_GalaxyMoverscalgary-Work-rtit0nqyde5ogecwbz066y1h5qjtz0kfx90w6ei3uk.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 1357039,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_25_galaxy-movers-work-3-2-rtit2qy1k50m97bo4vibqf2cok972suyvl7qkjem0s.jpg",
+    "localPath": "public/u can use imae/imgi_25_galaxy-movers-work-3-2-rtit2qy1k50m97bo4vibqf2cok972suyvl7qkjem0s.jpg",
+    "nextPublicPath": "/u can use imae/imgi_25_galaxy-movers-work-3-2-rtit2qy1k50m97bo4vibqf2cok972suyvl7qkjem0s.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 66258,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_28_galaxy-movers-work-in-calgary-2-1-rtit4w0t4jy4p87pmstqevm5e5palzcyi6pjx88buk.jpg",
+    "localPath": "public/u can use imae/imgi_28_galaxy-movers-work-in-calgary-2-1-rtit4w0t4jy4p87pmstqevm5e5palzcyi6pjx88buk.jpg",
+    "nextPublicPath": "/u can use imae/imgi_28_galaxy-movers-work-in-calgary-2-1-rtit4w0t4jy4p87pmstqevm5e5palzcyi6pjx88buk.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 53280,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_31_Long-Distance-Moving-and-Packing-Calgary-alberta-rtit25br6y70u672n45wn2ir0p7r5rh54m7kj6anzw.jpg",
+    "localPath": "public/u can use imae/imgi_31_Long-Distance-Moving-and-Packing-Calgary-alberta-rtit25br6y70u672n45wn2ir0p7r5rh54m7kj6anzw.jpg",
+    "nextPublicPath": "/u can use imae/imgi_31_Long-Distance-Moving-and-Packing-Calgary-alberta-rtit25br6y70u672n45wn2ir0p7r5rh54m7kj6anzw.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 41326,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_33_calgary-area-galaxy-movers-work-1-1-rtit5b285wipuzlv6zbrirtiwbn6150nw95blnm130.jpg",
+    "localPath": "public/u can use imae/imgi_33_calgary-area-galaxy-movers-work-1-1-rtit5b285wipuzlv6zbrirtiwbn6150nw95blnm130.jpg",
+    "nextPublicPath": "/u can use imae/imgi_33_calgary-area-galaxy-movers-work-1-1-rtit5b285wipuzlv6zbrirtiwbn6150nw95blnm130.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 54706,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_90_Calgary-galaxy-movers-work-1-1536x1152.jpg",
+    "localPath": "public/u can use imae/imgi_90_Calgary-galaxy-movers-work-1-1536x1152.jpg",
+    "nextPublicPath": "/u can use imae/imgi_90_Calgary-galaxy-movers-work-1-1536x1152.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 219153,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_91_How-To-Removals-Companies-Ease-The-Task-Of-Relocation.jpg",
+    "localPath": "public/u can use imae/imgi_91_How-To-Removals-Companies-Ease-The-Task-Of-Relocation.jpg",
+    "nextPublicPath": "/u can use imae/imgi_91_How-To-Removals-Companies-Ease-The-Task-Of-Relocation.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 78270,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_92_professional-mover-course-c4cdc154387c898d31fac92b5ee0e7c5.jpg",
+    "localPath": "public/u can use imae/imgi_92_professional-mover-course-c4cdc154387c898d31fac92b5ee0e7c5.jpg",
+    "nextPublicPath": "/u can use imae/imgi_92_professional-mover-course-c4cdc154387c898d31fac92b5ee0e7c5.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 67387,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_93_Residential-Moving-Company-Calgary-GalaxyMoversInc.webp",
+    "localPath": "public/u can use imae/imgi_93_Residential-Moving-Company-Calgary-GalaxyMoversInc.webp",
+    "nextPublicPath": "/u can use imae/imgi_93_Residential-Moving-Company-Calgary-GalaxyMoversInc.webp",
+    "status": 200,
+    "contentType": "image/webp",
+    "bytes": 9352,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_94_Condo-and-Apartment-Moving-GalaxyMoversInc.webp",
+    "localPath": "public/u can use imae/imgi_94_Condo-and-Apartment-Moving-GalaxyMoversInc.webp",
+    "nextPublicPath": "/u can use imae/imgi_94_Condo-and-Apartment-Moving-GalaxyMoversInc.webp",
+    "status": 200,
+    "contentType": "image/webp",
+    "bytes": 9760,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_97_Treadmill-.jpg",
+    "localPath": "public/u can use imae/imgi_97_Treadmill-.jpg",
+    "nextPublicPath": "/u can use imae/imgi_97_Treadmill-.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 16684,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_98_senior-moving.png",
+    "localPath": "public/u can use imae/imgi_98_senior-moving.png",
+    "nextPublicPath": "/u can use imae/imgi_98_senior-moving.png",
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 106084,
+    "downloaded": true
+  },
+  {
+    "url": "https://galaxymoverscalgary.ca/u%20can%20use%20imae/imgi_99_1708059691_Home-shifting.jpg",
+    "localPath": "public/u can use imae/imgi_99_1708059691_Home-shifting.jpg",
+    "nextPublicPath": "/u can use imae/imgi_99_1708059691_Home-shifting.jpg",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 144836,
+    "downloaded": true
+  }
+]

@@ -1,0 +1,688 @@
+/**
+ * Movers in Sylvan Lake AB - Galaxy Movers Calgary
+ * Scoped strictly to .sylvanlake-page
+ * Full-Width Modern Architecture & Responsive Layout
+ */
+
+.sylvanlake-page {
+    --sl-red: #da0032;
+    --sl-red-dark: #b8002a;
+    --sl-navy: #071b4d;
+    --sl-navy-dark: #051336;
+    --sl-black: #0f172a;
+    --sl-text: #475569;
+    --sl-muted: #64748b;
+    --sl-light: #f8fafc;
+    --sl-white: #ffffff;
+    --sl-border: #e2e8f0;
+
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--sl-text);
+    background: #ffffff;
+    line-height: 1.65;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.sylvanlake-page *,
+.sylvanlake-page *::before,
+.sylvanlake-page *::after {
+    box-sizing: border-box;
+}
+
+.sylvanlake-wrap {
+    width: min(1300px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.sylvanlake-page h1,
+.sylvanlake-page h2,
+.sylvanlake-page h3,
+.sylvanlake-page h4 {
+    font-family: inherit;
+    color: var(--sl-navy);
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0;
+}
+
+.sylvanlake-page p {
+    margin: 0 0 16px;
+    font-weight: 400;
+}
+
+.sylvanlake-page a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.sylvanlake-page img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* EYEBROW / BADGES */
+.sylvanlake-kicker,
+.sylvanlake-small-label {
+    display: inline-block;
+    color: var(--sl-red);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: rgba(218, 0, 50, 0.08);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.sylvanlake-title {
+    font-size: clamp(1.85rem, 2.7vw, 2.45rem);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--sl-navy);
+    margin-bottom: 14px;
+}
+
+.sylvanlake-text {
+    font-size: 1rem;
+    color: var(--sl-muted);
+    line-height: 1.65;
+}
+
+.sylvanlake-section-header {
+    max-width: 860px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+/* FULL-WIDTH SECTION SYSTEM */
+.sylvanlake-section {
+    width: 100%;
+    padding: 60px 0;
+}
+
+.sylvanlake-section--white {
+    background-color: #ffffff;
+}
+
+.sylvanlake-section--soft {
+    background-color: #f8fafc;
+}
+
+/* =========================================================
+   1. HERO SECTION (100% FULL BLEED EDGE-TO-EDGE)
+   ========================================================= */
+
+.sylvanlake-hero {
+    width: 100%;
+    padding: 75px 0 70px;
+    background: linear-gradient(125deg, #071b4d 0%, #0c2566 45%, #b8002a 100%);
+    position: relative;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.sylvanlake-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 85% 20%, rgba(218, 0, 50, 0.28) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.sylvanlake-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 950px;
+}
+
+.sylvanlake-hero .sylvanlake-kicker {
+    color: #ffd6df;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.sylvanlake-hero h1 {
+    color: #ffffff;
+    font-size: clamp(2.1rem, 3.6vw, 3.15rem);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.18;
+    margin-bottom: 18px;
+}
+
+.sylvanlake-hero-text {
+    color: #e2e8f0;
+    font-size: 1.05rem;
+    font-weight: 400;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.sylvanlake-hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 24px;
+}
+
+.sylvanlake-button-red {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 26px;
+    background: var(--sl-red);
+    color: #ffffff !important;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.sylvanlake-button-red:hover {
+    background: var(--sl-red-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(218, 0, 50, 0.3);
+}
+
+.sylvanlake-button-border {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 24px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff !important;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.sylvanlake-button-border:hover {
+    background: rgba(255, 255, 255, 0.22);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   2. H2 SECTION: CUSTOMIZED MOVING SERVICE (5 PROPERTY TYPES)
+   ========================================================= */
+
+.sylvanlake-property-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.sylvanlake-property-card {
+    background: #ffffff;
+    border: 1px solid var(--sl-border);
+    border-radius: 14px;
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.sylvanlake-property-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--sl-red);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.sylvanlake-property-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: rgba(218, 0, 50, 0.08);
+    color: var(--sl-red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.sylvanlake-property-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--sl-navy);
+    margin: 0;
+    line-height: 1.35;
+}
+
+/* =========================================================
+   3. H3 SECTION: OUR MOVING SERVICES IN SYLVAN LAKE (6 CARDS)
+   ========================================================= */
+
+.sylvanlake-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.sylvanlake-service-card {
+    background: #ffffff;
+    border: 1px solid var(--sl-border);
+    border-left: 5px solid var(--sl-red);
+    border-radius: 16px;
+    padding: 30px 24px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.03);
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.sylvanlake-service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+    border-color: rgba(218, 0, 50, 0.35);
+    border-left-color: var(--sl-red);
+}
+
+.sylvanlake-service-card__num {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--sl-red);
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.sylvanlake-service-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--sl-navy);
+    margin: 0 0 12px;
+    line-height: 1.35;
+}
+
+.sylvanlake-service-card p {
+    font-size: 0.935rem;
+    font-weight: 400;
+    color: var(--sl-text);
+    line-height: 1.65;
+    margin: 0 0 10px;
+}
+
+.sylvanlake-service-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   4. H4 SECTION: PROMO BANNER (BOOK TODAY)
+   ========================================================= */
+
+.sylvanlake-promo-banner {
+    background: linear-gradient(135deg, #071b4d 0%, #0d276b 100%);
+    border-radius: 18px;
+    padding: 42px 36px;
+    color: #ffffff;
+    box-shadow: 0 10px 30px rgba(7, 27, 77, 0.12);
+}
+
+.sylvanlake-promo-banner h2 {
+    color: #ffffff !important;
+    font-size: clamp(1.5rem, 2.3vw, 1.95rem);
+    font-weight: 700;
+    margin: 0 0 14px;
+}
+
+.sylvanlake-promo-banner p {
+    color: #cbd5e1;
+    font-size: 0.965rem;
+    line-height: 1.7;
+    margin: 0 0 16px;
+}
+
+.sylvanlake-promo-banner p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   FAQ & STICKY QUOTE FORM (SIDE-BY-SIDE)
+   ========================================================= */
+
+.sylvanlake-faq-form-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.95fr;
+    gap: 32px;
+    align-items: start;
+    margin-top: 24px;
+}
+
+.sylvanlake-faq-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sylvanlake-faq-item {
+    background: #ffffff;
+    border: 1px solid var(--sl-border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.2s ease;
+}
+
+.sylvanlake-faq-item[open] {
+    border-color: var(--sl-navy);
+    box-shadow: 0 6px 18px rgba(7, 27, 77, 0.06);
+}
+
+.sylvanlake-faq-summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 0.975rem;
+    font-weight: 600;
+    color: var(--sl-navy);
+    user-select: none;
+}
+
+.sylvanlake-faq-summary::-webkit-details-marker {
+    display: none;
+}
+
+.sylvanlake-faq-summary:hover {
+    color: var(--sl-red);
+}
+
+.sylvanlake-faq-icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: var(--sl-navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.sylvanlake-faq-item[open] .sylvanlake-faq-icon {
+    transform: rotate(180deg);
+    background: var(--sl-red);
+    color: #ffffff;
+}
+
+.sylvanlake-faq-content {
+    padding: 0 20px 18px;
+    font-size: 0.925rem;
+    font-weight: 400;
+    color: var(--sl-muted);
+    line-height: 1.6;
+}
+
+.sylvanlake-faq-content p {
+    margin: 0;
+}
+
+/* RIGHT QUOTE FORM */
+.sylvanlake-form-card {
+    background: linear-gradient(145deg, #071b4d 0%, #0d276b 100%);
+    border-radius: 18px;
+    padding: 28px 24px;
+    color: #ffffff;
+    box-shadow: 0 12px 30px rgba(7, 27, 77, 0.15);
+    position: sticky;
+    top: 90px;
+}
+
+.sylvanlake-form-card h3 {
+    margin: 0 0 6px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ffffff !important;
+}
+
+.sylvanlake-form-card p {
+    margin: 0 0 18px;
+    font-size: 0.885rem;
+    color: #cbd5e1 !important;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.sylvanlake-form-group {
+    margin-bottom: 13px;
+}
+
+.sylvanlake-form-group label {
+    display: block;
+    font-size: 0.785rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #e2e8f0;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.sylvanlake-form-group input,
+.sylvanlake-form-group textarea {
+    width: 100%;
+    padding: 10px 13px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-size: 0.925rem;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.sylvanlake-form-group input:focus,
+.sylvanlake-form-group textarea:focus {
+    outline: none;
+    border-color: var(--sl-red);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.sylvanlake-form-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--sl-red);
+    color: #ffffff;
+    border: none;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.sylvanlake-form-btn:hover {
+    background: var(--sl-red-dark);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   PROJECT GALLERY & FINAL CTA
+   ========================================================= */
+
+.sylvanlake-gallery {
+    padding: 70px 0;
+    background: #ffffff;
+}
+
+.sylvanlake-gallery-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 36px;
+}
+
+.sylvanlake-gallery-heading h2 {
+    color: var(--sl-navy);
+    font-size: clamp(1.8rem, 2.5vw, 2.3rem);
+    font-weight: 700;
+}
+
+.sylvanlake-gallery-window {
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.sylvanlake-gallery-track {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.sylvanlake-gallery-slide {
+    min-width: 100%;
+    aspect-ratio: 16 / 9;
+    position: relative;
+}
+
+.sylvanlake-gallery-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sylvanlake-gallery-caption {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    background: rgba(7, 27, 77, 0.88);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.9rem;
+}
+
+.sylvanlake-gallery-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.sylvanlake-gallery-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background: #cbd5e1;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.sylvanlake-gallery-dot.active {
+    background: var(--sl-red);
+    transform: scale(1.25);
+}
+
+.sylvanlake-final {
+    width: 100%;
+    padding: 70px 0;
+    background: var(--sl-red);
+    color: #ffffff;
+    text-align: center;
+}
+
+.sylvanlake-final-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.sylvanlake-final-content h2 {
+    color: #ffffff !important;
+    font-size: clamp(1.8rem, 2.7vw, 2.4rem);
+    margin-bottom: 14px;
+}
+
+.sylvanlake-final-content p {
+    color: #ffe4e6;
+    font-size: 1.05rem;
+    margin-bottom: 24px;
+}
+
+.sylvanlake-button-light {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 30px;
+    background: #ffffff;
+    color: var(--sl-red) !important;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.sylvanlake-button-light:hover {
+    background: #f8fafc;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1024px) {
+    .sylvanlake-property-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .sylvanlake-services-grid {
+        grid-template-columns: 1fr;
+    }
+    .sylvanlake-property-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .sylvanlake-faq-form-grid {
+        grid-template-columns: 1fr;
+    }
+    .sylvanlake-form-card {
+        position: static;
+    }
+}
+
+@media (max-width: 640px) {
+    .sylvanlake-property-grid {
+        grid-template-columns: 1fr;
+    }
+    .sylvanlake-hero {
+        padding: 50px 0 45px;
+    }
+    .sylvanlake-section {
+        padding: 45px 0;
+    }
+    .sylvanlake-hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .sylvanlake-button-red,
+    .sylvanlake-button-border {
+        width: 100%;
+        justify-content: center;
+    }
+    .sylvanlake-promo-banner {
+        padding: 28px 22px;
+    }
+}

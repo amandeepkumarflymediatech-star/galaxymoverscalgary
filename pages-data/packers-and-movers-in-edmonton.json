@@ -1,0 +1,1314 @@
+{
+  "url": "https://galaxymoverscalgary.ca/packers-and-movers-in-edmonton/",
+  "finalUrl": "https://galaxymoverscalgary.ca/packers-and-movers-in-edmonton/",
+  "route": "/packers-and-movers-in-edmonton/",
+  "slug": "packers-and-movers-in-edmonton",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Movers in Edmonton | Home & Commercial Moving Company",
+    "description": "Need movers in Edmonton, AB? Galaxy Movers Inc provides local, residential, commercial, packing and regional moving services from its Edmonton location.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/packers-and-movers-in-edmonton/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/packers-and-movers-in-edmonton/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Movers in Edmonton | Home & Commercial Moving Company",
+      "description": "Need movers in Edmonton, AB? Galaxy Movers Inc provides local, residential, commercial, packing and regional moving services from its Edmonton location.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Movers in Edmonton | Home & Commercial Moving Company",
+      "description": "Need movers in Edmonton, AB? Galaxy Movers Inc provides local, residential, commercial, packing and regional moving services from its Edmonton location.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Galaxy Movers Calgary service available in Edmonton?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Galaxy Mover is also located in Edmonton; their services are available 24 hours in Edmonton."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I send for your Edmonton moving quote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You have to send the details of both addresses, type of property, all the information about the building, the main furniture and appliances and the estimate of boxes and storage items."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you help me with a move from Edmonton to another Alberta city?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we offer services moving through the routes involving Calgary, Red Deer and other Alberta communities, and it depends on the addresses and service availability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much in advance can I book a professional moving service?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We recommend booking 2 to 4 weeks in advance if you are moving in Edmonton, but for the long-distance move, you can book over four to six weeks in advance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you move heavy items such as the piano?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, our professional team is trained in heavy item moving. We use tie-down straps and techniques to safely transport pianos and bulky furniture without damaging any of them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide full service packing and unpacking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Galaxy Movers Calgary offers all the services under one roof, whether it is packing or unpacking, as we use premium materials to pack fragile items for the protection of your precious items."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Move To Edmonton With Galaxy Movers Calgary",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "What Makes Moving To Edmonton Unique?",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Explain The Details That May Affect Your Move",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Inventory",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Access",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Packing",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Building Rules",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Schedule",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Moving Services Provided In Edmonton",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Residential Move",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Office Move",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Packing And Protective Preparation",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Storage Service",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h5",
+      "text": "What Factors Can Change The Cost Of Your Edmonton Move?",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Our Professional Movers in Edmonton at Work",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Moving Between Edmonton and Other Alberta Communities",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Plan the Complete Route",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "FAQs & Request Edmonton Quote",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Request an Edmonton Quote",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Your Stress-Free Move Starts With Galaxy Movers Calgary",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "MOVERS IN EDMONTON, AB\nMove To Edmonton With Galaxy Movers Calgary\nYour move to Edmonton can be easy if the cost of moving is based on the actual job. Based in Edmonton, Galaxy Movers Calgary provides different varieties of moving services to help you move in or move out of Edmonton, whether you need local move service to move within the city or long-distance moving service for leaving the region.\nSome customers hire us for packing services; our packing services can cover everything from a few fragile items to the whole house. If you need storage services when moving from an old home to a new home or moving from a big house to a small house, we provide storage services.\nRequest a Free Quote ↗\nCall (403) 618-9052\nEdmonton Moving Team\nWhat Makes Moving To Edmonton Unique?\nMovers in Edmonton provide a wide range of services, including home moving, office moving, or vehicle transportation. Moving is planned according to the addresses of both locations, from where to pick up and where to deliver. If your home or office is at height, then you may have to book an elevator and special loading area timing, while a detached home move may involve garages, basement or outdoor items. If you are moving from Edmonton to Calgary, Red Deer or another Alberta community, then it will be helpful to share the full route and destination details with movers from the beginning.\nExplain The Details That May Affect Your Move\nBefore asking the cost of moving, it is good to collect total information about the move, which can change the amount of time, equipment and preparation that is required for your move.\n01\nInventory\nMake an exact list of big items such as:\nFurniture\nElectronic appliances\nGarage Items\nStorage Items\nBoxes\n02\nAccess\nExplain us:\nStairs\nElevators\nHallways\nNarrow entries\nLong carriers\n03\nPacking\nBefore hiring, confirm whether you are packing yourself or need professional packers to save your time and effort.\n04\nBuilding Rules\nShare the details of the building where you are living, such as:\nElevator booking\nLoading rules\nBuilding time restrictions\n05\nSchedule\nProvide the full details, such as your preferred moving date and any important timing you wish to move.\nMoving Services Provided In Edmonton\nComprehensive relocation solutions tailored to your household, business, and storage requirements:\nResidential Move\nWe provide house moving or apartment moving. If you are thinking of moving your house to an apartment, our expert team can help to make your move easy and stress-free. We have trained our team to pack all the stuff that you want to take with you, as the team reaches your place before the moving date and packs your stuff in multiple layers. In addition, we use premium quality material to pack fragile items to protect them from any damage. In a residential move, your furniture, electronic items such as televisions, fridges, and kitchen essentials are all loaded by our experienced team.\nOffice Move\nWe also provide office or business moving; if you are moving your office, just share all the details such as preferred date and time. If you want to move your belongings on Sunday or another holiday, you can share with us the time window, as we can plan relocation according to your working schedule. By hiring professional movers, you do not have to worry about your electronic devices such as PCs or laptops, chargers and any essential papers. We use reusable plastic boxes to protect your expensive items from rain or any other mishap during transportation.\nPacking And Protective Preparation\nIf you need help with the protection of fragile items or other specific belongings, then inform us beforehand, so that our team can plan the moving service accordingly.\nStorage Service\nIf you are reconstructing your house or office, or during shifting from one home to another, your belongings are left out, and you need space for storage. We provide warehouses to store your belongings, so you can store your extra stuff until your house is ready.\nWhat Factors Can Change The Cost Of Your Edmonton Move?\nClear understanding of key price variables ensures accurate planning and zero surprise costs on moving day:\n01\nPickup and delivery access\n02\nDistance between two addresses\n03\nLarger and fragile items\n04\nPicking or preparation requested\n05\nTiming or building restrictions\nOur Professional Movers in Edmonton at Work\nTake a closer look at moving projects handled by our Edmonton team,\nfrom careful packing and loading to residential and commercial\nrelocations.\n←\n→\nMoving Between Edmonton and Other Alberta Communities\nMoves involving Edmonton can connect with Calgary, Red Deer and\nother Alberta communities. For a regional move, share the complete\npickup and destination details from the start.\nThis allows the route, travel time, inventory and delivery access\nto be considered as one coordinated job.\nPlan the Complete Route\nThe useful information is the complete route, inventory and access\nat both ends of the move.\nEdmonton\nAlberta\nDiscuss Your Move ↗\nCommon Questions & Instant Booking\nFAQs & Request Edmonton Quote\nEverything you need to know about our Edmonton moving services, plus an instant online quote form:\nIs Galaxy Movers Calgary service available in Edmonton?\n▼\nYes, Galaxy Mover is also located in Edmonton; their services are available 24 hours in Edmonton.\nWhat should I send for your Edmonton moving quote?\n▼\nYou have to send the details of both addresses, type of property, all the information about the building, the main furniture and appliances and the estimate of boxes and storage items.\nCan you help me with a move from Edmonton to another Alberta city?\n▼\nYes, we offer services moving through the routes involving Calgary, Red Deer and other Alberta communities, and it depends on the addresses and service availability.\nHow much in advance can I book a professional moving service?\n▼\nWe recommend booking 2 to 4 weeks in advance if you are moving in Edmonton, but for the long-distance move, you can book over four to six weeks in advance.\nCan you move heavy items such as the piano?\n▼\nYes, our professional team is trained in heavy item moving. We use tie-down straps and techniques to safely transport pianos and bulky furniture without damaging any of them.\nDo you provide full service packing and unpacking?\n▼\nYes, Galaxy Movers Calgary offers all the services under one roof, whether it is packing or unpacking, as we use premium materials to pack fragile items for the protection of your precious items.\nRequest an Edmonton Quote\nFill out the details below and our Edmonton dispatch team will provide an accurate, transparent moving estimate.\nCompany Website\nWebsite URL\nFax Number\nYour Name *\nPhone Number *\nEmail Address *\nService Type\nMove Details & Preferred Date *\nGet Free Moving Quote ↗\nYour Stress-Free Move Starts With Galaxy Movers Calgary\nPlanning a move in or from Edmonton? Send your pickup and destination,\npreferred date, property type and main inventory, or call our Edmonton\nlocation to request a quote based on the actual job.\nGet Free Quote Now ↗",
+  "contentHtml": "\n\n    <!-- HERO -->\n    <section class=\"edm-hero\">\n        <div class=\"edm-wrap edm-hero-grid\">\n            <div>\n                <span class=\"edm-kicker\">MOVERS IN EDMONTON, AB</span>\n                <h1>Move To Edmonton With Galaxy Movers Calgary</h1>\n                <p>\n                    Your move to Edmonton can be easy if the cost of moving is based on the actual job. Based in Edmonton, Galaxy Movers Calgary provides different varieties of moving services to help you move in or move out of Edmonton, whether you need local move service to move within the city or long-distance moving service for leaving the region.\n                </p>\n                <p style=\"margin-top: 10px; color: #cbd5e1; font-size: 0.95rem;\">\n                    Some customers hire us for packing services; our packing services can cover everything from a few fragile items to the whole house. If you need storage services when moving from an old home to a new home or moving from a big house to a small house, we provide storage services.\n                </p>\n                <div class=\"edm-hero-actions\" style=\"margin-top: 24px; display: flex; gap: 14px; flex-wrap: wrap;\">\n                    <a href=\"#edmonton-quote-form\" class=\"edm-btn-main\">\n                        Request a Free Quote ↗\n                    </a>\n                    <a href=\"tel:4036189052\" class=\"edm-btn-main\" style=\"background: transparent; border: 2px solid rgba(255,255,255,0.3); color: #fff;\">\n                        Call (403) 618-9052\n                    </a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- H2: WHAT MAKES MOVING TO EDMONTON UNIQUE -->\n    <section class=\"edm-section edm-intro\">\n        <div class=\"edm-wrap edm-intro-layout\">\n            <div class=\"edm-intro-image\">\n                <img src=\"/images/locations/packers-and-movers-in-edmonton/long-distance-movers-edmonton-ab-04-1-1024x768.jpg\" alt=\"Galaxy Movers team standing by a moving truck in Edmonton\">\n                <div class=\"edm-image-label\">Edmonton Moving Team</div>\n            </div>\n\n            <div>\n                <h2>What Makes Moving To Edmonton Unique?</h2>\n                <p>\n                    Movers in Edmonton provide a wide range of services, including home moving, office moving, or vehicle transportation. Moving is planned according to the addresses of both locations, from where to pick up and where to deliver. If your home or office is at height, then you may have to book an elevator and special loading area timing, while a detached home move may involve garages, basement or outdoor items. If you are moving from Edmonton to Calgary, Red Deer or another Alberta community, then it will be helpful to share the full route and destination details with movers from the beginning.\n                </p>\n            </div>\n        </div>\n    </section>\n\n    <!-- H3: EXPLAIN THE DETAILS THAT MAY AFFECT YOUR MOVE -->\n    <section class=\"edm-section edm-details\" style=\"background: #f8fafc;\">\n        <div class=\"edm-wrap\">\n            <div class=\"edm-details-head\">\n                <h2>Explain The Details That May Affect Your Move</h2>\n                <p>\n                    Before asking the cost of moving, it is good to collect total information about the move, which can change the amount of time, equipment and preparation that is required for your move.\n                </p>\n            </div>\n\n            <div class=\"edm-detail-grid\">\n                <!-- Inventory -->\n                <div class=\"edm-detail-item\">\n                    <span class=\"edm-detail-number\">01</span>\n                    <h3>Inventory</h3>\n                    <p>Make an exact list of big items such as:</p>\n                    <ul class=\"edm-sub-list\">\n                        <li>Furniture</li>\n                        <li>Electronic appliances</li>\n                        <li>Garage Items</li>\n                        <li>Storage Items</li>\n                        <li>Boxes</li>\n                    </ul>\n                </div>\n\n                <!-- Access -->\n                <div class=\"edm-detail-item\">\n                    <span class=\"edm-detail-number\">02</span>\n                    <h3>Access</h3>\n                    <p>Explain us:</p>\n                    <ul class=\"edm-sub-list\">\n                        <li>Stairs</li>\n                        <li>Elevators</li>\n                        <li>Hallways</li>\n                        <li>Narrow entries</li>\n                        <li>Long carriers</li>\n                    </ul>\n                </div>\n\n                <!-- Packing -->\n                <div class=\"edm-detail-item\">\n                    <span class=\"edm-detail-number\">03</span>\n                    <h3>Packing</h3>\n                    <p>Before hiring, confirm whether you are packing yourself or need professional packers to save your time and effort.</p>\n                </div>\n\n                <!-- Building Rules -->\n                <div class=\"edm-detail-item\">\n                    <span class=\"edm-detail-number\">04</span>\n                    <h3>Building Rules</h3>\n                    <p>Share the details of the building where you are living, such as:</p>\n                    <ul class=\"edm-sub-list\">\n                        <li>Elevator booking</li>\n                        <li>Loading rules</li>\n                        <li>Building time restrictions</li>\n                    </ul>\n                </div>\n\n                <!-- Schedule -->\n                <div class=\"edm-detail-item\">\n                    <span class=\"edm-detail-number\">05</span>\n                    <h3>Schedule</h3>\n                    <p>Provide the full details, such as your preferred moving date and any important timing you wish to move.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- H4: MOVING SERVICES PROVIDED IN EDMONTON -->\n    <section class=\"edm-section edm-services\">\n        <div class=\"edm-wrap\">\n            <div class=\"edm-services-header\">\n                <div>\n                    <h2>Moving Services Provided In Edmonton</h2>\n                </div>\n                <p>\n                    Comprehensive relocation solutions tailored to your household, business, and storage requirements:\n                </p>\n            </div>\n\n            <div class=\"edm-service-list\">\n                <article class=\"edm-service-box\">\n                    <h3>Residential Move</h3>\n                    <p>\n                        We provide house moving or apartment moving. If you are thinking of moving your house to an apartment, our expert team can help to make your move easy and stress-free. We have trained our team to pack all the stuff that you want to take with you, as the team reaches your place before the moving date and packs your stuff in multiple layers. In addition, we use premium quality material to pack fragile items to protect them from any damage. In a residential move, your furniture, electronic items such as televisions, fridges, and kitchen essentials are all loaded by our experienced team.\n                    </p>\n                </article>\n\n                <article class=\"edm-service-box\">\n                    <h3>Office Move</h3>\n                    <p>\n                        We also provide office or business moving; if you are moving your office, just share all the details such as preferred date and time. If you want to move your belongings on Sunday or another holiday, you can share with us the time window, as we can plan relocation according to your working schedule. By hiring professional movers, you do not have to worry about your electronic devices such as PCs or laptops, chargers and any essential papers. We use reusable plastic boxes to protect your expensive items from rain or any other mishap during transportation.\n                    </p>\n                </article>\n\n                <article class=\"edm-service-box\">\n                    <h3>Packing And Protective Preparation</h3>\n                    <p>\n                        If you need help with the protection of fragile items or other specific belongings, then inform us beforehand, so that our team can plan the moving service accordingly.\n                    </p>\n                </article>\n\n                <article class=\"edm-service-box\">\n                    <h3>Storage Service</h3>\n                    <p>\n                        If you are reconstructing your house or office, or during shifting from one home to another, your belongings are left out, and you need space for storage. We provide warehouses to store your belongings, so you can store your extra stuff until your house is ready.\n                    </p>\n                </article>\n            </div>\n        </div>\n    </section>\n\n    <!-- H5: WHAT FACTORS CAN CHANGE THE COST OF YOUR EDMONTON MOVE -->\n    <section class=\"edm-section edm-cost\" style=\"background: #f8fafc;\">\n        <div class=\"edm-wrap edm-cost-layout\">\n            <div>\n                <h5 style=\"font-size: 1.85rem; font-weight: 700; color: #151515; margin: 0 0 12px; line-height: 1.25;\">What Factors Can Change The Cost Of Your Edmonton Move?</h5>\n                <p style=\"color: #000000 !important; font-weight: 500;\">\n                    Clear understanding of key price variables ensures accurate planning and zero surprise costs on moving day:\n                </p>\n            </div>\n\n            <div class=\"edm-cost-list\">\n                <div class=\"edm-cost-point\">\n                    <span>01</span>\n                    <p>Pickup and delivery access</p>\n                </div>\n\n                <div class=\"edm-cost-point\">\n                    <span>02</span>\n                    <p>Distance between two addresses</p>\n                </div>\n\n                <div class=\"edm-cost-point\">\n                    <span>03</span>\n                    <p>Larger and fragile items</p>\n                </div>\n\n                <div class=\"edm-cost-point\">\n                    <span>04</span>\n                    <p>Picking or preparation requested</p>\n                </div>\n\n                <div class=\"edm-cost-point\">\n                    <span>05</span>\n                    <p>Timing or building restrictions</p>\n                </div>\n            </div>\n        </div>\n    </section>\n    \n\n<!-- Edmonton Google Map Section -->\n<section class=\"map-section\">\n    <div class=\"map-container\">\n        <iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2370.929153284265!2d-113.50189569999999!3d53.541179199999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53a023c07828599b%3A0xfe15acaf8360ea3a!2sGalaxy%20Movers%20Inc%20-%20Best%20Packers%20%26%20Movers%20in%20Edmonton%2C%20Local%20Movers%2C%20Commercial%20Movers%2C%20House%20Movers!5e0!3m2!1sen!2sin!4v1792048286336!5m2!1sen!2sin\" width=\"100%\" height=\"450\" style=\"border: 0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\">\n        </iframe>\n    </div>\n</section>\n\n\n<style>\n/* Google Map Section */\n.map-section {\n    width: 100%;\n    padding: 40px 20px;\n    box-sizing: border-box;\n}\n\n.map-container {\n    width: 100%;\n    max-width: 1300px;\n    margin: 0 auto;\n    border-radius: 15px;\n    overflow: hidden;\n    line-height: 0;\n}\n\n.map-container iframe {\n    display: block;\n    width: 100%;\n    height: 450px;\n    border: none;\n}\n\n/* Mobile Responsive */\n@media (max-width: 767px) {\n    .map-section {\n        padding: 25px 15px;\n    }\n\n    .map-container iframe {\n        height: 320px;\n    }\n}\n</style>\n\n    <!-- GALLERY (RETAINED) -->\n    <section class=\"edm-section edm-gallery\">\n        <div class=\"edm-wrap\">\n            <div class=\"edm-gallery-header\">\n                <h2>Our Professional Movers in Edmonton at Work</h2>\n                <p>\n                    Take a closer look at moving projects handled by our Edmonton team,\n                    from careful packing and loading to residential and commercial\n                    relocations.\n                </p>\n            </div>\n\n            <div class=\"edm-slider\" id=\"edmontonSlider\">\n                <div class=\"edm-slider-track\">\n                    <div class=\"edm-slide\">\n                        <img src=\"/images/locations/packers-and-movers-in-edmonton/moving-company-edmonton-ab-05-1.jpg\" alt=\"Movers packing and loading furniture in Edmonton\">\n                    </div>\n                    <div class=\"edm-slide\">\n                        <img src=\"/images/locations/packers-and-movers-in-edmonton/moving-project-edmonton-ab-09-1.jpg\" alt=\"Packed moving boxes and supplies prepared for an Edmonton relocation\">\n                    </div>\n                    <div class=\"edm-slide\">\n                        <img src=\"/images/locations/packers-and-movers-in-edmonton/moving-services-edmonton-ab-06-1.jpg\" alt=\"Galaxy Movers promotional setup in Edmonton\">\n                    </div>\n                    <div class=\"edm-slide\">\n                        <img src=\"/images/locations/packers-and-movers-in-edmonton/moving-team-edmonton-ab-08-1.jpg\" alt=\"Galaxy Movers truck and moving team in Edmonton\">\n                    </div>\n                </div>\n\n                <div class=\"edm-slider-controls\">\n                    <button class=\"edm-slider-arrow\" id=\"edmPrev\" aria-label=\"Previous image\">\n                        ←\n                    </button>\n                    <div class=\"edm-dots\">\n                        <button class=\"edm-dot active\" data-slide=\"0\" aria-label=\"Slide 1\"></button>\n                        <button class=\"edm-dot\" data-slide=\"1\" aria-label=\"Slide 2\"></button>\n                        <button class=\"edm-dot\" data-slide=\"2\" aria-label=\"Slide 3\"></button>\n                        <button class=\"edm-dot\" data-slide=\"3\" aria-label=\"Slide 4\"></button>\n                    </div>\n                    <button class=\"edm-slider-arrow\" id=\"edmNext\" aria-label=\"Next image\">\n                        →\n                    </button>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- REGIONAL ROUTE (RETAINED) -->\n    <section class=\"edm-section edm-regional\" style=\"background: #f8fafc;\">\n        <div class=\"edm-wrap edm-regional-layout\">\n            <div>\n                <h2>Moving Between Edmonton and Other Alberta Communities</h2>\n                <p>\n                    Moves involving Edmonton can connect with Calgary, Red Deer and\n                    other Alberta communities. For a regional move, share the complete\n                    pickup and destination details from the start.\n                </p>\n                <p>\n                    This allows the route, travel time, inventory and delivery access\n                    to be considered as one coordinated job.\n                </p>\n            </div>\n\n            <div class=\"edm-regional-card\">\n                <h3>Plan the Complete Route</h3>\n                <p>\n                    The useful information is the complete route, inventory and access\n                    at both ends of the move.\n                </p>\n                <div class=\"edm-route\">\n                    <span>Edmonton</span>\n                    <div class=\"edm-route-line\"></div>\n                    <span>Alberta</span>\n                </div>\n                <a href=\"#edmonton-quote-form\" class=\"edm-btn-main\">\n                    Discuss Your Move ↗\n                </a>\n            </div>\n        </div>\n    </section>\n\n    <!-- FAQS & INTERACTIVE FORM SECTION -->\n    <section class=\"edm-section edm-faq\" id=\"edmonton-quote-form\">\n        <div class=\"edm-wrap\">\n            <div style=\"margin-bottom: 24px;\">\n                <span class=\"edm-kicker\" style=\"color: #da0032; font-weight: 800; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.08em;\">Common Questions &amp; Instant Booking</span>\n                <h2 style=\"font-size: 2rem; color: #151515; margin: 6px 0 8px;\">FAQs &amp; Request Edmonton Quote</h2>\n                <p style=\"color: #64748b; margin: 0;\">Everything you need to know about our Edmonton moving services, plus an instant online quote form:</p>\n            </div>\n\n            <div class=\"edm-faq-form-layout\">\n                <!-- FAQS ACCORDION -->\n                <div class=\"edm-faq-list-col\">\n                    <!-- FAQ 1 -->\n                    <details class=\"edm-faq-card\" open=\"\">\n                        <summary class=\"edm-faq-sum\">\n                            <span>Is Galaxy Movers Calgary service available in Edmonton?</span>\n                            <span class=\"edm-faq-sum-icon\" aria-hidden=\"true\">▼</span>\n                        </summary>\n                        <div class=\"edm-faq-body\">\n                            <p>Yes, Galaxy Mover is also located in Edmonton; their services are available 24 hours in Edmonton.</p>\n                        </div>\n                    </details>\n\n                    <!-- FAQ 2 -->\n                    <details class=\"edm-faq-card\">\n                        <summary class=\"edm-faq-sum\">\n                            <span>What should I send for your Edmonton moving quote?</span>\n                            <span class=\"edm-faq-sum-icon\" aria-hidden=\"true\">▼</span>\n                        </summary>\n                        <div class=\"edm-faq-body\">\n                            <p>You have to send the details of both addresses, type of property, all the information about the building, the main furniture and appliances and the estimate of boxes and storage items.</p>\n                        </div>\n                    </details>\n\n                    <!-- FAQ 3 -->\n                    <details class=\"edm-faq-card\">\n                        <summary class=\"edm-faq-sum\">\n                            <span>Can you help me with a move from Edmonton to another Alberta city?</span>\n                            <span class=\"edm-faq-sum-icon\" aria-hidden=\"true\">▼</span>\n                        </summary>\n                        <div class=\"edm-faq-body\">\n                            <p>Yes, we offer services moving through the routes involving Calgary, Red Deer and other Alberta communities, and it depends on the addresses and service availability.</p>\n                        </div>\n                    </details>\n\n                    <!-- FAQ 4 -->\n                    <details class=\"edm-faq-card\">\n                        <summary class=\"edm-faq-sum\">\n                            <span>How much in advance can I book a professional moving service?</span>\n                            <span class=\"edm-faq-sum-icon\" aria-hidden=\"true\">▼</span>\n                        </summary>\n                        <div class=\"edm-faq-body\">\n                            <p>We recommend booking 2 to 4 weeks in advance if you are moving in Edmonton, but for the long-distance move, you can book over four to six weeks in advance.</p>\n                        </div>\n                    </details>\n\n                    <!-- FAQ 5 -->\n                    <details class=\"edm-faq-card\">\n                        <summary class=\"edm-faq-sum\">\n                            <span>Can you move heavy items such as the piano?</span>\n                            <span class=\"edm-faq-sum-icon\" aria-hidden=\"true\">▼</span>\n                        </summary>\n                        <div class=\"edm-faq-body\">\n                            <p>Yes, our professional team is trained in heavy item moving. We use tie-down straps and techniques to safely transport pianos and bulky furniture without damaging any of them.</p>\n                        </div>\n                    </details>\n\n                    <!-- FAQ 6 -->\n                    <details class=\"edm-faq-card\">\n                        <summary class=\"edm-faq-sum\">\n                            <span>Do you provide full service packing and unpacking?</span>\n                            <span class=\"edm-faq-sum-icon\" aria-hidden=\"true\">▼</span>\n                        </summary>\n                        <div class=\"edm-faq-body\">\n                            <p>Yes, Galaxy Movers Calgary offers all the services under one roof, whether it is packing or unpacking, as we use premium materials to pack fragile items for the protection of your precious items.</p>\n                        </div>\n                    </details>\n                </div>\n\n                <!-- RIGHT SIDE FORM CARD -->\n                <div class=\"edm-quote-card\">\n                    <h3>Request an Edmonton Quote</h3>\n                    <p>Fill out the details below and our Edmonton dispatch team will provide an accurate, transparent moving estimate.</p>\n\n                    \n                    \n                    <form method=\"post\" action=\"#edmonton-quote-form\">\n                            <!-- Anti-spam Honeypot & Timestamp -->\n                            <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                                <label for=\"company_website_url\">Company Website</label>\n                                <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"website_url\">Website URL</label>\n                                <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"fax_number\">Fax Number</label>\n                                <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                            </div>\n                            <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703778\">\n                        <input type=\"hidden\" name=\"quote_submit\" value=\"1\">\n                        \n                        <div class=\"edm-form-field\">\n                            <label for=\"edm_name\">Your Name *</label>\n                            <input type=\"text\" id=\"edm_name\" name=\"name\" value=\"\" placeholder=\"Enter your full name\" required=\"\">\n                        </div>\n\n                        <div class=\"edm-form-field\">\n                            <label for=\"edm_phone\">Phone Number *</label>\n                            <input type=\"tel\" id=\"edm_phone\" name=\"phone\" value=\"\" placeholder=\"(403) 000-0000\" required=\"\">\n                        </div>\n\n                        <div class=\"edm-form-field\">\n                            <label for=\"edm_email\">Email Address *</label>\n                            <input type=\"email\" id=\"edm_email\" name=\"email\" value=\"\" placeholder=\"name@example.com\" required=\"\">\n                        </div>\n\n                        <div class=\"edm-form-field\">\n                            <label for=\"edm_subject\">Service Type</label>\n                            <input type=\"text\" id=\"edm_subject\" name=\"subject\" value=\"\" placeholder=\"Residential, Office, Packing, Storage...\">\n                        </div>\n\n                        <div class=\"edm-form-field\">\n                            <label for=\"edm_message\">Move Details &amp; Preferred Date *</label>\n                            <textarea id=\"edm_message\" name=\"message\" rows=\"3\" placeholder=\"Addresses, property type, elevator/stairs, major items...\" required=\"\"></textarea>\n                        </div>\n\n                        <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" class=\"edm-form-submit-btn\">\n                            Get Free Moving Quote ↗\n                        </button>\n                    </form>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- FINAL CTA -->\n    <section class=\"edm-final-cta\">\n        <div class=\"edm-wrap\">\n            <h2>Your Stress-Free Move Starts With Galaxy Movers Calgary</h2>\n            <p>\n                Planning a move in or from Edmonton? Send your pickup and destination,\n                preferred date, property type and main inventory, or call our Edmonton\n                location to request a quote based on the actual job.\n            </p>\n            <a href=\"#edmonton-quote-form\" class=\"edm-btn-light\">\n                Get Free Quote Now ↗\n            </a>\n        </div>\n    </section>\n\n    <!-- Structured FAQ Schema -->\n    <script type=\"application/ld+json\">\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"FAQPage\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Is Galaxy Movers Calgary service available in Edmonton?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes, Galaxy Mover is also located in Edmonton; their services are available 24 hours in Edmonton.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"What should I send for your Edmonton moving quote?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"You have to send the details of both addresses, type of property, all the information about the building, the main furniture and appliances and the estimate of boxes and storage items.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Can you help me with a move from Edmonton to another Alberta city?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes, we offer services moving through the routes involving Calgary, Red Deer and other Alberta communities, and it depends on the addresses and service availability.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"How much in advance can I book a professional moving service?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"We recommend booking 2 to 4 weeks in advance if you are moving in Edmonton, but for the long-distance move, you can book over four to six weeks in advance.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Can you move heavy items such as the piano?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes, our professional team is trained in heavy item moving. We use tie-down straps and techniques to safely transport pianos and bulky furniture without damaging any of them.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Do you provide full service packing and unpacking?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes, Galaxy Movers Calgary offers all the services under one roof, whether it is packing or unpacking, as we use premium materials to pack fragile items for the protection of your precious items.\"\n          }\n        }\n      ]\n    }\n    </script>\n\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/packers-and-movers-in-edmonton/long-distance-movers-edmonton-ab-04-1-1024x768.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/long-distance-movers-edmonton-ab-04-1-1024x768.jpg",
+      "localPath": "/images/locations/packers-and-movers-in-edmonton/long-distance-movers-edmonton-ab-04-1-1024x768.jpg",
+      "alt": "Galaxy Movers team standing by a moving truck in Edmonton",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/packers-and-movers-in-edmonton/moving-company-edmonton-ab-05-1.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/moving-company-edmonton-ab-05-1.jpg",
+      "localPath": "/images/locations/packers-and-movers-in-edmonton/moving-company-edmonton-ab-05-1.jpg",
+      "alt": "Movers packing and loading furniture in Edmonton",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/packers-and-movers-in-edmonton/moving-project-edmonton-ab-09-1.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/moving-project-edmonton-ab-09-1.jpg",
+      "localPath": "/images/locations/packers-and-movers-in-edmonton/moving-project-edmonton-ab-09-1.jpg",
+      "alt": "Packed moving boxes and supplies prepared for an Edmonton relocation",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/packers-and-movers-in-edmonton/moving-services-edmonton-ab-06-1.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/moving-services-edmonton-ab-06-1.jpg",
+      "localPath": "/images/locations/packers-and-movers-in-edmonton/moving-services-edmonton-ab-06-1.jpg",
+      "alt": "Galaxy Movers promotional setup in Edmonton",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/packers-and-movers-in-edmonton/moving-team-edmonton-ab-08-1.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/packers-and-movers-in-edmonton/moving-team-edmonton-ab-08-1.jpg",
+      "localPath": "/images/locations/packers-and-movers-in-edmonton/moving-team-edmonton-ab-08-1.jpg",
+      "alt": "Galaxy Movers truck and moving team in Edmonton",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [
+    {
+      "id": null,
+      "className": null,
+      "action": "#edmonton-quote-form",
+      "method": "post",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "company_website_url",
+          "id": "company_website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "website_url",
+          "id": "website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "fax_number",
+          "id": "fax_number",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "form_timestamp",
+          "id": null,
+          "type": "hidden",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "quote_submit",
+          "id": null,
+          "type": "hidden",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "name",
+          "id": "edm_name",
+          "type": "text",
+          "placeholder": "Enter your full name",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "phone",
+          "id": "edm_phone",
+          "type": "tel",
+          "placeholder": "(403) 000-0000",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "email",
+          "id": "edm_email",
+          "type": "email",
+          "placeholder": "name@example.com",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "subject",
+          "id": "edm_subject",
+          "type": "text",
+          "placeholder": "Residential, Office, Packing, Storage...",
+          "required": false
+        },
+        {
+          "tag": "textarea",
+          "name": "message",
+          "id": "edm_message",
+          "type": null,
+          "placeholder": "Addresses, property type, elevator/stairs, major items...",
+          "required": true
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "submit",
+          "placeholder": null,
+          "required": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "#edmonton-quote-form",
+      "text": "Request a Free Quote ↗"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call (403) 618-9052"
+    },
+    {
+      "href": "#edmonton-quote-form",
+      "text": "Discuss Your Move ↗"
+    },
+    {
+      "href": "#edmonton-quote-form",
+      "text": "Get Free Quote Now ↗"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/location-packers-and-movers-in-edmonton.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/location-packers-and-movers-in-edmonton.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "src": "/js/location-packers-and-movers-in-edmonton.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/location-packers-and-movers-in-edmonton.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

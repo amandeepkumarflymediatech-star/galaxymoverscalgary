@@ -1,0 +1,1308 @@
+{
+  "url": "https://galaxymoverscalgary.ca/piano-moving/",
+  "finalUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+  "route": "/piano-moving/",
+  "slug": "piano-moving",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Professional Piano Moving & Movers Calgary, Alberta",
+    "description": "Professional piano movers for local and long-distance piano transport, removal, and delivery in Calgary, Alberta. Call today!",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/piano-moving/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/piano-moving/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Professional Piano Moving & Movers Calgary, Alberta",
+      "description": "Professional piano movers for local and long-distance piano transport, removal, and delivery in Calgary, Alberta. Call today!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Professional Piano Moving & Movers Calgary, Alberta",
+      "description": "Professional piano movers for local and long-distance piano transport, removal, and delivery in Calgary, Alberta. Call today!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is your piano moving service also capable of long-distance moves or not?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we do help with moving your piano over long distances as well, being extra careful and attentive towards its parts protection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you implement your moving strategy when it comes to piano moving from stairs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our moving strategies are flexible according to the size of the stairs; however, in general, we make sure to use the back harness for distributing the weight evenly and protecting the piano."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What factors would affect the piano moving cost in Calgary?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Different obstacles, such as stairs, and the particular moving distance that needs to be covered are crucial factors affecting its moving costs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are 2-3 crew members sufficient for piano moving or not?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For a safe piano moving process, usually 2-6 crew members are required to handle the piano carefully."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a separate piano moving service, or is it included in house removal services?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, piano moving services are not included under house removal services and are mainly considered as an additional service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does piano moving take an entire single day or a few hours only?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A piano move can be completed within one to four hours in a single day, including the planning, disassembling and loading it securely."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I start booking the piano movers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can start booking the piano movers approximately two to four weeks in advance for a local move; however, for long-distance moves, booking the professionals six to nine weeks in advance is crucial."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Precise Moving Services For The Most Valuable Instrument – Your Grand Piano!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Securing Your Investment: Why Professional Help Matters Here!",
+      "id": null,
+      "className": "piano-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Zero in on the use of specialized equipment!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Strategies for injury prevention!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Strong instrument protection!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Includes insurance coverage!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Property remains protected from damage!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Us In Action: Our Step-by-Step Moving Process!",
+      "id": null,
+      "className": "piano-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Moving plan & preparation",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Disassembling & wrapping",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Loading & transporting",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Unloading & reassembling",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Why choose us: Your piano deserves more than a shift",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Conclusion – Take your tunes anywhere you need:",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions & Free Quote",
+      "id": null,
+      "className": "piano-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Get an Instant Piano Quote",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Moving Work Completed In Calgary, AB",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Piano Movers Calgary • Professional Piano Movers\nPrecise Moving Services For The Most Valuable Instrument – Your Grand Piano!\nThe practice of moving a piano is not as similar to moving heavy furniture, as it requires high expertise and finesse and an understanding of how the piano should be handled. This is one of the major reasons why we, Galaxy Movers Calgary, have strong and dedicated moving experts who are knowledgeable about piano moving services, including delicate handling. Whether you have an upright piano, baby piano, or grand piano, a seamless moving plan starts with disassembling its parts. Disassembling the piano parts before a move is crucial to prevent damage to the strings, keys and hammers; otherwise, the melodious sound can get affected.\nA piano is not a mere instrument if you are emotionally connected with it; in fact, it's a cherished possession for you! This is the reason why it needs experienced piano movers in Calgary to get it transported to the new place safely.\nGet Free Piano Quote\nCall (403) 618-9052\n“The specific design, purpose and structure of our piano moving services have the sole aim of assuring you peace of mind\"!\nProfessional Piano Movers\nSecuring Your Investment: Why Professional Help Matters Here!\nIf we compare DIY vs. professional piano moving services, the higher risk of damage is with the DIY option, including the lack of a moving strategy and pre-move plan. This is why the professionals who help with piano moving services stand out in terms of providing a strong move plan and strategy to prevent damage to any part of the piano.\nZero in on the use of specialized equipment!\nA thorough understanding of handling a piano during transit includes the use of specialized equipment such as piano dollies, protective padding and piano skids for moving a piano damage-free.\nStrategies for injury prevention!\nWith a wise approach towards piano moving, we make sure that during the piano moving process, the risk of injuries is reduced, especially during narrow pathways, doors and stairs. Walls, floors and doorways also remain protected during the piano move, which can prevent any chaos.\nStrong instrument protection!\nWhen you decide to pack and move your piano all by yourself, inadequate knowledge might damage some part of it; however, choosing professionals with knowledge and experience can make a big difference in terms of gentle handling and protecting the hammers and strings.\nIncludes insurance coverage!\nThrough the dedicated liability provided by the professional movers, the stress of any damage during piano moving is reduced, thus assuring you peace of mind.\nProperty remains protected from damage!\nDuring the piano moving services, focusing entirely on piano protection is not the only chief concern of the professionals. In fact, they ensure that all the property surrounding the piano, including walls and hardwood floors, is protected.\nProven Methodology\nUs In Action: Our Step-by-Step Moving Process!\nOne of the positive traits of professional movers is that their moving process is incomplete without a curated move plan!\n01\nMoving plan & preparation\nThe first and foremost step of the professional movers includes a precise move plan, including the analysis of the doors, entryways and the exact size of the piano to structure the move plan. Also, ensure the proper closing of the keyboard lid with the use of tape to prevent it from swinging during transit.\n02\nDisassembling & wrapping\nHere, secure the other crucial parts, such as the pedals, music racks, and screws, for a chaos-free environment. Most importantly, moving blankets are used to wrap the piano body for damage protection.\n03\nLoading & transporting\nLastly, loading the piano requires the right lifting techniques, using leg strength instead of back strength. The experts make sure to coordinate with each other while handling the piano for loading and preventing it from sliding until it reaches its destination.\n04\nUnloading & reassembling\nJoining the disassembled parts again after reaching the new place to let you relax and find out your piano is in exactly the same condition as it was before loading.\nWhy choose us: Your piano deserves more than a shift\nKnown as the preferred piano moving services near me, we handle your piano with care and safely till destination. Our every move shows expertise, modern equipment, and proven trust.\nSkilled piano movers: Our staff went through a tough training program and were skilled enough in moving any type of pianos.\nFull insurance coverage: Every move is fully insured. This will protect your piano from any risks in local or interstate moves.\nFixed transparent pricing: Free upfront quotes are provided to you on the basis of your requirement with no hidden charges.\nFlexibility: We offer local piano move, long-distance move and piano delivery service as per your availability and needs.\nHigh-quality packaging: Use of best packing material and skip boards to protect your tune during transit.\nResidential and commercial: Home, school, or studio, our piano moving service fits your space perfectly regardless of its type.\nVarious service options: For our piano delivery service, we provide specific service plans that cover everything from pick-up to final placement.\nCustomer satisfaction: Your happiness is our priority. During the transport process, we provide quick, safe delivery and excellent customer support.\nAre you looking for ‘piano removal near me’ or a ‘piano moving company near me’?. Galaxy movers Calgary are known to deliver best service in every region.\nConclusion – Take your tunes anywhere you need:\nYour piano is not just another piece of furniture stuff, it is a part of your life. So, hire reliable experts for piano moves. When selecting Galaxy Movers, you can expect quality, awareness, custom moving solutions, and transportation that is promise. We are into both local and interstate moves. Our team offers precision, reassurance, and respect to your items, whether it’s piano removal, transit, or licensed delivery.\nLeave your next piano move in our hands. Let us manage the hard work so you can just focus on the music. To arrange an appointment and move with comfort and affordability, contact us now.\nGot Questions?\nFrequently Asked Questions & Free Quote\nClear answers to common questions about moving upright, baby grand, and grand pianos safely in Calgary.\nIs your piano moving service also capable of long-distance moves or not?\n▼\nYes, we do help with moving your piano over long distances as well, being extra careful and attentive towards its parts protection.\nHow do you implement your moving strategy when it comes to piano moving from stairs?\n▼\nOur moving strategies are flexible according to the size of the stairs; however, in general, we make sure to use the back harness for distributing the weight evenly and protecting the piano.\nWhat factors would affect the piano moving cost in Calgary?\n▼\nDifferent obstacles, such as stairs, and the particular moving distance that needs to be covered are crucial factors affecting its moving costs.\nAre 2-3 crew members sufficient for piano moving or not?\n▼\nFor a safe piano moving process, usually 2-6 crew members are required to handle the piano carefully.\nIs there a separate piano moving service, or is it included in house removal services?\n▼\nNo, piano moving services are not included under house removal services and are mainly considered as an additional service.\nDoes piano moving take an entire single day or a few hours only?\n▼\nA piano move can be completed within one to four hours in a single day, including the planning, disassembling and loading it securely.\nWhen should I start booking the piano movers?\n▼\nYou can start booking the piano movers approximately two to four weeks in advance for a local move; however, for long-distance moves, booking the professionals six to nine weeks in advance is crucial.\nGet an Instant Piano Quote\nFill out this form and our piano specialist will reply with an accurate estimate within minutes.\nCompany Website\nWebsite URL\nFax Number\nFull Name *\nEmail Address *\nPhone Number\nPiano Type / Move Location\nDetails (Stairs, obstacles, dates) *\nRequest Piano Quote\nRecent house removal work\nMoving Work Completed In Calgary, AB\nSee the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.\n01Loading with care\n02Protective handling\n03Prepared for transport\n04Long-distance support\n05Team on site\n01 / 05\n←\n→\n×\n←\n→",
+  "contentHtml": "\n\n    <!-- 1. HERO SECTION -->\n    <section class=\"piano-hero\">\n        <div class=\"piano-container\">\n            <div class=\"piano-hero__grid\">\n                <div class=\"piano-hero__content\">\n                    <span class=\"piano-kicker\">Piano Movers Calgary • Professional Piano Movers</span>\n                    <h1>Precise Moving Services For The Most Valuable Instrument – Your Grand Piano!</h1>\n                    <p class=\"piano-hero__lead\">\n                        The practice of moving a piano is not as similar to moving heavy furniture, as it requires high expertise and finesse and an understanding of how the piano should be handled. This is one of the major reasons why we, Galaxy Movers Calgary, have strong and dedicated moving experts who are knowledgeable about piano moving services, including delicate handling. Whether you have an upright piano, baby piano, or grand piano, a seamless moving plan starts with disassembling its parts. Disassembling the piano parts before a move is crucial to prevent damage to the strings, keys and hammers; otherwise, the melodious sound can get affected.\n                    </p>\n                    <p class=\"piano-hero__lead\">\n                        A piano is not a mere instrument if you are emotionally connected with it; in fact, it's a cherished possession for you! This is the reason why it needs experienced piano movers in Calgary to get it transported to the new place safely.\n                    </p>\n                    <div class=\"piano-hero__actions\">\n                        <a href=\"#piano-quote\" class=\"piano-btn-primary\">\n                            Get Free Piano Quote\n                            <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"7\" y1=\"17\" x2=\"17\" y2=\"7\"></line><polyline points=\"7 7 17 7 17 17\"></polyline></svg>\n                        </a>\n                        <a href=\"tel:4036189052\" class=\"piano-btn-ghost\">\n                            <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                            Call (403) 618-9052\n                        </a>\n                    </div>\n                </div>\n                <div class=\"piano-hero__visual\">\n                    <img src=\"/images/services/piano-moving.png\" alt=\"Professional Piano Movers Calgary\" width=\"1024\" height=\"1024\">\n                </div>\n            </div>\n\n            <!-- User Quote Callout Banner -->\n            <div class=\"piano-quote-callout\">\n                “The specific design, purpose and structure of our piano moving services have the sole aim of assuring you peace of mind\"!\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. H2: SECURING YOUR INVESTMENT -->\n    <section class=\"piano-section piano-section--soft\">\n        <div class=\"piano-container\">\n            <div class=\"piano-section-header\">\n                <span class=\"piano-kicker\">Professional Piano Movers</span>\n                <h2 class=\"piano-heading\">Securing Your Investment: Why Professional Help Matters Here!</h2>\n                <p class=\"piano-subheading\">\n                    If we compare DIY vs. professional piano moving services, the higher risk of damage is with the DIY option, including the lack of a moving strategy and pre-move plan. This is why the professionals who help with piano moving services stand out in terms of providing a strong move plan and strategy to prevent damage to any part of the piano.\n                </p>\n            </div>\n\n            <div class=\"piano-cards-grid\">\n                <div class=\"piano-feature-card\">\n                    <h3>Zero in on the use of specialized equipment!</h3>\n                    <p>A thorough understanding of handling a piano during transit includes the use of specialized equipment such as piano dollies, protective padding and piano skids for moving a piano damage-free.</p>\n                </div>\n                <div class=\"piano-feature-card\">\n                    <h3>Strategies for injury prevention!</h3>\n                    <p>With a wise approach towards piano moving, we make sure that during the piano moving process, the risk of injuries is reduced, especially during narrow pathways, doors and stairs. Walls, floors and doorways also remain protected during the piano move, which can prevent any chaos.</p>\n                </div>\n                <div class=\"piano-feature-card\">\n                    <h3>Strong instrument protection!</h3>\n                    <p>When you decide to pack and move your piano all by yourself, inadequate knowledge might damage some part of it; however, choosing professionals with knowledge and experience can make a big difference in terms of gentle handling and protecting the hammers and strings.</p>\n                </div>\n                <div class=\"piano-feature-card\">\n                    <h3>Includes insurance coverage!</h3>\n                    <p>Through the dedicated liability provided by the professional movers, the stress of any damage during piano moving is reduced, thus assuring you peace of mind.</p>\n                </div>\n                <div class=\"piano-feature-card\">\n                    <h3>Property remains protected from damage!</h3>\n                    <p>During the piano moving services, focusing entirely on piano protection is not the only chief concern of the professionals. In fact, they ensure that all the property surrounding the piano, including walls and hardwood floors, is protected.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 3. H3: STEP-BY-STEP MOVING PROCESS -->\n    <section class=\"piano-section piano-section--white\">\n        <div class=\"piano-container\">\n            <div class=\"piano-section-header\">\n                <span class=\"piano-kicker\">Proven Methodology</span>\n                <h3 class=\"piano-heading\">Us In Action: Our Step-by-Step Moving Process!</h3>\n                <p class=\"piano-subheading\">\n                    One of the positive traits of professional movers is that their moving process is incomplete without a curated move plan!\n                </p>\n            </div>\n\n            <div class=\"piano-steps-grid\">\n                <div class=\"piano-step-card\">\n                    <div class=\"piano-step-card__num\">01</div>\n                    <h3>Moving plan &amp; preparation</h3>\n                    <p>The first and foremost step of the professional movers includes a precise move plan, including the analysis of the doors, entryways and the exact size of the piano to structure the move plan. Also, ensure the proper closing of the keyboard lid with the use of tape to prevent it from swinging during transit.</p>\n                </div>\n                <div class=\"piano-step-card\">\n                    <div class=\"piano-step-card__num\">02</div>\n                    <h3>Disassembling &amp; wrapping</h3>\n                    <p>Here, secure the other crucial parts, such as the pedals, music racks, and screws, for a chaos-free environment. Most importantly, moving blankets are used to wrap the piano body for damage protection.</p>\n                </div>\n                <div class=\"piano-step-card\">\n                    <div class=\"piano-step-card__num\">03</div>\n                    <h3>Loading &amp; transporting</h3>\n                    <p>Lastly, loading the piano requires the right lifting techniques, using leg strength instead of back strength. The experts make sure to coordinate with each other while handling the piano for loading and preventing it from sliding until it reaches its destination.</p>\n                </div>\n                <div class=\"piano-step-card\">\n                    <div class=\"piano-step-card__num\">04</div>\n                    <h3>Unloading &amp; reassembling</h3>\n                    <p>Joining the disassembled parts again after reaching the new place to let you relax and find out your piano is in exactly the same condition as it was before loading.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 4. RETAINED CONTENT SECTION (Original Features & Conclusion) -->\n    <section class=\"piano-section piano-section--soft\">\n        <div class=\"piano-container\">\n            <div class=\"piano-retained-box\">\n                <h2>Why choose us: Your piano deserves more than a shift</h2>\n                <p style=\"color: #64748b; margin-bottom: 20px; font-size: 0.95rem;\">\n                    Known as the preferred piano moving services near me, we handle your piano with care and safely till destination. Our every move shows expertise, modern equipment, and proven trust.\n                </p>\n                <ul class=\"piano-retained-list\">\n                    <li><strong>Skilled piano movers:</strong> Our staff went through a tough training program and were skilled enough in moving any type of pianos.</li>\n                    <li><strong>Full insurance coverage:</strong> Every move is fully insured. This will protect your piano from any risks in local or interstate moves.</li>\n                    <li><strong>Fixed transparent pricing:</strong> Free upfront quotes are provided to you on the basis of your requirement with no hidden charges.</li>\n                    <li><strong>Flexibility:</strong> We offer local piano move, long-distance move and piano delivery service as per your availability and needs.</li>\n                    <li><strong>High-quality packaging:</strong> Use of best packing material and skip boards to protect your tune during transit.</li>\n                    <li><strong>Residential and commercial:</strong> Home, school, or studio, our piano moving service fits your space perfectly regardless of its type.</li>\n                    <li><strong>Various service options:</strong> For our piano delivery service, we provide specific service plans that cover everything from pick-up to final placement.</li>\n                    <li><strong>Customer satisfaction:</strong> Your happiness is our priority. During the transport process, we provide quick, safe delivery and excellent customer support.</li>\n                </ul>\n                <p style=\"color: #475569; font-size: 0.95rem; margin: 0;\">\n                    Are you looking for ‘piano removal near me’ or a ‘piano moving company near me’?. Galaxy movers Calgary are known to deliver best service in every region.\n                </p>\n            </div>\n\n            <!-- Conclusion Block from original page -->\n            <div class=\"piano-retained-box\" style=\"background: linear-gradient(145deg, #071b4d 0%, #0d276b 100%); color: #ffffff; border: none;\">\n                <h2 style=\"color: #ffffff;\">Conclusion – Take your tunes anywhere you need:</h2>\n                <p style=\"color: #cbd5e1; font-size: 0.95rem; line-height: 1.7; margin-bottom: 14px;\">\n                    Your piano is not just another piece of furniture stuff, it is a part of your life. So, hire reliable experts for piano moves. When selecting Galaxy Movers, you can expect quality, awareness, custom moving solutions, and transportation that is promise. We are into both local and interstate moves. Our team offers precision, reassurance, and respect to your items, whether it’s piano removal, transit, or licensed delivery.\n                </p>\n                <p style=\"color: #cbd5e1; font-size: 0.95rem; line-height: 1.7; margin: 0;\">\n                    Leave your next piano move in our hands. Let us manage the hard work so you can just focus on the music. To arrange an appointment and move with comfort and affordability, contact us now.\n                </p>\n            </div>\n        </div>\n    </section>\n\n    <!-- 5. FAQS & QUOTE FORM (SIDE-BY-SIDE) -->\n    <section class=\"piano-section piano-section--white\" id=\"piano-quote\">\n        <div class=\"piano-container\">\n            <div class=\"piano-section-header\">\n                <span class=\"piano-kicker\">Got Questions?</span>\n                <h2 class=\"piano-heading\">Frequently Asked Questions &amp; Free Quote</h2>\n                <p class=\"piano-subheading\">\n                    Clear answers to common questions about moving upright, baby grand, and grand pianos safely in Calgary.\n                </p>\n            </div>\n\n            <div class=\"piano-faq-form-grid\">\n                <!-- FAQs Column (Left) -->\n                <div class=\"piano-faq-col\">\n                    <details class=\"piano-faq-item\" open=\"\">\n                        <summary class=\"piano-faq-summary\">\n                            <span>Is your piano moving service also capable of long-distance moves or not?</span>\n                            <span class=\"piano-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"piano-faq-content\">\n                            <p>Yes, we do help with moving your piano over long distances as well, being extra careful and attentive towards its parts protection.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"piano-faq-item\">\n                        <summary class=\"piano-faq-summary\">\n                            <span>How do you implement your moving strategy when it comes to piano moving from stairs?</span>\n                            <span class=\"piano-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"piano-faq-content\">\n                            <p>Our moving strategies are flexible according to the size of the stairs; however, in general, we make sure to use the back harness for distributing the weight evenly and protecting the piano.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"piano-faq-item\">\n                        <summary class=\"piano-faq-summary\">\n                            <span>What factors would affect the piano moving cost in Calgary?</span>\n                            <span class=\"piano-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"piano-faq-content\">\n                            <p>Different obstacles, such as stairs, and the particular moving distance that needs to be covered are crucial factors affecting its moving costs.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"piano-faq-item\">\n                        <summary class=\"piano-faq-summary\">\n                            <span>Are 2-3 crew members sufficient for piano moving or not?</span>\n                            <span class=\"piano-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"piano-faq-content\">\n                            <p>For a safe piano moving process, usually 2-6 crew members are required to handle the piano carefully.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"piano-faq-item\">\n                        <summary class=\"piano-faq-summary\">\n                            <span>Is there a separate piano moving service, or is it included in house removal services?</span>\n                            <span class=\"piano-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"piano-faq-content\">\n                            <p>No, piano moving services are not included under house removal services and are mainly considered as an additional service.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"piano-faq-item\">\n                        <summary class=\"piano-faq-summary\">\n                            <span>Does piano moving take an entire single day or a few hours only?</span>\n                            <span class=\"piano-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"piano-faq-content\">\n                            <p>A piano move can be completed within one to four hours in a single day, including the planning, disassembling and loading it securely.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"piano-faq-item\">\n                        <summary class=\"piano-faq-summary\">\n                            <span>When should I start booking the piano movers?</span>\n                            <span class=\"piano-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"piano-faq-content\">\n                            <p>You can start booking the piano movers approximately two to four weeks in advance for a local move; however, for long-distance moves, booking the professionals six to nine weeks in advance is crucial.</p>\n                        </div>\n                    </details>\n                </div>\n\n                <!-- Quote Form Column (Right) -->\n                <div>\n                    <div class=\"piano-form-card\">\n                        <h3>Get an Instant Piano Quote</h3>\n                        <p>Fill out this form and our piano specialist will reply with an accurate estimate within minutes.</p>\n\n                        \n                        \n                        <form method=\"post\" action=\"#piano-quote\">\n                            <!-- Anti-spam Honeypot & Timestamp -->\n                            <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                                <label for=\"company_website_url\">Company Website</label>\n                                <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"website_url\">Website URL</label>\n                                <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"fax_number\">Fax Number</label>\n                                <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                            </div>\n                            <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703783\">\n                            <div class=\"piano-form-group\">\n                                <label for=\"piano_name\">Full Name *</label>\n                                <input type=\"text\" id=\"piano_name\" name=\"name\" required=\"\" value=\"\" placeholder=\"John Doe\">\n                            </div>\n                            <div class=\"piano-form-group\">\n                                <label for=\"piano_email\">Email Address *</label>\n                                <input type=\"email\" id=\"piano_email\" name=\"email\" required=\"\" value=\"\" placeholder=\"john@example.com\">\n                            </div>\n                            <div class=\"piano-form-group\">\n                                <label for=\"piano_phone\">Phone Number</label>\n                                <input type=\"tel\" id=\"piano_phone\" name=\"phone\" value=\"\" placeholder=\"(403) 000-0000\">\n                            </div>\n                            <div class=\"piano-form-group\">\n                                <label for=\"piano_subject\">Piano Type / Move Location</label>\n                                <input type=\"text\" id=\"piano_subject\" name=\"subject\" value=\"\" placeholder=\"e.g. Grand Piano / Upstairs / Calgary\">\n                            </div>\n                            <div class=\"piano-form-group\">\n                                <label for=\"piano_message\">Details (Stairs, obstacles, dates) *</label>\n                                <textarea id=\"piano_message\" name=\"message\" rows=\"3\" required=\"\" placeholder=\"Describe piano type, stairs, pickup and drop-off addresses...\"></textarea>\n                            </div>\n                            <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" name=\"quote_submit\" class=\"piano-form-btn\">\n                                Request Piano Quote\n                                <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"22\" y1=\"2\" x2=\"11\" y2=\"13\"></line><polygon points=\"22 2 15 22 11 13 2 9 22 2\"></polygon></svg>\n                            </button>\n                        </form>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Work Gallery Showcase -->\n    \n<section class=\"license-gallery home-section\">\n    <div class=\"home-container\">\n        <div class=\"license-gallery__heading reveal\">\n            <div>\n                <p class=\"eyebrow\">Recent house removal work</p>\n                <h2>Moving Work Completed <span>In Calgary, AB</span></h2>\n            </div>\n            <p>See the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.</p>\n        </div>\n        <div class=\"license-gallery__carousel\" data-gallery=\"\">\n            <div class=\"license-gallery__viewport\">\n                <div class=\"license-gallery__grid\">\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-loading-truck.png\" alt=\"Galaxy Movers team loading a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"0\" aria-label=\"Open Loading with care photo\"></button>\n                            <figcaption><span>01</span>Loading with care</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/protected-furniture.png\" alt=\"Furniture protected with moving blankets inside a home\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"1\" aria-label=\"Open Protective handling photo\"></button>\n                            <figcaption><span>02</span>Protective handling</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/packed-home.png\" alt=\"Furniture and household items prepared for moving\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"2\" aria-label=\"Open Prepared for transport photo\"></button>\n                            <figcaption><span>03</span>Prepared for transport</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/long-distance-truck.png\" alt=\"Galaxy Movers long-distance moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"3\" aria-label=\"Open Long-distance support photo\"></button>\n                            <figcaption><span>04</span>Long-distance support</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-truck.png\" alt=\"Galaxy Movers team standing beside a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"4\" aria-label=\"Open Team on site photo\"></button>\n                            <figcaption><span>05</span>Team on site</figcaption>\n                        </figure>\n                                    </div>\n            </div>\n            <div class=\"license-gallery__controls\">\n                <p><span data-gallery-current=\"\">01</span> / 05</p>\n                <div>\n                    <button type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous work photos\">\n                        <span aria-hidden=\"true\">←</span>\n                    </button>\n                    <button type=\"button\" data-gallery-next=\"\" aria-label=\"Next work photos\">\n                        <span aria-hidden=\"true\">→</span>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>\n\n<div class=\"license-lightbox\" data-gallery-modal=\"\" hidden=\"\" aria-hidden=\"true\">\n    <div class=\"license-lightbox__backdrop\" data-gallery-close=\"\"></div>\n    <div class=\"license-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"gallery-lightbox-title\">\n        <button class=\"license-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--prev\" type=\"button\" data-gallery-modal-prev=\"\" aria-label=\"Previous image\">←</button>\n        <figure>\n            <img data-gallery-modal-image=\"\" src=\"\" alt=\"\">\n            <figcaption id=\"gallery-lightbox-title\" data-gallery-modal-caption=\"\"></figcaption>\n        </figure>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--next\" type=\"button\" data-gallery-modal-next=\"\" aria-label=\"Next image\">→</button>\n    </div>\n</div>\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/services/piano-moving.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/services/piano-moving.png",
+      "localPath": "/images/services/piano-moving.png",
+      "alt": "Professional Piano Movers Calgary",
+      "title": null,
+      "width": "1024",
+      "height": "1024",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/business-license/team-loading-truck.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/team-loading-truck.png",
+      "localPath": "/images/business-license/team-loading-truck.png",
+      "alt": "Galaxy Movers team loading a moving truck",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/protected-furniture.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/protected-furniture.png",
+      "localPath": "/images/business-license/protected-furniture.png",
+      "alt": "Furniture protected with moving blankets inside a home",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/packed-home.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/packed-home.png",
+      "localPath": "/images/business-license/packed-home.png",
+      "alt": "Furniture and household items prepared for moving",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/long-distance-truck.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/long-distance-truck.png",
+      "localPath": "/images/business-license/long-distance-truck.png",
+      "alt": "Galaxy Movers long-distance moving truck",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/team-truck.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/team-truck.png",
+      "localPath": "/images/business-license/team-truck.png",
+      "alt": "Galaxy Movers team standing beside a moving truck",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": null,
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": null,
+      "localPath": null,
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [
+    {
+      "id": null,
+      "className": null,
+      "action": "#piano-quote",
+      "method": "post",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "company_website_url",
+          "id": "company_website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "website_url",
+          "id": "website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "fax_number",
+          "id": "fax_number",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "form_timestamp",
+          "id": null,
+          "type": "hidden",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "name",
+          "id": "piano_name",
+          "type": "text",
+          "placeholder": "John Doe",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "email",
+          "id": "piano_email",
+          "type": "email",
+          "placeholder": "john@example.com",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "phone",
+          "id": "piano_phone",
+          "type": "tel",
+          "placeholder": "(403) 000-0000",
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "subject",
+          "id": "piano_subject",
+          "type": "text",
+          "placeholder": "e.g. Grand Piano / Upstairs / Calgary",
+          "required": false
+        },
+        {
+          "tag": "textarea",
+          "name": "message",
+          "id": "piano_message",
+          "type": null,
+          "placeholder": "Describe piano type, stairs, pickup and drop-off addresses...",
+          "required": true
+        },
+        {
+          "tag": "button",
+          "name": "quote_submit",
+          "id": null,
+          "type": "submit",
+          "placeholder": null,
+          "required": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "#piano-quote",
+      "text": "Get Free Piano Quote"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call (403) 618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/piano-moving.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/piano-moving.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

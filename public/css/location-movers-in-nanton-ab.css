@@ -1,0 +1,868 @@
+/* =========================================
+   NANTON MOVERS PAGE
+   RED THEME - #C71111
+========================================= */
+
+.nanton-page{
+  --red:#C71111;
+  --red-dark:#a50e0e;
+  --red-deep:#850909;
+
+  --dark-text:#07152f;
+  --text:#172033;
+  --muted:#667085;
+
+  --light:#f5f7fa;
+  --white:#fff;
+  --border:#e4e8ef;
+
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:#fff;
+  overflow:hidden;
+}
+
+.nanton-page *,
+.nanton-page *::before,
+.nanton-page *::after{
+  box-sizing:border-box;
+}
+
+.nanton-container{
+  width:min(1180px,92%);
+  margin:auto;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.nanton-hero{
+  position:relative;
+  min-height:570px;
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(75,0,0,.96) 0%,
+      rgba(145,0,0,.88) 45%,
+      rgba(145,0,0,.35) 100%
+    ),
+    url("/images/locations/movers-in-nanton-ab/2149103448.jpg")
+    center/cover no-repeat;
+}
+
+.nanton-hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    180deg,
+    transparent 65%,
+    rgba(0,0,0,.18)
+  );
+  pointer-events:none;
+}
+
+.nanton-hero-content{
+  position:relative;
+  z-index:2;
+  width:min(760px,100%);
+  padding:90px 0;
+}
+
+.nanton-eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  color:#fff;
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  margin-bottom:20px;
+}
+
+.nanton-eyebrow::before{
+  content:"";
+  width:38px;
+  height:2px;
+  background:#fff;
+}
+
+.nanton-hero h1{
+  margin:0 0 22px;
+  color:#fff;
+  font-size:clamp(42px,6vw,76px);
+  line-height:1.02;
+  letter-spacing:-2.5px;
+  font-weight:850;
+}
+
+.nanton-hero p{
+  margin:0 0 30px;
+  max-width:650px;
+  color:rgba(255,255,255,.88);
+  font-size:18px;
+  line-height:1.75;
+}
+
+.nanton-buttons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+}
+
+.nanton-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:52px;
+  padding:0 26px;
+  border-radius:5px;
+  text-decoration:none!important;
+  font-weight:800;
+  font-size:14px;
+  transition:.3s ease;
+}
+
+.nanton-btn-primary{
+  background:#fff;
+  color:var(--red)!important;
+}
+
+.nanton-btn-primary:hover{
+  background:#f3f3f3;
+  transform:translateY(-2px);
+}
+
+.nanton-btn-outline{
+  border:1px solid rgba(255,255,255,.65);
+  color:#fff!important;
+  background:rgba(255,255,255,.08);
+}
+
+.nanton-btn-outline:hover{
+  background:#fff;
+  color:var(--red)!important;
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+.nanton-intro{
+  padding:100px 0;
+  background:#fff;
+}
+
+.nanton-intro-grid{
+  display:grid;
+  grid-template-columns:1fr 1.25fr;
+  gap:80px;
+  align-items:center;
+}
+
+.nanton-kicker{
+  color:var(--red);
+  font-size:13px;
+  font-weight:850;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  margin-bottom:15px;
+}
+
+.nanton-intro h2{
+  margin:0;
+  color:var(--dark-text);
+  font-size:clamp(34px,4vw,52px);
+  line-height:1.08;
+  letter-spacing:-1.5px;
+}
+
+.nanton-intro-copy p{
+  margin:0 0 20px;
+  color:var(--muted);
+  font-size:17px;
+  line-height:1.85;
+}
+
+.nanton-intro-copy p:last-child{
+  margin-bottom:0;
+}
+
+
+/* =========================================
+   SERVICES
+========================================= */
+
+.nanton-services{
+  padding:95px 0;
+  background:var(--light);
+}
+
+.nanton-section-head{
+  max-width:760px;
+  margin-bottom:50px;
+}
+
+.nanton-section-head h2{
+  margin:0 0 15px;
+  color:var(--dark-text);
+  font-size:clamp(34px,4vw,50px);
+  line-height:1.1;
+  letter-spacing:-1.5px;
+}
+
+.nanton-section-head p{
+  margin:0;
+  color:var(--muted);
+  font-size:16px;
+  line-height:1.8;
+}
+
+.nanton-service-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.nanton-service{
+  position:relative;
+  min-height:185px;
+  padding:30px 25px;
+  background:#fff;
+  border:1px solid var(--border);
+  transition:.3s ease;
+  overflow:hidden;
+}
+
+.nanton-service::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  width:4px;
+  height:0;
+  background:var(--red);
+  transition:.3s ease;
+}
+
+.nanton-service:hover{
+  transform:translateY(-7px);
+  border-color:rgba(199,17,17,.25);
+  box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+.nanton-service:hover::before{
+  height:100%;
+}
+
+.nanton-service-number{
+  color:var(--red);
+  font-size:13px;
+  font-weight:850;
+  margin-bottom:25px;
+}
+
+.nanton-service h3{
+  margin:0;
+  color:var(--dark-text);
+  font-size:19px;
+  line-height:1.35;
+}
+
+
+/* =========================================
+   TRUST SECTION
+========================================= */
+
+.nanton-trust{
+  padding:100px 0;
+  background:#fff;
+}
+
+.nanton-trust-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  min-height:560px;
+}
+
+.nanton-trust-image{
+  min-height:560px;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0,0,0,.05),
+      rgba(0,0,0,.15)
+    ),
+    url("/images/locations/movers-in-nanton-ab/happy-young-couple-packing-cardboard-boxes-relocation-1-1024x683.jpg")
+    center/cover no-repeat;
+}
+
+.nanton-trust-content{
+  padding:70px;
+  background:var(--red);
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.nanton-trust-content .nanton-kicker{
+  color:#fff;
+}
+
+.nanton-trust-content h2{
+  margin:0 0 22px;
+  color:#fff;
+  font-size:clamp(34px,4vw,52px);
+  line-height:1.08;
+  letter-spacing:-1.5px;
+}
+
+.nanton-trust-content p{
+  margin:0 0 28px;
+  color:rgba(255,255,255,.9);
+  font-size:16px;
+  line-height:1.8;
+}
+
+.nanton-check-list{
+  display:grid;
+  gap:13px;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.nanton-check-list li{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  color:#fff;
+  font-size:15px;
+  line-height:1.5;
+}
+
+.nanton-check-list li::before{
+  content:"✓";
+  flex:0 0 24px;
+  width:24px;
+  height:24px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:#fff;
+  color:var(--red);
+  font-weight:900;
+  font-size:13px;
+}
+
+
+/* =========================================
+   RED QUOTE BAND
+========================================= */
+
+.nanton-quote{
+  padding:60px 0;
+  background:var(--red);
+}
+
+.nanton-quote-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:35px;
+}
+
+.nanton-quote h2{
+  margin:0;
+  color:#fff;
+  font-size:clamp(28px,4vw,42px);
+  line-height:1.15;
+  letter-spacing:-1px;
+}
+
+.nanton-quote p{
+  margin:10px 0 0;
+  color:rgba(255,255,255,.82);
+  line-height:1.7;
+}
+
+.nanton-quote .nanton-btn{
+  flex-shrink:0;
+}
+
+
+/* =========================================
+   LOCAL / LONG DISTANCE
+========================================= */
+
+.nanton-relocation{
+  padding:100px 0;
+  background:var(--light);
+}
+
+.nanton-relocation-grid{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:70px;
+  align-items:center;
+}
+
+.nanton-relocation h2{
+  margin:0 0 20px;
+  color:var(--dark-text);
+  font-size:clamp(34px,4vw,52px);
+  line-height:1.08;
+  letter-spacing:-1.5px;
+}
+
+.nanton-relocation p{
+  margin:0 0 20px;
+  color:var(--muted);
+  font-size:17px;
+  line-height:1.85;
+}
+
+.nanton-relocation-image{
+  position:relative;
+  min-height:520px;
+  background:
+    url("/images/locations/movers-in-nanton-ab/happy-couple-having-fun-laughing-unpacking-boxes-moving-day-1-1024x683.jpg")
+    center/cover no-repeat;
+}
+
+.nanton-relocation-image::after{
+  content:"";
+  position:absolute;
+  right:-20px;
+  bottom:-20px;
+  width:180px;
+  height:180px;
+  border:15px solid var(--red);
+  z-index:0;
+}
+
+.nanton-relocation-image::before{
+  content:"";
+  position:absolute;
+  inset:20px;
+  border:1px solid rgba(255,255,255,.6);
+  z-index:1;
+}
+
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.nanton-contact{
+  padding:85px 0;
+  background:#fff;
+}
+
+.nanton-contact-box{
+  position:relative;
+  overflow:hidden;
+  padding:65px;
+  background:var(--red);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:40px;
+}
+
+.nanton-contact-box::after{
+  content:"";
+  position:absolute;
+  width:280px;
+  height:280px;
+  border:50px solid rgba(255,255,255,.08);
+  border-radius:50%;
+  right:-100px;
+  top:-100px;
+}
+
+.nanton-contact-box h2{
+  position:relative;
+  z-index:1;
+  margin:0 0 12px;
+  color:#fff;
+  font-size:clamp(30px,4vw,44px);
+  line-height:1.1;
+}
+
+.nanton-contact-box p{
+  position:relative;
+  z-index:1;
+  margin:0;
+  max-width:680px;
+  color:rgba(255,255,255,.88);
+  line-height:1.75;
+}
+
+.nanton-contact-box .nanton-btn{
+  position:relative;
+  z-index:2;
+  flex-shrink:0;
+}
+
+
+/* =========================================
+   PROJECTS
+   BLUE REMOVED - RED THEME
+========================================= */
+
+.nanton-projects{
+  padding:100px 0;
+  background:var(--red);
+}
+
+.nanton-projects .nanton-section-head{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:30px;
+  max-width:none;
+}
+
+.nanton-projects .nanton-section-head h2{
+  color:#fff;
+  margin:0;
+}
+
+.nanton-projects .nanton-kicker{
+  color:#fff;
+}
+
+.nanton-slider{
+  position:relative;
+  overflow:hidden;
+  margin-top:40px;
+}
+
+.nanton-track{
+  display:flex;
+  transition:transform .65s cubic-bezier(.22,.61,.36,1);
+}
+
+.nanton-slide{
+  flex:0 0 100%;
+  min-width:100%;
+}
+
+.nanton-slide img{
+  display:block;
+  width:100%;
+  height:620px;
+  object-fit:cover;
+}
+
+.nanton-slide-caption{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  padding:20px 0 0;
+}
+
+.nanton-slide-caption span{
+  color:#fff;
+  font-size:14px;
+  font-weight:700;
+}
+
+.nanton-slide-caption small{
+  color:rgba(255,255,255,.75);
+  font-size:12px;
+}
+
+.nanton-slider-controls{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.nanton-arrow{
+  width:48px;
+  height:48px;
+  border:1px solid rgba(255,255,255,.6);
+  background:rgba(255,255,255,.08);
+  color:#fff;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  transition:.3s ease;
+}
+
+.nanton-arrow:hover{
+  background:#fff;
+  color:var(--red);
+  border-color:#fff;
+}
+
+.nanton-dots{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  margin-top:25px;
+}
+
+.nanton-dot{
+  width:9px;
+  height:9px;
+  padding:0;
+  border:0;
+  border-radius:50%;
+  background:rgba(255,255,255,.45);
+  cursor:pointer;
+  transition:.3s ease;
+}
+
+.nanton-dot.active{
+  width:28px;
+  border-radius:10px;
+  background:#fff;
+}
+
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.nanton-final{
+  position:relative;
+  padding:105px 0;
+  text-align:center;
+  background:
+    linear-gradient(
+      135deg,
+      #C71111 0%,
+      #8e0909 100%
+    );
+  overflow:hidden;
+}
+
+.nanton-final::before{
+  content:"";
+  position:absolute;
+  width:420px;
+  height:420px;
+  border:70px solid rgba(255,255,255,.06);
+  border-radius:50%;
+  left:-160px;
+  top:-180px;
+}
+
+.nanton-final::after{
+  content:"";
+  position:absolute;
+  width:300px;
+  height:300px;
+  border:50px solid rgba(255,255,255,.05);
+  border-radius:50%;
+  right:-120px;
+  bottom:-150px;
+}
+
+.nanton-final-inner{
+  position:relative;
+  z-index:2;
+}
+
+.nanton-final h2{
+  margin:0 auto 20px;
+  max-width:850px;
+  color:#fff;
+  font-size:clamp(38px,5vw,62px);
+  line-height:1.05;
+  letter-spacing:-2px;
+}
+
+.nanton-final p{
+  max-width:650px;
+  margin:0 auto 30px;
+  color:rgba(255,255,255,.88);
+  font-size:17px;
+  line-height:1.75;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:1000px){
+
+  .nanton-service-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .nanton-intro-grid,
+  .nanton-relocation-grid{
+    grid-template-columns:1fr;
+    gap:45px;
+  }
+
+  .nanton-trust-grid{
+    grid-template-columns:1fr;
+  }
+
+  .nanton-trust-image{
+    min-height:450px;
+  }
+
+  .nanton-trust-content{
+    padding:55px 45px;
+  }
+
+  .nanton-relocation-image{
+    min-height:450px;
+  }
+
+  .nanton-quote-inner,
+  .nanton-contact-box{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  .nanton-slide img{
+    height:500px;
+  }
+}
+
+
+@media(max-width:700px){
+
+  .nanton-container{
+    width:min(92%,100%);
+  }
+
+  .nanton-hero{
+    min-height:520px;
+  }
+
+  .nanton-hero-content{
+    padding:70px 0;
+  }
+
+  .nanton-hero h1{
+    font-size:44px;
+    letter-spacing:-1.5px;
+  }
+
+  .nanton-hero p{
+    font-size:16px;
+  }
+
+  .nanton-buttons{
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .nanton-btn{
+    width:100%;
+  }
+
+  .nanton-intro,
+  .nanton-services,
+  .nanton-trust,
+  .nanton-relocation,
+  .nanton-projects{
+    padding:70px 0;
+  }
+
+  .nanton-service-grid{
+    grid-template-columns:1fr;
+  }
+
+  .nanton-service{
+    min-height:auto;
+  }
+
+  .nanton-trust-image{
+    min-height:330px;
+  }
+
+  .nanton-trust-content{
+    padding:45px 28px;
+  }
+
+  .nanton-relocation-image{
+    min-height:350px;
+  }
+
+  .nanton-relocation-image::after{
+    width:110px;
+    height:110px;
+    border-width:10px;
+    right:-10px;
+    bottom:-10px;
+  }
+
+  .nanton-contact{
+    padding:65px 0;
+  }
+
+  .nanton-contact-box{
+    padding:45px 28px;
+  }
+
+  .nanton-projects .nanton-section-head{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  .nanton-slide img{
+    height:380px;
+  }
+
+  .nanton-slide-caption{
+    align-items:flex-start;
+    flex-direction:column;
+    gap:5px;
+  }
+
+  .nanton-final{
+    padding:75px 0;
+  }
+
+  .nanton-final h2{
+    font-size:40px;
+  }
+}
+
+
+@media(max-width:480px){
+
+  .nanton-hero h1{
+    font-size:38px;
+  }
+
+  .nanton-section-head h2,
+  .nanton-intro h2,
+  .nanton-relocation h2,
+  .nanton-trust-content h2{
+    font-size:34px;
+  }
+
+  .nanton-slide img{
+    height:300px;
+  }
+
+  .nanton-arrow{
+    width:42px;
+    height:42px;
+  }
+}

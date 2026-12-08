@@ -1,0 +1,1288 @@
+{
+  "url": "https://galaxymoverscalgary.ca/alberta-to-ontario-movers/",
+  "finalUrl": "https://galaxymoverscalgary.ca/alberta-to-ontario-movers/",
+  "route": "/alberta-to-ontario-movers/",
+  "slug": "alberta-to-ontario-movers",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Alberta to Ontario Movers | Seamless Interprovincial Relocation",
+    "description": "Moving east from Alberta to Ontario? Galaxy Movers Calgary delivers dedicated long-distance relocations connecting Calgary, Edmonton, and surrounding Alberta communities to the Greater Toronto Area, Ottawa, and beyond.",
+    "keywords": null,
+    "robots": "noindex, nofollow",
+    "canonical": "https://galaxymoverscalgary.ca/alberta-to-ontario-movers/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/alberta-to-ontario-movers/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Alberta to Ontario Movers | Eastbound Interprovincial Moving",
+      "description": "Moving east from Alberta to Ontario? Whether leaving Calgary, Edmonton, or smaller Alberta towns, Galaxy Movers provides complete interprovincial moving solutions designed for a seamless, hassle-free transition across the Prairies and Great Lakes.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/long-distance-canada.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Alberta to Ontario Movers | Eastbound Interprovincial Moving",
+      "description": "Moving east from Alberta to Ontario? Whether leaving Calgary, Edmonton, or smaller Alberta towns, Galaxy Movers provides complete interprovincial moving solutions designed for a seamless, hassle-free transition across the Prairies and Great Lakes.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/long-distance-canada.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much advance notice is recommended for an Alberta to Ontario move?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We recommend booking 2 to 4 weeks in advance, especially during the peak summer moving season between May and September."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you deliver to multiple addresses in Ontario?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We can coordinate primary deliveries to your home and secondary drops to a storage unit, cottage, or family residence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does transit take from Alberta to Ontario?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Typical driving transit takes 4 to 6 business days depending on exact origin in Alberta and drop-off city in Ontario."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What measures protect furniture over 3,500 km of road?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All items are wrapped in multi-layer quilted furniture pads, shrink-wrapped, and secured with commercial load-lock bars to prevent vibration damage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide temporary storage in Ontario?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We offer secure, climate-controlled storage in Southern Ontario where your items can wait safely until your new home is ready."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What payment methods do you accept?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We accept all standard Canadian payment options: Visa, Mastercard, American Express, Interac e-Transfer, certified bank drafts, and cash."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are packing and unpacking services available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Our team can handle complete packing of delicate kitchenware, wardrobes, and electronics, as well as unpacking at your destination."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Stress-Free Moving Services from Alberta to Ontario",
+      "id": null,
+      "className": "route-hero-title"
+    },
+    {
+      "tag": "h2",
+      "text": "Direct Eastbound Highway Linehaul with Zero Depot Handoffs",
+      "id": null,
+      "className": "route-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Planning an Interprovincial Move to Ontario?",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Full-Service Moving for Alberta to Ontario Moves",
+      "id": null,
+      "className": "route-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Residential & House Relocation",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Dedicated Single-Truck Transit",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Condo & High-Rise Logistics",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Climate-Controlled Cargo Care",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Specialty Furniture & Piano Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Guaranteed Delivery Schedule",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "How Your Cross-Country Move Works",
+      "id": null,
+      "className": "route-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Custom Quote & Plan",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Professional Packing",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Direct Highway Transit",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Delivery & Setup",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Direct Highway Linehaul Across the Trans-Canada Highway",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Request Your Alberta to Ontario Moving Quote",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions",
+      "id": null,
+      "className": "route-heading"
+    },
+    {
+      "tag": "h2",
+      "text": "Ready for a Smooth Move to Ontario?",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Eastbound Interprovincial Relocation Experts\nStress-Free Moving Services from Alberta to Ontario\nMoving east from Alberta to Ontario? Galaxy Movers Calgary delivers dedicated long-distance relocations connecting Calgary, Edmonton, and surrounding Alberta communities to the Greater Toronto Area, Ottawa, and beyond.\nBook Your Guaranteed Quote\nDirect Dispatch: (403) 618-9052\n100% Insured & Bonded\nFull cargo transit protection\n4.9/5 Star Rating\nOver 5,000 successful moves\nGuaranteed Schedules\nFixed pickup & delivery window\nFlat-Rate Pricing\nNo unexpected fuel surcharges\nDirect Long-Distance Transit\nDirect Eastbound Highway Linehaul with Zero Depot Handoffs\nCovering over 3,400 km across Alberta, Saskatchewan, Manitoba, and Ontario, an interprovincial move demands meticulous care. Our dedicated crews handle full packing, safe highway transit, and complete reassembly in your new Ontario home.\nDirect scheduled departures from Calgary and Edmonton logistics depots\nItemized digital inventory with verified check-in manifests\nComprehensive cargo transit insurance for total peace of mind\nDirect daily communication with your dedicated relocation coordinator\nGet Your Custom Moving Plan\nDirect Highway Linehaul • 3,200 - 3,700 km\nPlanning an Interprovincial Move to Ontario?\nLock in your preferred moving date with our all-inclusive, binding flat-rate pricing. Enjoy clear contracts with zero hidden fees.\nInstant Online Estimate\n(403) 618-9052\nComprehensive Relocation\nFull-Service Moving for Alberta to Ontario Moves\nEverything you need for a secure, organized transition without lifting a finger.\nResidential & House Relocation\nComplete packing, furniture disassembly, transit across 3,200 - 3,700 km, and room-by-room reassembly in your new Ontario home.\nRequest Rate\nDedicated Single-Truck Transit\nExclusive trailer space with no depot cross-docking or third-party freight transfers. Your belongings stay safely on one moving van.\nRequest Rate\nCondo & High-Rise Logistics\nWe manage elevator reservations, loading dock rules, and provide $5,000,000 commercial liability certificates for property managers.\nRequest Rate\nClimate-Controlled Cargo Care\nInsulated trailers protecting sensitive furniture, fine woods, musical instruments, and electronics through changing provincial temperatures.\nRequest Rate\nSpecialty Furniture & Piano Moving\nTrained crews equipped with heavy-duty piano boards, hydraulic liftgates, and reinforced strapping for heavy and fragile goods.\nRequest Rate\nGuaranteed Delivery Schedule\nFixed delivery commitments to help you coordinate key handovers, flights, and home closing dates with complete peace of mind.\nRequest Rate\nOur Moving Protocol\nHow Your Cross-Country Move Works\nStep-by-step transparency from your initial estimate to final furniture assembly.\n1\nCustom Quote & Plan\nWe review your inventory, calculate volume and weight, and deliver a binding flat-rate estimate with guaranteed transit windows.\n2\nProfessional Packing\nOur trained crew disassembles furniture, protects electronics, and wraps mattresses and sofas in heavy-duty quilted pads.\n3\nDirect Highway Transit\nYour shipment travels securely via Trans-Canada Highway Eastbound with real-time GPS tracking and regular driver check-ins.\n4\nDelivery & Setup\nWe unload room-by-room, reassemble all bed frames and tables, and remove any leftover packing debris.\nDirect Highway Linehaul\nDirect Highway Linehaul Across the Trans-Canada Highway\nDirect driving transit is 4 to 6 business days. Your belongings stay safely loaded on one moving van from pickup to final room placement.\nCheck Route Availability\nNo obligation • 100% Free Virtual Estimate\nGet In Touch\nRequest Your Alberta to Ontario Moving Quote\nFill out the details below. Our relocation coordinator will get back to you within 30 minutes with an all-inclusive estimate.\nCompany Website\nFax Number\nFull Name *\nPhone Number *\nEmail Address *\nMoving Size & Target Date\nMove Details (Pickup & Delivery Addresses, Heavy Items, Packing Needed) *\nGet Free Guaranteed Quote\nClear Answers\nFrequently Asked Questions\nEverything you should know about booking your move from Alberta to Ontario.\nHow much advance notice is recommended for an Alberta to Ontario move?\nWe recommend booking 2 to 4 weeks in advance, especially during the peak summer moving season between May and September.\nCan you deliver to multiple addresses in Ontario?\nYes. We can coordinate primary deliveries to your home and secondary drops to a storage unit, cottage, or family residence.\nHow long does transit take from Alberta to Ontario?\nTypical driving transit takes 4 to 6 business days depending on exact origin in Alberta and drop-off city in Ontario.\nWhat measures protect furniture over 3,500 km of road?\nAll items are wrapped in multi-layer quilted furniture pads, shrink-wrapped, and secured with commercial load-lock bars to prevent vibration damage.\nDo you provide temporary storage in Ontario?\nYes. We offer secure, climate-controlled storage in Southern Ontario where your items can wait safely until your new home is ready.\nWhat payment methods do you accept?\nWe accept all standard Canadian payment options: Visa, Mastercard, American Express, Interac e-Transfer, certified bank drafts, and cash.\nAre packing and unpacking services available?\nYes. Our team can handle complete packing of delicate kitchenware, wardrobes, and electronics, as well as unpacking at your destination.\nReady for a Smooth Move to Ontario?\nContact Galaxy Movers Calgary today to schedule your virtual moving survey and secure your moving dates.\nLock In Your Move Date\nCall (403) 618-9052",
+  "contentHtml": "\n\n    <!-- HERO SECTION (LAYOUT B: TRANS-CANADA LINEHAUL) -->\n    <section class=\"route-hero-b\">\n        <div class=\"route-container\">\n            <span class=\"route-pill-badge\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"3\" width=\"15\" height=\"13\"></rect><polygon points=\"16 8 20 8 23 11 23 16 16 16 16 8\"></polygon><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg> Eastbound Interprovincial Relocation Experts</span>\n            <h1 class=\"route-hero-title\">Stress-Free Moving Services from Alberta to Ontario</h1>\n            <p class=\"route-hero-desc\">Moving east from Alberta to Ontario? Galaxy Movers Calgary delivers dedicated long-distance relocations connecting Calgary, Edmonton, and surrounding Alberta communities to the Greater Toronto Area, Ottawa, and beyond.</p>\n            <div class=\"route-hero-actions\" style=\"justify-content: center;\">\n                <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-primary\">\n                    Book Your Guaranteed Quote <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </a>\n                <a href=\"tel:4036189052\" class=\"btn-gmc btn-gmc-outline\">\n                    <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg> Direct Dispatch: (403) 618-9052\n                </a>\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. TRUST STATS BAR -->\n    <section class=\"route-trust-bar\">\n        <div class=\"route-container\">\n            <div class=\"route-trust-grid\">\n                <div class=\"route-trust-item\">\n                    <div class=\"route-trust-icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path><polyline points=\"9 12 11 14 15 10\"></polyline></svg></div>\n                    <div>\n                        <div class=\"route-trust-title\">100% Insured &amp; Bonded</div>\n                        <div class=\"route-trust-sub\">Full cargo transit protection</div>\n                    </div>\n                </div>\n                <div class=\"route-trust-item\">\n                    <div class=\"route-trust-icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><polygon points=\"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2\"></polygon></svg></div>\n                    <div>\n                        <div class=\"route-trust-title\">4.9/5 Star Rating</div>\n                        <div class=\"route-trust-sub\">Over 5,000 successful moves</div>\n                    </div>\n                </div>\n                <div class=\"route-trust-item\">\n                    <div class=\"route-trust-icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg></div>\n                    <div>\n                        <div class=\"route-trust-title\">Guaranteed Schedules</div>\n                        <div class=\"route-trust-sub\">Fixed pickup &amp; delivery window</div>\n                    </div>\n                </div>\n                <div class=\"route-trust-item\">\n                    <div class=\"route-trust-icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"1\" x2=\"12\" y2=\"23\"></line><path d=\"M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"></path></svg></div>\n                    <div>\n                        <div class=\"route-trust-title\">Flat-Rate Pricing</div>\n                        <div class=\"route-trust-sub\">No unexpected fuel surcharges</div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 3. ROUTE OVERVIEW SECTION (UNIQUE HEADLINE & PARAGRAPH) -->\n    <section class=\"route-section\">\n        <div class=\"route-container\">\n            <div class=\"route-split-grid\">\n                <div>\n                    <span class=\"route-eyebrow\">Direct Long-Distance Transit</span>\n                    <h2 class=\"route-heading\">Direct Eastbound Highway Linehaul with Zero Depot Handoffs</h2>\n                    <p class=\"route-lead\" style=\"margin-bottom: 20px;\">\n                        Covering over 3,400 km across Alberta, Saskatchewan, Manitoba, and Ontario, an interprovincial move demands meticulous care. Our dedicated crews handle full packing, safe highway transit, and complete reassembly in your new Ontario home.\n                    </p>\n                    <ul style=\"list-style: none; padding: 0; margin: 0 0 24px;\">\n<li style=\"display: flex; gap: 10px; margin-bottom: 12px; align-items: flex-start;\"><span style=\"color: #10b981; flex-shrink: 0; margin-top: 2px;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg></span><span>Direct scheduled departures from Calgary and Edmonton logistics depots</span></li>\n<li style=\"display: flex; gap: 10px; margin-bottom: 12px; align-items: flex-start;\"><span style=\"color: #10b981; flex-shrink: 0; margin-top: 2px;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg></span><span>Itemized digital inventory with verified check-in manifests</span></li>\n<li style=\"display: flex; gap: 10px; margin-bottom: 12px; align-items: flex-start;\"><span style=\"color: #10b981; flex-shrink: 0; margin-top: 2px;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg></span><span>Comprehensive cargo transit insurance for total peace of mind</span></li>\n<li style=\"display: flex; gap: 10px; margin-bottom: 12px; align-items: flex-start;\"><span style=\"color: #10b981; flex-shrink: 0; margin-top: 2px;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg></span><span>Direct daily communication with your dedicated relocation coordinator</span></li>\n\n                    </ul>\n                    <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-primary\">\n                        Get Your Custom Moving Plan <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                    </a>\n                </div>\n                <div>\n                    <div class=\"route-image-wrap\">\n                        <img src=\"/images/services/long-distance-moving-photo.webp\" alt=\"Direct Eastbound Highway Linehaul with Zero Depot Handoffs\">\n                        <div class=\"route-image-tag\">Direct Highway Linehaul • 3,200 - 3,700 km</div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- MID-PAGE CTA BANNER 1 (RED ACCENT BAR WITH CONCISE HEADLINE) -->\n    <section class=\"route-container\" style=\"padding: 10px 0;\">\n        <div class=\"route-cta-banner-red\">\n            <div>\n                <h3>Planning an Interprovincial Move to Ontario?</h3>\n                <p>Lock in your preferred moving date with our all-inclusive, binding flat-rate pricing. Enjoy clear contracts with zero hidden fees.</p>\n            </div>\n            <div class=\"route-cta-banner-actions\">\n                <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-white\">Instant Online Estimate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg></a>\n                <a href=\"tel:4036189052\" class=\"btn-gmc btn-gmc-outline\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg> (403) 618-9052</a>\n            </div>\n        </div>\n    </section>\n\n    <!-- 4. SERVICES SWIPEABLE CAROUSEL (3 CARDS PER ROW ON DESKTOP, TOUCH SWIPE ON MOBILE) -->\n    <section class=\"route-section route-section-alt\">\n        <div class=\"route-container\">\n            <div class=\"route-section-header\">\n                <span class=\"route-eyebrow\">Comprehensive Relocation</span>\n                <h2 class=\"route-heading\">Full-Service Moving for Alberta to Ontario Moves</h2>\n                <p class=\"route-lead\">Everything you need for a secure, organized transition without lifting a finger.</p>\n            </div>\n\n            <div class=\"route-carousel-wrap\">\n                <div class=\"route-carousel-container\">\n                    <div class=\"route-carousel-track\">\n                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path><polyline points=\"9 22 9 12 15 12 15 22\"></polyline></svg></div>\n                        <h3>Residential &amp; House Relocation</h3>\n                        <p>Complete packing, furniture disassembly, transit across 3,200 - 3,700 km, and room-by-room reassembly in your new Ontario home.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"3\" width=\"15\" height=\"13\"></rect><polygon points=\"16 8 20 8 23 11 23 16 16 16 16 8\"></polygon><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg></div>\n                        <h3>Dedicated Single-Truck Transit</h3>\n                        <p>Exclusive trailer space with no depot cross-docking or third-party freight transfers. Your belongings stay safely on one moving van.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\" ry=\"2\"></rect><line x1=\"9\" y1=\"22\" x2=\"9\" y2=\"22.01\"></line><line x1=\"15\" y1=\"22\" x2=\"15\" y2=\"22.01\"></line><line x1=\"9\" y1=\"6\" x2=\"9\" y2=\"6.01\"></line><line x1=\"15\" y1=\"6\" x2=\"15\" y2=\"6.01\"></line><line x1=\"9\" y1=\"10\" x2=\"9\" y2=\"10.01\"></line><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"10.01\"></line><line x1=\"9\" y1=\"14\" x2=\"9\" y2=\"14.01\"></line><line x1=\"15\" y1=\"14\" x2=\"15\" y2=\"14.01\"></line><line x1=\"9\" y1=\"18\" x2=\"9\" y2=\"18.01\"></line><line x1=\"15\" y1=\"18\" x2=\"15\" y2=\"18.01\"></line></svg></div>\n                        <h3>Condo &amp; High-Rise Logistics</h3>\n                        <p>We manage elevator reservations, loading dock rules, and provide $5,000,000 commercial liability certificates for property managers.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path><polyline points=\"9 12 11 14 15 10\"></polyline></svg></div>\n                        <h3>Climate-Controlled Cargo Care</h3>\n                        <p>Insulated trailers protecting sensitive furniture, fine woods, musical instruments, and electronics through changing provincial temperatures.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"16.5\" y1=\"9.4\" x2=\"7.5\" y2=\"4.21\"></line><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"></polyline><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"></line></svg></div>\n                        <h3>Specialty Furniture &amp; Piano Moving</h3>\n                        <p>Trained crews equipped with heavy-duty piano boards, hydraulic liftgates, and reinforced strapping for heavy and fragile goods.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>                    <div class=\"route-service-card\">\n                        <div class=\"route-service-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg></div>\n                        <h3>Guaranteed Delivery Schedule</h3>\n                        <p>Fixed delivery commitments to help you coordinate key handovers, flights, and home closing dates with complete peace of mind.</p>\n                        <a href=\"#route-quote\" class=\"route-service-link\">\n                            Request Rate <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </a>\n                    </div>\n                    </div>\n                </div>\n\n                <!-- Carousel Navigation Controls -->\n                <div class=\"route-carousel-controls\">\n                    <button class=\"route-carousel-btn route-carousel-prev\" type=\"button\" aria-label=\"Previous service slide\">\n                        <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n                    </button>\n                    <div class=\"route-carousel-dots\"></div>\n                    <button class=\"route-carousel-btn route-carousel-next\" type=\"button\" aria-label=\"Next service slide\">\n                        <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 5. 4-STEP MOVING WORKFLOW (UNIQUE HEADLINE) -->\n    <section class=\"route-section\">\n        <div class=\"route-container\">\n            <div class=\"route-section-header\">\n                <span class=\"route-eyebrow\">Our Moving Protocol</span>\n                <h2 class=\"route-heading\">How Your Cross-Country Move Works</h2>\n                <p class=\"route-lead\">Step-by-step transparency from your initial estimate to final furniture assembly.</p>\n            </div>\n            <div class=\"route-timeline-grid\">\n                <div class=\"route-step-card\">\n                    <span class=\"route-step-num\">1</span>\n                    <h3>Custom Quote &amp; Plan</h3>\n                    <p>We review your inventory, calculate volume and weight, and deliver a binding flat-rate estimate with guaranteed transit windows.</p>\n                </div>\n                <div class=\"route-step-card\">\n                    <span class=\"route-step-num\">2</span>\n                    <h3>Professional Packing</h3>\n                    <p>Our trained crew disassembles furniture, protects electronics, and wraps mattresses and sofas in heavy-duty quilted pads.</p>\n                </div>\n                <div class=\"route-step-card\">\n                    <span class=\"route-step-num\">3</span>\n                    <h3>Direct Highway Transit</h3>\n                    <p>Your shipment travels securely via Trans-Canada Highway Eastbound with real-time GPS tracking and regular driver check-ins.</p>\n                </div>\n                <div class=\"route-step-card\">\n                    <span class=\"route-step-num\">4</span>\n                    <h3>Delivery &amp; Setup</h3>\n                    <p>We unload room-by-room, reassemble all bed frames and tables, and remove any leftover packing debris.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- MID-PAGE CTA BANNER 2 (DARK LOGISTICS STRIP WITH CONCISE HEADLINE) -->\n    <section class=\"route-container\" style=\"padding: 10px 0;\">\n        <div class=\"route-cta-banner-dark\">\n            <div>\n                <span class=\"route-eyebrow\" style=\"color: #f43f5e;\">Direct Highway Linehaul</span>\n                <h3>Direct Highway Linehaul Across the Trans-Canada Highway</h3>\n                <p>Direct driving transit is 4 to 6 business days. Your belongings stay safely loaded on one moving van from pickup to final room placement.</p>\n            </div>\n            <div style=\"text-align: right;\">\n                <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-primary\" style=\"margin-bottom: 8px; width: 100%;\">\n                    Check Route Availability <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </a>\n                <span style=\"font-size: 0.84rem; color: #94a3b8; display: block;\">No obligation • 100% Free Virtual Estimate</span>\n            </div>\n        </div>\n    </section>\n\n    <!-- 6. INTERACTIVE ROUTE QUOTE FORM -->\n    <section class=\"route-section route-section-alt\" id=\"route-quote\">\n        <div class=\"route-container\" style=\"max-width: 860px;\">\n            <div class=\"route-quote-card\">\n                <div class=\"route-quote-header\">\n                    <span class=\"route-eyebrow\">Get In Touch</span>\n                    <h3>Request Your Alberta to Ontario Moving Quote</h3>\n                    <p>Fill out the details below. Our relocation coordinator will get back to you within 30 minutes with an all-inclusive estimate.</p>\n                </div>\n\n                \n                \n                <form method=\"POST\" action=\"#route-quote\">\n                    <!-- Anti-spam Honeypot & Timestamp -->\n                    <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                        <label for=\"company_website_url\">Company Website</label>\n                        <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                        <label for=\"fax_number\">Fax Number</label>\n                        <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                    </div>\n                    <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703786\">\n                    <div class=\"route-form-grid\">\n                        <div class=\"route-form-group\">\n                            <label for=\"q_name\">Full Name *</label>\n                            <input type=\"text\" id=\"q_name\" name=\"name\" required=\"\" value=\"\" placeholder=\"John Doe\">\n                        </div>\n                        <div class=\"route-form-group\">\n                            <label for=\"q_phone\">Phone Number *</label>\n                            <input type=\"tel\" id=\"q_phone\" name=\"phone\" required=\"\" value=\"\" placeholder=\"(403) 000-0000\">\n                        </div>\n                        <div class=\"route-form-group route-form-full\">\n                            <label for=\"q_email\">Email Address *</label>\n                            <input type=\"email\" id=\"q_email\" name=\"email\" required=\"\" value=\"\" placeholder=\"john@example.com\">\n                        </div>\n                        <div class=\"route-form-group route-form-full\">\n                            <label for=\"q_subject\">Moving Size &amp; Target Date</label>\n                            <input type=\"text\" id=\"q_subject\" name=\"subject\" value=\"\" placeholder=\"e.g. 2-Bedroom Home / Target Date: Next Month\">\n                        </div>\n                        <div class=\"route-form-group route-form-full\">\n                            <label for=\"q_message\">Move Details (Pickup &amp; Delivery Addresses, Heavy Items, Packing Needed) *</label>\n                            <textarea id=\"q_message\" name=\"message\" rows=\"3\" required=\"\" placeholder=\"Tell us about your inventory, stairs, elevators, piano, or vehicle transport needs...\"></textarea>\n                        </div>\n                    </div>\n                    <div style=\"margin-top: 20px;\">\n                        <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" name=\"quote_submit\" class=\"route-form-btn\">\n                            Get Free Guaranteed Quote <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </button>\n                    </div>\n                </form>\n            </div>\n        </div>\n    </section>\n\n    <!-- 7. FREQUENTLY ASKED QUESTIONS (7 EXPANDED FAQS) -->\n    <section class=\"route-section\">\n        <div class=\"route-container\">\n            <div class=\"route-section-header\">\n                <span class=\"route-eyebrow\">Clear Answers</span>\n                <h2 class=\"route-heading\">Frequently Asked Questions</h2>\n                <p class=\"route-lead\">Everything you should know about booking your move from Alberta to Ontario.</p>\n            </div>\n            <div class=\"route-faq-list\">\n            <details class=\"route-faq-item\">\n                <summary>\n                    <span>How much advance notice is recommended for an Alberta to Ontario move?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>We recommend booking 2 to 4 weeks in advance, especially during the peak summer moving season between May and September.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>Can you deliver to multiple addresses in Ontario?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Yes. We can coordinate primary deliveries to your home and secondary drops to a storage unit, cottage, or family residence.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>How long does transit take from Alberta to Ontario?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Typical driving transit takes 4 to 6 business days depending on exact origin in Alberta and drop-off city in Ontario.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>What measures protect furniture over 3,500 km of road?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>All items are wrapped in multi-layer quilted furniture pads, shrink-wrapped, and secured with commercial load-lock bars to prevent vibration damage.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>Do you provide temporary storage in Ontario?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Yes. We offer secure, climate-controlled storage in Southern Ontario where your items can wait safely until your new home is ready.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>What payment methods do you accept?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>We accept all standard Canadian payment options: Visa, Mastercard, American Express, Interac e-Transfer, certified bank drafts, and cash.</p>\n            </details>            <details class=\"route-faq-item\">\n                <summary>\n                    <span>Are packing and unpacking services available?</span>\n                    <span class=\"route-faq-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span>\n                </summary>\n                <p>Yes. Our team can handle complete packing of delicate kitchenware, wardrobes, and electronics, as well as unpacking at your destination.</p>\n            </details>\n            </div>\n        </div>\n    </section>\n\n    <!-- 8. FINAL HIGH-CONVERTING CLOSING CTA (CONCISE PUNCHY HEADLINE) -->\n    <section class=\"route-final-cta\">\n        <div class=\"route-container\">\n            <div class=\"route-final-box\">\n                <h2>Ready for a Smooth Move to Ontario?</h2>\n                <p>Contact Galaxy Movers Calgary today to schedule your virtual moving survey and secure your moving dates.</p>\n                <div style=\"display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;\">\n                    <a href=\"#route-quote\" class=\"btn-gmc btn-gmc-primary\" style=\"font-size: 0.96rem; padding: 14px 28px;\">\n                        Lock In Your Move Date <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                    </a>\n                    <a href=\"tel:4036189052\" class=\"btn-gmc btn-gmc-outline\" style=\"font-size: 0.96rem; padding: 14px 28px;\">\n                        <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg> Call (403) 618-9052\n                    </a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/services/long-distance-moving-photo.webp",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/services/long-distance-moving-photo.webp",
+      "localPath": "/images/services/long-distance-moving-photo.webp",
+      "alt": "Direct Eastbound Highway Linehaul with Zero Depot Handoffs",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [
+    {
+      "id": null,
+      "className": null,
+      "action": "#route-quote",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "company_website_url",
+          "id": "company_website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "fax_number",
+          "id": "fax_number",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "form_timestamp",
+          "id": null,
+          "type": "hidden",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "name",
+          "id": "q_name",
+          "type": "text",
+          "placeholder": "John Doe",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "phone",
+          "id": "q_phone",
+          "type": "tel",
+          "placeholder": "(403) 000-0000",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "email",
+          "id": "q_email",
+          "type": "email",
+          "placeholder": "john@example.com",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "subject",
+          "id": "q_subject",
+          "type": "text",
+          "placeholder": "e.g. 2-Bedroom Home / Target Date: Next Month",
+          "required": false
+        },
+        {
+          "tag": "textarea",
+          "name": "message",
+          "id": "q_message",
+          "type": null,
+          "placeholder": "Tell us about your inventory, stairs, elevators, piano, or vehicle transport needs...",
+          "required": true
+        },
+        {
+          "tag": "button",
+          "name": "quote_submit",
+          "id": null,
+          "type": "submit",
+          "placeholder": null,
+          "required": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Book Your Guaranteed Quote"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Direct Dispatch: (403) 618-9052"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Get Your Custom Moving Plan"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Instant Online Estimate"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "(403) 618-9052"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Request Rate"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Request Rate"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Request Rate"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Request Rate"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Request Rate"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Request Rate"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Check Route Availability"
+    },
+    {
+      "href": "#route-quote",
+      "text": "Lock In Your Move Date"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call (403) 618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/interprovincial-routes.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/interprovincial-routes.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "src": "/js/interprovincial-routes.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/interprovincial-routes.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

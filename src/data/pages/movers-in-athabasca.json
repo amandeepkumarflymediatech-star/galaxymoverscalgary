@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-athabasca/",
+  "slug": "movers-in-athabasca",
+  "url": "https://galaxymoverscalgary.ca/movers-in-athabasca/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Athabasca | Long Distance Home & Commercial Movers",
+    "description": "Need movers in Athabasca? Plan local or long distance moving with professional residential and commercial movers serving communities across Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-athabasca/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-athabasca/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Athabasca | Long Distance Home & Commercial Movers",
+      "description": "Need movers in Athabasca? Plan local or long distance moving with professional residential and commercial movers serving communities across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Athabasca | Long Distance Home & Commercial Movers",
+      "description": "Need movers in Athabasca? Plan local or long distance moving with professional residential and commercial movers serving communities across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-athabasca.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-athabasca.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"ath-page\">\n\n  <!-- =====================================================\n       HERO\n  ====================================================== -->\n\n  <section class=\"ath-hero\">\n\n    <div class=\"ath-hero-inner\">\n\n      <div class=\"ath-hero-content\">\n\n        <div class=\"ath-hero-kicker\">\n          Movers in Athabasca\n        </div>\n\n        <h1>\n          From Chaotic To Comfort Moving Process\n        </h1>\n\n        <p class=\"ath-hero-lead\">\n          Are you planning to move to your new house or office soon? The professional movers of Galaxy Movers Calgary are ready to ease your moving process. Choosing our best movers in Athabasca can help simplify the hassle of managing logistics and carrying physical strain while loading your belongings.\n        </p>\n\n        <div class=\"ath-hero-actions\">\n\n          <a href=\"/contact-us/\" class=\"ath-btn ath-btn-red\">\n            Contact Us\n          </a>\n\n          <a href=\"/movers-in-athabasca/#\" class=\"ath-btn ath-btn-light\">\n            Request a Free Quote\n          </a>\n\n        </div>\n\n      </div>\n\n    </div>\n\n    \n\n  </section>\n\n\n  <!-- =====================================================\n       INTRO\n  ====================================================== -->\n\n  <section class=\"ath-intro\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-intro-grid\">\n\n        <div class=\"ath-intro-number\">\n          01\n        </div>\n\n        <div class=\"ath-intro-main\">\n\n          <div class=\"ath-intro-label\">\n            A Strategic Approach\n          </div>\n\n          <h2>\n            Moving Your Belongings With Care, Planning &amp; Precision\n          </h2>\n\n          <div class=\"ath-intro-copy\">\n\n            <p>\n              Through our strategic approach, we manage the packing and loading process skilfully. This can help prevent damage to your belongings during the moving process, allowing you to relax your mind.\n            </p>\n\n            <p>\n              Trusting strangers with your delicate items is not an easy task; however, you can build your trust with us as we treat your items as our own.\n            </p>\n\n          </div>\n\n          <a href=\"/contact-us/\" class=\"ath-intro-contact\">\n            Talk To Our Moving Team →\n          </a>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       RELOCATION EXPERTS\n  ====================================================== -->\n\n  <section class=\"ath-experts\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-experts-top\">\n\n        <div class=\"ath-experts-heading\">\n\n          <div class=\"ath-experts-label\">\n            Relocation Experts\n          </div>\n\n          <h2>\n            Stressing Over Your Move to Athabasca?\n          </h2>\n\n        </div>\n\n        <p class=\"ath-experts-note\">\n          Detailed planning and a mindful approach can make moving to a new home or office more organized and trouble-free.\n        </p>\n\n      </div>\n\n\n      <div class=\"ath-experts-layout\">\n\n        <div class=\"ath-experts-photo\"></div>\n\n\n        <div class=\"ath-expert-cards\">\n\n          <article class=\"ath-expert-card\">\n\n            <span class=\"ath-card-number\">\n              01 / PLANNING\n            </span>\n\n            <h3>\n              Organized Relocation\n            </h3>\n\n            <p>\n              Our professionals help manage the details involved in moving your home or office with a strategic approach.\n            </p>\n\n          </article>\n\n\n          <article class=\"ath-expert-card\">\n\n            <span class=\"ath-card-number\">\n              02 / SUPPORT\n            </span>\n\n            <h3>\n              Local Moving Expertise\n            </h3>\n\n            <p>\n              Galaxy Movers Calgary provides moving support designed to simplify the physical and logistical challenges of relocation.\n            </p>\n\n          </article>\n\n\n          <article class=\"ath-expert-card\">\n\n            <span class=\"ath-card-number\">\n              03 / CARE\n            </span>\n\n            <h3>\n              Careful Handling\n            </h3>\n\n            <p>\n              Delicate belongings receive careful attention during packing, loading and transportation.\n            </p>\n\n          </article>\n\n\n          <article class=\"ath-expert-card\">\n\n            <span class=\"ath-card-number\">\n              04 / COMFORT\n            </span>\n\n            <h3>\n              Less Moving Stress\n            </h3>\n\n            <p>\n              Our team takes care of demanding moving tasks so you can focus on the things that matter most.\n            </p>\n\n          </article>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       HOUSE MOVING PROCESS\n  ====================================================== -->\n\n  <section class=\"ath-process\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-process-header\">\n\n        <div class=\"ath-process-label\">\n          House Moving\n        </div>\n\n        <h2>\n          How Do Our Professionals Ease Your House Move?\n        </h2>\n\n      </div>\n\n\n      <div class=\"ath-process-list\">\n\n\n        <div class=\"ath-process-item\">\n\n          <div class=\"ath-process-num\">\n            01\n          </div>\n\n          <h3>\n            Decluttering Each Room\n          </h3>\n\n          <p>\n            Our smooth moving process begins with carefully analysing each room of your house for specific items. Afterwards, we use a strategic mindset for filtering out the useful items from the damaged ones. This can help you donate unwanted items while placing useful belongings in your new place.\n          </p>\n\n        </div>\n\n\n        <div class=\"ath-process-item\">\n\n          <div class=\"ath-process-num\">\n            02\n          </div>\n\n          <h3>\n            Using Gentle Hands\n          </h3>\n\n          <p>\n            Our experts make sure to use the right box on the basis of heavier and lighter items for better stability. We carefully choose specialised boxes and packaging materials that can help protect your items from scratches.\n          </p>\n\n        </div>\n\n\n        <div class=\"ath-process-item\">\n\n          <div class=\"ath-process-num\">\n            03\n          </div>\n\n          <h3>\n            Gentle Hands With Heavy Furniture\n          </h3>\n\n          <p>\n            Moving heavy furniture such as beds or sofas can be physically demanding. Our professional moving teams dismantle heavy pieces so they can be moved through narrow pathways and then assemble such furniture after reaching the final destination.\n          </p>\n\n        </div>\n\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       OFFICE MOVING\n  ====================================================== -->\n\n  <section class=\"ath-office\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-office-grid\">\n\n        <div class=\"ath-office-content\">\n\n          <div class=\"ath-office-label\">\n            Office Relocation\n          </div>\n\n          <h2>\n            How Do Our Professionals Ease Your Office Move?\n          </h2>\n\n          <p>\n            Stressing about moving to your new office with a heavy and large desk? It is not your duty to handle everything alone. You can relax and focus on your business while our team manages the moving requirements.\n          </p>\n\n\n          <ul class=\"ath-office-points\">\n\n            <li>\n              Strategic move planning with attention to pathways and moving schedules.\n            </li>\n\n            <li>\n              Careful handling and specialised packaging for office IT equipment.\n            </li>\n\n            <li>\n              Support with reconnecting essential lines and arranging office furniture.\n            </li>\n\n          </ul>\n\n        </div>\n\n\n        <div class=\"ath-office-image\"></div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       OFFICE DETAILS\n  ====================================================== -->\n\n  <section class=\"ath-process\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-process-list\">\n\n\n        <div class=\"ath-process-item\">\n\n          <div class=\"ath-process-num\">\n            01\n          </div>\n\n          <h3>\n            Strategic Move Planning\n          </h3>\n\n          <p>\n            Our experts ensure that moving can be planned around your business schedule. Analysing office pathways and carefully disconnecting connections are included in our strategic move plan.\n          </p>\n\n        </div>\n\n\n        <div class=\"ath-process-item\">\n\n          <div class=\"ath-process-num\">\n            02\n          </div>\n\n          <h3>\n            More Attentive Towards IT Equipment\n          </h3>\n\n          <p>\n            Moving monitors or servers without causing damage can be stressful. Our experts prioritise specialised packaging materials for safely packing office IT equipment after disconnecting it thoroughly.\n          </p>\n\n        </div>\n\n\n        <div class=\"ath-process-item\">\n\n          <div class=\"ath-process-num\">\n            03\n          </div>\n\n          <h3>\n            Settle Into Your New Office\n          </h3>\n\n          <p>\n            Our team can help reconnect essential internet or phone lines and assemble heavy furniture such as conference tables so your new office can be arranged efficiently.\n          </p>\n\n        </div>\n\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       ZERO STRESS CTA\n  ====================================================== -->\n\n  <section class=\"ath-callout\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-callout-inner\">\n\n        <div>\n\n          <h2>\n            Ready For A Zero Stress Move?\n          </h2>\n\n          <p>\n            Being backed by the professional movers of Galaxy Movers Calgary means your moving process can be smooth and seamless.\n          </p>\n\n        </div>\n\n        <a href=\"/contact-us/\" class=\"ath-btn ath-btn-light\">\n          Give Us A Call\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       AFFORDABLE MOVING\n  ====================================================== -->\n\n  <section class=\"ath-affordable\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-affordable-box\">\n\n        <h2>\n          Professional Moving Support Without Unnecessary Stress\n        </h2>\n\n        <p>\n          Moving your heavy furniture is our duty, while you can keep focusing on some more important tasks, such as labelling.\n        </p>\n\n        <p>\n          Worrying about our moving costs? There’s no need to worry as our <strong>cheapest movers in Athabasca</strong> ensure to provide extreme protection to your belongings while moving under an affordable moving cost.\n        </p>\n\n        <p>\n          We do not compromise with the effortless moving process under a small budget, reflecting our priority towards being your moving support for your local or long-distance move.\n        </p>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       FAQ\n  ====================================================== -->\n\n  <section class=\"ath-faq\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-faq-heading\">\n\n        <div>\n\n          <div class=\"ath-faq-label\">\n            FAQ's\n          </div>\n\n          <h2>\n            Questions About Your Move?\n          </h2>\n\n        </div>\n\n        <p>\n          Find answers to common questions about damage protection, storage, packing, loading and unpacking support.\n        </p>\n\n      </div>\n\n\n      <div class=\"ath-faq-list\">\n\n\n        <div class=\"ath-faq-item\">\n\n          <button type=\"button\" class=\"ath-faq-question\">\n            <span>\n              How do you manage the damage during the moving process?\n            </span>\n\n            <span class=\"ath-faq-symbol\">\n              +\n            </span>\n\n          </button>\n\n          <div class=\"ath-faq-answer\">\n\n            <p>\n              Usually, our professionals make sure that your belongings are carried away safely, but still, if any damage is caused, then our insurance movers make sure to figure it out effectively.\n            </p>\n\n          </div>\n\n        </div>\n\n\n        <div class=\"ath-faq-item\">\n\n          <button type=\"button\" class=\"ath-faq-question\">\n            <span>\n              What is included in storage solutions?\n            </span>\n\n            <span class=\"ath-faq-symbol\">\n              +\n            </span>\n\n          </button>\n\n          <div class=\"ath-faq-answer\">\n\n            <p>\n              Storage solutions are the best choice if your new house or office is not ready yet, so that you can place your already carried belongings in the storage units.\n            </p>\n\n          </div>\n\n        </div>\n\n\n        <div class=\"ath-faq-item\">\n\n          <button type=\"button\" class=\"ath-faq-question\">\n            <span>\n              Do you have temporary day labourers for packing and loading?\n            </span>\n\n            <span class=\"ath-faq-symbol\">\n              +\n            </span>\n\n          </button>\n\n          <div class=\"ath-faq-answer\">\n\n            <p>\n              No, we have professional team members, well-trained and with years of experience in packing and loading your belongings securely.\n            </p>\n\n          </div>\n\n        </div>\n\n\n        <div class=\"ath-faq-item\">\n\n          <button type=\"button\" class=\"ath-faq-question\">\n            <span>\n              Do you also help in unpacking the essentials at a new place?\n            </span>\n\n            <span class=\"ath-faq-symbol\">\n              +\n            </span>\n\n          </button>\n\n          <div class=\"ath-faq-answer\">\n\n            <p>\n              Yes, our professionals make sure to unpack your belongings at your new place without causing any hindrance in your moving process.\n            </p>\n\n          </div>\n\n        </div>\n\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       PROJECT GALLERY\n  ====================================================== -->\n\n  <section class=\"ath-projects\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-project-header\">\n\n        <div>\n\n          <div class=\"ath-project-label\">\n            Behind The Scenes\n          </div>\n\n          <h2>\n            Our Athabasca Moving Team\n          </h2>\n\n        </div>\n\n\n        <div class=\"ath-project-controls\">\n\n          <button type=\"button\" class=\"ath-project-arrow ath-project-prev\" aria-label=\"Previous project\">\n            ←\n          </button>\n\n          <button type=\"button\" class=\"ath-project-arrow ath-project-next\" aria-label=\"Next project\">\n            →\n          </button>\n\n        </div>\n\n      </div>\n\n\n      <div class=\"ath-project-window\">\n\n        <div class=\"ath-project-track\">\n\n\n          <!-- SLIDE 1 -->\n\n          <div class=\"ath-project-slide\">\n\n            <img src=\"/images/locations/movers-in-athabasca/moving-company-athabasca-ab-05-scaled.jpg\" alt=\"Moving company in Athabasca AB\" loading=\"lazy\">\n\n            <div class=\"ath-project-caption\">\n\n              <strong>\n                Moving Company Athabasca\n              </strong>\n\n              <span>\n                01 / 04\n              </span>\n\n            </div>\n\n          </div>\n\n\n          <!-- SLIDE 2 -->\n\n          <div class=\"ath-project-slide\">\n\n            <img src=\"/images/locations/movers-in-athabasca/professional-movers-athabasca-ab-01-scaled.jpg\" alt=\"Professional movers in Athabasca AB\" loading=\"lazy\">\n\n            <div class=\"ath-project-caption\">\n\n              <strong>\n                Professional Movers Athabasca\n              </strong>\n\n              <span>\n                02 / 04\n              </span>\n\n            </div>\n\n          </div>\n\n\n          <!-- SLIDE 3 -->\n\n          <div class=\"ath-project-slide\">\n\n            <img src=\"/images/locations/movers-in-athabasca/residential-moving-athabasca-ab-02-scaled.jpg\" alt=\"Residential moving in Athabasca AB\" loading=\"lazy\">\n\n            <div class=\"ath-project-caption\">\n\n              <strong>\n                Residential Moving Athabasca\n              </strong>\n\n              <span>\n                03 / 04\n              </span>\n\n            </div>\n\n          </div>\n\n\n          <!-- SLIDE 4 -->\n\n          <div class=\"ath-project-slide\">\n\n            <img src=\"/images/locations/movers-in-athabasca/furniture-moving-athabasca-ab-04-scaled.jpg\" alt=\"Furniture moving in Athabasca AB\" loading=\"lazy\">\n\n            <div class=\"ath-project-caption\">\n\n              <strong>\n                Furniture Moving Athabasca\n              </strong>\n\n              <span>\n                04 / 04\n              </span>\n\n            </div>\n\n          </div>\n\n\n        </div>\n\n      </div>\n\n\n      <div class=\"ath-project-dots\">\n\n        <button type=\"button\" class=\"ath-project-dot active\" aria-label=\"Project 1\"></button>\n\n        <button type=\"button\" class=\"ath-project-dot\" aria-label=\"Project 2\"></button>\n\n        <button type=\"button\" class=\"ath-project-dot\" aria-label=\"Project 3\"></button>\n\n        <button type=\"button\" class=\"ath-project-dot\" aria-label=\"Project 4\"></button>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- =====================================================\n       FINAL CTA\n  ====================================================== -->\n\n  <section class=\"ath-final\">\n\n    <div class=\"ath-wrap\">\n\n      <div class=\"ath-final-inner\">\n\n        <h2>\n          Your Stress-Free Move Starts With Galaxy Movers Calgary\n        </h2>\n\n        <p>\n          Let our professional team help make your Athabasca relocation more organized, careful and comfortable.\n        </p>\n\n        <a href=\"/contact-us/\" class=\"ath-btn ath-btn-light\">\n          Get Free Quote Now\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n</div>",
+  "category": "location"
+}

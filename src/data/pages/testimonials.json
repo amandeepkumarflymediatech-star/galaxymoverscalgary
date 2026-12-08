@@ -1,0 +1,195 @@
+{
+  "route": "/testimonials/",
+  "slug": "testimonials",
+  "url": "https://galaxymoverscalgary.ca/testimonials/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Customer Review & Testimonials - Galaxy Movers",
+    "description": "Read customer testimonials for Galaxy Movers! Trusted for reliable, efficient, and professional moving services. See why we’re Calgary's top-rated movers!",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/testimonials/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/testimonials/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Customer Review & Testimonials - Galaxy Movers",
+      "description": "Read customer testimonials for Galaxy Movers! Trusted for reliable, efficient, and professional moving services. See why we’re Calgary's top-rated movers!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Customer Review & Testimonials - Galaxy Movers",
+      "description": "Read customer testimonials for Galaxy Movers! Trusted for reliable, efficient, and professional moving services. See why we’re Calgary's top-rated movers!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"testimonials-page\">\n    <section class=\"home-section testimonials-section testimonials-page__section\">\n        <div class=\"home-container\">\n            <div class=\"section-heading section-heading--center\">\n                <p class=\"eyebrow\">Customer testimonials</p>\n                <h1>Moving Stories, <span>Real People</span></h1>\n                <p>Hear from customers who trusted Galaxy Movers Calgary with their homes and belongings.</p>\n            </div>\n            <div class=\"testimonials-grid\">\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">V</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Val Dredge</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>It’s been a good experience with galaxy movers avi and pawan was greatThey arrived on time they finished on timeEverything was done professionally and all my stuff moved safely highly recommend galaxy movers thank you so much.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">S</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Shinda 001</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Great experience from start to finish. The team was on time, careful with our belongings, and worked quickly. Communication was excellent and everything arrived in perfect condition. Highly recommend!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">H</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Happy Singh</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>I recently hired Galaxy Movers Calgary for my relocation, and I couldn’t be happier with the service they provided. From start to finish, the team was professional, efficient, and incredibly respectful of my belongings. They arrived on time, worked quickly, and handled everything with great care — including some fragile and heavy items.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">C</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Conor</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>We completed our move today using Galaxy Movers. Lovekaran, Pawan and Bob were a great support during the move and were friendly with our family. I definitely recommend them to anyone wanting the hardworking help of Galaxy Movers. Thanks again</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">A</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Ayman Hakim</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Lovekaran pawan nayab amazing crew these guys were amazing</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">R</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Ramzan Khan</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>I recently used this moving service for my relocation and found the overall experience to be professionally managed. The crew arrived on schedule, handled my belongings with appropriate care, and completed the transportation efficiently. Communication remained consistent throughout the process, and everything was delivered safely to the new location.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">R</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Ryan Shokoples</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Absolutely incredible movers (for their work and price)! The 2 gentleman that came and moved my parents were an absolute blessing! Worth every penny. They were professional, friendly, showed up right on time, worked super hard (took no breaks) and also wrapping everything. They moved my parents from an acreage south of Calgary to north Calgary and took them no time at all. Didn’t waste a moment! And it was damn hot outside today haha. Did I mention that were the best price of everyone we called? Highly recommend! A++</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">J</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>JAYESHKUMAR PRAJAPATI</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Best service I have ever experienced. Very professionally handled all house holds. Both the guys Lovekaran and Pawan were extremely helpful and professional in their work. We moved from Calgary to Edmonton in a new home. And they placed all the home furnitures so nicely, neatly without any walls touching. Highly recommended!!!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">C</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>C Sterrett</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Great service, reasonable rates, two guys that slaved all day (a 10 hour day), Calgary to Carstairs move with no damage and my back isn’t hurting. What more can you ask for? We’re in, all that remains is the unpacking. I have no hesitation recommending Galaxy.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">R</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Rukhsar Jetha</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>From inquiry to execution, the team was super friendly and helpful.Kudos to the guys that helped us move during a typical Calgary snow burst, making their job that much harder with a slippery ramp. Not forgetting to mention moving everything from an apartment to a 3 storey townhouse.All the boxes and totes were taken first and loaded into their giant truck. Everything else was either taken apart and shrink wrapped or wrapped in blankets (fragile items) and taped.Would 10/10 recommend Galaxy Movers! Great job well done!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">A</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Ansa Tahir</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Amazing hard workers with good pricing. Got everything done as fast as possible.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">M</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>MHamza</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Very fast and coordinated, highly recommended!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">M</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Monika Bhucher</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Great service and leadership by Lovekaran and his team. We moved from downtown to NE was a difficult job but they made it so easy!! Truly great</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">K</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Krishal Bhucher</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Good service luvkaran and his team were great must recommended!! Galaxy movers</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">K</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Kizito Sewoade</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Galaxy movers were on time. I used their service from calgary to Leduc. LoveKaran and his team were awesome.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">Z</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Z7 Gamerz</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Lovekaran and his team dis a great job in my moving. Efficient and professional. My furnitures were properly wrapped and was takes care of very well. Thanks to Galaxy movers.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">T</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Tony</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>We are recently moved within calgary local move using Galaxy Movers for a 3rd time. The team Pawn , lovekaran, and dev were professional and efficient without compromising on the safety of my possessions. My furniture was well protected and moved with care. The company has great communication and competitive rates. While I hope not to have to move anytime soon, I would definitely use their services again in the future. Highly recommend Thanks Galaxy movers</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">K</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Kuldeep Sran</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Galaxy movers We used this company from calgary to red deer they arrived on time .stuff was very professional and fast they wrap everything in moving blankets we are definitely using Galaxy movers again. Highly recommendBest moving company in Calgary</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">S</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Steve Price</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Professional, friendly and sincere in how the team handled our belongings and in all communication with us during the move. Highly recommend!!!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">L</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Liam Jones</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>They are the best . Hired them in calgary and it was the best experience</blockquote>\n                    </article>\n                            </div>\n        </div>\n    </section>\n</main>",
+  "category": "core"
+}

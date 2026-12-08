@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-westlock/",
+  "slug": "movers-in-westlock",
+  "url": "https://galaxymoverscalgary.ca/movers-in-westlock/",
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Westlock, AB | Local & Long Distance Movers",
+    "description": "Make your Westlock move easier with Galaxy Movers. Get residential, commercial and long-distance moving support across Alberta. Ask for a free quote today.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-westlock/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-westlock/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Westlock, AB | Local & Long Distance Movers",
+      "description": "Make your Westlock move easier with Galaxy Movers. Get residential, commercial and long-distance moving support across Alberta. Ask for a free quote today.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Westlock, AB | Local & Long Distance Movers",
+      "description": "Make your Westlock move easier with Galaxy Movers. Get residential, commercial and long-distance moving support across Alberta. Ask for a free quote today.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-westlock.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-westlock.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": true,
+  "contentHtml": "<main class=\"location-story\">\n    <section class=\"story-hero story-hero--westlock\">\n        <div class=\"story-container story-hero__content\">\n            <div class=\"story-kicker\">Experience A Chaos-Free Move With Galaxy Movers Calgary</div>\n            <h1>Movers in Westlock</h1>\n            <p class=\"story-hero__lead\">We provide services for commercial and residential moving, both local and long-distance.</p>\n            <a class=\"story-button\" href=\"/contact-us/\">Contact Us</a>\n        </div>\n    </section>\n\n    <section class=\"story-section\">\n        <div class=\"story-container\">\n            <div class=\"story-section__heading\"><h2>Complete Moving Services By Us In Westlock</h2></div>\n            <div class=\"story-copy\">\n                <p>We provide services for commercial and residential moving, both local and long-distance. In addition, we provide essential additional services so that the relocation process becomes seamless. For the packaging services, our team of movers in Westlock uses superior quality materials to protect fragile belongings from any kind of damage. Moving to a new place is an exciting chapter of life. We ensure that this chapter remains exciting, not stressful. stress-free. We treat your belongings as if they were our own, and our cooperative staff is always ready to address all your concerns.</p>\n            </div>\n            <div class=\"story-section__heading story-section__heading--spaced\"><h2>Residential Relocation</h2></div>\n            <div class=\"story-copy\">\n                <p>This process of relocation also involves much more than simple transit of belongings from one place to another. The residential move requires careful planning to handle the whole process because it involves the moving of furniture, electronic appliances, and other delicate items. Our professional team adopts approaches to fulfill all the requirements of the customer and ensure that every item is transported safely to the new location easily. We utilize well-maintained vehicles equipped with advanced systems to safeguard your possessions. Our team takes care of proper documentation and ensures the delivery on time.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"story-quote\">\n        <div class=\"story-container story-quote__inner\">\n            <div><h2>request a free quote</h2></div>\n            <div>\n                                            <form class=\"story-form\" action=\"\" method=\"post\">\n                            <!-- Anti-spam Honeypot & Timestamp -->\n                            <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                                <label for=\"company_website_url\">Company Website</label>\n                                <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"website_url\">Website URL</label>\n                                <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"fax_number\">Fax Number</label>\n                                <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                            </div>\n                            <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703781\">\n                <input type=\"hidden\" name=\"quote_form\" value=\"1\">\n                <label>Name<input name=\"name\" type=\"text\" value=\"\" required=\"\"></label>\n                <label>Date<input name=\"date\" type=\"date\" value=\"\"></label>\n                <label>Phone<input name=\"phone\" type=\"tel\" value=\"\"></label>\n                <label>Email<input name=\"email\" type=\"email\" value=\"\" required=\"\"></label>\n                <label>Pickup Address<input name=\"pickup_address\" type=\"text\" value=\"\"></label>\n                <label>Drop-off Address<input name=\"dropoff_address\" type=\"text\" value=\"\"></label>\n                <label>Move Type<select name=\"move_type\"><option value=\"\">Move Type</option><option value=\"Residential\">Residential</option><option value=\"Commercial\">Commercial</option><option value=\"Long-distance\">Long-distance</option></select></label>\n                <label class=\"full\">Comments<textarea name=\"comments\"></textarea></label>\n                <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button class=\"story-button\" type=\"submit\">Submit</button>\n            </form>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"story-section story-section--light\">\n        <div class=\"story-container\">\n            <div class=\"story-media\">\n                <figure><img src=\"/images/locations/movers-in-westlock/westlock-movers-1.png\" alt=\"Movers in Westlock loading boxes for a move.\"><figcaption>Movers in Westlock loading boxes for a move.</figcaption></figure>\n            </div>\n            <div class=\"story-section__heading story-section__heading--spaced\"><h2>Commercial Relocation</h2></div>\n            <div class=\"story-copy\">\n                <p>Commercial relocation is a complex procedure that requires speed, precision and proper coordination. Our team of commercial movers in Westlock delivers comprehensive commercial relocation, which enables the business to minimize downtime and resume operations in a short period of time at the new location. After listening to the client’s requirements, we provide a dedicated team, along with a project manager as the head, who coordinates with the client and prepares the proper plan to relocate the office furniture, IT equipment, and files of confidential data, because security is the first priority when relocating the office to a new location. We implement strict protocols to safeguard information during this process.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"story-section\">\n        <div class=\"story-container\">\n            <div class=\"story-media\">\n                <figure><img src=\"/images/locations/movers-in-westlock/westlock-movers-2.png\" alt=\"Mover checking inventory with boxes in a moving van in Westlock.\"><figcaption>Mover checking inventory with boxes in a moving van in Westlock.</figcaption></figure>\n            </div>\n            <div class=\"story-section__heading story-section__heading--spaced\"><h2>Local And Long-Distance Relocation</h2></div>\n            <div class=\"story-copy\">\n                <p>Galaxy Movers Calgary has numerous ways to move the household or office equipment of the customer within the same city or to any other city. Our services are designed to achieve complete customer satisfaction. We are known for offering a huge range of efficient moving services for both local and long-distance relocation. We follow all the safety precautions and take responsibility for any loss. Our local and long-distance moving services include the following:</p>\n            </div>\n            <ul class=\"story-list story-list--spaced\">\n                <li>Premium quality packaging material</li>\n                <li>Transportation, packing and unpacking services</li>\n                <li>Storage and removal</li>\n            </ul>\n            <div class=\"story-copy story-copy--after-media\">\n                <p>The major concern while shifting is safety and security; we understand this. We offer top-notch logistics and transportation services as the perfect and preferred solution for relocation requirements. We, as the best movers in Westlock, use superior quality materials and vehicles to protect your delicate belongings from damage. Our team of long-distance movers in Westlock develops various solutions for shifting problems that clients may face during the relocation. We take certain precautions when loading the goods; the goods that are light in weight are placed on top.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"story-section story-section--light\">\n        <div class=\"story-container\">\n            <div class=\"story-section__heading\"><h2>Benefits Of Hiring Galaxy Movers Calgary</h2></div>\n            <div class=\"story-copy\">\n                <p>Opting for Galaxy Movers Calgary brings a host of sustainable advantages. As an approved company, we strictly follow all the safety standards, which translates into reliability, transparency and accountability at every stage of the move. We assure customers that their belongings are in safe hands because the systematic approach we follow reduces the risk of damage. Further, we utilize superior quality packaging material and modern equipment so that every single item is packed and transported safely. We offer all-inclusive suites of services for the convenience of customers. Our end-to-end solutions include every aspect of the move.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"story-section\">\n        <div class=\"story-container story-faq\">\n            <div class=\"story-section__heading\"><h2>FAQ'S</h2></div>\n            <details><summary>What's the process to share feedback on the services?</summary><div class=\"story-faq__answer\">To share feedback, you can use our website, customer service email or customer care number.</div></details>\n            <details><summary>Can we choose self-packing?</summary><div class=\"story-faq__answer\">If you choose self-packing, then inform our team in advance so that they can suggest the required packing recommendations.</div></details>\n            <details><summary>Are there any hidden charges in the quotation?</summary><div class=\"story-faq__answer\">No, there are no hidden charges because we maintain transparency, and all the costs are included in the initial quotation.</div></details>\n            <details><summary>Is it possible to adjust the moving date?</summary><div class=\"story-faq__answer\">Yes, we can easily adjust the moving date.</div></details>\n        </div>\n    </section>\n\n    <section class=\"story-final\"><div class=\"story-container story-final__inner\"><h2>Experience A Chaos-Free Move With Galaxy Movers Calgary</h2><a class=\"story-button\" href=\"/contact-us/\">Contact Us</a></div></section>\n</main>",
+  "category": "location"
+}

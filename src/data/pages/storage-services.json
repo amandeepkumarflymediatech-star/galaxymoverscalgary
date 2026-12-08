@@ -1,0 +1,195 @@
+{
+  "route": "/storage-services/",
+  "slug": "storage-services",
+  "url": "https://galaxymoverscalgary.ca/storage-services/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Storage Services Calgary | Self Storage Facility Near Me",
+    "description": "Are you searching for reliable storage service in Calgary? We are family-owned company offering secure self-storage units and facilities at affordable prices.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/storage-services/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/storage-services/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Storage Services Calgary | Self Storage Facility Near Me",
+      "description": "Are you searching for reliable storage service in Calgary? We are family-owned company offering secure self-storage units and facilities at affordable prices.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Storage Services Calgary | Self Storage Facility Near Me",
+      "description": "Are you searching for reliable storage service in Calgary? We are family-owned company offering secure self-storage units and facilities at affordable prices.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"service-page service-page--storage\">\n    <section class=\"service-hero\">\n        <div class=\"home-container service-hero__grid\">\n            <div class=\"service-hero__content reveal\">\n                <p class=\"service-kicker\">storage service calgary</p>\n                <h1>Secure and flexible storage services in Calgary</h1>\n                <p>Are you looking for storage services in Calgary? At Galaxy Movers Calgary, we provide premium storage solutions to keep your belongings safe, protected and convenient. Whether you are moving, relocating, downsizing, need temporary space or need just extra long term space, or secure storage facility is the perfect solution. Even, we offer space service to residential, businesses and commercial use. We offer clean and climate-regulated self storage units designed to keep your items in fresh condition.</p>\n                <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n            </div>\n            <div class=\"service-hero__visual reveal reveal--delay\">\n                <img src=\"/images/services/storage-services.png\" alt=\"Secure storage services in Calgary\" width=\"1024\" height=\"1024\">\n                <span class=\"service-hero__badge\" aria-hidden=\"true\">02</span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--light\">\n        <div class=\"home-container\">\n            <div class=\"service-section__heading service-section__heading--narrow reveal\">\n                <h2>Premium self-storage units designed for you:</h2>\n                <p>Our range of self storage units come in various sizes. These are designed to fit anything from few boxes to an entire household material. These ideal solutions are customizable as per your needs, climate-controlled and clean. Searching for ‘storage services near me’? Our easily accessible storage facility is designed for your convenience. It provide 24/7 tracking, you can rest knowing your items are protected all times.</p>\n            </div>\n            <div class=\"service-benefit-layout\">\n                <div class=\"service-benefit-layout__visual reveal\">\n                </div>\n                <div class=\"service-benefit-layout__content reveal reveal--delay\">\n                    <h2>Benefits of choosing our storage units include:</h2>\n                    <ul class=\"service-list\">\n                        <li>Simple online booking and account management</li>\n                        <li>Clean, safe and climate-stable environments.</li>\n                        <li>Private, secure units with 24/7 monitoring</li>\n                        <li>Friendly on-site staff and customer care for your support</li>\n                        <li>Quick access and rental choices designed for your needs</li>\n                        <li>Easy and helpful packing and moving support.</li>\n                        <li>Affordable prices with no additional cost</li>\n                        <li>Prime location with direct access to main roads</li>\n                    </ul>\n                    <p>Whether you wanna store just furniture, office stuff or complete household stuff. Galaxy Movers Calgary got you covered.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-cta\">\n        <div class=\"home-container service-cta__inner reveal\">\n            <div>\n                <p class=\"service-kicker\">Looking for ‘Storage services near me’: Contact us today</p>\n                <p>Our conveniently located storage spaces in Calgary makes it easy to pickup and drop off your items anytime. We earned reputation as a top choice for local residents and businesses. So, are you ready to clean up some space? Our skilled team is here to help you find the right self storage unit as per your needs and budget. Contact us today to learn more and enjoy professional services from Calgary famous storage experts.</p>\n            </div>\n            <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n        </div>\n    </section>\n\n    \n<section class=\"license-gallery home-section\">\n    <div class=\"home-container\">\n        <div class=\"license-gallery__heading reveal\">\n            <div>\n                <p class=\"eyebrow\">Recent house removal work</p>\n                <h2>Moving Work Completed <span>In Calgary, AB</span></h2>\n            </div>\n            <p>See the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.</p>\n        </div>\n        <div class=\"license-gallery__carousel\" data-gallery=\"\">\n            <div class=\"license-gallery__viewport\">\n                <div class=\"license-gallery__grid\">\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-loading-truck.png\" alt=\"Galaxy Movers team loading a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"0\" aria-label=\"Open Loading with care photo\"></button>\n                            <figcaption><span>01</span>Loading with care</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/protected-furniture.png\" alt=\"Furniture protected with moving blankets inside a home\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"1\" aria-label=\"Open Protective handling photo\"></button>\n                            <figcaption><span>02</span>Protective handling</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/packed-home.png\" alt=\"Furniture and household items prepared for moving\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"2\" aria-label=\"Open Prepared for transport photo\"></button>\n                            <figcaption><span>03</span>Prepared for transport</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/long-distance-truck.png\" alt=\"Galaxy Movers long-distance moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"3\" aria-label=\"Open Long-distance support photo\"></button>\n                            <figcaption><span>04</span>Long-distance support</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-truck.png\" alt=\"Galaxy Movers team standing beside a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"4\" aria-label=\"Open Team on site photo\"></button>\n                            <figcaption><span>05</span>Team on site</figcaption>\n                        </figure>\n                                    </div>\n            </div>\n            <div class=\"license-gallery__controls\">\n                <p><span data-gallery-current=\"\">01</span> / 05</p>\n                <div>\n                    <button type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous work photos\">\n                        <span aria-hidden=\"true\">←</span>\n                    </button>\n                    <button type=\"button\" data-gallery-next=\"\" aria-label=\"Next work photos\">\n                        <span aria-hidden=\"true\">→</span>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>\n\n<div class=\"license-lightbox\" data-gallery-modal=\"\" hidden=\"\" aria-hidden=\"true\">\n    <div class=\"license-lightbox__backdrop\" data-gallery-close=\"\"></div>\n    <div class=\"license-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"gallery-lightbox-title\">\n        <button class=\"license-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--prev\" type=\"button\" data-gallery-modal-prev=\"\" aria-label=\"Previous image\">←</button>\n        <figure>\n            <img data-gallery-modal-image=\"\" src=\"\" alt=\"\">\n            <figcaption id=\"gallery-lightbox-title\" data-gallery-modal-caption=\"\"></figcaption>\n        </figure>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--next\" type=\"button\" data-gallery-modal-next=\"\" aria-label=\"Next image\">→</button>\n    </div>\n</div></main>",
+  "category": "residential"
+}

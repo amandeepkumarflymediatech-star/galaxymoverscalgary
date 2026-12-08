@@ -1,0 +1,1078 @@
+{
+  "url": "https://galaxymoverscalgary.ca/testimonials/",
+  "finalUrl": "https://galaxymoverscalgary.ca/testimonials/",
+  "route": "/testimonials/",
+  "slug": "testimonials",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Customer Review & Testimonials - Galaxy Movers",
+    "description": "Read customer testimonials for Galaxy Movers! Trusted for reliable, efficient, and professional moving services. See why we’re Calgary's top-rated movers!",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/testimonials/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/testimonials/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Customer Review & Testimonials - Galaxy Movers",
+      "description": "Read customer testimonials for Galaxy Movers! Trusted for reliable, efficient, and professional moving services. See why we’re Calgary's top-rated movers!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Customer Review & Testimonials - Galaxy Movers",
+      "description": "Read customer testimonials for Galaxy Movers! Trusted for reliable, efficient, and professional moving services. See why we’re Calgary's top-rated movers!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Moving Stories, Real People",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Val Dredge",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Shinda 001",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Happy Singh",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Conor",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Ayman Hakim",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Ramzan Khan",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Ryan Shokoples",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "JAYESHKUMAR PRAJAPATI",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "C Sterrett",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Rukhsar Jetha",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Ansa Tahir",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "MHamza",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Monika Bhucher",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Krishal Bhucher",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Kizito Sewoade",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Z7 Gamerz",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Tony",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Kuldeep Sran",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Steve Price",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Liam Jones",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Customer testimonials\nMoving Stories, Real People\nHear from customers who trusted Galaxy Movers Calgary with their homes and belongings.\nV\nVal Dredge\n★★★★★\nIt’s been a good experience with galaxy movers avi and pawan was greatThey arrived on time they finished on timeEverything was done professionally and all my stuff moved safely highly recommend galaxy movers thank you so much.\nS\nShinda 001\n★★★★★\nGreat experience from start to finish. The team was on time, careful with our belongings, and worked quickly. Communication was excellent and everything arrived in perfect condition. Highly recommend!\nH\nHappy Singh\n★★★★★\nI recently hired Galaxy Movers Calgary for my relocation, and I couldn’t be happier with the service they provided. From start to finish, the team was professional, efficient, and incredibly respectful of my belongings. They arrived on time, worked quickly, and handled everything with great care — including some fragile and heavy items.\nC\nConor\n★★★★★\nWe completed our move today using Galaxy Movers. Lovekaran, Pawan and Bob were a great support during the move and were friendly with our family. I definitely recommend them to anyone wanting the hardworking help of Galaxy Movers. Thanks again\nA\nAyman Hakim\n★★★★★\nLovekaran pawan nayab amazing crew these guys were amazing\nR\nRamzan Khan\n★★★★★\nI recently used this moving service for my relocation and found the overall experience to be professionally managed. The crew arrived on schedule, handled my belongings with appropriate care, and completed the transportation efficiently. Communication remained consistent throughout the process, and everything was delivered safely to the new location.\nR\nRyan Shokoples\n★★★★★\nAbsolutely incredible movers (for their work and price)! The 2 gentleman that came and moved my parents were an absolute blessing! Worth every penny. They were professional, friendly, showed up right on time, worked super hard (took no breaks) and also wrapping everything. They moved my parents from an acreage south of Calgary to north Calgary and took them no time at all. Didn’t waste a moment! And it was damn hot outside today haha. Did I mention that were the best price of everyone we called? Highly recommend! A++\nJ\nJAYESHKUMAR PRAJAPATI\n★★★★★\nBest service I have ever experienced. Very professionally handled all house holds. Both the guys Lovekaran and Pawan were extremely helpful and professional in their work. We moved from Calgary to Edmonton in a new home. And they placed all the home furnitures so nicely, neatly without any walls touching. Highly recommended!!!\nC\nC Sterrett\n★★★★★\nGreat service, reasonable rates, two guys that slaved all day (a 10 hour day), Calgary to Carstairs move with no damage and my back isn’t hurting. What more can you ask for? We’re in, all that remains is the unpacking. I have no hesitation recommending Galaxy.\nR\nRukhsar Jetha\n★★★★★\nFrom inquiry to execution, the team was super friendly and helpful.Kudos to the guys that helped us move during a typical Calgary snow burst, making their job that much harder with a slippery ramp. Not forgetting to mention moving everything from an apartment to a 3 storey townhouse.All the boxes and totes were taken first and loaded into their giant truck. Everything else was either taken apart and shrink wrapped or wrapped in blankets (fragile items) and taped.Would 10/10 recommend Galaxy Movers! Great job well done!\nA\nAnsa Tahir\n★★★★★\nAmazing hard workers with good pricing. Got everything done as fast as possible.\nM\nMHamza\n★★★★★\nVery fast and coordinated, highly recommended!\nM\nMonika Bhucher\n★★★★★\nGreat service and leadership by Lovekaran and his team. We moved from downtown to NE was a difficult job but they made it so easy!! Truly great\nK\nKrishal Bhucher\n★★★★★\nGood service luvkaran and his team were great must recommended!! Galaxy movers\nK\nKizito Sewoade\n★★★★★\nGalaxy movers were on time. I used their service from calgary to Leduc. LoveKaran and his team were awesome.\nZ\nZ7 Gamerz\n★★★★★\nLovekaran and his team dis a great job in my moving. Efficient and professional. My furnitures were properly wrapped and was takes care of very well. Thanks to Galaxy movers.\nT\nTony\n★★★★★\nWe are recently moved within calgary local move using Galaxy Movers for a 3rd time. The team Pawn , lovekaran, and dev were professional and efficient without compromising on the safety of my possessions. My furniture was well protected and moved with care. The company has great communication and competitive rates. While I hope not to have to move anytime soon, I would definitely use their services again in the future. Highly recommend Thanks Galaxy movers\nK\nKuldeep Sran\n★★★★★\nGalaxy movers We used this company from calgary to red deer they arrived on time .stuff was very professional and fast they wrap everything in moving blankets we are definitely using Galaxy movers again. Highly recommendBest moving company in Calgary\nS\nSteve Price\n★★★★★\nProfessional, friendly and sincere in how the team handled our belongings and in all communication with us during the move. Highly recommend!!!\nL\nLiam Jones\n★★★★★\nThey are the best . Hired them in calgary and it was the best experience",
+  "contentHtml": "\n    <section class=\"home-section testimonials-section testimonials-page__section\">\n        <div class=\"home-container\">\n            <div class=\"section-heading section-heading--center\">\n                <p class=\"eyebrow\">Customer testimonials</p>\n                <h1>Moving Stories, <span>Real People</span></h1>\n                <p>Hear from customers who trusted Galaxy Movers Calgary with their homes and belongings.</p>\n            </div>\n            <div class=\"testimonials-grid\">\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">V</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Val Dredge</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>It’s been a good experience with galaxy movers avi and pawan was greatThey arrived on time they finished on timeEverything was done professionally and all my stuff moved safely highly recommend galaxy movers thank you so much.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">S</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Shinda 001</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Great experience from start to finish. The team was on time, careful with our belongings, and worked quickly. Communication was excellent and everything arrived in perfect condition. Highly recommend!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">H</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Happy Singh</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>I recently hired Galaxy Movers Calgary for my relocation, and I couldn’t be happier with the service they provided. From start to finish, the team was professional, efficient, and incredibly respectful of my belongings. They arrived on time, worked quickly, and handled everything with great care — including some fragile and heavy items.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">C</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Conor</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>We completed our move today using Galaxy Movers. Lovekaran, Pawan and Bob were a great support during the move and were friendly with our family. I definitely recommend them to anyone wanting the hardworking help of Galaxy Movers. Thanks again</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">A</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Ayman Hakim</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Lovekaran pawan nayab amazing crew these guys were amazing</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">R</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Ramzan Khan</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>I recently used this moving service for my relocation and found the overall experience to be professionally managed. The crew arrived on schedule, handled my belongings with appropriate care, and completed the transportation efficiently. Communication remained consistent throughout the process, and everything was delivered safely to the new location.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">R</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Ryan Shokoples</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Absolutely incredible movers (for their work and price)! The 2 gentleman that came and moved my parents were an absolute blessing! Worth every penny. They were professional, friendly, showed up right on time, worked super hard (took no breaks) and also wrapping everything. They moved my parents from an acreage south of Calgary to north Calgary and took them no time at all. Didn’t waste a moment! And it was damn hot outside today haha. Did I mention that were the best price of everyone we called? Highly recommend! A++</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">J</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>JAYESHKUMAR PRAJAPATI</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Best service I have ever experienced. Very professionally handled all house holds. Both the guys Lovekaran and Pawan were extremely helpful and professional in their work. We moved from Calgary to Edmonton in a new home. And they placed all the home furnitures so nicely, neatly without any walls touching. Highly recommended!!!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">C</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>C Sterrett</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Great service, reasonable rates, two guys that slaved all day (a 10 hour day), Calgary to Carstairs move with no damage and my back isn’t hurting. What more can you ask for? We’re in, all that remains is the unpacking. I have no hesitation recommending Galaxy.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">R</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Rukhsar Jetha</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>From inquiry to execution, the team was super friendly and helpful.Kudos to the guys that helped us move during a typical Calgary snow burst, making their job that much harder with a slippery ramp. Not forgetting to mention moving everything from an apartment to a 3 storey townhouse.All the boxes and totes were taken first and loaded into their giant truck. Everything else was either taken apart and shrink wrapped or wrapped in blankets (fragile items) and taped.Would 10/10 recommend Galaxy Movers! Great job well done!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">A</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Ansa Tahir</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Amazing hard workers with good pricing. Got everything done as fast as possible.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">M</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>MHamza</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Very fast and coordinated, highly recommended!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">M</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Monika Bhucher</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Great service and leadership by Lovekaran and his team. We moved from downtown to NE was a difficult job but they made it so easy!! Truly great</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">K</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Krishal Bhucher</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Good service luvkaran and his team were great must recommended!! Galaxy movers</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">K</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Kizito Sewoade</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Galaxy movers were on time. I used their service from calgary to Leduc. LoveKaran and his team were awesome.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">Z</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Z7 Gamerz</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Lovekaran and his team dis a great job in my moving. Efficient and professional. My furnitures were properly wrapped and was takes care of very well. Thanks to Galaxy movers.</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">T</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Tony</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>We are recently moved within calgary local move using Galaxy Movers for a 3rd time. The team Pawn , lovekaran, and dev were professional and efficient without compromising on the safety of my possessions. My furniture was well protected and moved with care. The company has great communication and competitive rates. While I hope not to have to move anytime soon, I would definitely use their services again in the future. Highly recommend Thanks Galaxy movers</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">K</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Kuldeep Sran</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Galaxy movers We used this company from calgary to red deer they arrived on time .stuff was very professional and fast they wrap everything in moving blankets we are definitely using Galaxy movers again. Highly recommendBest moving company in Calgary</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">S</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Steve Price</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>Professional, friendly and sincere in how the team handled our belongings and in all communication with us during the move. Highly recommend!!!</blockquote>\n                    </article>\n                                    <article class=\"testimonial-card\">\n                        <div class=\"testimonial-card__header\">\n                            <span class=\"testimonial-card__avatar\" aria-hidden=\"true\">L</span>\n                            <div class=\"testimonial-card__identity\">\n                                <h2>Liam Jones</h2>\n                                <span class=\"testimonial-card__stars\" aria-label=\"5 out of 5 stars\">★★★★★</span>\n                            </div>\n                        </div>\n                        <blockquote>They are the best . Hired them in calgary and it was the best experience</blockquote>\n                    </article>\n                            </div>\n        </div>\n    </section>\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "route": "/movers-in-red-deer-ab/",
+  "slug": "movers-in-red-deer-ab",
+  "url": "https://galaxymoverscalgary.ca/movers-in-red-deer-ab/",
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Red Deer | Local Moving Company Red Deer",
+    "description": "Choose experienced movers in Red Deer AB for residential and commercial moves. Get professional service and competitive moving rates.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-red-deer-ab/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-red-deer-ab/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Red Deer | Local Moving Company Red Deer",
+      "description": "Choose experienced movers in Red Deer AB for residential and commercial moves. Get professional service and competitive moving rates.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Red Deer | Local Moving Company Red Deer",
+      "description": "Choose experienced movers in Red Deer AB for residential and commercial moves. Get professional service and competitive moving rates.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are elevator logistics managed beforehand or not?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, if you want a smooth and interruption-free move, then managing the elevator logistics and informing your professional movers beforehand can make the whole process quite simpler."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide the moving quote for free or not?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we make sure to provide you with a free moving quote, including the specific distance and the volume and weight."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is packaging mandatory in the moving process, or is it an additional service?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Packaging is an additional moving service; you can choose it if you don’t have enough time to pack all your items by yourself."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there any insurance if any item gets damaged during the move?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our movers are fully insured, providing you with a stress-free move and preventing you from worrying about your breakable items."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there advance moving payments?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can simply give us a call, ask for a moving quote and make the moving payments before beginning the moving process."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there any policy for cancelling or rescheduling the move?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can cancel or reschedule the move with us; however, be sure to inform us prior to the moving date."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-red-deer-ab.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-red-deer-ab.js"
+  ],
+  "inlineStyles": [
+    "/* Google Map Section */\n.map-section {\n    width: 100%;\n    padding: 40px 20px;\n    box-sizing: border-box;\n}\n\n.map-container {\n    width: 100%;\n    max-width: 1300px;\n    margin: 0 auto;\n    border-radius: 15px;\n    overflow: hidden;\n    line-height: 0;\n}\n\n.map-container iframe {\n    display: block;\n    width: 100%;\n    height: 450px;\n    border: none;\n}\n\n\n/* Mobile Responsive */\n@media (max-width: 767px) {\n    .map-section {\n        padding: 25px 15px;\n    }\n\n    .map-container iframe {\n        height: 320px;\n    }\n}"
+  ],
+  "hasTurnstile": true,
+  "contentHtml": "<!-- Scoped dedicated full-width stylesheet for Red Deer Location -->\n\n\n<main class=\"reddeer-page\">\n\n    <!-- 1. HERO SECTION (100% FULL-WIDTH EDGE-TO-EDGE) -->\n    <section class=\"reddeer-hero-area\">\n        <div class=\"reddeer-wrap\">\n            <div class=\"reddeer-hero-content\">\n                <span class=\"reddeer-hero-tag\">Movers in Red Deer AB • Professional Relocation</span>\n                <h1>Your Move in Red Deer Deserves to Be Effortless Now!</h1>\n                <p>\n                    According to the experts at Galaxy Movers Calgary, moving within Red Deer needs to be an exciting and seamless experience instead of a tiring and exhausting one. Also, if you think that moving day is meant to be exhausting, then you are completely wrong here! We, the experienced and knowledgeable movers in Red Deer, are bound to turn your moving day into a chaos-free and trouble-free experience. Moving heavy boxes does not require abs or biceps; in fact, with the right strategy and smart moving plan, you can move light and heavy boxes without any difficulty. This is why our experts are quite different, making sure to simplify your moving process, from careful planning to loading.\n                </p>\n                <p>\n                    Whether you have been planning to move within Red Deer or beyond Alberta, a smart move plan is a must. A smartly created moving plan is also a must during your move within Red Deer, providing you with the right guidance for a stress-free move.\n                    What do you think our moving strategy would be? Is it implementing extra efforts and putting more physical strain? No, our moving strategy revolves around a smart move! We focus heavily on creating an effective move plan, including the step-by-step procedure, from packing to loading. Afterwards, implementing these steps sincerely and dedicatedly results in a hitch-free and stress-free relocation.\n                </p>\n\n                <!-- User Callout Banner -->\n                <div class=\"reddeer-quote-callout\">\n                    “Smartness is our main key to turn your long and exhausting moving days into a seamless and simple one!”\n                </div>\n\n                <div class=\"reddeer-action-row\">\n                    <a class=\"reddeer-btn-primary\" href=\"#reddeer-quote\">\n                        Request a Free Quote ↗\n                    </a>\n                    <a class=\"reddeer-btn-ghost\" href=\"tel:4036189052\">\n                        Call (403) 618-9052\n                    </a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. H2 SECTION: CHOOSING PROFESSIONAL MOVERS -->\n    <section class=\"reddeer-section reddeer-section--white\">\n        <div class=\"reddeer-wrap\">\n            <div class=\"reddeer-section-intro\">\n                <span class=\"reddeer-eyebrow\">Smart Decisions</span>\n                <h2 class=\"reddeer-title\">Choosing Professional Movers: The One Decision That Defines Your Moving Experience!</h2>\n                <p class=\"reddeer-text\">\n                    Whether moving locally within Red Deer or long-distance, the burden of managing everything without reducing downtime remains a common experience. However, this is where professional movers play an imperative role in analyzing your move plan from packing to loading.\n                </p>\n            </div>\n\n            <div class=\"reddeer-features-grid\">\n                <div class=\"reddeer-feature-card\">\n                    <h3>Flexible moving services</h3>\n                    <p>Honest and hardworking movers understand when your move plan needs noticeable changes, as not all moving plans are the same. This is the major reason why our experts make sure to curate a move plan first, customizing it accordingly in terms of packaging and the loading process.</p>\n                </div>\n\n                <div class=\"reddeer-feature-card\">\n                    <h3>Extra care handling</h3>\n                    <p>While moving, your attitude must be relaxed; therefore, your delicate belongings are moved safely with us. From the packing to the loading process, ensuring their proper safety in terms of preventing them from hitting any sharp corners remains our consistent concern.</p>\n                </div>\n\n                <div class=\"reddeer-feature-card\">\n                    <h3>Streamlining the packaging process</h3>\n                    <p>This fact can't be denied: packing takes you a lot of time during a move. However, when choosing professional movers, you can rest assured regarding the packaging process, as specialized packaging techniques make the entire packaging process quick and efficient.</p>\n                </div>\n\n                <div class=\"reddeer-feature-card\">\n                    <h3>Safety during loading</h3>\n                    <p>One of the professional moves of the expert movers includes the use of dollies and custom crates for effortlessly loading the lighter to heavier boxes into the moving truck. Also, using cushions and straps to manage the stability of your belongings is the utmost priority to ensure a safe relocation process.</p>\n                </div>\n\n                <div class=\"reddeer-feature-card\" style=\"grid-column: span 2;\">\n                    <h3>Strategic mindset</h3>\n                    <p>Taking professional help during your move means making a smart and effortless move rather than consuming your energy and time. The heavy furniture is disassembled to handle it with care; this is our strategic implementation. Also, loading the heavier boxes on the bottom and lighter ones on top enhances proper stability.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 3. H3 SECTION: STEP-BY-STEP MOVING PROCESS -->\n    <section class=\"reddeer-section reddeer-section--soft\">\n        <div class=\"reddeer-wrap\">\n            <div class=\"reddeer-section-intro\">\n                <span class=\"reddeer-eyebrow\">Proven Methodology</span>\n                <h2 class=\"reddeer-title\">Moving Made Smooth: Our Step-by-Step Moving Process!</h2>\n                <p class=\"reddeer-text\">\n                    Our moving process gets started the moment you call us, including proper analysis of your home structure, creation of an easy move plan and starting with the packaging process.\n                </p>\n            </div>\n\n            <div class=\"reddeer-steps-grid\">\n                <div class=\"reddeer-step-card\">\n                    <div class=\"reddeer-step-card__num\">01</div>\n                    <h3>Basic planning &amp; moving budget!</h3>\n                    <p>A smooth and seamless moving plan starts with the right retention of the moving timeline and budget process. We thoroughly discuss the right moving date with you prior to your moving day, budget, and managing the utilities.</p>\n                </div>\n\n                <div class=\"reddeer-step-card\">\n                    <div class=\"reddeer-step-card__num\">02</div>\n                    <h3>Sorting &amp; selecting out</h3>\n                    <p>Before making a move, proper analysis is done of your wanted and unwanted items with the purpose of making it crystal clear for you to take the specific belongings with you. Our eco-friendly solution includes donating and recycling the belongings that are no longer in use.</p>\n                </div>\n\n                <div class=\"reddeer-step-card\">\n                    <div class=\"reddeer-step-card__num\">03</div>\n                    <h3>Packed with extra attention!</h3>\n                    <p>For your effortless move within Red Deer, the right packing strategy is implemented. Tender items are handled with extra care to prevent them from breaking down.</p>\n                </div>\n\n                <div class=\"reddeer-step-card\">\n                    <div class=\"reddeer-step-card__num\">04</div>\n                    <h3>The final inspection</h3>\n                    <p>On the moving day, the packed items are loaded safely into the moving truck with the specific loading strategies. A final walkthrough is made throughout the house with the purpose of ensuring that everything is loaded.</p>\n                </div>\n\n                <div class=\"reddeer-step-card\">\n                    <div class=\"reddeer-step-card__num\">05</div>\n                    <h3>Unloaded &amp; reassembled</h3>\n                    <p>To let you settle peacefully in your new place, your loaded items are precisely unloaded and reassembled in your new place. Due to the precise labeling done on each moving box, they have been placed in their designated rooms, letting you relax in your new place.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 4. H4 SECTION: OUR EFFORTLESS MOVING SERVICES -->\n    <section class=\"reddeer-section reddeer-section--white\">\n        <div class=\"reddeer-wrap\">\n            <div class=\"reddeer-section-intro\">\n                <span class=\"reddeer-eyebrow\">Comprehensive Relocation</span>\n                <h2 class=\"reddeer-title\">Our Effortless Moving Services in Red Deer!</h2>\n                <p class=\"reddeer-text\">From local residential moves to corporate transitions and junk disposal, we handle it all:</p>\n            </div>\n\n            <div class=\"reddeer-services-grid\">\n                <div class=\"reddeer-service-box\">\n                    <h3>Local moving process</h3>\n                    <p>Your move plan within Red Deer is entirely based on the right moving strategy and streamlined packing process. Also, paying close attention to disassembly and careful loading results in smoother relocations.</p>\n                </div>\n\n                <div class=\"reddeer-service-box\">\n                    <h3>Long-distance moving process</h3>\n                    <p>Moving across Red Deer allows us to be consistent and precise with our route planning and time coordination, thus ensuring you a safe and seamless long-distance move.</p>\n                </div>\n\n                <div class=\"reddeer-service-box\">\n                    <h3>Residential and office moving process</h3>\n                    <p>Helping you experience a fresh start with your new house or new office by thoroughly packing and handling the office and house furniture remains our top priority.</p>\n                </div>\n\n                <div class=\"reddeer-service-box\">\n                    <h3>Apartment and condo moving process</h3>\n                    <p>Even though you have been planning to move an apartment within Red Deer or across Alberta, we are ready to provide strong and firm moving support to you.</p>\n                </div>\n\n                <div class=\"reddeer-service-box\">\n                    <h3>Junk removal services</h3>\n                    <p>Your unwanted items and junk are thoroughly removed from the house or office for a safe and clean move.</p>\n                </div>\n\n                <div class=\"reddeer-service-box\">\n                    <h3>IT &amp; computer moving process</h3>\n                    <p>Handling confidential data while moving IT equipment and serving it safely is one of our effective ways of providing you with a stress-free office move.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 5. FAQS & STICKY QUOTE FORM (SIDE-BY-SIDE) -->\n    <section class=\"reddeer-section reddeer-section--soft\" id=\"reddeer-quote\">\n        <div class=\"reddeer-wrap\">\n            <div class=\"reddeer-section-intro\">\n                <span class=\"reddeer-eyebrow\">Frequently Asked Questions</span>\n                <h2 class=\"reddeer-title\">Frequently Asked Questions &amp; Free Quote</h2>\n                <p class=\"reddeer-text\">Clear answers to questions before your moving day in Red Deer.</p>\n            </div>\n\n            <div class=\"reddeer-faq-form-grid\">\n                <!-- FAQs Column (Left) -->\n                <div class=\"reddeer-faq-col\">\n                    <details class=\"reddeer-faq-item\" open=\"\">\n                        <summary class=\"reddeer-faq-summary\">\n                            <span>Are elevator logistics managed beforehand or not?</span>\n                            <span class=\"reddeer-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"reddeer-faq-content\">\n                            <p>Yes, if you want a smooth and interruption-free move, then managing the elevator logistics and informing your professional movers beforehand can make the whole process quite simpler.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"reddeer-faq-item\">\n                        <summary class=\"reddeer-faq-summary\">\n                            <span>Do you provide the moving quote for free or not?</span>\n                            <span class=\"reddeer-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"reddeer-faq-content\">\n                            <p>Yes, we make sure to provide you with a free moving quote, including the specific distance and the volume and weight.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"reddeer-faq-item\">\n                        <summary class=\"reddeer-faq-summary\">\n                            <span>Is packaging mandatory in the moving process, or is it an additional service?</span>\n                            <span class=\"reddeer-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"reddeer-faq-content\">\n                            <p>Packaging is an additional moving service; you can choose it if you don’t have enough time to pack all your items by yourself.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"reddeer-faq-item\">\n                        <summary class=\"reddeer-faq-summary\">\n                            <span>Is there any insurance if any item gets damaged during the move?</span>\n                            <span class=\"reddeer-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"reddeer-faq-content\">\n                            <p>Our movers are fully insured, providing you with a stress-free move and preventing you from worrying about your breakable items.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"reddeer-faq-item\">\n                        <summary class=\"reddeer-faq-summary\">\n                            <span>Are there advance moving payments?</span>\n                            <span class=\"reddeer-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"reddeer-faq-content\">\n                            <p>You can simply give us a call, ask for a moving quote and make the moving payments before beginning the moving process.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"reddeer-faq-item\">\n                        <summary class=\"reddeer-faq-summary\">\n                            <span>Is there any policy for cancelling or rescheduling the move?</span>\n                            <span class=\"reddeer-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"reddeer-faq-content\">\n                            <p>Yes, you can cancel or reschedule the move with us; however, be sure to inform us prior to the moving date.</p>\n                        </div>\n                    </details>\n                </div>\n\n                <!-- Quote Form Column (Right) -->\n                <div>\n                    <div class=\"reddeer-form-card\">\n                        <h3>Get an Instant Red Deer Quote</h3>\n                        <p>Fill out this form and our Red Deer moving coordinator will reply with a detailed moving quote.</p>\n\n                        \n                        \n                        <form method=\"post\" action=\"#reddeer-quote\">\n                            <!-- Anti-spam Honeypot & Timestamp -->\n                            <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                                <label for=\"company_website_url\">Company Website</label>\n                                <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"website_url\">Website URL</label>\n                                <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"fax_number\">Fax Number</label>\n                                <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                            </div>\n                            <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703782\">\n                            <div class=\"reddeer-form-group\">\n                                <label for=\"rd_name\">Full Name *</label>\n                                <input type=\"text\" id=\"rd_name\" name=\"name\" required=\"\" value=\"\" placeholder=\"John Doe\">\n                            </div>\n                            <div class=\"reddeer-form-group\">\n                                <label for=\"rd_email\">Email Address *</label>\n                                <input type=\"email\" id=\"rd_email\" name=\"email\" required=\"\" value=\"\" placeholder=\"john@example.com\">\n                            </div>\n                            <div class=\"reddeer-form-group\">\n                                <label for=\"rd_phone\">Phone Number</label>\n                                <input type=\"tel\" id=\"rd_phone\" name=\"phone\" value=\"\" placeholder=\"(403) 000-0000\">\n                            </div>\n                            <div class=\"reddeer-form-group\">\n                                <label for=\"rd_subject\">Move Size / Location</label>\n                                <input type=\"text\" id=\"rd_subject\" name=\"subject\" value=\"\" placeholder=\"e.g. 3 Bedroom House / Red Deer\">\n                            </div>\n                            <div class=\"reddeer-form-group\">\n                                <label for=\"rd_message\">Move Details (Addresses, packing, dates) *</label>\n                                <textarea id=\"rd_message\" name=\"message\" rows=\"3\" required=\"\" placeholder=\"From and to locations, stairs, heavy items, packing needed...\"></textarea>\n                            </div>\n                            <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" name=\"quote_submit\" class=\"reddeer-form-btn\">\n                                Request Red Deer Quote\n                                <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"22\" y1=\"2\" x2=\"11\" y2=\"13\"></line><polygon points=\"22 2 15 22 11 13 2 9 22 2\"></polygon></svg>\n                            </button>\n                        </form>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n    \n    \n<!-- Google Map Section -->\n<section class=\"map-section\">\n    <div class=\"map-container\">\n        <iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2441.6007901849257!2d-113.81216409999999!3d52.268794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5374557008b02513%3A0x18dc0d0a65e89720!2sGalaxy%20Movers%20Inc%20-%20Best%20Packers%20%26%20Movers%20in%20Red%20Deer%2C%20Local%20Movers%2C%20Commercial%20Movers%2C%20House%20Movers!5e0!3m2!1sen!2sin!4v1792047901335!5m2!1sen!2sin\" width=\"100%\" height=\"450\" style=\"border: 0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\">\n        </iframe>\n    </div>\n</section>\n\n\n    <!-- 6. RETAINED: PROJECT GALLERY / CAROUSEL -->\n    <section class=\"reddeer-gallery\">\n        <div class=\"reddeer-wrap\">\n            <div class=\"reddeer-gallery-heading\">\n                <div>\n                    <span class=\"reddeer-eyebrow\">Our Movers in Red Deer AB</span>\n                    <h2>Recent Moving Projects</h2>\n                </div>\n                <p>\n                    See examples of moving work completed around Red Deer, from residential transportation to organized loading and furniture handling.\n                </p>\n            </div>\n\n            <div class=\"reddeer-carousel\">\n                <div class=\"reddeer-track\" id=\"reddeerTrack\">\n                    <!-- SLIDE 1 -->\n                    <div class=\"reddeer-slide\">\n                        <img src=\"/images/locations/movers-in-red-deer-ab/residential-moving-red-deer-ab-02.jpg\" alt=\"Moving truck from Galaxy Movers in front of residential buildings in Red Deer\">\n                        <div class=\"reddeer-slide-caption\">Residential moving support in Red Deer</div>\n                    </div>\n\n                    <!-- SLIDE 2 -->\n                    <div class=\"reddeer-slide\">\n                        <img src=\"/images/locations/movers-in-red-deer-ab/local-moving-services-red-deer-ab-03.jpg\" alt=\"Moving truck packed with furniture and boxes for a Red Deer relocation\">\n                        <div class=\"reddeer-slide-caption\">Local moving services and transportation</div>\n                    </div>\n\n                    <!-- SLIDE 3 -->\n                    <div class=\"reddeer-slide\">\n                        <img src=\"/images/locations/movers-in-red-deer-ab/long-distance-movers-red-deer-ab-04.jpg\" alt=\"Galaxy Movers truck parked outside a house in Red Deer\">\n                        <div class=\"reddeer-slide-caption\">Long-distance moving support from Red Deer</div>\n                    </div>\n\n                    <!-- SLIDE 4 -->\n                    <div class=\"reddeer-slide\">\n                        <img src=\"/images/locations/movers-in-red-deer-ab/movers-red-deer-ab-01.jpg\" alt=\"Home interior during a moving project in Red Deer\">\n                        <div class=\"reddeer-slide-caption\">Careful handling during a residential relocation</div>\n                    </div>\n                </div>\n\n                <button type=\"button\" class=\"reddeer-carousel-button reddeer-carousel-prev\" id=\"reddeerPrev\" aria-label=\"Previous project\">←</button>\n                <button type=\"button\" class=\"reddeer-carousel-button reddeer-carousel-next\" id=\"reddeerNext\" aria-label=\"Next project\">→</button>\n            </div>\n\n            <div class=\"reddeer-dots\" id=\"reddeerDots\">\n                <button type=\"button\" class=\"reddeer-dot active\" data-slide=\"0\" aria-label=\"Project 1\"></button>\n                <button type=\"button\" class=\"reddeer-dot\" data-slide=\"1\" aria-label=\"Project 2\"></button>\n                <button type=\"button\" class=\"reddeer-dot\" data-slide=\"2\" aria-label=\"Project 3\"></button>\n                <button type=\"button\" class=\"reddeer-dot\" data-slide=\"3\" aria-label=\"Project 4\"></button>\n            </div>\n        </div>\n    </section>\n\n    <!-- 7. RETAINED: FINAL CTA -->\n    <section class=\"reddeer-final\">\n        <div class=\"reddeer-wrap\">\n            <div class=\"reddeer-final-inner\">\n                <div class=\"reddeer-final-copy\">\n                    <span class=\"reddeer-eyebrow\" style=\"background: rgba(255,255,255,0.15); color: #fff;\">Ready to Move?</span>\n                    <h2>Your Stress-Free Move Starts With Galaxy Movers Calgary</h2>\n                    <p>Tell us about your Red Deer move and let us help you plan the practical details.</p>\n                </div>\n                <a href=\"#reddeer-quote\" class=\"reddeer-final-button\">\n                    Get Free Quote Now ↗\n                </a>\n            </div>\n        </div>\n    </section>\n\n</main>\n\n<!-- FAQ Schema JSON-LD -->",
+  "category": "location"
+}

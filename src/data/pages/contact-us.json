@@ -1,0 +1,197 @@
+{
+  "route": "/contact-us/",
+  "slug": "contact-us",
+  "url": "https://galaxymoverscalgary.ca/contact-us/",
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Contact Us - Galaxy Movers",
+    "description": "Contact us for reliable, fast, and affordable moving services. Get a free quote today and experience stress-free moving with our expert team!",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/contact-us/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/contact-us/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Contact Us - Galaxy Movers",
+      "description": "Contact us for reliable, fast, and affordable moving services. Get a free quote today and experience stress-free moving with our expert team!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Contact Us - Galaxy Movers",
+      "description": "Contact us for reliable, fast, and affordable moving services. Get a free quote today and experience stress-free moving with our expert team!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [
+    ".contact-page__map {\n    width: 100%;\n    max-width: 100%;\n    overflow: hidden;\n}\n\n.contact-page__map-heading {\n    width: 100%;\n    margin-bottom: 25px;\n}\n\n.contact-page__map iframe {\n    display: block;\n    width: 100%;\n    max-width: 100%;\n    height: 450px;\n    border: 0;\n}\n\n/* Tablet */\n@media (max-width: 991px) {\n    .contact-page__map iframe {\n        height: 400px;\n    }\n}\n\n/* Mobile */\n@media (max-width: 767px) {\n    .contact-page__map {\n        width: 100%;\n        overflow: hidden;\n    }\n\n    .contact-page__map-heading {\n        margin-bottom: 20px;\n    }\n\n    .contact-page__map-heading h2 {\n        font-size: 30px;\n    }\n\n    .contact-page__map-heading p {\n        font-size: 15px;\n        line-height: 1.6;\n    }\n\n    .contact-page__map iframe {\n        width: 100% !important;\n        max-width: 100% !important;\n        height: 350px;\n    }\n}\n\n/* Small mobile */\n@media (max-width: 480px) {\n    .contact-page__map iframe {\n        height: 300px;\n    }\n}"
+  ],
+  "hasTurnstile": true,
+  "contentHtml": "<section class=\"contact-page-title\">\n    <div class=\"home-container contact-page-title__inner\">\n        <p class=\"contact-page-title__kicker\">Galaxy Movers Calgary</p>\n        <h1>Contact Us</h1>\n        <p>Let’s make your next move simple, organized and stress-free.</p>\n    </div>\n</section>\n\n<main class=\"contact-page contact-page--expanded\">\n    <section class=\"contact-page__intro\">\n        <span class=\"page-kicker\">Start a conversation</span>\n        <h2>Tell us how we can help.</h2>\n        <p>Send your moving details, call our team, or visit us in Calgary. We will get back to you as soon as possible.</p>\n    </section>\n\n    <section class=\"contact-page__card\">\n        <div class=\"contact-page__details\">\n            <span class=\"page-kicker\">Contact Galaxy Movers</span>\n            <h2>Let’s plan your move.</h2>\n            <p>Use the form and your request will be added to our inquiry manager for follow-up.</p>\n\n            <div class=\"contact-detail-list\">\n                                    <div class=\"contact-detail\">\n                        <span class=\"contact-detail__label\">Phone Number</span>\n                        <div class=\"contact-detail__links\">\n                                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                                    </div>\n                    </div>\n                \n                                    <div class=\"contact-detail\">\n                        <span class=\"contact-detail__label\">Email us</span>\n                        <div class=\"contact-detail__links\">\n                                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                                    </div>\n                    </div>\n                \n                                    <div class=\"contact-detail\">\n                        <span class=\"contact-detail__label\">Location</span>\n                        <div class=\"contact-detail__links\">\n                                                            <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                                    </div>\n                    </div>\n                            </div>\n\n            <span class=\"contact-page__hours\"><span aria-hidden=\"true\"></span>Open 24 Hours</span>\n        </div>\n\n        <div>\n                                    <form method=\"post\" class=\"contact-form\">\n                <!-- Anti-spam Honeypot field (hidden from human visitors, traps bots) -->\n                <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                    <label for=\"company_website_url\">Company Website</label>\n                    <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                    <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                    <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                </div>\n                <!-- Anti-spam timestamp validation -->\n                <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703777\">\n                <div class=\"contact-form__grid\">\n                    <label>Name\n                        <input type=\"text\" name=\"name\" value=\"\" required=\"\">\n                    </label>\n                    <label>Email\n                        <input type=\"email\" name=\"email\" value=\"\" required=\"\">\n                    </label>\n                </div>\n                <div class=\"contact-form__grid\">\n                    <label>Phone\n                        <input type=\"tel\" name=\"phone\" value=\"\">\n                    </label>\n                    <label>Move type\n                        <input type=\"text\" name=\"subject\" value=\"\" placeholder=\"Home, office, long distance...\">\n                    </label>\n                </div>\n                <label>How can we help?\n                    <textarea name=\"message\" rows=\"6\" required=\"\"></textarea>\n                </label>\n                <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" class=\"quote-button\">Send inquiry <span>→</span></button>\n            </form>\n        </div>\n    </section>\n\n    <section class=\"contact-page__map\">\n        <div class=\"contact-page__map-heading\">\n            <span class=\"page-kicker\">Find us in Calgary</span>\n            <h2>Our location</h2>\n            <p>Visit Galaxy Movers Calgary at Cornerstone Passage NE.</p>\n        </div>\n        <iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2502.01825799754!2d-113.943676!3d51.1634528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53716124a98000d9%3A0x8a75de51830368f3!2sGalaxy%20Movers%20Calgary!5e0!3m2!1sen!2sin!4v1790311988424!5m2!1sen!2sin\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n    </section>\n</main>",
+  "category": "core"
+}

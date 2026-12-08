@@ -1,0 +1,195 @@
+{
+  "route": "/student-moving/",
+  "slug": "student-moving",
+  "url": "https://galaxymoverscalgary.ca/student-moving/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Student Moving Calgary | Student Relocation Services Alberta",
+    "description": "Galaxy Movers is a trusted student mover and a removal company offering affordable, professional student moving services in Calgary.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/student-moving/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/student-moving/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Student Moving Calgary | Student Relocation Services Alberta",
+      "description": "Galaxy Movers is a trusted student mover and a removal company offering affordable, professional student moving services in Calgary.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Student Moving Calgary | Student Relocation Services Alberta",
+      "description": "Galaxy Movers is a trusted student mover and a removal company offering affordable, professional student moving services in Calgary.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"service-page service-page--student\">\n    <section class=\"service-hero\">\n        <div class=\"home-container service-hero__grid\">\n            <div class=\"service-hero__content reveal\">\n                <p class=\"service-kicker\">STUDENT MOVING COMPANY CALGARY</p>\n                <h1>Student moving: Made your move simple</h1>\n                <p>Moving away for college or university is exciting but it has its own challenges. Wherever you are heading, back home, across town, or to a new city, moving can be both overwhelming and expensive. Without the right support, student moving can be difficult. Galaxy Movers Calgary team of college movers can make your journey smooth and affordable. As a #1 student moving company, we know the students need safety, flexibility and support.</p>\n                <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n            </div>\n            <div class=\"service-hero__visual reveal reveal--delay\">\n                <img src=\"/images/general/professional-movers.png\" alt=\"Student moving services in Calgary\" width=\"1024\" height=\"1024\">\n                <span class=\"service-hero__badge\" aria-hidden=\"true\">08</span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--light\">\n        <div class=\"home-container service-section__split\">\n            <div class=\"service-section__heading reveal\">\n                <p>With our student relocation services you can move with ease. This allows you to enjoy and focus on your new journey.</p>\n                <h2>Reasons why we are Top Student removal company:</h2>\n                <p>Our credibility as a leading student moving company is based on trust, professionalism and understanding student needs. We are not just college movers, we are their problem solvers and partners at every step. Here is why plenty of students rely on us for moving services:</p>\n            </div>\n            <div class=\"service-benefit-list reveal reveal--delay\">\n                <ul class=\"service-list\">\n                    <li><strong>Flexible scheduling:</strong> Our college movers work around your timetable. They are available in the evening or on weekends that fit your college schedule.</li>\n                    <li><strong>Smooth experience:</strong> Our experts handle everything from packing your stuff to safe transportation. We help you settle at a new place comfortably.</li>\n                    <li><strong>Affordable plans:</strong> Offer smart and cheap student moving solutions with the same quality and care.</li>\n                    <li><strong>Care and Protection:</strong> Your belongings matter. From books to electronic devices, every item is packed and delivered with precision.</li>\n                    <li><strong>Local and Interstate moves:</strong> Whether its town shifting or long-distance move, our student moving service handles everything with ease.</li>\n                    <li><strong>Emotional support:</strong> Our friendly staff is available to answer your any queries at any point of move.</li>\n                </ul>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--navy\">\n        <div class=\"home-container service-detail-grid\">\n            <div class=\"service-detail-grid__visual reveal\">\n            </div>\n            <div class=\"service-detail-grid__content reveal reveal--delay\">\n                <h2>Wide range of services:</h2>\n                <p>As a top student removal company, we offer multiple services, which involves:</p>\n                <ul class=\"service-list\">\n                    <li>Packing and unpacking service for premium stuff</li>\n                    <li>Storage options in case you need extra space for the short or long-term use</li>\n                    <li>Safe furniture transportation by reassemble and disassemble method.</li>\n                    <li>Dedicated moving support during the process.</li>\n                    <li>Shared and split service moves for roommates</li>\n                </ul>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-cta\">\n        <div class=\"home-container service-cta__inner reveal\">\n            <div>\n                <p class=\"service-kicker\">Ready for a smarter move?</p>\n                <p>Start your college move with excitement not tension. With Galaxy movers Calgary, a student moving company by your side, you will get to your destination safely. Across any moving distance, you can count on us for reasonable, flexible and smart moves. Contact us today to ensure your next college move is easier, and happier than ever. Let us manage your college moving whereas you can focus on the most important part i.e your education.</p>\n            </div>\n            <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n        </div>\n    </section>\n\n    \n<section class=\"license-gallery home-section\">\n    <div class=\"home-container\">\n        <div class=\"license-gallery__heading reveal\">\n            <div>\n                <p class=\"eyebrow\">Recent house removal work</p>\n                <h2>Moving Work Completed <span>In Calgary, AB</span></h2>\n            </div>\n            <p>See the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.</p>\n        </div>\n        <div class=\"license-gallery__carousel\" data-gallery=\"\">\n            <div class=\"license-gallery__viewport\">\n                <div class=\"license-gallery__grid\">\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-loading-truck.png\" alt=\"Galaxy Movers team loading a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"0\" aria-label=\"Open Loading with care photo\"></button>\n                            <figcaption><span>01</span>Loading with care</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/protected-furniture.png\" alt=\"Furniture protected with moving blankets inside a home\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"1\" aria-label=\"Open Protective handling photo\"></button>\n                            <figcaption><span>02</span>Protective handling</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/packed-home.png\" alt=\"Furniture and household items prepared for moving\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"2\" aria-label=\"Open Prepared for transport photo\"></button>\n                            <figcaption><span>03</span>Prepared for transport</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/long-distance-truck.png\" alt=\"Galaxy Movers long-distance moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"3\" aria-label=\"Open Long-distance support photo\"></button>\n                            <figcaption><span>04</span>Long-distance support</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-truck.png\" alt=\"Galaxy Movers team standing beside a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"4\" aria-label=\"Open Team on site photo\"></button>\n                            <figcaption><span>05</span>Team on site</figcaption>\n                        </figure>\n                                    </div>\n            </div>\n            <div class=\"license-gallery__controls\">\n                <p><span data-gallery-current=\"\">01</span> / 05</p>\n                <div>\n                    <button type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous work photos\">\n                        <span aria-hidden=\"true\">←</span>\n                    </button>\n                    <button type=\"button\" data-gallery-next=\"\" aria-label=\"Next work photos\">\n                        <span aria-hidden=\"true\">→</span>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>\n\n<div class=\"license-lightbox\" data-gallery-modal=\"\" hidden=\"\" aria-hidden=\"true\">\n    <div class=\"license-lightbox__backdrop\" data-gallery-close=\"\"></div>\n    <div class=\"license-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"gallery-lightbox-title\">\n        <button class=\"license-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--prev\" type=\"button\" data-gallery-modal-prev=\"\" aria-label=\"Previous image\">←</button>\n        <figure>\n            <img data-gallery-modal-image=\"\" src=\"\" alt=\"\">\n            <figcaption id=\"gallery-lightbox-title\" data-gallery-modal-caption=\"\"></figcaption>\n        </figure>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--next\" type=\"button\" data-gallery-modal-next=\"\" aria-label=\"Next image\">→</button>\n    </div>\n</div></main>",
+  "category": "residential"
+}

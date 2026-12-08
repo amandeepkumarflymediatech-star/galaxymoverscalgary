@@ -1,0 +1,770 @@
+/**
+ * Movers in Red Deer AB - Galaxy Movers Calgary
+ * Scoped strictly to .reddeer-page
+ * Full-Width Modern Architecture & Responsive Layout
+ */
+
+.reddeer-page {
+    --rd-red: #da0032;
+    --rd-red-dark: #b8002b;
+    --rd-navy: #071b4d;
+    --rd-navy-dark: #051336;
+    --rd-black: #0f172a;
+    --rd-dark: #1e293b;
+    --rd-text: #475569;
+    --rd-muted: #64748b;
+    --rd-light: #f8fafc;
+    --rd-white: #ffffff;
+    --rd-border: #e2e8f0;
+
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--rd-text);
+    background: #ffffff;
+    line-height: 1.65;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.reddeer-page *,
+.reddeer-page *::before,
+.reddeer-page *::after {
+    box-sizing: border-box;
+}
+
+.reddeer-wrap {
+    width: min(1300px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.reddeer-page h1,
+.reddeer-page h2,
+.reddeer-page h3,
+.reddeer-page h4 {
+    font-family: inherit;
+    color: var(--rd-navy);
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0;
+}
+
+.reddeer-page p {
+    margin: 0 0 16px;
+    font-weight: 400;
+}
+
+.reddeer-page a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.reddeer-page img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* EYEBROW / BADGES */
+.reddeer-eyebrow {
+    display: inline-block;
+    color: var(--rd-red);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: rgba(218, 0, 50, 0.08);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.reddeer-title {
+    font-size: clamp(1.85rem, 2.7vw, 2.45rem);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--rd-navy);
+    margin-bottom: 14px;
+}
+
+.reddeer-text {
+    font-size: 1rem;
+    color: var(--rd-muted);
+    line-height: 1.65;
+}
+
+.reddeer-section-intro {
+    max-width: 860px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+/* FULL-WIDTH SECTION SYSTEM */
+.reddeer-section {
+    width: 100%;
+    padding: 60px 0;
+}
+
+.reddeer-section--white {
+    background-color: #ffffff;
+}
+
+.reddeer-section--soft {
+    background-color: #f8fafc;
+}
+
+/* =========================================================
+   1. HERO SECTION (100% FULL BLEED EDGE-TO-EDGE)
+   ========================================================= */
+
+.reddeer-hero-area {
+    width: 100%;
+    padding: 75px 0 70px;
+    background: linear-gradient(125deg, #071b4d 0%, #0c2566 45%, #b8002a 100%);
+    position: relative;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.reddeer-hero-area::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 85% 20%, rgba(218, 0, 50, 0.28) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.reddeer-hero-area::after {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    right: -120px;
+    top: -120px;
+    pointer-events: none;
+}
+
+.reddeer-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 950px;
+}
+
+.reddeer-hero-tag {
+    display: inline-block;
+    color: #ffd6df;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.reddeer-hero-content h1 {
+    color: #ffffff;
+    font-size: clamp(2.1rem, 3.6vw, 3.15rem);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.18;
+    margin-bottom: 18px;
+}
+
+.reddeer-hero-content p {
+    color: #e2e8f0;
+    font-size: 1.05rem;
+    font-weight: 400;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.reddeer-quote-callout {
+    background: rgba(255, 255, 255, 0.1);
+    border-left: 4px solid var(--rd-red);
+    border-radius: 10px;
+    padding: 16px 20px;
+    color: #ffffff;
+    font-style: italic;
+    font-size: 1.02rem;
+    margin: 22px 0 26px;
+}
+
+.reddeer-action-row {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.reddeer-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 26px;
+    background: var(--rd-red);
+    color: #ffffff !important;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.reddeer-btn-primary:hover {
+    background: var(--rd-red-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(218, 0, 50, 0.3);
+}
+
+.reddeer-btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 24px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff !important;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.reddeer-btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.22);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   2. H2 SECTION: CHOOSING PROFESSIONAL MOVERS (5 CARDS)
+   ========================================================= */
+
+.reddeer-features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.reddeer-feature-card {
+    background: #ffffff;
+    border: 1px solid var(--rd-border);
+    border-radius: 14px;
+    padding: 26px 22px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.reddeer-feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.07);
+    border-color: rgba(218, 0, 50, 0.35);
+}
+
+.reddeer-feature-card h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--rd-navy);
+    margin: 0 0 10px;
+    line-height: 1.35;
+}
+
+.reddeer-feature-card p {
+    font-size: 0.935rem;
+    font-weight: 400;
+    color: var(--rd-text);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* =========================================================
+   3. H3 SECTION: STEP-BY-STEP MOVING PROCESS (5 STEPS)
+   ========================================================= */
+
+.reddeer-steps-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.reddeer-step-card {
+    background: #ffffff;
+    border: 1px solid var(--rd-border);
+    border-radius: 14px;
+    padding: 24px 18px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    transition: transform 0.22s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.reddeer-step-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--rd-navy);
+}
+
+.reddeer-step-card__num {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--rd-red);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.reddeer-step-card h3 {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--rd-navy);
+    margin: 0 0 10px;
+    line-height: 1.35;
+}
+
+.reddeer-step-card p {
+    font-size: 0.915rem;
+    font-weight: 400;
+    color: var(--rd-text);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* =========================================================
+   4. H4 SECTION: EFFORTLESS MOVING SERVICES (6 CARDS)
+   ========================================================= */
+
+.reddeer-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.reddeer-service-box {
+    background: #ffffff;
+    border: 1px solid var(--rd-border);
+    border-left: 4px solid var(--rd-red);
+    border-radius: 14px;
+    padding: 26px 22px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    transition: transform 0.22s ease;
+}
+
+.reddeer-service-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.07);
+}
+
+.reddeer-service-box h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--rd-navy);
+    margin: 0 0 10px;
+    line-height: 1.35;
+}
+
+.reddeer-service-box p {
+    font-size: 0.925rem;
+    font-weight: 400;
+    color: var(--rd-text);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* =========================================================
+   FAQ & STICKY QUOTE FORM (SIDE-BY-SIDE)
+   ========================================================= */
+
+.reddeer-faq-form-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.95fr;
+    gap: 32px;
+    align-items: start;
+    margin-top: 24px;
+}
+
+.reddeer-faq-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.reddeer-faq-item {
+    background: #ffffff;
+    border: 1px solid var(--rd-border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.2s ease;
+}
+
+.reddeer-faq-item[open] {
+    border-color: var(--rd-navy);
+    box-shadow: 0 6px 18px rgba(7, 27, 77, 0.06);
+}
+
+.reddeer-faq-summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 0.975rem;
+    font-weight: 600;
+    color: var(--rd-navy);
+    user-select: none;
+}
+
+.reddeer-faq-summary::-webkit-details-marker {
+    display: none;
+}
+
+.reddeer-faq-summary:hover {
+    color: var(--rd-red);
+}
+
+.reddeer-faq-icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: var(--rd-navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.reddeer-faq-item[open] .reddeer-faq-icon {
+    transform: rotate(180deg);
+    background: var(--rd-red);
+    color: #ffffff;
+}
+
+.reddeer-faq-content {
+    padding: 0 20px 18px;
+    font-size: 0.925rem;
+    font-weight: 400;
+    color: var(--rd-muted);
+    line-height: 1.6;
+}
+
+.reddeer-faq-content p {
+    margin: 0;
+}
+
+/* RIGHT QUOTE FORM */
+.reddeer-form-card {
+    background: linear-gradient(145deg, #071b4d 0%, #0d276b 100%);
+    border-radius: 18px;
+    padding: 28px 24px;
+    color: #ffffff;
+    box-shadow: 0 12px 30px rgba(7, 27, 77, 0.15);
+    position: sticky;
+    top: 90px;
+}
+
+.reddeer-form-card h3 {
+    margin: 0 0 6px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ffffff !important;
+}
+
+.reddeer-form-card p {
+    margin: 0 0 18px;
+    font-size: 0.885rem;
+    color: #cbd5e1 !important;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.reddeer-form-group {
+    margin-bottom: 13px;
+}
+
+.reddeer-form-group label {
+    display: block;
+    font-size: 0.785rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #e2e8f0;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.reddeer-form-group input,
+.reddeer-form-group textarea {
+    width: 100%;
+    padding: 10px 13px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-size: 0.925rem;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.reddeer-form-group input:focus,
+.reddeer-form-group textarea:focus {
+    outline: none;
+    border-color: var(--rd-red);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.reddeer-form-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--rd-red);
+    color: #ffffff;
+    border: none;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.reddeer-form-btn:hover {
+    background: var(--rd-red-dark);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   PROJECT GALLERY / CAROUSEL & FINAL CTA
+   ========================================================= */
+
+.reddeer-gallery {
+    padding: 70px 0;
+    background: var(--rd-light);
+}
+
+.reddeer-gallery-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.reddeer-gallery-heading h2 {
+    margin: 0;
+    color: var(--rd-navy);
+    font-size: clamp(1.8rem, 2.5vw, 2.3rem);
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.reddeer-gallery-heading p {
+    max-width: 500px;
+    margin: 0;
+    color: var(--rd-muted);
+    font-size: 0.95rem;
+}
+
+.reddeer-carousel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.reddeer-track {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+.reddeer-slide {
+    min-width: 100%;
+    position: relative;
+}
+
+.reddeer-slide img {
+    display: block;
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+}
+
+.reddeer-slide-caption {
+    position: absolute;
+    left: 24px;
+    bottom: 24px;
+    max-width: 480px;
+    padding: 14px 20px;
+    background: rgba(7, 27, 77, 0.9);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+.reddeer-carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 0;
+    background: #fff;
+    color: var(--rd-navy);
+    cursor: pointer;
+    z-index: 5;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.reddeer-carousel-button:hover {
+    background: var(--rd-red);
+    color: #fff;
+}
+
+.reddeer-carousel-prev {
+    left: 18px;
+}
+
+.reddeer-carousel-next {
+    right: 18px;
+}
+
+.reddeer-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.reddeer-dot {
+    width: 28px;
+    height: 4px;
+    border-radius: 2px;
+    border: 0;
+    padding: 0;
+    background: #cbd5e1;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.reddeer-dot.active {
+    background: var(--rd-red);
+    width: 45px;
+}
+
+.reddeer-final {
+    padding: 70px 0;
+    background: var(--rd-red);
+    color: #fff;
+}
+
+.reddeer-final-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.reddeer-final-copy h2 {
+    color: #fff !important;
+    font-size: clamp(1.8rem, 2.7vw, 2.4rem);
+    margin: 0 0 10px;
+}
+
+.reddeer-final-copy p {
+    margin: 0;
+    color: #ffe4e6;
+    font-size: 1.05rem;
+}
+
+.reddeer-final-button {
+    flex-shrink: 0;
+    background: #ffffff;
+    color: var(--rd-red) !important;
+    padding: 14px 28px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.reddeer-final-button:hover {
+    background: #f8fafc;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1024px) {
+    .reddeer-steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .reddeer-features-grid,
+    .reddeer-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .reddeer-steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .reddeer-faq-form-grid {
+        grid-template-columns: 1fr;
+    }
+    .reddeer-form-card {
+        position: static;
+    }
+    .reddeer-final-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+    .reddeer-gallery-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 640px) {
+    .reddeer-features-grid,
+    .reddeer-steps-grid,
+    .reddeer-services-grid {
+        grid-template-columns: 1fr;
+    }
+    .reddeer-hero-area {
+        padding: 50px 0 45px;
+    }
+    .reddeer-section {
+        padding: 45px 0;
+    }
+    .reddeer-action-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .reddeer-btn-primary,
+    .reddeer-btn-ghost {
+        width: 100%;
+        justify-content: center;
+    }
+    .reddeer-slide img {
+        height: 340px;
+    }
+}

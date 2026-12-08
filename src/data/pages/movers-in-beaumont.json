@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-beaumont/",
+  "slug": "movers-in-beaumont",
+  "url": "https://galaxymoverscalgary.ca/movers-in-beaumont/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Beaumont | Commercial & Residential Moving Company",
+    "description": "Need movers in Beaumont? Choose a reliable moving company for residential, commercial and long distance relocations with professional moving support.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-beaumont/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-beaumont/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Beaumont | Commercial & Residential Moving Company",
+      "description": "Need movers in Beaumont? Choose a reliable moving company for residential, commercial and long distance relocations with professional moving support.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Beaumont | Commercial & Residential Moving Company",
+      "description": "Need movers in Beaumont? Choose a reliable moving company for residential, commercial and long distance relocations with professional moving support.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-beaumont.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-beaumont.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"beaumont-move-page\">\n\n    <!-- =====================================================\n         HERO\n    ====================================================== -->\n\n    <section class=\"bm-hero-area\">\n\n        <div class=\"bm-hero-image\"></div>\n\n        <div class=\"bm-hero-inner\">\n\n            <div class=\"bm-hero-label\">\n                Beaumont Moving Services\n            </div>\n\n            <h1 class=\"bm-hero-title\">\n                Movers in <span>Beaumont</span>\n            </h1>\n\n            <p class=\"bm-hero-description\">\n                Fragile belongings deserve more than ordinary handling.\n                Galaxy Movers Calgary provides careful residential and\n                commercial moving support for furniture, antiques, artwork,\n                pianos and other delicate possessions.\n            </p>\n\n            <div class=\"bm-hero-actions\">\n\n                <a class=\"bm-primary-link\" href=\"/contact-us/\">\n                    Contact Us\n                </a>\n\n                <a class=\"bm-secondary-link\" href=\"tel:4036189052\">\n                    403-618-9052\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         INTRO STRIP\n    ====================================================== -->\n\n    <section class=\"bm-intro-strip\">\n\n        <div class=\"bm-intro-grid\">\n\n            <div class=\"bm-intro-number\">\n                Careful Moving. Proper Protection.\n            </div>\n\n            <p class=\"bm-intro-text\">\n                From antique pieces and artwork to kitchenware,\n                electronics and pianos, our moving approach is built\n                around careful preparation and controlled handling.\n            </p>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         STORY\n    ====================================================== -->\n\n    <section class=\"bm-story-section\">\n\n        <div class=\"bm-story-wrap\">\n\n            <div class=\"bm-story-side\">\n\n                <div class=\"bm-small-tag\">\n                    01 / Our Approach\n                </div>\n\n                <h2 class=\"bm-story-heading\">\n                    We Handle Your\n                    <em>Worries.</em>\n                    You Enjoy the Move.\n                </h2>\n\n            </div>\n\n\n            <div class=\"bm-story-content\">\n\n                <p>\n                    Handling kitchenware, electronic devices, artwork and\n                    pianos can become a difficult task when you are planning\n                    a move on your own.\n                </p>\n\n                <p>\n                    Professional movers can take care of the physical work\n                    while you focus on everything else involved in changing\n                    homes or relocating a business.\n                </p>\n\n                <p>\n                    At Galaxy Movers Calgary, our team approaches fragile\n                    belongings with attention to preparation, protection,\n                    loading and transportation.\n                </p>\n\n                <div class=\"bm-story-highlight\">\n                    Every delicate item presents a different handling\n                    requirement. The right preparation can make the entire\n                    transportation process easier and more controlled.\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CARE FEATURES\n    ====================================================== -->\n\n    <section class=\"bm-care-section\">\n\n        <div class=\"bm-care-header\">\n\n            <h2 class=\"bm-care-heading\">\n                Protection Starts\n                <span>Before</span>\n                Moving Day.\n            </h2>\n\n            <p class=\"bm-care-intro\">\n                Fragile belongings require more attention than ordinary\n                household boxes. Our moving process focuses on preparation,\n                protective materials and careful handling.\n            </p>\n\n        </div>\n\n\n        <div class=\"bm-care-grid\">\n\n            <article class=\"bm-care-card\">\n\n                <span class=\"bm-card-number\">01</span>\n\n                <h3>\n                    Disassembly &amp; Packing\n                </h3>\n\n                <p>\n                    Large or difficult-to-move belongings can require\n                    preparation before transportation. Items such as pianos\n                    and heavy furniture may need disassembly and specialised\n                    protective materials.\n                </p>\n\n            </article>\n\n\n            <article class=\"bm-care-card\">\n\n                <span class=\"bm-card-number\">02</span>\n\n                <h3>\n                    Careful Handling\n                </h3>\n\n                <p>\n                    Moving blankets, bubble wrap and cushioning materials\n                    can help protect delicate belongings while they are\n                    being prepared and transported.\n                </p>\n\n            </article>\n\n\n            <article class=\"bm-care-card\">\n\n                <span class=\"bm-card-number\">03</span>\n\n                <h3>\n                    Secure Transportation\n                </h3>\n\n                <p>\n                    Proper securing techniques help reduce unwanted movement\n                    during transportation and provide additional protection\n                    for fragile furniture and valuable belongings.\n                </p>\n\n            </article>\n\n\n            <article class=\"bm-care-card\">\n\n                <span class=\"bm-card-number\">04</span>\n\n                <h3>\n                    Protective Materials\n                </h3>\n\n                <p>\n                    Corrugated boxes, foam sheets, bubble wrap and other\n                    suitable materials can be selected according to the\n                    belongings being transported.\n                </p>\n\n            </article>\n\n\n            <article class=\"bm-care-card\">\n\n                <span class=\"bm-card-number\">05</span>\n\n                <h3>\n                    Antique Protection\n                </h3>\n\n                <p>\n                    Antique furniture and decorative pieces can require\n                    additional attention because of their age, construction\n                    and delicate surfaces.\n                </p>\n\n            </article>\n\n\n            <article class=\"bm-care-card\">\n\n                <span class=\"bm-card-number\">06</span>\n\n                <h3>\n                    Artwork &amp; Mirrors\n                </h3>\n\n                <p>\n                    Mirrors and artwork require careful positioning and\n                    protective wrapping so their corners, surfaces and\n                    frames receive additional attention during transportation.\n                </p>\n\n            </article>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         TRUST SECTION\n    ====================================================== -->\n\n    <section class=\"bm-trust-section\">\n\n        <div class=\"bm-trust-wrap\">\n\n            <div class=\"bm-trust-photo\">\n\n                <img src=\"/images/locations/movers-in-beaumont/IMG_4945.jpg\" alt=\"Professional movers handling belongings\" loading=\"lazy\">\n\n            </div>\n\n\n            <div class=\"bm-trust-content\">\n\n                <div class=\"bm-small-tag\">\n                    02 / Moving With Care\n                </div>\n\n                <h2 class=\"bm-trust-title\">\n                    Trust Is Built Through Action.\n                </h2>\n\n                <p>\n                    Moving valuable or fragile belongings means placing\n                    trust in the people handling them. Our approach focuses\n                    on practical moving strategies rather than empty promises.\n                </p>\n\n                <p>\n                    Depending on the requirements of the move, additional\n                    protective methods and specialised materials can be used\n                    for delicate belongings.\n                </p>\n\n                <ul class=\"bm-trust-list\">\n\n                    <li>\n                        Specialised packing materials for fragile belongings\n                    </li>\n\n                    <li>\n                        Protective moving blankets and cushioning\n                    </li>\n\n                    <li>\n                        Secure loading and transportation practices\n                    </li>\n\n                    <li>\n                        Support for residential and commercial relocations\n                    </li>\n\n                    <li>\n                        Careful handling of artwork, mirrors and antiques\n                    </li>\n\n                </ul>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROCESS\n    ====================================================== -->\n\n    <section class=\"bm-process-section\">\n\n        <div class=\"bm-process-inner\">\n\n            <h2 class=\"bm-process-title\">\n                A More Controlled Way\n                <span>To Move.</span>\n            </h2>\n\n\n            <div class=\"bm-process-row\">\n\n                <div class=\"bm-process-item\">\n\n                    <strong>01</strong>\n\n                    <h3>\n                        Assess\n                    </h3>\n\n                    <p>\n                        Identify fragile, oversized and specialty belongings\n                        before moving day.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bm-process-item\">\n\n                    <strong>02</strong>\n\n                    <h3>\n                        Prepare\n                    </h3>\n\n                    <p>\n                        Select suitable protective materials and prepare\n                        belongings for transportation.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bm-process-item\">\n\n                    <strong>03</strong>\n\n                    <h3>\n                        Load\n                    </h3>\n\n                    <p>\n                        Position and secure belongings carefully inside the\n                        moving vehicle.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bm-process-item\">\n\n                    <strong>04</strong>\n\n                    <h3>\n                        Deliver\n                    </h3>\n\n                    <p>\n                        Unload belongings carefully at their new destination\n                        according to the moving arrangement.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         SPECIAL HANDLING\n    ====================================================== -->\n\n    <section class=\"bm-special-section\">\n\n        <div class=\"bm-special-wrap\">\n\n            <div class=\"bm-special-top\">\n\n                <h2 class=\"bm-special-heading\">\n                    Built For\n                    <span>Delicate</span>\n                    Moves.\n                </h2>\n\n                <div class=\"bm-special-copy\">\n\n                    <p>\n                        Some belongings require a different approach from\n                        ordinary household furniture. Our moving team can\n                        discuss the requirements of your items before the\n                        relocation begins.\n                    </p>\n\n                    <p>\n                        This is particularly important for antiques,\n                        sculptures, artwork, mirrors, pianos and other\n                        belongings that require additional protection.\n                    </p>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"bm-special-grid\">\n\n                <div class=\"bm-special-box\">\n\n                    <h3>\n                        Environmental Protection\n                    </h3>\n\n                    <p>\n                        Specialised moving vehicles and appropriate protection\n                        can help reduce exposure to difficult weather\n                        conditions during transportation.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bm-special-box\">\n\n                    <h3>\n                        Custom Crates\n                    </h3>\n\n                    <p>\n                        Custom crates can provide additional protection for\n                        artwork, sculptures and other delicate objects that\n                        require more structured support.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bm-special-box\">\n\n                    <h3>\n                        Insured Moving Support\n                    </h3>\n\n                    <p>\n                        Galaxy Movers Calgary states that its moving services\n                        are insured. Discuss coverage and claims information\n                        with the company before moving day for your specific\n                        belongings.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bm-special-box\">\n\n                    <h3>\n                        White-Glove Handling\n                    </h3>\n\n                    <p>\n                        Delicate residential and commercial belongings can\n                        require specialised handling throughout preparation,\n                        loading and transportation.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bm-special-box\">\n\n                    <h3>\n                        Mirror Protection\n                    </h3>\n\n                    <p>\n                        Mirrors can be prepared with protective techniques\n                        such as cross-taping, wrapping and suitable cardboard\n                        protection before transportation.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bm-special-box\">\n\n                    <h3>\n                        Artwork Protection\n                    </h3>\n\n                    <p>\n                        Artwork can be wrapped and positioned carefully with\n                        additional attention given to frames, corners and\n                        surfaces.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FAQ\n    ====================================================== -->\n\n    <section class=\"bm-faq-section\">\n\n        <div class=\"bm-faq-layout\">\n\n            <h2 class=\"bm-faq-heading\">\n                Questions About\n                <span>Fragile Items?</span>\n            </h2>\n\n\n            <details class=\"bm-faq-item\">\n\n                <summary>\n                    Can I clean my antiques with water before packing them?\n                </summary>\n\n                <div class=\"bm-faq-answer\">\n                    No. Avoid wet cleaning your antiques before packing,\n                    as moisture can contribute to mold growth. A clean,\n                    dry cloth can generally be used instead.\n                </div>\n\n            </details>\n\n\n            <details class=\"bm-faq-item\">\n\n                <summary>\n                    How are fragile items placed into the moving truck?\n                </summary>\n\n                <div class=\"bm-faq-answer\">\n                    Fragile belongings should be positioned strategically,\n                    generally away from heavy items that could crush or\n                    damage them. Proper cushioning and secure placement are\n                    important during transportation.\n                </div>\n\n            </details>\n\n\n            <details class=\"bm-faq-item\">\n\n                <summary>\n                    How are mirrors protected during the moving process?\n                </summary>\n\n                <div class=\"bm-faq-answer\">\n                    Mirrors can be protected with appropriate wrapping,\n                    cardboard and other protective materials. Cross-taping\n                    can also be used as part of a careful preparation process.\n                </div>\n\n            </details>\n\n\n            <details class=\"bm-faq-item\">\n\n                <summary>\n                    Can I pack my antique pieces on my own?\n                </summary>\n\n                <div class=\"bm-faq-answer\">\n                    Yes. However, antiques require suitable packing materials\n                    and careful preparation. If you are unsure how a particular\n                    item should be packed, professional assistance can be\n                    considered.\n                </div>\n\n            </details>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         GALLERY\n    ====================================================== -->\n\n    <section class=\"bm-gallery-section\">\n\n        <div class=\"bm-gallery-head\">\n\n            <div>\n\n                <div class=\"bm-small-tag\">\n                    03 / Recent Moves\n                </div>\n\n                <h2 class=\"bm-gallery-heading\">\n                    Inside Our Residential\n                    <span>Moves in Beaumont</span>\n                </h2>\n\n            </div>\n\n            <p class=\"bm-gallery-description\">\n                See examples of moving work in Beaumont, from protecting\n                furniture and handling large belongings to loading and\n                transporting household items.\n            </p>\n\n        </div>\n\n\n        <div class=\"bm-gallery-slider\">\n\n            <div class=\"bm-gallery-track\" id=\"bmBeaumontTrack\">\n\n                <div class=\"bm-gallery-slide\">\n\n                    <img src=\"/images/locations/movers-in-beaumont/moving-company-beaumont-ab-05-1-scaled.jpg\" alt=\"Movers carrying a refrigerator down a staircase in Beaumont\" loading=\"lazy\">\n\n                    <div class=\"bm-gallery-caption\">\n                        Careful handling of large household appliances\n                    </div>\n\n                </div>\n\n\n                <div class=\"bm-gallery-slide\">\n\n                    <img src=\"/images/locations/movers-in-beaumont/professional-moving-services-beaumont-ab-04-1-scaled.jpg\" alt=\"Movers in Beaumont loading furniture into a truck\" loading=\"lazy\">\n\n                    <div class=\"bm-gallery-caption\">\n                        Professional loading and furniture handling\n                    </div>\n\n                </div>\n\n\n                <div class=\"bm-gallery-slide\">\n\n                    <img src=\"/images/locations/movers-in-beaumont/residential-moving-company-beaumont-ab-01-1-scaled.jpg\" alt=\"Movers loading furniture into a truck in Beaumont\" loading=\"lazy\">\n\n                    <div class=\"bm-gallery-caption\">\n                        Residential moving support in Beaumont\n                    </div>\n\n                </div>\n\n\n                <div class=\"bm-gallery-slide\">\n\n                    <img src=\"/images/locations/movers-in-beaumont/house-moving-beaumont-ab-03-1-scaled.jpg\" alt=\"Mover carrying a large basket through a backyard gate in Beaumont\" loading=\"lazy\">\n\n                    <div class=\"bm-gallery-caption\">\n                        Handling household belongings with care\n                    </div>\n\n                </div>\n\n            </div>\n\n\n            <button type=\"button\" class=\"bm-gallery-arrow bm-gallery-prev\" id=\"bmBeaumontPrev\" aria-label=\"Previous image\">\n                ‹\n            </button>\n\n\n            <button type=\"button\" class=\"bm-gallery-arrow bm-gallery-next\" id=\"bmBeaumontNext\" aria-label=\"Next image\">\n                ›\n            </button>\n\n        </div>\n\n\n        <div class=\"bm-gallery-dots\">\n\n            <button type=\"button\" class=\"bm-gallery-dot active\" data-slide=\"0\" aria-label=\"Slide 1\"></button>\n\n            <button type=\"button\" class=\"bm-gallery-dot\" data-slide=\"1\" aria-label=\"Slide 2\"></button>\n\n            <button type=\"button\" class=\"bm-gallery-dot\" data-slide=\"2\" aria-label=\"Slide 3\"></button>\n\n            <button type=\"button\" class=\"bm-gallery-dot\" data-slide=\"3\" aria-label=\"Slide 4\"></button>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL CTA\n    ====================================================== -->\n\n    <section class=\"bm-final-section\">\n\n        <div class=\"bm-final-inner\">\n\n            <div class=\"bm-final-label\">\n                Ready When You Are\n            </div>\n\n            <h2 class=\"bm-final-title\">\n                Your Stress-Free Move Starts With Galaxy Movers Calgary\n            </h2>\n\n            <p class=\"bm-final-text\">\n                Tell us about your Beaumont move and the belongings that\n                require special attention. Our team can discuss the moving\n                services and support required for your relocation.\n            </p>\n\n            <a class=\"bm-final-button\" href=\"/contact-us/\">\n                Get Free Quote Now\n            </a>\n\n        </div>\n\n    </section>\n\n</main>",
+  "category": "location"
+}

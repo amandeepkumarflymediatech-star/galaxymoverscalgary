@@ -1,0 +1,195 @@
+{
+  "route": "/manpower-only/",
+  "slug": "manpower-only",
+  "url": "https://galaxymoverscalgary.ca/manpower-only/",
+  "lastmod": "2026-10-12",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Manpower Services for Moving Calgary | Local Moving Helpers",
+    "description": "We provide skilled moving helper services to assist with packing, loading, and unloading for a smooth move in Calgary.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/manpower-only/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/manpower-only/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Manpower Services for Moving Calgary | Local Moving Helpers",
+      "description": "We provide skilled moving helper services to assist with packing, loading, and unloading for a smooth move in Calgary.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Manpower Services for Moving Calgary | Local Moving Helpers",
+      "description": "We provide skilled moving helper services to assist with packing, loading, and unloading for a smooth move in Calgary.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"service-page service-page--manpower\">\n    <section class=\"service-hero\">\n        <div class=\"home-container service-hero__grid\">\n            <div class=\"service-hero__content reveal\">\n                <p class=\"service-kicker\">MANPOWER ONLY CALGARY</p>\n                <h1>Efficient Manpower-only moving services Calgary</h1>\n                <p>Looking for a reliable team without any truck? Our Manpower only moving services are ideal when you need strength and skills, without any logistics. Whether you need help shifting house or apartment, rearranging your furniture, loading or unloading the truck. Our skilled team of man power offers you support and flexibility required to make your move smooth.</p>\n                <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n            </div>\n            <div class=\"service-hero__visual reveal reveal--delay\">\n                <img src=\"/images/general/mover-with-furniture.png\" alt=\"Manpower-only moving team handling furniture\" width=\"1024\" height=\"1024\">\n                <span class=\"service-hero__badge\" aria-hidden=\"true\">03</span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--light\">\n        <div class=\"home-container service-section__split\">\n            <div class=\"service-section__heading reveal\">\n                <p>No need for friends chasing and rushing to find help at the last-minute. In our manpower moving company, you can hire trained labourers who are inspected and thoroughly trained. They can handle every task with care and accuracy. Our team works quickly, safely and ensures your items are in safe hands and can help you place everything where you want.</p>\n                <h2>Why hire labourers for Manpower only moves?</h2>\n                <p>Our manpower for house shifting are designed to be flexible, fast, and fully customized to meet your needs:</p>\n            </div>\n            <div class=\"service-benefit-list reveal reveal--delay\">\n                <ul class=\"service-list\">\n                    <li>A cost-effective moving option. You just have to pay for the hired labourers, not for any logistics.</li>\n                    <li>Schedule service as per your timeline and select your own transportation.</li>\n                    <li>Perfect for local moves, in-building shifting or heavy internal rearrangements.</li>\n                    <li>Trusted support for residential or commercial space who need extra help.</li>\n                    <li>Load or unload rental trucks, containers or any storage units</li>\n                    <li>Available on hourly basis as per your project size.</li>\n                    <li>Perfect for ideal floor, tight-spaces or even multi-floor buildings</li>\n                </ul>\n                <p>Our skilled team can handle the heavy work, so you can relax and enjoy the moving process.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-section service-section--navy\">\n        <div class=\"home-container service-detail-grid\">\n            <div class=\"service-detail-grid__visual reveal\">\n            </div>\n            <div class=\"service-detail-grid__content reveal reveal--delay\">\n                <h2>Step into your new house with confidence:</h2>\n                <p>Our manpower moving company provides vetted and trained labourers ready for any task. Whether you are willing for local relocation, or preparing for renovations, our Manpower only moving services make every move easier. We arrive on time, work effectively and treat your belongings with care. Hire labourers today at affordable prices. Let us lighten your weight so you can focus on the things that matter the most. Contact our manpower moving company to discuss your requirements and see how simple shifting can be.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"service-cta service-cta--compact\">\n        <div class=\"home-container service-cta__inner reveal\">\n            <div>\n                <p class=\"service-kicker\">Contact Us</p>\n            </div>\n            <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n        </div>\n    </section>\n\n    \n<section class=\"license-gallery home-section\">\n    <div class=\"home-container\">\n        <div class=\"license-gallery__heading reveal\">\n            <div>\n                <p class=\"eyebrow\">Recent house removal work</p>\n                <h2>Moving Work Completed <span>In Calgary, AB</span></h2>\n            </div>\n            <p>See the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.</p>\n        </div>\n        <div class=\"license-gallery__carousel\" data-gallery=\"\">\n            <div class=\"license-gallery__viewport\">\n                <div class=\"license-gallery__grid\">\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-loading-truck.png\" alt=\"Galaxy Movers team loading a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"0\" aria-label=\"Open Loading with care photo\"></button>\n                            <figcaption><span>01</span>Loading with care</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/protected-furniture.png\" alt=\"Furniture protected with moving blankets inside a home\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"1\" aria-label=\"Open Protective handling photo\"></button>\n                            <figcaption><span>02</span>Protective handling</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/packed-home.png\" alt=\"Furniture and household items prepared for moving\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"2\" aria-label=\"Open Prepared for transport photo\"></button>\n                            <figcaption><span>03</span>Prepared for transport</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/long-distance-truck.png\" alt=\"Galaxy Movers long-distance moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"3\" aria-label=\"Open Long-distance support photo\"></button>\n                            <figcaption><span>04</span>Long-distance support</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-truck.png\" alt=\"Galaxy Movers team standing beside a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"4\" aria-label=\"Open Team on site photo\"></button>\n                            <figcaption><span>05</span>Team on site</figcaption>\n                        </figure>\n                                    </div>\n            </div>\n            <div class=\"license-gallery__controls\">\n                <p><span data-gallery-current=\"\">01</span> / 05</p>\n                <div>\n                    <button type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous work photos\">\n                        <span aria-hidden=\"true\">←</span>\n                    </button>\n                    <button type=\"button\" data-gallery-next=\"\" aria-label=\"Next work photos\">\n                        <span aria-hidden=\"true\">→</span>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>\n\n<div class=\"license-lightbox\" data-gallery-modal=\"\" hidden=\"\" aria-hidden=\"true\">\n    <div class=\"license-lightbox__backdrop\" data-gallery-close=\"\"></div>\n    <div class=\"license-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"gallery-lightbox-title\">\n        <button class=\"license-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--prev\" type=\"button\" data-gallery-modal-prev=\"\" aria-label=\"Previous image\">←</button>\n        <figure>\n            <img data-gallery-modal-image=\"\" src=\"\" alt=\"\">\n            <figcaption id=\"gallery-lightbox-title\" data-gallery-modal-caption=\"\"></figcaption>\n        </figure>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--next\" type=\"button\" data-gallery-modal-next=\"\" aria-label=\"Next image\">→</button>\n    </div>\n</div></main>",
+  "category": "residential"
+}

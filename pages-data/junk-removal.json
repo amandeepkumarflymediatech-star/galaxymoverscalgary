@@ -1,0 +1,1302 @@
+{
+  "url": "https://galaxymoverscalgary.ca/junk-removal/",
+  "finalUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+  "route": "/junk-removal/",
+  "slug": "junk-removal",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Junk Removal Service Calgary | Trash & Garbage Removal AB",
+    "description": "We provide the best in junk removal services in Calgary. Our company specializes in waste management, trash removal, hauling, and garbage & recycling services.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/junk-removal/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/junk-removal/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Junk Removal Service Calgary | Trash & Garbage Removal AB",
+      "description": "We provide the best in junk removal services in Calgary. Our company specializes in waste management, trash removal, hauling, and garbage & recycling services.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Junk Removal Service Calgary | Trash & Garbage Removal AB",
+      "description": "We provide the best in junk removal services in Calgary. Our company specializes in waste management, trash removal, hauling, and garbage & recycling services.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When should I call the experts for junk removal before moving day?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can call a junk removalist two to four weeks before your moving day to ensure that your move is a seamless and smooth experience."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide the junk removal quote before the work begins or not?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we ensure we provide you with an accurate junk removal quote before beginning the process so that you can access our better services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which items are usually recycled through junk removal services?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Different items, including furniture such as mattresses and wood, along with construction debris and cardboard boxes, can be recycled easily through this."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do you do with those items that can't be donated or recycled?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We make sure to haul those items to the final landfill facility, reflecting our garbage removal in Calgary."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there any items that cannot be hauled away by you?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we do not haul away hazardous materials such as spray paints or items that are perishable or living things."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What affects the final price of junk removal services?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The specific volume and space of the entire room, along with the accessibility towards the driveway and particular material type, affect the pricing of junk removal services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do junk removal services charge extra alongside moving services?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, junk removal services are quite a separate service, which needs extra charges to ensure the proper disposal of your unwanted items."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Heavy Lifting Done? It’s Time for Junk Removal Now!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "A Clearer Space Leads to a Clearer Mind!",
+      "id": null,
+      "className": "junk-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Your time and energy are saved!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Includes high safety and property protection!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Focus on providing eco-friendly solutions!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Reduces your packing load!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "How We Turn Ourselves Into Action! Step-by-Step Junk Removal Process!",
+      "id": null,
+      "className": "junk-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Hire our experts first!",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Appropriate sorting.",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Hauling away the items",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Types of Items Requiring Junk Removal Services!",
+      "id": null,
+      "className": "junk-heading"
+    },
+    {
+      "tag": "h2",
+      "text": "Choose us for your Junk removal services:",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "At summary: Clean space, more smile",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions & Free Quote",
+      "id": null,
+      "className": "junk-heading"
+    },
+    {
+      "tag": "h3",
+      "text": "Get an Instant Junk Removal Quote",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Moving Work Completed In Calgary, AB",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Professional Junk Removal in Calgary\nHeavy Lifting Done? It’s Time for Junk Removal Now!\nCalled out the movers? Packed up everything? Now it's time to move! Hold on! What would you do with those unwanted items that you don't need in your new house? We can help you with that through our junk removal service in Calgary! We either donate them, sell them, or dispose of them completely so you can carry the new furniture to your new place.\nAt Galaxy Movers Calgary, we make sure to arrange the disposal of your unwanted items to prevent you from feeling like you have been dumping everything in a landfill. Whether it's your home or residential space, ensuring a properly cleaned space would surely lighten up your mood, along with preventing you from taking the unwanted items to your new place.\nGet Free Junk Quote\nCall (403) 618-9052\nDeclutter Your Move\nA Clearer Space Leads to a Clearer Mind!\nDuring a move, your mind gets occupied with numerous thoughts; a few of them include the question of what to do with the unwanted items that you no longer need. However, we, the experts at Galaxy Movers Calgary, have simplified this doubt as well by providing you with complete junk removal in Calgary.\n“Our aim remains consistent and firm: to lighten your moving load with the right solution for managing your junk!”\nYour time and energy are saved!\nDuring your move, managing everything by yourself would only increase your physical and moving load; however, the crew members make sure to do everything for you. From creating a move plan and heavy lifting to junk removal, the crew members make sure to handle everything, saving you time on labeling the boxes or packing them.\nIncludes high safety and property protection!\nThe expert junk removalists have profound knowledge of using minimal equipment to remove junk from a house or office, resulting in back strain prevention. Also, due to their high expertise in junk removal services, your walls and floors remain protected efficiently.\nFocus on providing eco-friendly solutions!\nRemoving waste and unwanted items is not merely the purpose of the professionals; in fact, recycling them, such as magazines, cardboard boxes and plastic bottles, remains their main goal. Also, donating a few of them, including old sofas, televisions, and washing machines, remains one of their crucial steps towards eco-friendly junk removal.\nReduces your packing load!\nRather than picking up everything and putting it inside your bag, you can now sort them out and only include those things that are actually needed in your new place. The old and unwanted items can be donated or recycled for a positive reason, ensuring your packing load remains lighter.\nEfficient Execution\nHow We Turn Ourselves Into Action! Step-by-Step Junk Removal Process!\nYou can call the experts, proficient in junk removal services, prior to your move day to get quick service.\n01\nHire our experts first!\nYou can simply contact us to get junk removal services; we will align it with your moving date to ensure that your unwanted items are hauled away before the movers arrive.\n02\nAppropriate sorting.\nAfter reaching your place, categorise the items under keep, donate, sell, recycle, or dispose of to get a precise understanding of which items need a specific category.\n03\nHauling away the items\nAfter categorisation, we make sure to inspect all the rooms of your house or office to look out for the unwanted items and remove them from your moving load.\nWhat We Take\nTypes of Items Requiring Junk Removal Services!\nWhether you are clearing out an entire estate, a basement, an office floor, or just individual bulky items, we haul away all common household and commercial waste:\nFurniture Items\nMattresses, dining tables, chairs, sectional sofas, and office desks.\nMajor Appliances\nDryers, washing machines, refrigerators, freezers, and stoves.\nElectronic Items\nTelevisions, computers, printers, and old office monitors.\nYard Waste\nGathering the waste of the yard, including damaged garden equipment.\nConstruction Debris\nRenovation and construction debris, including loose bricks and soil.\nChoose us for your Junk removal services:\nSelecting the right team for your rubbish or unwanted stuff makes all the difference. When it comes to finding the best junk removalist, here are the reasons residents prefer Galaxy Movers Calgary:\nLocal convenience: As we are locally based, we are readily available for ‘junk removal near me’ searches.\nQuick service: We offer timely-access, quick responses, same-day or next-day service.\nRange of services: From rubbish removal, trash removal to light moving services. Everything is available at one place.\nEco-friendly disposal: Our waste-management service prioritises recycling and proper disposal of waste to reduce environmental impact.\nAffordable rates: Get free and honest quotes before we start.\nFriendly team: Our dedicated team will treat every stuff with respect and a positive attitude.\nLicensed and trained: The crew at Galaxy movers is fully licensed, trained and committed to safety.\nFlexibility: We work according to your comfort and time even on weekends.\nWe go beyond just hauling service. We are your partners in converting mess into order.\nAt summary: Clean space, more smile\nWe take pride in delivering best results in trash removal service with full bond back assurance and customer satisfaction. Our junk removal team is available at your service whether you wanna clean a single item or complete property. Our credibility is our dedication towards work.\nDirty places not just impact your health but also your mood. So, if you have children, aged people, pets in your home then regular junk removal is required. Contact us today for smooth and eco-friendly trash removal. Let us restore your space and offer you a clean environment.\nGot Questions?\nFrequently Asked Questions & Free Quote\nClear answers to common questions about junk removal, recycling, booking, and pricing in Calgary.\nWhen should I call the experts for junk removal before moving day?\n▼\nYou can call a junk removalist two to four weeks before your moving day to ensure that your move is a seamless and smooth experience.\nDo you provide the junk removal quote before the work begins or not?\n▼\nYes, we ensure we provide you with an accurate junk removal quote before beginning the process so that you can access our better services.\nWhich items are usually recycled through junk removal services?\n▼\nDifferent items, including furniture such as mattresses and wood, along with construction debris and cardboard boxes, can be recycled easily through this.\nWhat do you do with those items that can't be donated or recycled?\n▼\nWe make sure to haul those items to the final landfill facility, reflecting our garbage removal in Calgary.\nAre there any items that cannot be hauled away by you?\n▼\nYes, we do not haul away hazardous materials such as spray paints or items that are perishable or living things.\nWhat affects the final price of junk removal services?\n▼\nThe specific volume and space of the entire room, along with the accessibility towards the driveway and particular material type, affect the pricing of junk removal services.\nDo junk removal services charge extra alongside moving services?\n▼\nYes, junk removal services are quite a separate service, which needs extra charges to ensure the proper disposal of your unwanted items.\nGet an Instant Junk Removal Quote\nTell us what you need hauled away and our Calgary team will get back to you with a free, fair estimate.\nCompany Website\nWebsite URL\nFax Number\nFull Name *\nEmail Address *\nPhone Number\nItems / Estimated Volume\nDetails (Location, stairs, disposal type) *\nRequest Junk Removal Quote\nRecent house removal work\nMoving Work Completed In Calgary, AB\nSee the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.\n01Loading with care\n02Protective handling\n03Prepared for transport\n04Long-distance support\n05Team on site\n01 / 05\n←\n→\n×\n←\n→",
+  "contentHtml": "\n\n    <!-- 1. HERO SECTION -->\n    <section class=\"junk-hero\">\n        <div class=\"junk-container\">\n            <div class=\"junk-hero__grid\">\n                <div class=\"junk-hero__content\">\n                    <span class=\"junk-kicker\">Professional Junk Removal in Calgary</span>\n                    <h1>Heavy Lifting Done? It’s Time for Junk Removal Now!</h1>\n                    <p class=\"junk-hero__lead\">\n                        Called out the movers? Packed up everything? Now it's time to move! Hold on! What would you do with those unwanted items that you don't need in your new house? We can help you with that through our junk removal service in Calgary! We either donate them, sell them, or dispose of them completely so you can carry the new furniture to your new place.\n                    </p>\n                    <p class=\"junk-hero__lead\">\n                        At Galaxy Movers Calgary, we make sure to arrange the disposal of your unwanted items to prevent you from feeling like you have been dumping everything in a landfill. Whether it's your home or residential space, ensuring a properly cleaned space would surely lighten up your mood, along with preventing you from taking the unwanted items to your new place.\n                    </p>\n                    <div class=\"junk-hero__actions\">\n                        <a href=\"#junk-quote\" class=\"junk-btn-primary\">\n                            Get Free Junk Quote\n                            <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"7\" y1=\"17\" x2=\"17\" y2=\"7\"></line><polyline points=\"7 7 17 7 17 17\"></polyline></svg>\n                        </a>\n                        <a href=\"tel:4036189052\" class=\"junk-btn-ghost\">\n                            <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                            Call (403) 618-9052\n                        </a>\n                    </div>\n                </div>\n                <div class=\"junk-hero__visual\">\n                    <img src=\"/images/services/IMG_4986.jpeg\" alt=\"Professional junk removal services in Calgary\" width=\"1140\" height=\"590\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. H2: A CLEARER SPACE LEADS TO A CLEARER MIND -->\n    <section class=\"junk-section junk-section--soft\">\n        <div class=\"junk-container\">\n            <div class=\"junk-section-header\">\n                <span class=\"junk-kicker\">Declutter Your Move</span>\n                <h2 class=\"junk-heading\">A Clearer Space Leads to a Clearer Mind!</h2>\n                <p class=\"junk-subheading\">\n                    During a move, your mind gets occupied with numerous thoughts; a few of them include the question of what to do with the unwanted items that you no longer need. However, we, the experts at Galaxy Movers Calgary, have simplified this doubt as well by providing you with complete junk removal in Calgary.\n                </p>\n                <div class=\"junk-quote-callout\" style=\"max-width: 760px; margin: 20px auto 0;\">\n                    “Our aim remains consistent and firm: to lighten your moving load with the right solution for managing your junk!”\n                </div>\n            </div>\n\n            <div class=\"junk-grid-2\">\n                <div class=\"junk-card\">\n                    <h3>Your time and energy are saved!</h3>\n                    <p>During your move, managing everything by yourself would only increase your physical and moving load; however, the crew members make sure to do everything for you. From creating a move plan and heavy lifting to junk removal, the crew members make sure to handle everything, saving you time on labeling the boxes or packing them.</p>\n                </div>\n\n                <div class=\"junk-card\">\n                    <h3>Includes high safety and property protection!</h3>\n                    <p>The expert junk removalists have profound knowledge of using minimal equipment to remove junk from a house or office, resulting in back strain prevention. Also, due to their high expertise in junk removal services, your walls and floors remain protected efficiently.</p>\n                </div>\n\n                <div class=\"junk-card\">\n                    <h3>Focus on providing eco-friendly solutions!</h3>\n                    <p>Removing waste and unwanted items is not merely the purpose of the professionals; in fact, recycling them, such as magazines, cardboard boxes and plastic bottles, remains their main goal. Also, donating a few of them, including old sofas, televisions, and washing machines, remains one of their crucial steps towards eco-friendly junk removal.</p>\n                </div>\n\n                <div class=\"junk-card\">\n                    <h3>Reduces your packing load!</h3>\n                    <p>Rather than picking up everything and putting it inside your bag, you can now sort them out and only include those things that are actually needed in your new place. The old and unwanted items can be donated or recycled for a positive reason, ensuring your packing load remains lighter.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 3. H3: STEP-BY-STEP JUNK REMOVAL PROCESS -->\n    <section class=\"junk-section junk-section--white\">\n        <div class=\"junk-container\">\n            <div class=\"junk-section-header\">\n                <span class=\"junk-kicker\">Efficient Execution</span>\n                <h2 class=\"junk-heading\">How We Turn Ourselves Into Action! Step-by-Step Junk Removal Process!</h2>\n                <p class=\"junk-subheading\">\n                    You can call the experts, proficient in junk removal services, prior to your move day to get quick service.\n                </p>\n            </div>\n\n            <div class=\"junk-steps-grid\">\n                <div class=\"junk-step-card\">\n                    <div class=\"junk-step-card__num\">01</div>\n                    <h3>Hire our experts first!</h3>\n                    <p>You can simply contact us to get junk removal services; we will align it with your moving date to ensure that your unwanted items are hauled away before the movers arrive.</p>\n                </div>\n\n                <div class=\"junk-step-card\">\n                    <div class=\"junk-step-card__num\">02</div>\n                    <h3>Appropriate sorting.</h3>\n                    <p>After reaching your place, categorise the items under keep, donate, sell, recycle, or dispose of to get a precise understanding of which items need a specific category.</p>\n                </div>\n\n                <div class=\"junk-step-card\">\n                    <div class=\"junk-step-card__num\">03</div>\n                    <h3>Hauling away the items</h3>\n                    <p>After categorisation, we make sure to inspect all the rooms of your house or office to look out for the unwanted items and remove them from your moving load.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 4. H4: TYPES OF ITEMS REQUIRING JUNK REMOVAL -->\n    <section class=\"junk-section junk-section--soft\">\n        <div class=\"junk-container\">\n            <div class=\"junk-section-header\">\n                <span class=\"junk-kicker\">What We Take</span>\n                <h2 class=\"junk-heading\">Types of Items Requiring Junk Removal Services!</h2>\n                <p class=\"junk-subheading\">\n                    Whether you are clearing out an entire estate, a basement, an office floor, or just individual bulky items, we haul away all common household and commercial waste:\n                </p>\n            </div>\n\n            <div class=\"junk-items-grid\">\n                <div class=\"junk-item-pill\">\n                    <strong>Furniture Items</strong>\n                    Mattresses, dining tables, chairs, sectional sofas, and office desks.\n                </div>\n                <div class=\"junk-item-pill\">\n                    <strong>Major Appliances</strong>\n                    Dryers, washing machines, refrigerators, freezers, and stoves.\n                </div>\n                <div class=\"junk-item-pill\">\n                    <strong>Electronic Items</strong>\n                    Televisions, computers, printers, and old office monitors.\n                </div>\n                <div class=\"junk-item-pill\">\n                    <strong>Yard Waste</strong>\n                    Gathering the waste of the yard, including damaged garden equipment.\n                </div>\n                <div class=\"junk-item-pill\">\n                    <strong>Construction Debris</strong>\n                    Renovation and construction debris, including loose bricks and soil.\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 5. RETAINED CONTENT SECTION (Original Features & Details) -->\n    <section class=\"junk-section junk-section--white\">\n        <div class=\"junk-container\">\n            <div class=\"junk-retained-box\">\n                <h2>Choose us for your Junk removal services:</h2>\n                <p style=\"color: #64748b; margin-bottom: 20px; font-size: 0.95rem;\">\n                    Selecting the right team for your rubbish or unwanted stuff makes all the difference. When it comes to finding the best junk removalist, here are the reasons residents prefer Galaxy Movers Calgary:\n                </p>\n                <ul class=\"junk-retained-list\">\n                    <li><strong>Local convenience:</strong> As we are locally based, we are readily available for ‘junk removal near me’ searches.</li>\n                    <li><strong>Quick service:</strong> We offer timely-access, quick responses, same-day or next-day service.</li>\n                    <li><strong>Range of services:</strong> From rubbish removal, trash removal to light moving services. Everything is available at one place.</li>\n                    <li><strong>Eco-friendly disposal:</strong> Our waste-management service prioritises recycling and proper disposal of waste to reduce environmental impact.</li>\n                    <li><strong>Affordable rates:</strong> Get free and honest quotes before we start.</li>\n                    <li><strong>Friendly team:</strong> Our dedicated team will treat every stuff with respect and a positive attitude.</li>\n                    <li><strong>Licensed and trained:</strong> The crew at Galaxy movers is fully licensed, trained and committed to safety.</li>\n                    <li><strong>Flexibility:</strong> We work according to your comfort and time even on weekends.</li>\n                </ul>\n                <p style=\"color: #475569; font-size: 0.95rem; margin: 0;\">\n                    We go beyond just hauling service. We are your partners in converting mess into order.\n                </p>\n            </div>\n\n            <!-- Retained Summary Block -->\n            <div class=\"junk-retained-box\" style=\"background: linear-gradient(145deg, #071b4d 0%, #0d276b 100%); color: #ffffff; border: none;\">\n                <h2 style=\"color: #ffffff;\">At summary: Clean space, more smile</h2>\n                <p style=\"color: #cbd5e1; font-size: 0.95rem; line-height: 1.7; margin-bottom: 14px;\">\n                    We take pride in delivering best results in trash removal service with full bond back assurance and customer satisfaction. Our junk removal team is available at your service whether you wanna clean a single item or complete property. Our credibility is our dedication towards work.\n                </p>\n                <p style=\"color: #cbd5e1; font-size: 0.95rem; line-height: 1.7; margin: 0;\">\n                    Dirty places not just impact your health but also your mood. So, if you have children, aged people, pets in your home then regular junk removal is required. Contact us today for smooth and eco-friendly trash removal. Let us restore your space and offer you a clean environment.\n                </p>\n            </div>\n        </div>\n    </section>\n\n    <!-- 6. FAQS & QUOTE FORM (SIDE-BY-SIDE) -->\n    <section class=\"junk-section junk-section--soft\" id=\"junk-quote\">\n        <div class=\"junk-container\">\n            <div class=\"junk-section-header\">\n                <span class=\"junk-kicker\">Got Questions?</span>\n                <h2 class=\"junk-heading\">Frequently Asked Questions &amp; Free Quote</h2>\n                <p class=\"junk-subheading\">\n                    Clear answers to common questions about junk removal, recycling, booking, and pricing in Calgary.\n                </p>\n            </div>\n\n            <div class=\"junk-faq-form-grid\">\n                <!-- FAQs Column (Left) -->\n                <div class=\"junk-faq-col\">\n                    <details class=\"junk-faq-item\" open=\"\">\n                        <summary class=\"junk-faq-summary\">\n                            <span>When should I call the experts for junk removal before moving day?</span>\n                            <span class=\"junk-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"junk-faq-content\">\n                            <p>You can call a junk removalist two to four weeks before your moving day to ensure that your move is a seamless and smooth experience.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"junk-faq-item\">\n                        <summary class=\"junk-faq-summary\">\n                            <span>Do you provide the junk removal quote before the work begins or not?</span>\n                            <span class=\"junk-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"junk-faq-content\">\n                            <p>Yes, we ensure we provide you with an accurate junk removal quote before beginning the process so that you can access our better services.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"junk-faq-item\">\n                        <summary class=\"junk-faq-summary\">\n                            <span>Which items are usually recycled through junk removal services?</span>\n                            <span class=\"junk-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"junk-faq-content\">\n                            <p>Different items, including furniture such as mattresses and wood, along with construction debris and cardboard boxes, can be recycled easily through this.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"junk-faq-item\">\n                        <summary class=\"junk-faq-summary\">\n                            <span>What do you do with those items that can't be donated or recycled?</span>\n                            <span class=\"junk-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"junk-faq-content\">\n                            <p>We make sure to haul those items to the final landfill facility, reflecting our garbage removal in Calgary.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"junk-faq-item\">\n                        <summary class=\"junk-faq-summary\">\n                            <span>Are there any items that cannot be hauled away by you?</span>\n                            <span class=\"junk-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"junk-faq-content\">\n                            <p>Yes, we do not haul away hazardous materials such as spray paints or items that are perishable or living things.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"junk-faq-item\">\n                        <summary class=\"junk-faq-summary\">\n                            <span>What affects the final price of junk removal services?</span>\n                            <span class=\"junk-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"junk-faq-content\">\n                            <p>The specific volume and space of the entire room, along with the accessibility towards the driveway and particular material type, affect the pricing of junk removal services.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"junk-faq-item\">\n                        <summary class=\"junk-faq-summary\">\n                            <span>Do junk removal services charge extra alongside moving services?</span>\n                            <span class=\"junk-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"junk-faq-content\">\n                            <p>Yes, junk removal services are quite a separate service, which needs extra charges to ensure the proper disposal of your unwanted items.</p>\n                        </div>\n                    </details>\n                </div>\n\n                <!-- Quote Form Column (Right) -->\n                <div>\n                    <div class=\"junk-form-card\">\n                        <h3>Get an Instant Junk Removal Quote</h3>\n                        <p>Tell us what you need hauled away and our Calgary team will get back to you with a free, fair estimate.</p>\n\n                        \n                        \n                        <form method=\"post\" action=\"#junk-quote\">\n                            <!-- Anti-spam Honeypot & Timestamp -->\n                            <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                                <label for=\"company_website_url\">Company Website</label>\n                                <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"website_url\">Website URL</label>\n                                <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"fax_number\">Fax Number</label>\n                                <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                            </div>\n                            <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703784\">\n                            <div class=\"junk-form-group\">\n                                <label for=\"junk_name\">Full Name *</label>\n                                <input type=\"text\" id=\"junk_name\" name=\"name\" required=\"\" value=\"\" placeholder=\"John Doe\">\n                            </div>\n                            <div class=\"junk-form-group\">\n                                <label for=\"junk_email\">Email Address *</label>\n                                <input type=\"email\" id=\"junk_email\" name=\"email\" required=\"\" value=\"\" placeholder=\"john@example.com\">\n                            </div>\n                            <div class=\"junk-form-group\">\n                                <label for=\"junk_phone\">Phone Number</label>\n                                <input type=\"tel\" id=\"junk_phone\" name=\"phone\" value=\"\" placeholder=\"(403) 000-0000\">\n                            </div>\n                            <div class=\"junk-form-group\">\n                                <label for=\"junk_subject\">Items / Estimated Volume</label>\n                                <input type=\"text\" id=\"junk_subject\" name=\"subject\" value=\"\" placeholder=\"e.g. Sofa, Mattress, 10 Boxes\">\n                            </div>\n                            <div class=\"junk-form-group\">\n                                <label for=\"junk_message\">Details (Location, stairs, disposal type) *</label>\n                                <textarea id=\"junk_message\" name=\"message\" rows=\"3\" required=\"\" placeholder=\"Describe what needs to be removed, property location, preferred dates...\"></textarea>\n                            </div>\n                            <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" name=\"quote_submit\" class=\"junk-form-btn\">\n                                Request Junk Removal Quote\n                                <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"22\" y1=\"2\" x2=\"11\" y2=\"13\"></line><polygon points=\"22 2 15 22 11 13 2 9 22 2\"></polygon></svg>\n                            </button>\n                        </form>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Work Gallery Showcase -->\n    \n<section class=\"license-gallery home-section\">\n    <div class=\"home-container\">\n        <div class=\"license-gallery__heading reveal\">\n            <div>\n                <p class=\"eyebrow\">Recent house removal work</p>\n                <h2>Moving Work Completed <span>In Calgary, AB</span></h2>\n            </div>\n            <p>See the kind of careful, hands-on work our moving teams bring to homes, offices and long-distance projects.</p>\n        </div>\n        <div class=\"license-gallery__carousel\" data-gallery=\"\">\n            <div class=\"license-gallery__viewport\">\n                <div class=\"license-gallery__grid\">\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-loading-truck.png\" alt=\"Galaxy Movers team loading a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"0\" aria-label=\"Open Loading with care photo\"></button>\n                            <figcaption><span>01</span>Loading with care</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/protected-furniture.png\" alt=\"Furniture protected with moving blankets inside a home\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"1\" aria-label=\"Open Protective handling photo\"></button>\n                            <figcaption><span>02</span>Protective handling</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/packed-home.png\" alt=\"Furniture and household items prepared for moving\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"2\" aria-label=\"Open Prepared for transport photo\"></button>\n                            <figcaption><span>03</span>Prepared for transport</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/long-distance-truck.png\" alt=\"Galaxy Movers long-distance moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"3\" aria-label=\"Open Long-distance support photo\"></button>\n                            <figcaption><span>04</span>Long-distance support</figcaption>\n                        </figure>\n                                            <figure class=\"license-gallery__item reveal\">\n                            <img src=\"/images/business-license/team-truck.png\" alt=\"Galaxy Movers team standing beside a moving truck\" loading=\"lazy\">\n                            <button class=\"license-gallery__trigger\" type=\"button\" data-gallery-open=\"4\" aria-label=\"Open Team on site photo\"></button>\n                            <figcaption><span>05</span>Team on site</figcaption>\n                        </figure>\n                                    </div>\n            </div>\n            <div class=\"license-gallery__controls\">\n                <p><span data-gallery-current=\"\">01</span> / 05</p>\n                <div>\n                    <button type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous work photos\">\n                        <span aria-hidden=\"true\">←</span>\n                    </button>\n                    <button type=\"button\" data-gallery-next=\"\" aria-label=\"Next work photos\">\n                        <span aria-hidden=\"true\">→</span>\n                    </button>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>\n\n<div class=\"license-lightbox\" data-gallery-modal=\"\" hidden=\"\" aria-hidden=\"true\">\n    <div class=\"license-lightbox__backdrop\" data-gallery-close=\"\"></div>\n    <div class=\"license-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"gallery-lightbox-title\">\n        <button class=\"license-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--prev\" type=\"button\" data-gallery-modal-prev=\"\" aria-label=\"Previous image\">←</button>\n        <figure>\n            <img data-gallery-modal-image=\"\" src=\"\" alt=\"\">\n            <figcaption id=\"gallery-lightbox-title\" data-gallery-modal-caption=\"\"></figcaption>\n        </figure>\n        <button class=\"license-lightbox__arrow license-lightbox__arrow--next\" type=\"button\" data-gallery-modal-next=\"\" aria-label=\"Next image\">→</button>\n    </div>\n</div>\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/services/IMG_4986.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/services/IMG_4986.jpeg",
+      "localPath": "/images/services/IMG_4986.jpeg",
+      "alt": "Professional junk removal services in Calgary",
+      "title": null,
+      "width": "1140",
+      "height": "590",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/business-license/team-loading-truck.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/team-loading-truck.png",
+      "localPath": "/images/business-license/team-loading-truck.png",
+      "alt": "Galaxy Movers team loading a moving truck",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/protected-furniture.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/protected-furniture.png",
+      "localPath": "/images/business-license/protected-furniture.png",
+      "alt": "Furniture protected with moving blankets inside a home",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/packed-home.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/packed-home.png",
+      "localPath": "/images/business-license/packed-home.png",
+      "alt": "Furniture and household items prepared for moving",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/long-distance-truck.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/long-distance-truck.png",
+      "localPath": "/images/business-license/long-distance-truck.png",
+      "alt": "Galaxy Movers long-distance moving truck",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/business-license/team-truck.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/business-license/team-truck.png",
+      "localPath": "/images/business-license/team-truck.png",
+      "alt": "Galaxy Movers team standing beside a moving truck",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": null,
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": null,
+      "localPath": null,
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [
+    {
+      "id": null,
+      "className": null,
+      "action": "#junk-quote",
+      "method": "post",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "company_website_url",
+          "id": "company_website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "website_url",
+          "id": "website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "fax_number",
+          "id": "fax_number",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "form_timestamp",
+          "id": null,
+          "type": "hidden",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "name",
+          "id": "junk_name",
+          "type": "text",
+          "placeholder": "John Doe",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "email",
+          "id": "junk_email",
+          "type": "email",
+          "placeholder": "john@example.com",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "phone",
+          "id": "junk_phone",
+          "type": "tel",
+          "placeholder": "(403) 000-0000",
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "subject",
+          "id": "junk_subject",
+          "type": "text",
+          "placeholder": "e.g. Sofa, Mattress, 10 Boxes",
+          "required": false
+        },
+        {
+          "tag": "textarea",
+          "name": "message",
+          "id": "junk_message",
+          "type": null,
+          "placeholder": "Describe what needs to be removed, property location, preferred dates...",
+          "required": true
+        },
+        {
+          "tag": "button",
+          "name": "quote_submit",
+          "id": null,
+          "type": "submit",
+          "placeholder": null,
+          "required": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "#junk-quote",
+      "text": "Get Free Junk Quote"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call (403) 618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/junk-removal.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/junk-removal.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

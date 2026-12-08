@@ -1,0 +1,1324 @@
+{
+  "url": "https://galaxymoverscalgary.ca/locations/",
+  "finalUrl": "https://galaxymoverscalgary.ca/locations/",
+  "route": "/locations/",
+  "slug": "locations",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Moving Company Locations in Calgary, Alberta | Galaxy Movers",
+    "description": "Explore Galaxy Movers locations across Alberta for reliable residential, commercial, and long-distance moving services. Book your move today.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/locations/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/locations/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Moving Company Locations in Calgary, Alberta | Galaxy Movers",
+      "description": "Explore Galaxy Movers locations across Alberta for reliable residential, commercial, and long-distance moving services. Book your move today.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Moving Company Locations in Calgary, Alberta | Galaxy Movers",
+      "description": "Explore Galaxy Movers locations across Alberta for reliable residential, commercial, and long-distance moving services. Book your move today.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Interprovincial & Long-Distance Moving Routes",
+      "id": "routes-heading",
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Moving Services Across Alberta Communities",
+      "id": "locations-heading",
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Not sure which service fits your location?",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Cross-Canada Moving\nInterprovincial & Long-Distance Moving Routes\nDedicated door-to-door linehaul moving routes connecting Alberta, British Columbia, Ontario, Saskatchewan, and Manitoba with guaranteed flat-rate pricing and reliable arrival schedules.\nON ➔ AB\nOntario to Alberta Movers\n↗\nBC ➔ ON\nVancouver to Toronto Movers\n↗\nAB ➔ ON\nCalgary to Toronto Movers\n↗\nMB ➔ ON\nWinnipeg to Toronto Movers\n↗\nAB ➔ ON\nAlberta to Ontario Movers\n↗\nSK ➔ BC\nSaskatoon to Vancouver Movers\n↗\nON ➔ AB\nToronto to Edmonton Movers\n↗\nBC ➔ AB\nVancouver to Calgary Movers\n↗\nMB ➔ AB\nWinnipeg to Calgary Movers\n↗\nAB ➔ ON\nCalgary to Brampton Movers\n↗\nAB ➔ SK\nCalgary to Regina Movers\n↗\nON ➔ AB\nBrampton to Calgary Movers\n↗\nAB ➔ BC\nCalgary to Victoria Movers\n↗\nON ➔ AB\nOttawa to Edmonton Movers\n↗\nAB ➔ ON\nCalgary to Ottawa Movers\n↗\nAB ➔ BC\nCalgary to Surrey Movers\n↗\nAB ➔ MB\nCalgary to Winnipeg Movers\n↗\nAB ➔ BC\nEdmonton to Kelowna Movers\n↗\nAB ➔ ON\nEdmonton to Toronto Movers\n↗\nAB ➔ BC\nEdmonton to Vancouver Movers\n↗\nLocal service areas\nMoving Services Across Alberta Communities\nProfessional residential and commercial moving crews serving cities, towns, and surrounding municipalities throughout Alberta.\nEdmonton\nAB\n↗\nChestermere\nAB\n↗\nAirdrie\nAB\n↗\nOkotoks\nAB\n↗\nCochrane\nAB\n↗\nHigh River\nAB\n↗\nStrathmore\nAB\n↗\nLeduc\nAB\n↗\nBeaumont\nAB\n↗\nSpruce Grove\nAB\n↗\nSt. Albert\nAB\n↗\nRed Deer\nAB\n↗\nLong Distance Movers\nRed Deer\n↗\nSylvan Lake\nAB\n↗\nLangdon\nAB\n↗\nAthabasca\nAB\n↗\nNanton\nAB\n↗\nBarrhead\nAB\n↗\nBanff\nAB\n↗\nClaresholm\nAB\n↗\nVulcan\nAB\n↗\nWhitecourt\nAB\n↗\nWainwright\nAB\n↗\nWestlock\nAB\n↗\nWetaskiwin\nAB\n↗\nCastor\nAB\n↗\nBonnyville\nAB\n↗\nCoronation\nAB\n↗\nCold Lake\nAB\n↗\nCoaldale\nAB\n↗\nCanmore\nAB\n↗\nCardston\nAB\n↗\nLethbridge\nAB\n↗\nCoalhurst\nAB\n↗\nCamrose\nAB\n↗\nCrossfield\nAB\n↗\nCarstairs\nAB\n↗\nBrooks\nAB\n↗\nPlanning a move?\nNot sure which service fits your location?\nTell us about your move and our team will help you plan the next step.\nGet a Free Quote ↗",
+  "contentHtml": "\n\n    <!-- 1. Interprovincial Long-Distance Corridors -->\n    <section class=\"locations-directory__list\" style=\"padding-bottom: 48px;\" aria-labelledby=\"routes-heading\">\n        <div class=\"home-container\">\n            <div class=\"locations-directory__heading\">\n                <p class=\"eyebrow\">Cross-Canada Moving</p>\n                <h1 id=\"routes-heading\" style=\"font-size: clamp(2rem, 3.8vw, 3rem); color: var(--color-navy); letter-spacing: -0.05em; line-height: 1.1; margin: 8px 0 14px;\">Interprovincial &amp; <span>Long-Distance Moving Routes</span></h1>\n                <p style=\"color: #64748b; font-size: 1.02rem; line-height: 1.6; margin: 0 auto; max-width: 680px;\">\n                    Dedicated door-to-door linehaul moving routes connecting Alberta, British Columbia, Ontario, Saskatchewan, and Manitoba with guaranteed flat-rate pricing and reliable arrival schedules.\n                </p>\n            </div>\n\n            <div class=\"locations-directory__grid\">\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/ontario-to-alberta-movers/\">\n                        <span class=\"locations-directory__badge\">ON ➔ AB</span>\n                        <span class=\"locations-directory__name\">Ontario to Alberta Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/vancouver-to-toronto-movers/\">\n                        <span class=\"locations-directory__badge\">BC ➔ ON</span>\n                        <span class=\"locations-directory__name\">Vancouver to Toronto Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/calgary-to-toronto-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ ON</span>\n                        <span class=\"locations-directory__name\">Calgary to Toronto Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/winnipeg-to-toronto-movers/\">\n                        <span class=\"locations-directory__badge\">MB ➔ ON</span>\n                        <span class=\"locations-directory__name\">Winnipeg to Toronto Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/alberta-to-ontario-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ ON</span>\n                        <span class=\"locations-directory__name\">Alberta to Ontario Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/saskatoon-to-vancouver-movers/\">\n                        <span class=\"locations-directory__badge\">SK ➔ BC</span>\n                        <span class=\"locations-directory__name\">Saskatoon to Vancouver Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/toronto-to-edmonton-movers/\">\n                        <span class=\"locations-directory__badge\">ON ➔ AB</span>\n                        <span class=\"locations-directory__name\">Toronto to Edmonton Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/vancouver-to-calgary-movers/\">\n                        <span class=\"locations-directory__badge\">BC ➔ AB</span>\n                        <span class=\"locations-directory__name\">Vancouver to Calgary Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/winnipeg-to-calgary-movers/\">\n                        <span class=\"locations-directory__badge\">MB ➔ AB</span>\n                        <span class=\"locations-directory__name\">Winnipeg to Calgary Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/calgary-to-brampton-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ ON</span>\n                        <span class=\"locations-directory__name\">Calgary to Brampton Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/calgary-to-regina-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ SK</span>\n                        <span class=\"locations-directory__name\">Calgary to Regina Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/brampton-to-calgary-movers/\">\n                        <span class=\"locations-directory__badge\">ON ➔ AB</span>\n                        <span class=\"locations-directory__name\">Brampton to Calgary Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/calgary-to-victoria-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ BC</span>\n                        <span class=\"locations-directory__name\">Calgary to Victoria Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/ottawa-to-edmonton-movers/\">\n                        <span class=\"locations-directory__badge\">ON ➔ AB</span>\n                        <span class=\"locations-directory__name\">Ottawa to Edmonton Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/calgary-to-ottawa-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ ON</span>\n                        <span class=\"locations-directory__name\">Calgary to Ottawa Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/calgary-to-surrey-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ BC</span>\n                        <span class=\"locations-directory__name\">Calgary to Surrey Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/calgary-to-winnipeg-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ MB</span>\n                        <span class=\"locations-directory__name\">Calgary to Winnipeg Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/edmonton-to-kelowna-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ BC</span>\n                        <span class=\"locations-directory__name\">Edmonton to Kelowna Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/edmonton-to-toronto-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ ON</span>\n                        <span class=\"locations-directory__name\">Edmonton to Toronto Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card locations-directory__card--route\" href=\"/edmonton-to-vancouver-movers/\">\n                        <span class=\"locations-directory__badge\">AB ➔ BC</span>\n                        <span class=\"locations-directory__name\">Edmonton to Vancouver Movers</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                            </div>\n        </div>\n    </section>\n\n    <!-- 2. Local Alberta Service Areas -->\n    <section class=\"locations-directory__list\" style=\"padding-top: 48px; border-top: 1px solid var(--color-border);\" aria-labelledby=\"locations-heading\">\n        <div class=\"home-container\">\n            <div class=\"locations-directory__heading\">\n                <p class=\"eyebrow\">Local service areas</p>\n                <h2 id=\"locations-heading\">Moving Services Across <span>Alberta Communities</span></h2>\n                <p style=\"color: #64748b; font-size: 1.02rem; line-height: 1.6; margin: 0 auto; max-width: 680px;\">\n                    Professional residential and commercial moving crews serving cities, towns, and surrounding municipalities throughout Alberta.\n                </p>\n            </div>\n\n            <div class=\"locations-directory__grid\">\n                                    <a class=\"locations-directory__card\" href=\"/packers-and-movers-in-edmonton/\">\n                        <span class=\"locations-directory__name\">Edmonton</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-chestermere/\">\n                        <span class=\"locations-directory__name\">Chestermere</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-airdrie/\">\n                        <span class=\"locations-directory__name\">Airdrie</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-okotoks/\">\n                        <span class=\"locations-directory__name\">Okotoks</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-cochrane/\">\n                        <span class=\"locations-directory__name\">Cochrane</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-high-river/\">\n                        <span class=\"locations-directory__name\">High River</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-strathmore/\">\n                        <span class=\"locations-directory__name\">Strathmore</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-leduc/\">\n                        <span class=\"locations-directory__name\">Leduc</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-beaumont/\">\n                        <span class=\"locations-directory__name\">Beaumont</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-spruce-grove/\">\n                        <span class=\"locations-directory__name\">Spruce Grove</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-st-albert/\">\n                        <span class=\"locations-directory__name\">St. Albert</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-red-deer-ab/\">\n                        <span class=\"locations-directory__name\">Red Deer</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/long-distance-movers-in-red-deer/\">\n                        <span class=\"locations-directory__name\">Long Distance Movers</span>\n                        <span class=\"locations-directory__region\">Red Deer</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-sylvan-lake-ab/\">\n                        <span class=\"locations-directory__name\">Sylvan Lake</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-langdon-ab/\">\n                        <span class=\"locations-directory__name\">Langdon</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-athabasca/\">\n                        <span class=\"locations-directory__name\">Athabasca</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-nanton-ab/\">\n                        <span class=\"locations-directory__name\">Nanton</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-barrhead/\">\n                        <span class=\"locations-directory__name\">Barrhead</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-banff/\">\n                        <span class=\"locations-directory__name\">Banff</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-claresholm-ab/\">\n                        <span class=\"locations-directory__name\">Claresholm</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-vulcan/\">\n                        <span class=\"locations-directory__name\">Vulcan</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-whitecourt/\">\n                        <span class=\"locations-directory__name\">Whitecourt</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-wainwright/\">\n                        <span class=\"locations-directory__name\">Wainwright</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-westlock/\">\n                        <span class=\"locations-directory__name\">Westlock</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-wetaskiwin/\">\n                        <span class=\"locations-directory__name\">Wetaskiwin</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-castor/\">\n                        <span class=\"locations-directory__name\">Castor</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-bonnyville/\">\n                        <span class=\"locations-directory__name\">Bonnyville</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-coronation/\">\n                        <span class=\"locations-directory__name\">Coronation</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-cold-lake/\">\n                        <span class=\"locations-directory__name\">Cold Lake</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-coaldale/\">\n                        <span class=\"locations-directory__name\">Coaldale</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-canmore-ab/\">\n                        <span class=\"locations-directory__name\">Canmore</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-cardston/\">\n                        <span class=\"locations-directory__name\">Cardston</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-lethbridge-ab/\">\n                        <span class=\"locations-directory__name\">Lethbridge</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-coalhurst/\">\n                        <span class=\"locations-directory__name\">Coalhurst</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-camrose/\">\n                        <span class=\"locations-directory__name\">Camrose</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-crossfield/\">\n                        <span class=\"locations-directory__name\">Crossfield</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-carstairs-ab/\">\n                        <span class=\"locations-directory__name\">Carstairs</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                                    <a class=\"locations-directory__card\" href=\"/movers-in-brooks/\">\n                        <span class=\"locations-directory__name\">Brooks</span>\n                        <span class=\"locations-directory__region\">AB</span>\n                        <span class=\"locations-directory__arrow\" aria-hidden=\"true\">↗</span>\n                    </a>\n                            </div>\n        </div>\n    </section>\n\n    <!-- 3. Bottom CTA Section -->\n    <section class=\"locations-directory__cta\">\n        <div class=\"home-container locations-directory__cta-inner\">\n            <div>\n                <p class=\"eyebrow\">Planning a move?</p>\n                <h2>Not sure which service fits your location?</h2>\n                <p>Tell us about your move and our team will help you plan the next step.</p>\n            </div>\n            <a class=\"home-button home-button--primary\" href=\"/get-a-free-quote/\">Get a Free Quote <span aria-hidden=\"true\">↗</span></a>\n        </div>\n    </section>\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/ontario-to-alberta-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/ontario-to-alberta-movers/",
+      "text": "ON ➔ AB Ontario to Alberta Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/vancouver-to-toronto-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/vancouver-to-toronto-movers/",
+      "text": "BC ➔ ON Vancouver to Toronto Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/calgary-to-toronto-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/calgary-to-toronto-movers/",
+      "text": "AB ➔ ON Calgary to Toronto Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/winnipeg-to-toronto-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/winnipeg-to-toronto-movers/",
+      "text": "MB ➔ ON Winnipeg to Toronto Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/alberta-to-ontario-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/alberta-to-ontario-movers/",
+      "text": "AB ➔ ON Alberta to Ontario Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/saskatoon-to-vancouver-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/saskatoon-to-vancouver-movers/",
+      "text": "SK ➔ BC Saskatoon to Vancouver Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/toronto-to-edmonton-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/toronto-to-edmonton-movers/",
+      "text": "ON ➔ AB Toronto to Edmonton Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/vancouver-to-calgary-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/vancouver-to-calgary-movers/",
+      "text": "BC ➔ AB Vancouver to Calgary Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/winnipeg-to-calgary-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/winnipeg-to-calgary-movers/",
+      "text": "MB ➔ AB Winnipeg to Calgary Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/calgary-to-brampton-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/calgary-to-brampton-movers/",
+      "text": "AB ➔ ON Calgary to Brampton Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/calgary-to-regina-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/calgary-to-regina-movers/",
+      "text": "AB ➔ SK Calgary to Regina Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/brampton-to-calgary-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/brampton-to-calgary-movers/",
+      "text": "ON ➔ AB Brampton to Calgary Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/calgary-to-victoria-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/calgary-to-victoria-movers/",
+      "text": "AB ➔ BC Calgary to Victoria Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/ottawa-to-edmonton-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/ottawa-to-edmonton-movers/",
+      "text": "ON ➔ AB Ottawa to Edmonton Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/calgary-to-ottawa-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/calgary-to-ottawa-movers/",
+      "text": "AB ➔ ON Calgary to Ottawa Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/calgary-to-surrey-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/calgary-to-surrey-movers/",
+      "text": "AB ➔ BC Calgary to Surrey Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/calgary-to-winnipeg-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/calgary-to-winnipeg-movers/",
+      "text": "AB ➔ MB Calgary to Winnipeg Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/edmonton-to-kelowna-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/edmonton-to-kelowna-movers/",
+      "text": "AB ➔ BC Edmonton to Kelowna Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/edmonton-to-toronto-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/edmonton-to-toronto-movers/",
+      "text": "AB ➔ ON Edmonton to Toronto Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/edmonton-to-vancouver-movers/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/edmonton-to-vancouver-movers/",
+      "text": "AB ➔ BC Edmonton to Vancouver Movers ↗",
+      "rel": null
+    },
+    {
+      "href": "/packers-and-movers-in-edmonton/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packers-and-movers-in-edmonton/",
+      "text": "Edmonton AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-chestermere/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-chestermere/",
+      "text": "Chestermere AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-airdrie/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-airdrie/",
+      "text": "Airdrie AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-okotoks/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-okotoks/",
+      "text": "Okotoks AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-cochrane/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-cochrane/",
+      "text": "Cochrane AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-high-river/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-high-river/",
+      "text": "High River AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-strathmore/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-strathmore/",
+      "text": "Strathmore AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-leduc/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-leduc/",
+      "text": "Leduc AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-beaumont/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-beaumont/",
+      "text": "Beaumont AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-spruce-grove/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-spruce-grove/",
+      "text": "Spruce Grove AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-st-albert/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-st-albert/",
+      "text": "St. Albert AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-red-deer-ab/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-red-deer-ab/",
+      "text": "Red Deer AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-movers-in-red-deer/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-movers-in-red-deer/",
+      "text": "Long Distance Movers Red Deer ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-sylvan-lake-ab/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-sylvan-lake-ab/",
+      "text": "Sylvan Lake AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-langdon-ab/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-langdon-ab/",
+      "text": "Langdon AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-athabasca/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-athabasca/",
+      "text": "Athabasca AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-nanton-ab/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-nanton-ab/",
+      "text": "Nanton AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-barrhead/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-barrhead/",
+      "text": "Barrhead AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-banff/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-banff/",
+      "text": "Banff AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-claresholm-ab/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-claresholm-ab/",
+      "text": "Claresholm AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-vulcan/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-vulcan/",
+      "text": "Vulcan AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-whitecourt/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-whitecourt/",
+      "text": "Whitecourt AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-wainwright/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-wainwright/",
+      "text": "Wainwright AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-westlock/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-westlock/",
+      "text": "Westlock AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-wetaskiwin/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-wetaskiwin/",
+      "text": "Wetaskiwin AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-castor/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-castor/",
+      "text": "Castor AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-bonnyville/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-bonnyville/",
+      "text": "Bonnyville AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-coronation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-coronation/",
+      "text": "Coronation AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-cold-lake/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-cold-lake/",
+      "text": "Cold Lake AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-coaldale/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-coaldale/",
+      "text": "Coaldale AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-canmore-ab/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-canmore-ab/",
+      "text": "Canmore AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-cardston/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-cardston/",
+      "text": "Cardston AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-lethbridge-ab/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-lethbridge-ab/",
+      "text": "Lethbridge AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-coalhurst/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-coalhurst/",
+      "text": "Coalhurst AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-camrose/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-camrose/",
+      "text": "Camrose AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-crossfield/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-crossfield/",
+      "text": "Crossfield AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-carstairs-ab/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-carstairs-ab/",
+      "text": "Carstairs AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/movers-in-brooks/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/movers-in-brooks/",
+      "text": "Brooks AB ↗",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote ↗",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

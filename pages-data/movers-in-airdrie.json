@@ -1,0 +1,1320 @@
+{
+  "url": "https://galaxymoverscalgary.ca/movers-in-airdrie/",
+  "finalUrl": "https://galaxymoverscalgary.ca/movers-in-airdrie/",
+  "route": "/movers-in-airdrie/",
+  "slug": "movers-in-airdrie",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-12-05",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Moving Company Serving Airdrie, AB | Galaxy Movers Inc",
+    "description": "Galaxy Movers Inc is best movers in Airdrie and provides moving services within Airdrie and across area. Share your move details and request a quote.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-airdrie/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-airdrie/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Moving Company Serving Airdrie, AB | Galaxy Movers Inc",
+      "description": "Galaxy Movers Inc is best movers in Airdrie and provides moving services within Airdrie and across area. Share your move details and request a quote.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Moving Company Serving Airdrie, AB | Galaxy Movers Inc",
+      "description": "Galaxy Movers Inc is best movers in Airdrie and provides moving services within Airdrie and across area. Share your move details and request a quote.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What type of services are provided by you?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We offer complete relocation services for residential or office moves, along with additional services, including packaging and storage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are the moving charges included in the estimated quote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The moving charges in the estimated quote depend on the distance, volume of goods, required packaging material and many other factors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance can the movers be booked?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It's better to book the movers 2 or 3 weeks before the exact moving date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What type of items are recommended not to be transported during transition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For safety, flammable liquids, corrosive items and open food items are not transported during the transition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What type of packaging material is used during the packaging services?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During the packaging services, special packaging material is used, such as bubble wrap, hard carton boxes, and foam sheets, for the safety of your belongings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Through which mode can you accept the payment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We can accept payment through UPI, cash, NEFT or RTGS."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Making the next move the best one and stress-free with Galaxy Movers Calgary",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Full services at affordable prices",
+      "id": null,
+      "className": "airdrie-title"
+    },
+    {
+      "tag": "h2",
+      "text": "Reliable and efficient moving services",
+      "id": null,
+      "className": "airdrie-title"
+    },
+    {
+      "tag": "h2",
+      "text": "Additional services that we provide",
+      "id": null,
+      "className": "airdrie-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Packaging services",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Storage services",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Furniture moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Comprehensive solution for your convenience",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "efficient moving services by Galaxy Movers Calgary",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Process for local relocation moving",
+      "id": null,
+      "className": "airdrie-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Welcome call",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Quotation",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Confirmation",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Payment",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "What Is Different About Your Airdrie Move?",
+      "id": null,
+      "className": "airdrie-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Consider the Complete Inventory",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Share Fixed Timing Early",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Moving Support for Homes and Businesses",
+      "id": null,
+      "className": "airdrie-title"
+    },
+    {
+      "tag": "h2",
+      "text": "Small Access Details Can Save Time",
+      "id": null,
+      "className": "airdrie-title"
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions & Free Quote",
+      "id": null,
+      "className": "airdrie-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Get an Instant Airdrie Quote",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving Projects Across Airdrie",
+      "id": null,
+      "className": "airdrie-title"
+    },
+    {
+      "tag": "h2",
+      "text": "Your Stress-Free Move Starts With Galaxy Movers Calgary",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Moving Services in Airdrie • Professional Movers\nMaking the next move the best one and stress-free with Galaxy Movers Calgary\nWe are top-rated movers in Airdrie with a dedicated team having the skills and knowledge to make the entire process stress-free. With our professional team, you are assured that all your needs are fully met. As the best movers, we offer a wide range of moving services depending on the requirements you select from the various options to get the facilities that fulfil your needs. We completely understand that the entire moving process can be complicated. Hiring professionals who are very aware of how to make it safe and efficient can make this process easier.\nRequest a Free Quote ↗\nCall (403) 618-9052\nComprehensive Relocation\nFull services at affordable prices\nWhen it comes to the moving process, whether it’s local or long-distance, all the stages of this process are covered by us. Our professional team ensures that all your belongings are stored, packed, and delivered with care. Whether you want services for local or long-distance moving, we ensure you move quickly and safely.\nDedicated Crew & Trucks\nReliable and efficient moving services\nThe following services are carried out by our professional moving team:\n✓\nA skilled professional team is assigned according to the size, type and number of belongings to be moved during the transition.\n✓\nDispatch the appropriate moving truck; special equipment trucks are sent to the location for pickup and deliver the belongings to the new location.\n✓\nEnsure the delivery is on time by transporting all the belongings carefully to the new location.\n✓\nOur team will also provide services to pack everything with special packing material from the pickup location, load it onto trucks and then unload it at the new location.\nFlexible Options\nAdditional services that we provide\nCustomizable moving solutions and specialized care to tailor your relocation perfectly:\nPro Packing Supplies\n01\nPackaging services\nHigh-quality packaging materials are used by our professionals, including cardboard boxes for household items such as pictures, TVs, and lamps and bubble wrap for delicate items such as glassware, crockery or other expensive belongings. Sensitive, fragile and heavy items are assembled for easy handling and to transport them safely. Before transition, all the items are properly sorted by our team members, and the mirrors and dishes are packed with proper security to prevent damage during transportation.\nCardboard Boxes\nBubble Wrap & Glassware\nPre-Move Sorting\nFragile Protection\nSecure Warehousing\n02\nStorage services\nIf you are still waiting to complete your new home or searching for a rental property, either for residence or office, you can store the appliances and equipment in climate-controlled and secure warehouses until then. We provide complete 24/7 security monitoring to ensure that all belongings are kept safe and protected.\nClimate-Controlled\n24/7 Security\nAppliances & Gear\nShort & Long Term\nHeavy & Bulky Care\n03\nFurniture moving\nIf you need help with bulky or heavy items, we can transport home and office furniture across any distance. Our team disassembles and packs everything safely for the complete satisfaction of the client.\nHeavy & Bulky Items\nDisassembly & Assembly\nHome & Office\nSafe Transport\nTurnkey Service\n04\nComprehensive solution for your convenience\nWe offer the complete range of moving services that can fulfil the unique requirements of our customers. Whether you want to customise the services according to your specific requirements or want the complete service package, we offer multiple options that meet your requirements.\nCustom Moving Plans\nFull Moving Package\nFlexible Schedules\n100% Satisfaction\nTrusted Across The Region\nefficient moving services by Galaxy Movers Calgary\nAt Galaxy Movers Calgary, we do our best to ensure that all your needs are fulfilled. We not only provide moving services to Airdrie residents, but also to business owners and residents of nearby locations.\nThere are various situations when you need the help of professional movers, and we are glad to make the customer’s plan a reality.\nWith complete knowledge and experience, our team assists you with stress-free and comfortable moves.\nStep-By-Step Workflow\nProcess for local relocation moving\nFrom first contact to final room placement, our relocation steps are clear and predictable:\n01\nWelcome call\nTo begin with the process, our team engages with you. This call is to introduce our team and discuss the unique requirements.\n02\nQuotation\nAfter understanding the requirements and deadlines, the personalised estimate quote is given to you. Due to some circumstances, if there is any change in the moving plan, feel free to request certain changes to the estimated quotation.\n03\nConfirmation\nOnce the estimated quote is ready, accept the quote and sign the contract. After that, a dedicated and experienced team is assigned with the complete details for the relocation and makes the process comfortable and stress-free.\n04\nPayment\nTo close the deal, we will break down the cost, and you can choose any payment method according to your choice; full payment is made after completion of the entire process.\nAirdrie Moving Considerations\nWhat Is Different About Your Airdrie Move?\nAirdrie moves often connect north Calgary with communities along the Highway 2 corridor. If your move date is fixed around work, possession or elevator timing, share that window early so the route and loading plan can be built around it.\nConsider the Complete Inventory\nA house move can include garage shelves, patio furniture, freezers or storage that are easy to forget during a quick quote. Walk through every storage area before sending the inventory so those items are included in the moving plan.\nShare Fixed Timing Early\nIf the move depends on work schedules, possession times or elevator availability, provide the relevant window early. This allows the loading and route plan to account for those requirements.\nMoving Support\nMoving Support for Homes and Businesses\n01\nPacking and protective preparation: If you want help with packing or protection for selected items, identify those rooms or pieces before the quote instead of leaving the decision until move day.\n02\nFurniture and bulky items: Large sofas, beds, appliances and awkward pieces should be listed in advance so the crew can prepare the right handling plan. Photos can help when an item is unusually large or access is tight.\n03\nResidential moves: Houses, townhomes, condos and apartments are planned around the amount of furniture, boxes, storage items and access at both addresses.\n04\nBusiness and office moves: Share desks, shelving, boxed files, equipment and your preferred time window so the move can be planned around the workday.\nAccess Planning\nSmall Access Details Can Save Time\nThe distance from the door to the truck can matter almost as much as the distance between cities. At the Airdrie pickup or delivery address, tell us about stairs, elevators, underground parking, narrow entries, long walkways or any place where a truck cannot stop close to the entrance.\nAt the destination, confirm who will provide access and where the main furniture should go. A few minutes spent on this before move day can prevent repeated carrying and unnecessary delays.\nAccess Checklist\nStairs · Elevators · Underground Parking · Narrow Entries · Long Walkways · Building Access · Furniture Placement\nGot Questions?\nFrequently Asked Questions & Free Quote\nClear answers to questions about booking, packing, safety, and payment in Airdrie.\nWhat type of services are provided by you?\n▼\nWe offer complete relocation services for residential or office moves, along with additional services, including packaging and storage.\nHow are the moving charges included in the estimated quote?\n▼\nThe moving charges in the estimated quote depend on the distance, volume of goods, required packaging material and many other factors.\nHow far in advance can the movers be booked?\n▼\nIt's better to book the movers 2 or 3 weeks before the exact moving date.\nWhat type of items are recommended not to be transported during transition?\n▼\nFor safety, flammable liquids, corrosive items and open food items are not transported during the transition.\nWhat type of packaging material is used during the packaging services?\n▼\nDuring the packaging services, special packaging material is used, such as bubble wrap, hard carton boxes, and foam sheets, for the safety of your belongings.\nThrough which mode can you accept the payment?\n▼\nWe can accept payment through UPI, cash, NEFT or RTGS.\nGet an Instant Airdrie Quote\nFill out this form and our Airdrie moving coordinator will reply with a detailed moving quote.\nCompany Website\nWebsite URL\nFax Number\nFull Name *\nEmail Address *\nPhone Number\nMove Type / Date\nMove Details (Addresses, packing, stairs) *\nRequest Airdrie Quote\nRecent Moving Work\nResidential Moving Projects Across Airdrie\n❮\n❯\nYour Stress-Free Move Starts With Galaxy Movers Calgary\nShare your moving details with our team and take the next step toward a more organized Airdrie relocation.\nGet Free Quote Now",
+  "contentHtml": "\n\n    <!-- 1. HERO SECTION (100% FULL-WIDTH EDGE-TO-EDGE) -->\n    <section class=\"airdrie-hero-area\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-hero-content\">\n                <span class=\"airdrie-hero-tag\">Moving Services in Airdrie • Professional Movers</span>\n                <h1>Making the next move the best one and stress-free with Galaxy Movers Calgary</h1>\n                <p>\n                    We are top-rated movers in Airdrie with a dedicated team having the skills and knowledge to make the entire process stress-free. With our professional team, you are assured that all your needs are fully met. As the best movers, we offer a wide range of moving services depending on the requirements you select from the various options to get the facilities that fulfil your needs. We completely understand that the entire moving process can be complicated. Hiring professionals who are very aware of how to make it safe and efficient can make this process easier.\n                </p>\n                <div class=\"airdrie-action-row\">\n                    <a class=\"airdrie-action airdrie-action-red\" href=\"#airdrie-quote\">\n                        Request a Free Quote ↗\n                    </a>\n                    <a class=\"airdrie-action airdrie-action-light\" href=\"tel:4036189052\">\n                        Call (403) 618-9052\n                    </a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. H2 SECTION: FULL SERVICES AT AFFORDABLE PRICES -->\n    <section class=\"airdrie-section airdrie-section--white\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-lead-box\">\n                <span class=\"airdrie-eyebrow\">Comprehensive Relocation</span>\n                <h2 class=\"airdrie-title\">Full services at affordable prices</h2>\n                <p>\n                    When it comes to the moving process, whether it’s local or long-distance, all the stages of this process are covered by us. Our professional team ensures that all your belongings are stored, packed, and delivered with care. Whether you want services for local or long-distance moving, we ensure you move quickly and safely.\n                </p>\n            </div>\n        </div>\n    </section>\n\n    <!-- 3. H3 SECTION: RELIABLE AND EFFICIENT MOVING SERVICES -->\n    <section class=\"airdrie-section airdrie-section--soft\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-section-header\">\n                <span class=\"airdrie-eyebrow\">Dedicated Crew &amp; Trucks</span>\n                <h2 class=\"airdrie-title\">Reliable and efficient moving services</h2>\n                <p class=\"airdrie-text\">The following services are carried out by our professional moving team:</p>\n            </div>\n\n            <div class=\"airdrie-commitments-grid\">\n                <div class=\"airdrie-commitment-card\">\n                    <span class=\"airdrie-commitment-icon\">✓</span>\n                    <p class=\"airdrie-commitment-text\">A skilled professional team is assigned according to the size, type and number of belongings to be moved during the transition.</p>\n                </div>\n                <div class=\"airdrie-commitment-card\">\n                    <span class=\"airdrie-commitment-icon\">✓</span>\n                    <p class=\"airdrie-commitment-text\">Dispatch the appropriate moving truck; special equipment trucks are sent to the location for pickup and deliver the belongings to the new location.</p>\n                </div>\n                <div class=\"airdrie-commitment-card\">\n                    <span class=\"airdrie-commitment-icon\">✓</span>\n                    <p class=\"airdrie-commitment-text\">Ensure the delivery is on time by transporting all the belongings carefully to the new location.</p>\n                </div>\n                <div class=\"airdrie-commitment-card\">\n                    <span class=\"airdrie-commitment-icon\">✓</span>\n                    <p class=\"airdrie-commitment-text\">Our team will also provide services to pack everything with special packing material from the pickup location, load it onto trucks and then unload it at the new location.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 4. H4 SECTION: ADDITIONAL SERVICES THAT WE PROVIDE (NEW 2-COLUMN SHOWCASE LAYOUT) -->\n    <section class=\"airdrie-section airdrie-section--white\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-section-header\">\n                <span class=\"airdrie-eyebrow\">Flexible Options</span>\n                <h2 class=\"airdrie-title\">Additional services that we provide</h2>\n                <p class=\"airdrie-text\">Customizable moving solutions and specialized care to tailor your relocation perfectly:</p>\n            </div>\n\n            <div class=\"airdrie-services-showcase\">\n                <!-- Service 1: Packaging -->\n                <div class=\"airdrie-showcase-card\">\n                    <div>\n                        <div class=\"airdrie-showcase-top\">\n                            <span class=\"airdrie-showcase-badge\">Pro Packing Supplies</span>\n                            <span class=\"airdrie-showcase-num\">01</span>\n                        </div>\n                        <h3>Packaging services</h3>\n                        <p>\n                            High-quality packaging materials are used by our professionals, including cardboard boxes for household items such as pictures, TVs, and lamps and bubble wrap for delicate items such as glassware, crockery or other expensive belongings. Sensitive, fragile and heavy items are assembled for easy handling and to transport them safely. Before transition, all the items are properly sorted by our team members, and the mirrors and dishes are packed with proper security to prevent damage during transportation.\n                        </p>\n                    </div>\n                    <div class=\"airdrie-showcase-tags\">\n                        <span class=\"airdrie-tag\">Cardboard Boxes</span>\n                        <span class=\"airdrie-tag\">Bubble Wrap &amp; Glassware</span>\n                        <span class=\"airdrie-tag\">Pre-Move Sorting</span>\n                        <span class=\"airdrie-tag\">Fragile Protection</span>\n                    </div>\n                </div>\n\n                <!-- Service 2: Storage -->\n                <div class=\"airdrie-showcase-card\">\n                    <div>\n                        <div class=\"airdrie-showcase-top\">\n                            <span class=\"airdrie-showcase-badge\">Secure Warehousing</span>\n                            <span class=\"airdrie-showcase-num\">02</span>\n                        </div>\n                        <h3>Storage services</h3>\n                        <p>\n                            If you are still waiting to complete your new home or searching for a rental property, either for residence or office, you can store the appliances and equipment in climate-controlled and secure warehouses until then. We provide complete 24/7 security monitoring to ensure that all belongings are kept safe and protected.\n                        </p>\n                    </div>\n                    <div class=\"airdrie-showcase-tags\">\n                        <span class=\"airdrie-tag\">Climate-Controlled</span>\n                        <span class=\"airdrie-tag\">24/7 Security</span>\n                        <span class=\"airdrie-tag\">Appliances &amp; Gear</span>\n                        <span class=\"airdrie-tag\">Short &amp; Long Term</span>\n                    </div>\n                </div>\n\n                <!-- Service 3: Furniture Moving -->\n                <div class=\"airdrie-showcase-card\">\n                    <div>\n                        <div class=\"airdrie-showcase-top\">\n                            <span class=\"airdrie-showcase-badge\">Heavy &amp; Bulky Care</span>\n                            <span class=\"airdrie-showcase-num\">03</span>\n                        </div>\n                        <h3>Furniture moving</h3>\n                        <p>\n                            If you need help with bulky or heavy items, we can transport home and office furniture across any distance. Our team disassembles and packs everything safely for the complete satisfaction of the client.\n                        </p>\n                    </div>\n                    <div class=\"airdrie-showcase-tags\">\n                        <span class=\"airdrie-tag\">Heavy &amp; Bulky Items</span>\n                        <span class=\"airdrie-tag\">Disassembly &amp; Assembly</span>\n                        <span class=\"airdrie-tag\">Home &amp; Office</span>\n                        <span class=\"airdrie-tag\">Safe Transport</span>\n                    </div>\n                </div>\n\n                <!-- Service 4: Comprehensive Solution -->\n                <div class=\"airdrie-showcase-card\">\n                    <div>\n                        <div class=\"airdrie-showcase-top\">\n                            <span class=\"airdrie-showcase-badge\">Turnkey Service</span>\n                            <span class=\"airdrie-showcase-num\">04</span>\n                        </div>\n                        <h3>Comprehensive solution for your convenience</h3>\n                        <p>\n                            We offer the complete range of moving services that can fulfil the unique requirements of our customers. Whether you want to customise the services according to your specific requirements or want the complete service package, we offer multiple options that meet your requirements.\n                        </p>\n                    </div>\n                    <div class=\"airdrie-showcase-tags\">\n                        <span class=\"airdrie-tag\">Custom Moving Plans</span>\n                        <span class=\"airdrie-tag\">Full Moving Package</span>\n                        <span class=\"airdrie-tag\">Flexible Schedules</span>\n                        <span class=\"airdrie-tag\">100% Satisfaction</span>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 5. H5 PROMO BANNER: EFFICIENT MOVING SERVICES -->\n    <section class=\"airdrie-section airdrie-section--soft\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-promo-banner\">\n                <span class=\"airdrie-eyebrow\" style=\"background: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.25);\">Trusted Across The Region</span>\n                <h2>efficient moving services by Galaxy Movers Calgary</h2>\n                <p>\n                    At Galaxy Movers Calgary, we do our best to ensure that all your needs are fulfilled. We not only provide moving services to Airdrie residents, but also to business owners and residents of nearby locations.\n                </p>\n                <p>\n                    There are various situations when you need the help of professional movers, and we are glad to make the customer’s plan a reality.\n                </p>\n                <p>\n                    With complete knowledge and experience, our team assists you with stress-free and comfortable moves.\n                </p>\n            </div>\n        </div>\n    </section>\n\n    <!-- 6. H6 SECTION: PROCESS FOR LOCAL RELOCATION (4 STEPS) -->\n    <section class=\"airdrie-section airdrie-section--white\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-section-header\">\n                <span class=\"airdrie-eyebrow\">Step-By-Step Workflow</span>\n                <h2 class=\"airdrie-title\">Process for local relocation moving</h2>\n                <p class=\"airdrie-text\">From first contact to final room placement, our relocation steps are clear and predictable:</p>\n            </div>\n\n            <div class=\"airdrie-process-grid\">\n                <div class=\"airdrie-process-card\">\n                    <div class=\"airdrie-process-card__num\">01</div>\n                    <h3>Welcome call</h3>\n                    <p>To begin with the process, our team engages with you. This call is to introduce our team and discuss the unique requirements.</p>\n                </div>\n\n                <div class=\"airdrie-process-card\">\n                    <div class=\"airdrie-process-card__num\">02</div>\n                    <h3>Quotation</h3>\n                    <p>After understanding the requirements and deadlines, the personalised estimate quote is given to you. Due to some circumstances, if there is any change in the moving plan, feel free to request certain changes to the estimated quotation.</p>\n                </div>\n\n                <div class=\"airdrie-process-card\">\n                    <div class=\"airdrie-process-card__num\">03</div>\n                    <h3>Confirmation</h3>\n                    <p>Once the estimated quote is ready, accept the quote and sign the contract. After that, a dedicated and experienced team is assigned with the complete details for the relocation and makes the process comfortable and stress-free.</p>\n                </div>\n\n                <div class=\"airdrie-process-card\">\n                    <div class=\"airdrie-process-card__num\">04</div>\n                    <h3>Payment</h3>\n                    <p>To close the deal, we will break down the cost, and you can choose any payment method according to your choice; full payment is made after completion of the entire process.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 7. RETAINED: AIRDRIE MOVING CONSIDERATIONS -->\n    <section class=\"airdrie-section airdrie-section--soft\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-section-header\">\n                <span class=\"airdrie-eyebrow\">Airdrie Moving Considerations</span>\n                <h2 class=\"airdrie-title\">What Is Different About Your Airdrie Move?</h2>\n                <p class=\"airdrie-text\">\n                    Airdrie moves often connect north Calgary with communities along the Highway 2 corridor. If your move date is fixed around work, possession or elevator timing, share that window early so the route and loading plan can be built around it.\n                </p>\n            </div>\n\n            <div class=\"airdrie-context-cards\">\n                <article class=\"airdrie-context-card\">\n                    <h3>Consider the Complete Inventory</h3>\n                    <p>\n                        A house move can include garage shelves, patio furniture, freezers or storage that are easy to forget during a quick quote. Walk through every storage area before sending the inventory so those items are included in the moving plan.\n                    </p>\n                </article>\n\n                <article class=\"airdrie-context-card\">\n                    <h3>Share Fixed Timing Early</h3>\n                    <p>\n                        If the move depends on work schedules, possession times or elevator availability, provide the relevant window early. This allows the loading and route plan to account for those requirements.\n                    </p>\n                </article>\n            </div>\n        </div>\n    </section>\n\n    <!-- 8. RETAINED: MOVING SUPPORT FOR HOMES & BUSINESSES -->\n    <section class=\"airdrie-section airdrie-section--white\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-support-layout\">\n                <div class=\"airdrie-support-image\">\n                    <img src=\"/images/locations/movers-in-airdrie/shift.jpeg\" alt=\"Professional mover holding two moving boxes\" width=\"600\" height=\"400\">\n                </div>\n\n                <div class=\"airdrie-support-content\">\n                    <span class=\"airdrie-eyebrow\">Moving Support</span>\n                    <h2 class=\"airdrie-title\">Moving Support for Homes and Businesses</h2>\n\n                    <div class=\"airdrie-support-list\">\n                        <div class=\"airdrie-support-item\">\n                            <span class=\"airdrie-support-number\">01</span>\n                            <p><strong>Packing and protective preparation:</strong> If you want help with packing or protection for selected items, identify those rooms or pieces before the quote instead of leaving the decision until move day.</p>\n                        </div>\n\n                        <div class=\"airdrie-support-item\">\n                            <span class=\"airdrie-support-number\">02</span>\n                            <p><strong>Furniture and bulky items:</strong> Large sofas, beds, appliances and awkward pieces should be listed in advance so the crew can prepare the right handling plan. Photos can help when an item is unusually large or access is tight.</p>\n                        </div>\n\n                        <div class=\"airdrie-support-item\">\n                            <span class=\"airdrie-support-number\">03</span>\n                            <p><strong>Residential moves:</strong> Houses, townhomes, condos and apartments are planned around the amount of furniture, boxes, storage items and access at both addresses.</p>\n                        </div>\n\n                        <div class=\"airdrie-support-item\">\n                            <span class=\"airdrie-support-number\">04</span>\n                            <p><strong>Business and office moves:</strong> Share desks, shelving, boxed files, equipment and your preferred time window so the move can be planned around the workday.</p>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 9. RETAINED: ACCESS PLANNING -->\n    <section class=\"airdrie-section airdrie-access-area\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-access-grid\">\n                <div>\n                    <span class=\"airdrie-eyebrow\" style=\"background: rgba(218,0,50,0.2); color: #ff8d8d;\">Access Planning</span>\n                    <h2 class=\"airdrie-title\" style=\"color: #ffffff;\">Small Access Details Can Save Time</h2>\n                    <p>\n                        The distance from the door to the truck can matter almost as much as the distance between cities. At the Airdrie pickup or delivery address, tell us about stairs, elevators, underground parking, narrow entries, long walkways or any place where a truck cannot stop close to the entrance.\n                    </p>\n                    <p>\n                        At the destination, confirm who will provide access and where the main furniture should go. A few minutes spent on this before move day can prevent repeated carrying and unnecessary delays.\n                    </p>\n                </div>\n\n                <div class=\"airdrie-access-note\">\n                    <strong>Access Checklist</strong>\n                    <span>Stairs · Elevators · Underground Parking · Narrow Entries · Long Walkways · Building Access · Furniture Placement</span>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 10. FAQS & STICKY QUOTE FORM (SIDE-BY-SIDE) -->\n    <section class=\"airdrie-section airdrie-section--soft\" id=\"airdrie-quote\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-section-header\">\n                <span class=\"airdrie-eyebrow\">Got Questions?</span>\n                <h2 class=\"airdrie-title\">Frequently Asked Questions &amp; Free Quote</h2>\n                <p class=\"airdrie-text\">Clear answers to questions about booking, packing, safety, and payment in Airdrie.</p>\n            </div>\n\n            <div class=\"airdrie-faq-form-grid\">\n                <!-- FAQs Column (Left) -->\n                <div class=\"airdrie-faq-col\">\n                    <details class=\"airdrie-faq-item\" open=\"\">\n                        <summary class=\"airdrie-faq-summary\">\n                            <span>What type of services are provided by you?</span>\n                            <span class=\"airdrie-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"airdrie-faq-content\">\n                            <p>We offer complete relocation services for residential or office moves, along with additional services, including packaging and storage.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"airdrie-faq-item\">\n                        <summary class=\"airdrie-faq-summary\">\n                            <span>How are the moving charges included in the estimated quote?</span>\n                            <span class=\"airdrie-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"airdrie-faq-content\">\n                            <p>The moving charges in the estimated quote depend on the distance, volume of goods, required packaging material and many other factors.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"airdrie-faq-item\">\n                        <summary class=\"airdrie-faq-summary\">\n                            <span>How far in advance can the movers be booked?</span>\n                            <span class=\"airdrie-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"airdrie-faq-content\">\n                            <p>It's better to book the movers 2 or 3 weeks before the exact moving date.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"airdrie-faq-item\">\n                        <summary class=\"airdrie-faq-summary\">\n                            <span>What type of items are recommended not to be transported during transition?</span>\n                            <span class=\"airdrie-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"airdrie-faq-content\">\n                            <p>For safety, flammable liquids, corrosive items and open food items are not transported during the transition.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"airdrie-faq-item\">\n                        <summary class=\"airdrie-faq-summary\">\n                            <span>What type of packaging material is used during the packaging services?</span>\n                            <span class=\"airdrie-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"airdrie-faq-content\">\n                            <p>During the packaging services, special packaging material is used, such as bubble wrap, hard carton boxes, and foam sheets, for the safety of your belongings.</p>\n                        </div>\n                    </details>\n\n                    <details class=\"airdrie-faq-item\">\n                        <summary class=\"airdrie-faq-summary\">\n                            <span>Through which mode can you accept the payment?</span>\n                            <span class=\"airdrie-faq-icon\">▼</span>\n                        </summary>\n                        <div class=\"airdrie-faq-content\">\n                            <p>We can accept payment through UPI, cash, NEFT or RTGS.</p>\n                        </div>\n                    </details>\n                </div>\n\n                <!-- Quote Form Column (Right) -->\n                <div>\n                    <div class=\"airdrie-form-card\">\n                        <h3>Get an Instant Airdrie Quote</h3>\n                        <p>Fill out this form and our Airdrie moving coordinator will reply with a detailed moving quote.</p>\n\n                        \n                        \n                        <form method=\"post\" action=\"#airdrie-quote\">\n                            <!-- Anti-spam Honeypot & Timestamp -->\n                            <div style=\"position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none; width: 0; height: 0; overflow: hidden;\" aria-hidden=\"true\">\n                                <label for=\"company_website_url\">Company Website</label>\n                                <input type=\"text\" id=\"company_website_url\" name=\"company_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"website_url\">Website URL</label>\n                                <input type=\"text\" id=\"website_url\" name=\"website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                                <label for=\"fax_number\">Fax Number</label>\n                                <input type=\"text\" id=\"fax_number\" name=\"fax_number\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n                            </div>\n                            <input type=\"hidden\" name=\"form_timestamp\" value=\"1796703779\">\n                            <div class=\"airdrie-form-group\">\n                                <label for=\"ard_name\">Full Name *</label>\n                                <input type=\"text\" id=\"ard_name\" name=\"name\" required=\"\" value=\"\" placeholder=\"John Doe\">\n                            </div>\n                            <div class=\"airdrie-form-group\">\n                                <label for=\"ard_email\">Email Address *</label>\n                                <input type=\"email\" id=\"ard_email\" name=\"email\" required=\"\" value=\"\" placeholder=\"john@example.com\">\n                            </div>\n                            <div class=\"airdrie-form-group\">\n                                <label for=\"ard_phone\">Phone Number</label>\n                                <input type=\"tel\" id=\"ard_phone\" name=\"phone\" value=\"\" placeholder=\"(403) 000-0000\">\n                            </div>\n                            <div class=\"airdrie-form-group\">\n                                <label for=\"ard_subject\">Move Type / Date</label>\n                                <input type=\"text\" id=\"ard_subject\" name=\"subject\" value=\"\" placeholder=\"e.g. 2 Bedroom Townhome / Airdrie\">\n                            </div>\n                            <div class=\"airdrie-form-group\">\n                                <label for=\"ard_message\">Move Details (Addresses, packing, stairs) *</label>\n                                <textarea id=\"ard_message\" name=\"message\" rows=\"3\" required=\"\" placeholder=\"Pickup and delivery addresses, heavy items, packing needed...\"></textarea>\n                            </div>\n                            <div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\" style=\"margin:12px 0;grid-column:1 / -1;max-width:100%;\"></div>                        <button type=\"submit\" name=\"quote_submit\" class=\"airdrie-form-btn\">\n                                Request Airdrie Quote\n                                <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"22\" y1=\"2\" x2=\"11\" y2=\"13\"></line><polygon points=\"22 2 15 22 11 13 2 9 22 2\"></polygon></svg>\n                            </button>\n                        </form>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 11. RETAINED: PROJECTS GALLERY SHOWCASE -->\n    <section class=\"airdrie-section airdrie-section--white\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-gallery-header\">\n                <span class=\"airdrie-eyebrow\">Recent Moving Work</span>\n                <h2 class=\"airdrie-title\">Residential Moving Projects Across Airdrie</h2>\n            </div>\n\n            <div class=\"airdrie-gallery\" data-airdrie-gallery=\"\">\n                <button class=\"airdrie-gallery-arrow airdrie-gallery-left\" type=\"button\" aria-label=\"Previous project\">\n                    ❮\n                </button>\n\n                <div class=\"airdrie-gallery-view\">\n                    <div class=\"airdrie-gallery-track\">\n                        <div class=\"airdrie-gallery-slide\">\n                            <img src=\"/images/locations/movers-in-airdrie/local-moving-services-airdrie-ab-03-scaled.jpg\" alt=\"Local moving services in Airdrie\">\n                        </div>\n                        <div class=\"airdrie-gallery-slide\">\n                            <img src=\"/images/locations/movers-in-airdrie/moving-company-airdrie-ab-05-scaled.jpg\" alt=\"Moving company project in Airdrie\">\n                        </div>\n                        <div class=\"airdrie-gallery-slide\">\n                            <img src=\"/images/locations/movers-in-airdrie/professional-movers-airdrie-ab-01-scaled.jpg\" alt=\"Professional movers in Airdrie\">\n                        </div>\n                        <div class=\"airdrie-gallery-slide\">\n                            <img src=\"/images/locations/movers-in-airdrie/calgary-to-airdrie-moving-service-04-scaled.jpg\" alt=\"Calgary to Airdrie moving service\">\n                        </div>\n                    </div>\n                </div>\n\n                <button class=\"airdrie-gallery-arrow airdrie-gallery-right\" type=\"button\" aria-label=\"Next project\">\n                    ❯\n                </button>\n\n                <div class=\"airdrie-gallery-dots\">\n                    <button class=\"airdrie-gallery-dot active\" type=\"button\" aria-label=\"Project 1\"></button>\n                    <button class=\"airdrie-gallery-dot\" type=\"button\" aria-label=\"Project 2\"></button>\n                    <button class=\"airdrie-gallery-dot\" type=\"button\" aria-label=\"Project 3\"></button>\n                    <button class=\"airdrie-gallery-dot\" type=\"button\" aria-label=\"Project 4\"></button>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 12. RETAINED: FINAL CTA -->\n    <section class=\"airdrie-final-area\">\n        <div class=\"airdrie-container\">\n            <div class=\"airdrie-final-box\">\n                <h2>Your Stress-Free Move Starts With Galaxy Movers Calgary</h2>\n                <p>\n                    Share your moving details with our team and take the next step toward a more organized Airdrie relocation.\n                </p>\n                <a class=\"airdrie-final-button\" href=\"#airdrie-quote\">\n                    Get Free Quote Now\n                    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </a>\n            </div>\n        </div>\n    </section>\n\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-airdrie/shift.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/shift.jpeg",
+      "localPath": "/images/locations/movers-in-airdrie/shift.jpeg",
+      "alt": "Professional mover holding two moving boxes",
+      "title": null,
+      "width": "600",
+      "height": "400",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-airdrie/local-moving-services-airdrie-ab-03-scaled.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/local-moving-services-airdrie-ab-03-scaled.jpg",
+      "localPath": "/images/locations/movers-in-airdrie/local-moving-services-airdrie-ab-03-scaled.jpg",
+      "alt": "Local moving services in Airdrie",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-airdrie/moving-company-airdrie-ab-05-scaled.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/moving-company-airdrie-ab-05-scaled.jpg",
+      "localPath": "/images/locations/movers-in-airdrie/moving-company-airdrie-ab-05-scaled.jpg",
+      "alt": "Moving company project in Airdrie",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-airdrie/professional-movers-airdrie-ab-01-scaled.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/professional-movers-airdrie-ab-01-scaled.jpg",
+      "localPath": "/images/locations/movers-in-airdrie/professional-movers-airdrie-ab-01-scaled.jpg",
+      "alt": "Professional movers in Airdrie",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-airdrie/calgary-to-airdrie-moving-service-04-scaled.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-airdrie/calgary-to-airdrie-moving-service-04-scaled.jpg",
+      "localPath": "/images/locations/movers-in-airdrie/calgary-to-airdrie-moving-service-04-scaled.jpg",
+      "alt": "Calgary to Airdrie moving service",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [
+    {
+      "id": null,
+      "className": null,
+      "action": "#airdrie-quote",
+      "method": "post",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "company_website_url",
+          "id": "company_website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "website_url",
+          "id": "website_url",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "fax_number",
+          "id": "fax_number",
+          "type": "text",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "form_timestamp",
+          "id": null,
+          "type": "hidden",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "name",
+          "id": "ard_name",
+          "type": "text",
+          "placeholder": "John Doe",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "email",
+          "id": "ard_email",
+          "type": "email",
+          "placeholder": "john@example.com",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "name": "phone",
+          "id": "ard_phone",
+          "type": "tel",
+          "placeholder": "(403) 000-0000",
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": "subject",
+          "id": "ard_subject",
+          "type": "text",
+          "placeholder": "e.g. 2 Bedroom Townhome / Airdrie",
+          "required": false
+        },
+        {
+          "tag": "textarea",
+          "name": "message",
+          "id": "ard_message",
+          "type": null,
+          "placeholder": "Pickup and delivery addresses, heavy items, packing needed...",
+          "required": true
+        },
+        {
+          "tag": "button",
+          "name": "quote_submit",
+          "id": null,
+          "type": "submit",
+          "placeholder": null,
+          "required": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "#airdrie-quote",
+      "text": "Request a Free Quote ↗"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call (403) 618-9052"
+    },
+    {
+      "href": "#airdrie-quote",
+      "text": "Get Free Quote Now"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/location-movers-in-airdrie.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/location-movers-in-airdrie.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "src": "/js/location-movers-in-airdrie.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/location-movers-in-airdrie.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-leduc/",
+  "slug": "movers-in-leduc",
+  "url": "https://galaxymoverscalgary.ca/movers-in-leduc/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Leduc | Cheapest Commercial & Long Distance Movers",
+    "description": "Book movers in Leduc for home relocations, office moves and long distance moving. Galaxy Movers offers dependable service for moves across Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-leduc/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-leduc/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Leduc | Cheapest Commercial & Long Distance Movers",
+      "description": "Book movers in Leduc for home relocations, office moves and long distance moving. Galaxy Movers offers dependable service for moves across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Leduc | Cheapest Commercial & Long Distance Movers",
+      "description": "Book movers in Leduc for home relocations, office moves and long distance moving. Galaxy Movers offers dependable service for moves across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-leduc.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-leduc.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"leduc-move-page\">\n\n    <!-- HERO -->\n    <section class=\"leduc-hero-wrap\">\n        <div class=\"leduc-hero\">\n            <div class=\"leduc-hero-inner\">\n                <span class=\"leduc-hero-label\">Professional Movers in Leduc</span>\n\n                <h1>Movers in Leduc</h1>\n\n                <p>\n                    Seamless moving support for commercial, residential and long-distance relocations,\n                    with careful planning and professional handling from start to finish.\n                </p>\n            </div>\n        </div>\n    </section>\n\n\n    <!-- INTRO -->\n    <section class=\"leduc-section\">\n        <div class=\"leduc-opening\">\n\n            <div class=\"leduc-opening-text\">\n                <div class=\"leduc-kicker\">Commercial Moving Support</div>\n\n                <h2 class=\"leduc-section-title\">\n                    Seamless Moving Process, Less Downtime By Our Commercial Movers\n                </h2>\n\n                <p class=\"leduc-copy\">\n                    At Galaxy Movers Calgary, our professionals are highly skilled and well-trained\n                    in simplifying your moving process of heavy furniture and electronic devices in\n                    an essential manner. Our experienced <strong>commercial movers in Leduc</strong>\n                    invest their sharp brains and energy in thorough planning, including proper\n                    analysis of your industrial or office structure.\n                </p>\n\n                <p class=\"leduc-copy\">\n                    This can simplify carrying and lifting heavy office furniture, such as conference\n                    tables and other IT equipment, while keeping safety and necessary precautions in mind.\n                </p>\n\n                <div class=\"leduc-btn-row\">\n                    <a class=\"leduc-btn leduc-btn-primary\" href=\"/contact-us/\">\n                        Contact Us\n                    </a>\n\n                    <a class=\"leduc-btn leduc-btn-outline\" href=\"/movers-in-leduc/#\">\n                        Request a Free Quote\n                    </a>\n                </div>\n            </div>\n\n            <div class=\"leduc-opening-card\">\n                <strong>Planned for a smoother move</strong>\n                <span>\n                    We focus on preparation, safe handling and organized transportation\n                    to help reduce unnecessary disruption during your relocation.\n                </span>\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- COMMERCIAL PROCESS -->\n    <section class=\"leduc-process-section\">\n        <div class=\"leduc-process-inner\">\n\n            <div class=\"leduc-process-intro\">\n                <div class=\"leduc-kicker\">Our Approach</div>\n\n                <h2 class=\"leduc-section-title\">\n                    What Our Commercial Moving Process Includes?\n                </h2>\n\n                <p class=\"leduc-copy\">\n                    Our professional <strong>movers in Leduc</strong> ensure that your moving\n                    process is an easy and seamless task by carefully handling heavy office\n                    furniture and machinery to prevent damage during transit.\n                </p>\n            </div>\n\n            <div class=\"leduc-process-grid\">\n\n                <article class=\"leduc-process-card\">\n                    <div class=\"leduc-process-number\">01</div>\n\n                    <h3>Provides Custom Pre-Planning</h3>\n\n                    <p>\n                        Moving without proper planning can create unnecessary complications.\n                        Our team analyses your industrial or office structure and plans the\n                        movement of heavy furniture, including disassembly where required.\n                    </p>\n                </article>\n\n                <article class=\"leduc-process-card\">\n                    <div class=\"leduc-process-number\">02</div>\n\n                    <h3>Specialised Packing &amp; Labeling</h3>\n\n                    <p>\n                        After planning, our movers pack office equipment and heavy furniture\n                        using suitable materials, including anti-static protection where needed,\n                        to help safeguard computers and other IT equipment.\n                    </p>\n                </article>\n\n                <article class=\"leduc-process-card\">\n                    <div class=\"leduc-process-number\">03</div>\n\n                    <h3>IT Equipment Handling</h3>\n\n                    <p>\n                        Computers, servers and workstations are handled carefully. Connections\n                        are disconnected before transportation and suitable loading equipment\n                        is used when placing equipment into the moving truck.\n                    </p>\n                </article>\n\n            </div>\n\n            <div class=\"leduc-access\">\n                <h3>Parking, Stairs and Building Access</h3>\n\n                <p>\n                    The distance from the door to the truck can matter almost as much as the\n                    distance between cities. At the Leduc pickup or delivery address, tell us\n                    about stairs, elevators, underground parking, narrow entries, long\n                    walkways or any place where a truck cannot stop close to the entrance.\n                    At the destination, confirm who will provide access and where the main\n                    furniture should go. A few minutes spent on this before move day can\n                    prevent repeated carrying and unnecessary delays.\n                </p>\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- CHOOSE US -->\n    <section class=\"leduc-section\">\n        <div class=\"leduc-feature\">\n\n            <div class=\"leduc-feature-image\">\n                <img src=\"/images/locations/movers-in-leduc/residential-movers-leduc-ab-02.jpg\" alt=\"Professional mover holding a cardboard box\">\n            </div>\n\n            <div class=\"leduc-feature-content\">\n\n                <div class=\"leduc-kicker\">Why Choose Us</div>\n\n                <h2>Choose Us</h2>\n\n                <p>\n                    Moving and settling down to a new office can be an exhausting task,\n                    however, not more with the professional movers of Galaxy Movers Calgary.\n                    Lifting and carrying office furniture such as conference tables and\n                    other IT equipment are handled by our experienced movers to make your\n                    relocation process more organised and manageable.\n                </p>\n\n                <div class=\"leduc-benefit\">\n                    <strong>Prevent operational disruption</strong>\n                    <p>\n                        Our team understands the importance of maintaining your operational\n                        workflow. Commercial moving can be scheduled during off-hours or\n                        weekends where appropriate to help reduce disruption.\n                    </p>\n                </div>\n\n                <div class=\"leduc-benefit\">\n                    <strong>Careful handling of IT equipment</strong>\n                    <p>\n                        Computers and delicate servers require careful handling. Our\n                        professional commercial movers use suitable materials and handling\n                        methods to help protect your IT equipment during the move.\n                    </p>\n                </div>\n\n                <div class=\"leduc-benefit\">\n                    <strong>Supervision of experienced managers</strong>\n                    <p>\n                        Our movers work through an organised management system designed to\n                        guide the team throughout the moving process, helping keep the\n                        relocation coordinated and orderly.\n                    </p>\n                </div>\n\n            </div>\n        </div>\n    </section>\n\n\n    <!-- SERVICES -->\n    <section class=\"leduc-services\">\n        <div class=\"leduc-services-inner\">\n\n            <div class=\"leduc-kicker\" style=\"color:#ff8b8b;\">Complete Moving Support</div>\n\n            <h2>Residential, Business, or Long-Distance Move, We Do It All</h2>\n\n            <p class=\"leduc-services-intro\">\n                Our professionals not only excel in easing your commercial moving process,\n                but also support residential and long-distance relocation through strategic\n                planning and the use of suitable moving materials.\n            </p>\n\n            <div class=\"leduc-service-layout\">\n\n                <article class=\"leduc-service-card\">\n                    <h3>Meet Our Versatile Team Members</h3>\n                    <p>\n                        We have built a highly skilled and dedicated team of professional\n                        movers with knowledge of carrying light to heavy furniture from\n                        residential or commercial spaces.\n                    </p>\n                </article>\n\n                <article class=\"leduc-service-card\">\n                    <h3>Residential Moving</h3>\n                    <p>\n                        You can remain stress-free while our team transports your house\n                        belongings to a new place. Our <a href=\"/house-removal/\" style=\"color:#fff;text-decoration:underline;\">house movers</a>\n                        in Leduc carefully handle fragile items and antique pieces.\n                    </p>\n                </article>\n\n                <article class=\"leduc-service-card\">\n                    <h3>Strategic Moving Planning</h3>\n                    <p>\n                        By thoroughly preparing a moving plan beforehand, we aim to avoid\n                        unnecessary hassle during the actual moving day and keep the\n                        relocation process organised.\n                    </p>\n                </article>\n\n                <article class=\"leduc-service-card\">\n                    <h3>Heavy Furniture Handling</h3>\n                    <p>\n                        Our <strong>residential movers in Leduc</strong> focus on simplifying\n                        house relocation by assisting with the lifting and transportation\n                        of heavy furniture and belongings.\n                    </p>\n                </article>\n\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- TEAM / MOVING SUPPORT -->\n    <section class=\"leduc-section\">\n        <div class=\"leduc-team\">\n\n            <div class=\"leduc-team-copy\">\n\n                <div class=\"leduc-kicker\">Leduc Moving Services</div>\n\n                <h2>Moving Support Designed Around Your Needs</h2>\n\n                <p>\n                    Whether you are relocating a home, office or business, a carefully\n                    prepared moving plan can make the process easier to manage. Our team\n                    focuses on practical preparation, safe handling and organised\n                    transportation.\n                </p>\n\n                <p>\n                    From fragile household belongings and antique pieces to heavier\n                    furniture, our movers approach each stage with attention and care.\n                </p>\n\n                <div class=\"leduc-highlight\">\n                    <strong>Less lifting. Less coordination. More peace of mind.</strong>\n                    <br>\n                    Our goal is to make your relocation more straightforward from the\n                    planning stage through transportation and delivery.\n                </div>\n\n            </div>\n\n            <div class=\"leduc-team-image\">\n                <img src=\"/images/locations/movers-in-leduc/house-moving-leduc-ab-03.jpg\" alt=\"Couple unpacking boxes during a move\">\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- FAQ -->\n    <section class=\"leduc-faq-area\">\n        <div class=\"leduc-faq-inner\">\n\n            <div class=\"leduc-faq-heading\">\n                <div class=\"leduc-kicker\">Frequently Asked Questions</div>\n                <h2>Moving Questions, Answered</h2>\n            </div>\n\n            <div class=\"leduc-faq-list\">\n\n                <div class=\"leduc-faq-item\">\n                    <button class=\"leduc-faq-question\" type=\"button\">\n                        <span>When should I start booking the commercial movers for a stress-free relocation?</span>\n                        <span class=\"leduc-faq-icon\">+</span>\n                    </button>\n                    <div class=\"leduc-faq-answer\">\n                        <div class=\"leduc-faq-answer-inner\">\n                            Make sure to start your booking process one month prior to your\n                            moving day in order to avoid unnecessary hassle. It is also useful\n                            to discuss details such as pricing structure and the exact moving\n                            day with the professionals.\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"leduc-faq-item\">\n                    <button class=\"leduc-faq-question\" type=\"button\">\n                        <span>What does a pre-move survey include?</span>\n                        <span class=\"leduc-faq-icon\">+</span>\n                    </button>\n                    <div class=\"leduc-faq-answer\">\n                        <div class=\"leduc-faq-answer-inner\">\n                            A pre-move survey includes an analysis of the volume of your items\n                            to help prepare a written quote. The need for special loading and\n                            unloading equipment can also be considered.\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"leduc-faq-item\">\n                    <button class=\"leduc-faq-question\" type=\"button\">\n                        <span>How do you provide security to IT equipment?</span>\n                        <span class=\"leduc-faq-icon\">+</span>\n                    </button>\n                    <div class=\"leduc-faq-answer\">\n                        <div class=\"leduc-faq-answer-inner\">\n                            We make sure to carefully load IT equipment with the help of\n                            suitable dollies and lifts to help prevent damage. The supplied\n                            content also notes that climate-controlled vans may be used to\n                            provide additional protection for delicate IT systems.\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"leduc-faq-item\">\n                    <button class=\"leduc-faq-question\" type=\"button\">\n                        <span>What factors are considered in the cost of the commercial moving process?</span>\n                        <span class=\"leduc-faq-icon\">+</span>\n                    </button>\n                    <div class=\"leduc-faq-answer\">\n                        <div class=\"leduc-faq-answer-inner\">\n                            The cost can depend on the weight of office belongings and the\n                            distance covered. Special packing requirements for delicate or\n                            fragile equipment may also be considered.\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"leduc-faq-item\">\n                    <button class=\"leduc-faq-question\" type=\"button\">\n                        <span>Do you charge extra for long-distance moving services?</span>\n                        <span class=\"leduc-faq-icon\">+</span>\n                    </button>\n                    <div class=\"leduc-faq-answer\">\n                        <div class=\"leduc-faq-answer-inner\">\n                            Long-distance moving is one of the factors considered when\n                            preparing the pricing structure for a specific moving process.\n                            The final cost depends on the requirements of the move.\n                        </div>\n                    </div>\n                </div>\n\n            </div>\n        </div>\n    </section>\n\n\n    <!-- PROJECTS -->\n    <section class=\"leduc-projects\">\n\n        <div class=\"leduc-project-heading\">\n            <div class=\"leduc-kicker\">Recent Work</div>\n            <h2>Local Moving Projects Completed in Leduc</h2>\n        </div>\n\n        <div class=\"leduc-gallery\" data-leduc-gallery=\"\">\n\n            <button class=\"leduc-gallery-arrow leduc-gallery-prev\" type=\"button\" aria-label=\"Previous project\">\n                ❮\n            </button>\n\n            <div class=\"leduc-gallery-window\">\n                <div class=\"leduc-gallery-track\">\n\n                    <div class=\"leduc-gallery-slide\">\n                        <img src=\"/images/locations/movers-in-leduc/professional-movers-leduc-ab-04-scaled.jpg\" alt=\"Professional movers handling furniture in Leduc\">\n                    </div>\n\n                    <div class=\"leduc-gallery-slide\">\n                        <img src=\"/images/locations/movers-in-leduc/residential-movers-leduc-ab-02.jpg\" alt=\"Residential moving project in Leduc\">\n                    </div>\n\n                    <div class=\"leduc-gallery-slide\">\n                        <img src=\"/images/locations/movers-in-leduc/house-moving-leduc-ab-03.jpg\" alt=\"House moving project in Leduc\">\n                    </div>\n\n                    <div class=\"leduc-gallery-slide\">\n                        <img src=\"/images/locations/movers-in-leduc/local-moving-services-leduc-ab-01.jpg\" alt=\"Local moving services in Leduc\">\n                    </div>\n\n                </div>\n            </div>\n\n            <button class=\"leduc-gallery-arrow leduc-gallery-next\" type=\"button\" aria-label=\"Next project\">\n                ❯\n            </button>\n\n            <div class=\"leduc-gallery-dots\">\n                <button class=\"leduc-gallery-dot active\" type=\"button\" aria-label=\"Go to project 1\"></button>\n                <button class=\"leduc-gallery-dot\" type=\"button\" aria-label=\"Go to project 2\"></button>\n                <button class=\"leduc-gallery-dot\" type=\"button\" aria-label=\"Go to project 3\"></button>\n                <button class=\"leduc-gallery-dot\" type=\"button\" aria-label=\"Go to project 4\"></button>\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- FINAL CTA -->\n    <section class=\"leduc-final\">\n        <div class=\"leduc-final-box\">\n\n            <h2>Your Stress-Free Move Starts With Galaxy Movers Calgary</h2>\n\n            <p>\n                Let our professional team help you plan, handle and complete your\n                Leduc relocation with a more organised moving experience.\n            </p>\n\n            <a class=\"leduc-final-btn\" href=\"/contact-us/\">\n                Get Free Quote Now\n            </a>\n\n        </div>\n    </section>\n\n</div>",
+  "category": "location"
+}

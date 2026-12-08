@@ -1,0 +1,202 @@
+{
+  "route": "/blog/?page=3",
+  "slug": "blog__page_3",
+  "url": "https://galaxymoverscalgary.ca/blog/?page=3",
+  "lastmod": null,
+  "seo": {
+    "lang": "en-CA",
+    "title": "Blogs - Galaxy Movers Calgary",
+    "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/blog/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/blog/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Blogs - Galaxy Movers Calgary",
+      "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Blogs - Galaxy Movers Calgary",
+      "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Blogs - Galaxy Movers Calgary",
+        "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+        "url": "https://galaxymoverscalgary.ca/blog/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"blog-page\">\n    <section class=\"blog-hero\">\n        <div class=\"home-container\">\n            <p class=\"eyebrow\">Galaxy Movers Calgary</p>\n            <h1>Moving Advice That<br><span>Helps You Plan Better.</span></h1>\n            <p>Practical guidance for packing, relocation, storage, and moving with more confidence.</p>\n            <div class=\"blog-hero__stats\" aria-label=\"Blog highlights\">\n                <span><strong>26</strong> practical guides</span>\n                <span><strong>Calgary</strong> local expertise</span>\n                <span><strong>24/7</strong> moving support</span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"blog-listing home-section\">\n        <div class=\"home-container\">\n            <div class=\"blog-listing__toolbar\">\n                <div>\n                    <p class=\"eyebrow\">From our team</p>\n                    <h2>Latest articles</h2>\n                    <p class=\"blog-listing__summary\">Straightforward tips for the move ahead, from first box to final room.</p>\n                </div>\n                                    <nav class=\"blog-category-nav\" aria-label=\"Blog categories\">\n                            <a class=\"is-active\" href=\"/blog/\">All</a>\n                                                    <a class=\"\" href=\"/blog/?category=Movers\">Movers</a>\n                                            </nav>\n                            </div>\n\n                                                <article class=\"blog-featured\">\n                        <a class=\"blog-featured__image\" href=\"/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers-2/\">\n                                                            <img src=\"/images/uploads/blog/12fbc3fb3e69dc9dda024db5eefe519b.jpg\" alt=\"Are You Planning To Relocate Your Commercial Space? Consider Hiring Commercial Movers\">\n                                                    </a>\n                        <div class=\"blog-featured__body\">\n                            <div class=\"blog-card__meta\">\n                                <span>Featured guide</span>\n                                <span>Moving tips</span>\n                            </div>\n                            <h3><a href=\"/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers-2/\">Are You Planning To Relocate Your Commercial Space? Consider Hiring Commercial Movers</a></h3>\n                            <p>Commercial movers are ideal for commercial relocation because they are experts in handling business moving, fast packing and unpacking, and are time-effective. Commercial movers are there to remove the burden of relocating. It can be a hassle to handle a commercial relocation, packing, strategising</p>\n                            <div class=\"blog-featured__footer\">\n                                <span>3 min read · Sep 23, 2026</span>\n                                <a class=\"blog-card__link\" href=\"/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers-2/\">Open guide <span aria-hidden=\"true\">↗</span></a>\n                            </div>\n                        </div>\n                    </article>\n                                                    <div class=\"blog-grid\">\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out-2/\">\n                                                                            <img src=\"/images/uploads/blog/a14ce320ede6e6e4e90d4e13d218289a.jpg\" alt=\"Which Services Are Provided By Movers For Stress-Free Moving In Edmonton? Let’s Find Out!\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out-2/\">Which Services Are Provided By Movers For Stress-Free Moving In Edmonton? Let’s Find Out!</a></h3>\n                                    <p>Movers in Edmonton offer professional services for relocation, which include loading, packing, transporting, and unpacking for both residential and office moves. Many companies offer several services for a variety of home sizes and long-distance moves, which usually include secure storage solutions</p>\n                                    <a class=\"blog-card__link\" href=\"/which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out-2/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/which-factors-can-affect-your-moving-process-read-on-to-learn-how-to-prevent-them/\">\n                                                                            <img src=\"/images/uploads/blog/7247a8043ccc04a77e95a823f4335546.jpg\" alt=\"Which Factors Can Affect Your Moving Process? Read On To Learn How To Prevent Them\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/which-factors-can-affect-your-moving-process-read-on-to-learn-how-to-prevent-them/\">Which Factors Can Affect Your Moving Process? Read On To Learn How To Prevent Them</a></h3>\n                                    <p>Do you feel emotionally and physically drained while relocating to a new place? If yes, then you have come to the right place where you’ll be introduced to the common challenges that can significantly affect your moving process, along with the essential ways to prevent them. Moving to a new place is</p>\n                                    <a class=\"blog-card__link\" href=\"/which-factors-can-affect-your-moving-process-read-on-to-learn-how-to-prevent-them/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers/\">\n                                                                            <img src=\"/images/uploads/blog/1905b4adb088ea914289dd25d0690bb7.jpg\" alt=\"Are You Planning To Relocate Your Commercial Space? Consider Hiring Commercial Movers\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers/\">Are You Planning To Relocate Your Commercial Space? Consider Hiring Commercial Movers</a></h3>\n                                    <p>Commercial movers are ideal for commercial relocation because they are experts in handling business moving, fast packing and unpacking, and are time-effective. Commercial movers are there to remove the burden of relocating. It can be a hassle to handle a commercial relocation, packing, strategising</p>\n                                    <a class=\"blog-card__link\" href=\"/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out/\">\n                                                                            <img src=\"/images/uploads/blog/d28f4fdfcd3524b23b32fa3eddc57ab5.jpg\" alt=\"Which Services Are Provided By Movers For Stress-Free Moving In Edmonton? Let’s Find Out!\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out/\">Which Services Are Provided By Movers For Stress-Free Moving In Edmonton? Let’s Find Out!</a></h3>\n                                    <p>Movers in Edmonton offer professional services for relocation, which include loading, packing, transporting, and unpacking for both residential and office moves. Many companies offer several services for a variety of home sizes and long-distance moves, which usually include secure storage solutions</p>\n                                    <a class=\"blog-card__link\" href=\"/which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/top-10-moving-companies-in-calgary/\">\n                                                                            <img src=\"/images/uploads/blog/b842fd539de357144050d127dfcfe62a.jpg\" alt=\"Top 10 Moving Companies In Calgary\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>2 min read</span>\n                                    </div>\n                                    <h3><a href=\"/top-10-moving-companies-in-calgary/\">Top 10 Moving Companies In Calgary</a></h3>\n                                    <p>Introduction\n\nMoving to a new home is more than just shifting boxes. It is the start of a new beginning, a new chapter for you and your family. It is very obvious that finding the most reliable moving company in your locality is a critical task, and it is important to choose the most efficient mover</p>\n                                    <a class=\"blog-card__link\" href=\"/top-10-moving-companies-in-calgary/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/how-to-design-the-most-effective-checklist-for-a-stress-free-residential-move/\">\n                                                                            <img src=\"/images/uploads/blog/c59c0120a0ed41f8c166403325de8207.jpg\" alt=\"How To Design The Most Effective Checklist For A Stress-Free Residential Move?\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/how-to-design-the-most-effective-checklist-for-a-stress-free-residential-move/\">How To Design The Most Effective Checklist For A Stress-Free Residential Move?</a></h3>\n                                    <p>Moving your residence can be stressful and make you plan numerous things, and still, there are chances that you can miss out on something very important during the process. This new chapter of your life in your new place shouldn’t be regretful anyhow. You can turn this into a smooth process with a s</p>\n                                    <a class=\"blog-card__link\" href=\"/how-to-design-the-most-effective-checklist-for-a-stress-free-residential-move/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/what-hacks-can-i-use-when-packing-my-clothes-for-a-move/\">\n                                                                            <img src=\"/images/uploads/blog/e049d30502bf4b00e892934c36dcca64.jpg\" alt=\"What Hacks Can I Use When Packing My Clothes For A Move?\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/what-hacks-can-i-use-when-packing-my-clothes-for-a-move/\">What Hacks Can I Use When Packing My Clothes For A Move?</a></h3>\n                                    <p>Make packing clothes organized, faster and easier to unpack with these hacks that accommodate different types of clothes. Declutter the clothes, choose the right packing materials, utilize the best folding techniques, categorize the clothes and label the boxes. Packing clothes has to be strategic; o</p>\n                                    <a class=\"blog-card__link\" href=\"/what-hacks-can-i-use-when-packing-my-clothes-for-a-move/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                            </div>\n                                                    <nav class=\"blog-pagination\" aria-label=\"Blog pagination\">\n                                                    <a href=\"?page=2\">← Previous</a>\n                                                                                                                                                                                <a href=\"?page=1\">1</a>\n                                                                                                                                                                                                                    <a href=\"?page=2\">2</a>\n                                                                                                                                                                                                                    <span class=\"is-current\">3</span>\n                                                                                                                                </nav>\n                                    </div>\n    </section>\n</main>",
+  "category": "blog-index"
+}

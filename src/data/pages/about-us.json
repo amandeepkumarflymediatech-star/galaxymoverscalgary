@@ -1,0 +1,195 @@
+{
+  "route": "/about-us/",
+  "slug": "about-us",
+  "url": "https://galaxymoverscalgary.ca/about-us/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Packers and Movers in Canada | Local Moving Company Canada",
+    "description": "Contact the best company of Packers and Movers in Canada. We provide reliable residential, commercial & international moving services with care and precision.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/about-us/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/about-us/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Packers and Movers in Canada | Local Moving Company Canada",
+      "description": "Contact the best company of Packers and Movers in Canada. We provide reliable residential, commercial & international moving services with care and precision.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Packers and Movers in Canada | Local Moving Company Canada",
+      "description": "Contact the best company of Packers and Movers in Canada. We provide reliable residential, commercial & international moving services with care and precision.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"about-page\">\n    <section class=\"about-hero\">\n        <div class=\"home-container about-hero__grid\">\n            <div class=\"about-hero__content reveal\">\n                <p class=\"eyebrow\">About Galaxy Movers</p>\n                <h1>Moving With Care.<br><span>Built Around You.</span></h1>\n                <p>We bring thoughtful planning, skilled handling and practical moving support together to make relocation feel more manageable.</p>\n                <div class=\"about-hero__actions\">\n                    <a class=\"home-button home-button--primary\" href=\"/contact-us/\">Talk to our team <span aria-hidden=\"true\">↗</span></a>\n                    <a class=\"about-hero__phone\" href=\"tel:+14036189052\">403-618-9052 <span aria-hidden=\"true\">↗</span></a>\n                </div>\n            </div>\n            <div class=\"about-hero__visual reveal reveal--delay\">\n                <div class=\"about-hero__image about-hero__image--back\">\n                    <img src=\"/images/aboutus/IMG_4954.jpg\" alt=\"Professional movers arranging furniture inside a home\" width=\"2000\" height=\"1333\">\n                </div>\n                <div class=\"about-hero__image about-hero__image--front\">\n                    <img src=\"/images/aboutus/IMG_4994.JPG.jpeg\" alt=\"Family packing boxes together before a move\" width=\"1254\" height=\"836\">\n                </div>\n                <span class=\"about-hero__badge\"><strong>10+</strong><small>Years of moving experience</small></span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"about-introduction home-section\">\n        <div class=\"home-container about-introduction__grid\">\n            <div class=\"about-introduction__visual reveal\">\n                <div class=\"about-introduction__image\">\n                    <img src=\"/images/aboutus/IMG_5006.JPG.jpeg\" alt=\"People preparing household boxes for a relocation\" width=\"1254\" height=\"836\" loading=\"lazy\">\n                </div>\n                <div class=\"about-introduction__caption\"><span aria-hidden=\"true\">✦</span><span><strong>More than moving</strong><small>Care for the details that matter</small></span></div>\n            </div>\n            <div class=\"about-introduction__content reveal reveal--delay\">\n                <p class=\"eyebrow\">Who we are</p>\n                <h2>Moving More Than <span>Belongings</span></h2>\n                <p>We at Galaxy Movers Calgary have over a decade of experience in this industry and thus we can provide you with stress free and affordable moving services. Further, we provide services in a wide range of sectors which include residential, business and long distance.</p>\n                <p>Likewise, we pay great attention to detail when it comes to professional packing and unpacking, secure loading, assembly of the furniture, handling of speciality items, safe transport to name a few.</p>\n                <p>The best thing about our organization is that we offer our customers with transparent pricing without any kind of hidden charges. Likewise, we also offer our customers with complete customer support, flexible scheduling as well as real time tracking of the shipment.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"about-details\">\n        <div class=\"home-container about-details__grid\">\n            <div class=\"about-details__content reveal\">\n                <p class=\"eyebrow\">A better moving experience</p>\n                <h2>Practical Support From <span>Start To Finish</span></h2>\n                <p>Thus, at the end, you would be completely satisfied with the services offered by us. There are thousands of customers who trust upon us for relocation at a very competitive price point.</p>\n                <p>Our team is equipped with expert professionals who ensures proper handling, on-time delivery as well as peace of mind. So, connect with us for hassle free move that can save you a lot of money and time.</p>\n                <a class=\"home-button home-button--light\" href=\"/contact-us/\">Plan your move with us <span aria-hidden=\"true\">↗</span></a>\n            </div>\n            <div class=\"about-details__services reveal reveal--delay\">\n                <article><span>01</span><div><h3>Residential moving</h3><p>Homes, condos and apartments handled with care.</p></div></article>\n                <article><span>02</span><div><h3>Business moving</h3><p>Organized support for offices and commercial spaces.</p></div></article>\n                <article><span>03</span><div><h3>Long-distance moving</h3><p>Careful planning for moves beyond Calgary.</p></div></article>\n                <article><span>04</span><div><h3>Packing &amp; handling</h3><p>From preparation to loading and reassembly.</p></div></article>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"about-values home-section\">\n        <div class=\"home-container\">\n            <div class=\"section-heading section-heading--center reveal\">\n                <p class=\"eyebrow\">What matters to us</p>\n                <h2>A Move That Feels <span>Well Considered</span></h2>\n                <p>We focus on the details that help make moving clearer, safer and easier to plan.</p>\n            </div>\n            <div class=\"about-values__grid\">\n                <article class=\"about-value reveal\"><span>✦</span><h3>Transparent pricing</h3><p>Clear moving support without hidden charges.</p></article>\n                <article class=\"about-value reveal reveal--delay\"><span>↗</span><h3>Flexible scheduling</h3><p>Practical timing shaped around your move.</p></article>\n                <article class=\"about-value reveal\"><span>◷</span><h3>Complete support</h3><p>A team available to help through the moving process.</p></article>\n                <article class=\"about-value reveal reveal--delay\"><span>⌂</span><h3>Careful handling</h3><p>Professional attention for everyday and specialty items.</p></article>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"about-faq home-section\">\n        <div class=\"home-container\">\n            <div class=\"about-faq__heading section-heading reveal\">\n                <p class=\"eyebrow\">Questions, answered</p>\n                <h2>Moving Questions, <span>Made Clear</span></h2>\n                <p>Find practical answers about packing, preparation, handling, storage and long-distance moving services.</p>\n            </div>\n            <div class=\"about-faq__columns\">\n                                    <div class=\"about-faq__column reveal\">\n                                                    <details class=\"about-faq__item\" open=\"\">\n                                <summary><span>What do your moving services include?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>The professionals of Galaxy Movers Calgary provide exceptional moving services, including packing and unpacking your belongings, loading your essentials into the trucks, unloading and reassembling them where needed.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>In which sectors do you provide moving services?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>Our professionals provide moving services across various sectors, including business, residential and long-distance moving. Our skilled team members can handle heavy and light essentials in an easy and organized manner.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>How do you handle heavy office furniture during relocation?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>We disassemble heavy office furniture where needed, making it easier to carry through small doors and windows. This mindful planning helps us move cabinets, conference tables and other large items safely.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>How should I prepare for an office relocation?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>Inspect the belongings that need to be moved and remove items that are no longer needed to help reduce moving costs. It is also helpful to prepare employees so files and documents are organized before relocation day.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>Do you provide safety in terms of preventing damage or loss?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>Our team uses high-quality packing materials and moving equipment to support safe loading, transit and unloading. We also provide insured and licensed moving services for added security around your belongings.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>Do you charge more for long-distance moving services?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>Long-distance moving costs can be higher depending on the distance and the services required. Pricing is based on the details of your move, so contact us for a more detailed price structure.</p>\n                            </details>\n                                            </div>\n                                    <div class=\"about-faq__column reveal reveal--delay\">\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>How long does a long-distance move take?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>Long-distance delivery timing depends on the route, services and moving details. Our team plans the transit carefully and keeps your essentials moving with care throughout the journey.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>How do you provide high-quality packing services?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>Our professional movers and packers use practical packing methods and protective materials such as bubble wrap to help protect your essentials during transit.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>When is the right time to book moving services?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>We recommend contacting us two to three days before relocation whenever possible. Earlier notice can make it easier to plan the timing and support required for your move.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>Can I leave clothes in the cupboard during relocation?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>We generally recommend emptying cupboards and other furniture before the move. Empty furniture is easier and safer for our team to carry and transport.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>Do your moving services include storage solutions?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>Yes. We provide storage solutions for items that need to be kept in a secure place between locations or stages of a move, with careful handling throughout.</p>\n                            </details>\n                                                    <details class=\"about-faq__item\">\n                                <summary><span>What is my role while the movers are working?</span><b aria-hidden=\"true\">+</b></summary>\n                                <p>On moving day, you can inspect your belongings as they are loaded and help identify anything that needs special attention. Keep children and pets away from the active packing and moving areas for safety.</p>\n                            </details>\n                                            </div>\n                            </div>\n        </div>\n    </section>\n\n    <section class=\"about-cta\">\n        <div class=\"home-container about-cta__inner\">\n            <div>\n                <p class=\"eyebrow\">Ready when you are</p>\n                <h2>Let’s Make Your <span>Move Easier</span></h2>\n                <p>Connect with Galaxy Movers Calgary to talk through your moving needs.</p>\n            </div>\n            <a class=\"home-button home-button--primary\" href=\"/get-a-free-quote/\">Get a Free Quote <span aria-hidden=\"true\">↗</span></a>\n        </div>\n    </section>\n</main>",
+  "category": "core"
+}

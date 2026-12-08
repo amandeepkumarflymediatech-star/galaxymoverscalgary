@@ -1,0 +1,199 @@
+{
+  "route": "/office-furniture-moving/",
+  "slug": "office-furniture-moving",
+  "url": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Office Furniture Removal Company & Moving Calgary, AB",
+    "description": "Galaxy Movers is a trusted office furniture moving company in Calgary, specializing in expert delivery, removals, and same-day office relocation services.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Office Furniture Removal Company & Moving Calgary, AB",
+      "description": "Galaxy Movers is a trusted office furniture moving company in Calgary, specializing in expert delivery, removals, and same-day office relocation services.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Office Furniture Removal Company & Moving Calgary, AB",
+      "description": "Galaxy Movers is a trusted office furniture moving company in Calgary, specializing in expert delivery, removals, and same-day office relocation services.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/long-distance-service.css"
+  ],
+  "pageJs": [
+    "/js/long-distance-service.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"long-distance-service-page\">\n    <section class=\"service-page-hero\">\n        <img src=\"/images/services/commercial-moving-photo.webp\" alt=\"Office Furniture Moving Calgary\">\n        <div class=\"service-page-hero-overlay\"></div>\n        <div class=\"service-page-hero-content\"><h1>Office Furniture Moving Calgary</h1></div>\n    </section>\n    <div class=\"service-page-container service-content\">\n        <section class=\"service-intro-card\">\n            <div class=\"service-badge\"><span class=\"service-badge-mark\" aria-hidden=\"true\">↗</span>Office Furniture Removal Specialists</div>\n            <h2>Affordable Office Furniture Removal Service in Calgary</h2>\n            <div class=\"service-copy\">\n                <p>Relocating or removing office furniture in Calgary, AB can be a complex task. Partnering with a trusted, professional moving company like <strong>Galaxy Movers Calgary</strong> ensures your transition is smooth and efficient.</p>\n                <p>Our team of experienced specialists handles every step—from careful dismantling and protective packing to safe transport—giving you a hassle-free experience with minimal office downtime.</p>\n            </div>\n        </section>\n        <section class=\"service-factors\">\n            <div class=\"service-section-heading\"><h2>Why Choose Us for Office Furniture Removal in Calgary?</h2><p>Key advantages of partnering with Galaxy Movers Calgary</p></div>\n            <div class=\"service-factor-grid\">\n                <article class=\"service-factor-card\"><div class=\"service-icon\" aria-hidden=\"true\">▦</div><h3>Premium Packaging Materials</h3><p>We utilize top-tier protective wrapping, durable moving boxes, and heavy-duty cushioning blankets to safeguard every desk, chair, and asset during transport.</p></article>\n                <article class=\"service-factor-card\"><div class=\"service-icon\" aria-hidden=\"true\">●</div><h3>Professional &amp; Affordable</h3><p>Our fully trained team delivers reliable commercial removal services at transparent, competitive rates tailored to your business budget.</p></article>\n                <article class=\"service-factor-card\"><div class=\"service-icon\" aria-hidden=\"true\">☎</div><h3>Dedicated Customer Support</h3><p>Stay informed at every stage of the project. Our responsive support team is available to answer questions and adjust schedules as needed.</p></article>\n                <article class=\"service-factor-card\"><div class=\"service-icon service-icon--dark\" aria-hidden=\"true\">✓</div><h3>Hassle-Free Execution</h3><p>Equipped with specialized equipment and proper disassembly tools, our crew handles heavy lifting efficiently while protecting your commercial space.</p></article>\n            </div>\n        </section>\n        <section class=\"service-conclusion-card\">\n            <div class=\"service-icon\" aria-hidden=\"true\">↗</div><h2>Trust Us for Your Office Furniture Removal in Calgary</h2>\n            <p>With extensive experience in commercial logistics, our crew meticulously disassembles cubicles, workstations, and office suites. Every piece is wrapped in protective moving blankets, safely transported, and reassembled at your target location. Contact us today for a custom estimate!</p>\n        </section>\n        <section class=\"service-showcase\" data-service-carousel=\"\" aria-label=\"Office furniture moving showcase\">\n            <div class=\"service-showcase-heading\"><div><span class=\"service-kicker\">Portfolio &amp; Showcase</span><h2>Recent Office Furniture Moving Services</h2><p>by Trusted Moving Company in Calgary, AB</p></div><div class=\"service-carousel-controls\"><button type=\"button\" data-carousel-prev=\"\" aria-label=\"Previous slide\">←</button><button type=\"button\" data-carousel-next=\"\" aria-label=\"Next slide\">→</button></div></div>\n            <div class=\"service-carousel-frame\" aria-live=\"polite\">\n                <article class=\"service-slide active\"><img src=\"/images/gallery/11-Calgary-galaxy-movers-work.jpeg\" alt=\"Best-in-Class Protective Wrapping\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Packaging &amp; Protection</span><h3>Best-in-Class Protective Wrapping</h3><p>Sturdy boxes, protective blankets, and cushioning materials for safe transit.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg\" alt=\"Expert Office Dismantling\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Furniture Teardown</span><h3>Expert Office Dismantling</h3><p>Carefully dismantling workstations, desks, and office storage units.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg\" alt=\"Secure Furniture Transportation\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Safe Transit</span><h3>Secure Furniture Transportation</h3><p>Safe loading and padded transportation across Calgary, AB.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg\" alt=\"On-Site Office Reassembly\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Reassembly</span><h3>On-Site Office Reassembly</h3><p>Promptly setting up and reassembling furniture at your chosen location.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/29-Calgary-movers-work-2.jpeg\" alt=\"Stress-Free Furniture Removal\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Hassle-Free Experience</span><h3>Stress-Free Furniture Removal</h3><p>Punctual, professional crew providing complete peace of mind.</p></div></article>\n            </div>\n            <div class=\"service-carousel-dots\" aria-label=\"Office furniture moving slides\"><button type=\"button\" class=\"service-carousel-dot active\" aria-label=\"Go to slide 1\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 2\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 3\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 4\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 5\"></button></div>\n        </section>\n    </div>\n</main>",
+  "category": "business"
+}

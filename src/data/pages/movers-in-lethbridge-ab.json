@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-lethbridge-ab/",
+  "slug": "movers-in-lethbridge-ab",
+  "url": "https://galaxymoverscalgary.ca/movers-in-lethbridge-ab/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "#1 Movers in Lethbridge | Commercial & Long Distance Movers",
+    "description": "Need movers in Lethbridge AB? Book residential, commercial and long distance moving services with experienced crews and competitive moving options.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-lethbridge-ab/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-lethbridge-ab/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "#1 Movers in Lethbridge | Commercial & Long Distance Movers",
+      "description": "Need movers in Lethbridge AB? Book residential, commercial and long distance moving services with experienced crews and competitive moving options.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "#1 Movers in Lethbridge | Commercial & Long Distance Movers",
+      "description": "Need movers in Lethbridge AB? Book residential, commercial and long distance moving services with experienced crews and competitive moving options.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-lethbridge-ab.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-lethbridge-ab.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"lh-page\">\n\n    <!-- =====================================================\n         HERO\n         ===================================================== -->\n\n    <section class=\"lh-hero\">\n\n        <div class=\"lh-hero-inner\">\n\n            <div class=\"lh-hero-content\">\n\n                <div class=\"lh-eyebrow\">\n                    Galaxy Movers Calgary\n                </div>\n\n                <h1>\n                    Local and Long-Distance\n                    <span>Movers in Lethbridge AB</span>\n                </h1>\n\n                <p class=\"lh-hero-text\">\n                    Need professional local and long-distance movers in\n                    Lethbridge AB? Galaxy Movers Calgary offers trusted\n                    residential and commercial moving services tailored to\n                    customers throughout Alberta.\n                </p>\n\n                <div class=\"lh-hero-buttons\">\n\n                    <a href=\"/contact-us/\" class=\"lh-btn-primary\">\n                        Contact Us\n                    </a>\n\n                    <a href=\"#moving-services\" class=\"lh-btn-secondary\">\n                        Explore Our Services\n                    </a>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         INTRO\n         NO IMAGE HERE\n         ===================================================== -->\n\n    <section class=\"lh-intro\">\n\n        <div class=\"lh-intro-grid\">\n\n            <div class=\"lh-intro-copy\">\n\n                <span class=\"lh-section-label\">\n                    Movers in Lethbridge\n                </span>\n\n                <h2>\n                    Reliable Moving Support Across Lethbridge\n                </h2>\n\n                <p>\n                    Lethbridge is one of southern Alberta’s major communities,\n                    making it a popular destination for residential and\n                    commercial relocation. Our movers help customers move\n                    safely with organized planning and dependable\n                    transportation.\n                </p>\n\n                <a href=\"/contact-us/\" class=\"lh-text-link\">\n                    Contact Us\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         SERVICES\n         ===================================================== -->\n\n    <section class=\"lh-services\" id=\"moving-services\">\n\n        <div class=\"lh-services-inner\">\n\n            <div class=\"lh-services-heading\">\n\n                <span class=\"lh-section-label\">\n                    What We Do\n                </span>\n\n                <h2>\n                    Moving Services in Lethbridge\n                </h2>\n\n                <p>\n                    Our services are designed to support residential,\n                    commercial and long-distance moves throughout Alberta.\n                </p>\n\n            </div>\n\n\n            <div class=\"lh-service-grid\">\n\n                <div class=\"lh-service-item\">\n\n                    <span class=\"lh-service-number\">01</span>\n\n                    <h3>\n                        Home Moving\n                    </h3>\n\n                </div>\n\n\n                <div class=\"lh-service-item\">\n\n                    <span class=\"lh-service-number\">02</span>\n\n                    <h3>\n                        Apartment Relocation\n                    </h3>\n\n                </div>\n\n\n                <div class=\"lh-service-item\">\n\n                    <span class=\"lh-service-number\">03</span>\n\n                    <h3>\n                        Office Moving\n                    </h3>\n\n                </div>\n\n\n                <div class=\"lh-service-item\">\n\n                    <span class=\"lh-service-number\">04</span>\n\n                    <h3>\n                        Commercial Relocation\n                    </h3>\n\n                </div>\n\n\n                <div class=\"lh-service-item\">\n\n                    <span class=\"lh-service-number\">05</span>\n\n                    <h3>\n                        Long-Distance Moving\n                    </h3>\n\n                </div>\n\n\n                <div class=\"lh-service-item\">\n\n                    <span class=\"lh-service-number\">06</span>\n\n                    <h3>\n                        Packing Assistance\n                    </h3>\n\n                </div>\n\n\n                <div class=\"lh-service-item\">\n\n                    <span class=\"lh-service-number\">07</span>\n\n                    <h3>\n                        Furniture Transportation\n                    </h3>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"lh-services-bottom\">\n\n                <p>\n                    Our experienced movers carefully handle furniture,\n                    electronics, appliances, office equipment, and fragile\n                    belongings throughout the moving process.\n                </p>\n\n                <a href=\"/movers-in-lethbridge-ab/#\" class=\"lh-text-link\">\n                    Request a Free Quote\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         WHY CHOOSE\n         ===================================================== -->\n\n    <section class=\"lh-why\">\n\n        <div class=\"lh-why-grid\">\n\n            <div class=\"lh-image-card\">\n\n                <img src=\"/images/locations/movers-in-lethbridge-ab/movers-new-house-2-1-1024x765.jpg\" alt=\"Movers in Lethbridge AB packing and organizing boxes in a new home.\">\n\n            </div>\n\n\n            <div class=\"lh-why-content\">\n\n                <span class=\"lh-section-label\">\n                    Why Choose Us\n                </span>\n\n                <h2>\n                    Why Choose Galaxy Movers Calgary?\n                </h2>\n\n                <p>\n                    We focus on delivering dependable moving services\n                    designed around customer satisfaction.\n                </p>\n\n\n                <div class=\"lh-benefits\">\n\n                    <div class=\"lh-benefit\">\n                        <span class=\"lh-benefit-icon\">✓</span>\n                        Experienced movers\n                    </div>\n\n                    <div class=\"lh-benefit\">\n                        <span class=\"lh-benefit-icon\">✓</span>\n                        Reliable scheduling\n                    </div>\n\n                    <div class=\"lh-benefit\">\n                        <span class=\"lh-benefit-icon\">✓</span>\n                        Safe transportation methods\n                    </div>\n\n                    <div class=\"lh-benefit\">\n                        <span class=\"lh-benefit-icon\">✓</span>\n                        Affordable pricing\n                    </div>\n\n                    <div class=\"lh-benefit\">\n                        <span class=\"lh-benefit-icon\">✓</span>\n                        Customer-focused service\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         LOCAL & LONG DISTANCE\n         ===================================================== -->\n\n    <section class=\"lh-support\">\n\n        <div class=\"lh-support-grid\">\n\n            <div class=\"lh-support-content\">\n\n                <span class=\"lh-section-label\">\n                    Moving Support\n                </span>\n\n                <h2>\n                    Local &amp; Long-Distance Moving Support\n                </h2>\n\n                <p>\n                    Whether you are moving locally within Lethbridge or\n                    relocating to another Alberta community, our team is\n                    committed to helping simplify your move.\n                </p>\n\n                <p>\n                    We provide organized moving coordination, careful\n                    loading, secure transportation, and efficient unloading\n                    to help ensure a smooth moving experience.\n                </p>\n\n            </div>\n\n\n            <div class=\"lh-support-image\">\n\n                <img src=\"/images/locations/movers-in-lethbridge-ab/happy-couple-moving-together-carrying-boxes-design-space-1-1024x576.jpg\" alt=\"Two movers carrying boxes in a home during a move in Lethbridge AB.\">\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CONTACT STRIP\n         ===================================================== -->\n\n    <section class=\"lh-contact-strip\">\n\n        <div class=\"lh-contact-strip-inner\">\n\n            <div>\n\n                <h2>\n                    Contact Our Team\n                </h2>\n\n                <p>\n                    Book trusted moving services in Lethbridge AB with\n                    Galaxy Movers Calgary.\n                </p>\n\n            </div>\n\n\n            <a href=\"/contact-us/\" class=\"lh-contact-btn\">\n                Contact Us\n            </a>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROJECTS CAROUSEL\n         ===================================================== -->\n\n    <section class=\"lh-projects\">\n\n        <div class=\"lh-projects-inner\">\n\n            <div class=\"lh-projects-heading\">\n\n                <span class=\"lh-section-label\">\n                    Our Work\n                </span>\n\n                <h2>\n                    Residential Moving Projects in\n                    <span>Lethbridge</span>\n                </h2>\n\n            </div>\n\n\n            <div class=\"lh-project-carousel\" id=\"lhProjectCarousel\">\n\n                <div class=\"lh-project-track\">\n\n\n                    <!-- SLIDE 1 -->\n\n                    <div class=\"lh-project-slide active\">\n\n                        <img src=\"/images/locations/movers-in-lethbridge-ab/residential-movers-lethbridge-ab-01.jpg\" alt=\"Large appliance being moved and wrapped for transport in Calgary.\">\n\n                    </div>\n\n\n                    <!-- SLIDE 2 -->\n\n                    <div class=\"lh-project-slide\">\n\n                        <img src=\"/images/locations/movers-in-lethbridge-ab/house-moving-lethbridge-ab-03.jpg\" alt=\"Moving truck from Galaxy Movers in front of a house in Calgary.\">\n\n                    </div>\n\n\n                    <!-- SLIDE 3 -->\n\n                    <div class=\"lh-project-slide\">\n\n                        <img src=\"/images/locations/movers-in-lethbridge-ab/local-moving-services-lethbridge-ab-02.jpg\" alt=\"Large new refrigerator wrapped in plastic for delivery in Calgary.\">\n\n                    </div>\n\n\n                    <!-- SLIDE 4 -->\n\n                    <div class=\"lh-project-slide\">\n\n                        <img src=\"/images/locations/movers-in-lethbridge-ab/moving-company-lethbridge-ab-05.jpg\" alt=\"Moving truck from Galaxy Movers parked in front of a house in Calgary.\">\n\n                    </div>\n\n                </div>\n\n\n                <!-- PREVIOUS -->\n\n                <button type=\"button\" class=\"lh-project-prev\" aria-label=\"Previous project\">\n                    ‹\n                </button>\n\n\n                <!-- NEXT -->\n\n                <button type=\"button\" class=\"lh-project-next\" aria-label=\"Next project\">\n                    ›\n                </button>\n\n\n                <!-- DOTS -->\n\n                <div class=\"lh-project-dots\">\n\n                    <button type=\"button\" class=\"lh-project-dot active\" aria-label=\"Go to project 1\"></button>\n\n                    <button type=\"button\" class=\"lh-project-dot\" aria-label=\"Go to project 2\"></button>\n\n                    <button type=\"button\" class=\"lh-project-dot\" aria-label=\"Go to project 3\"></button>\n\n                    <button type=\"button\" class=\"lh-project-dot\" aria-label=\"Go to project 4\"></button>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"lh-project-contact\">\n\n                <a href=\"/contact-us/\">\n                    Contact Us\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL CTA\n         ===================================================== -->\n\n    <section class=\"lh-final-cta\">\n\n        <div class=\"lh-final-cta-inner\">\n\n            <h2>\n                Your Stress-Free Move Starts With Galaxy Movers Calgary\n            </h2>\n\n            <a href=\"/contact-us/\" class=\"lh-final-btn\">\n                Get Free Quote Now\n            </a>\n\n        </div>\n\n    </section>\n\n</div>\n\n\n<!-- =========================================================\n     CAROUSEL JAVASCRIPT\n     ========================================================= -->",
+  "category": "location"
+}

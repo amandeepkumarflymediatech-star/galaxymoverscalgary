@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-cochrane/",
+  "slug": "movers-in-cochrane",
+  "url": "https://galaxymoverscalgary.ca/movers-in-cochrane/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Cochrane AB | Home & Commercial Moving",
+    "description": "Hire experienced movers in Cochrane for household, office and commercial moves. We also provide long distance moving solutions throughout Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-cochrane/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-cochrane/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Cochrane AB | Home & Commercial Moving",
+      "description": "Hire experienced movers in Cochrane for household, office and commercial moves. We also provide long distance moving solutions throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Cochrane AB | Home & Commercial Moving",
+      "description": "Hire experienced movers in Cochrane for household, office and commercial moves. We also provide long distance moving solutions throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-cochrane.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-cochrane.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"crn-page\">\n\n    <!-- =========================\n         HERO\n    ========================== -->\n    <section class=\"crn-hero\">\n        <div class=\"crn-wrap\">\n            <div class=\"crn-hero-inner\">\n\n                <div class=\"crn-hero-label\">\n                    Professional Moving Services\n                </div>\n\n                <h1>Movers in Cochrane</h1>\n\n                <p class=\"crn-hero-text\">\n                    Offering seamless moving services for residential, commercial and long-distance relocations with careful handling, reliable equipment and experienced professionals.\n                </p>\n\n                <div class=\"crn-hero-buttons\">\n                    <a class=\"crn-btn-primary\" href=\"/contact-us/\">\n                        Contact Us\n                    </a>\n\n                    <a class=\"crn-btn-light\" href=\"/movers-in-cochrane/#\">\n                        Request a Free Quote\n                    </a>\n                </div>\n\n            </div>\n        </div>\n    </section>\n\n\n    <!-- =========================\n         INTRO\n    ========================== -->\n    <section class=\"crn-intro\">\n        <div class=\"crn-wrap\">\n\n            <div class=\"crn-intro-grid\">\n\n                <div class=\"crn-side-title\">\n                    <div class=\"crn-eyebrow\">Moving Made Simpler</div>\n                    <h2>Offering Seamless Moving Services</h2>\n                    <div class=\"crn-side-line\"></div>\n                </div>\n\n                <div class=\"crn-intro-content\">\n\n                    <p>\n                        Moving doesn’t have to be burdensome when\n                        <a href=\"/\">\n                            Galaxy Movers Calgary\n                        </a>\n                        is always a call away to offer various moving services. Our company was established with the aim of providing convenient moving services on both local and long-distance relocations.\n                    </p>\n\n                    <p>\n                        Clients do not have to worry about logistics, handling heavy, awkward or fragile valuables, or tackling complex spaces alone. Galaxy Movers Calgary provides moving solutions designed to make the entire process more organized and manageable.\n                    </p>\n\n                    <p>\n                        Our services cover a wide range of residential, commercial and long-distance moving requirements. Our certified and experienced staff are trained to handle different moving challenges while helping clients avoid unnecessary stress.\n                    </p>\n\n                    <div class=\"crn-highlight\">\n                        We invest in quality moving equipment, reliable vehicles and trained staff so that furniture, appliances, fragile belongings and heavy equipment can be handled with appropriate care.\n                    </div>\n\n                    <p style=\"margin-top:24px;\">\n                        From packing and assembly to transportation and unpacking, our team can manage different stages of the relocation. Whether you require residential moving, commercial moving or long-distance transportation, our goal is to keep the process prompt, smooth and organized.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- =========================\n         WHY CHOOSE\n    ========================== -->\n    <section class=\"crn-choice\">\n        <div class=\"crn-wrap\">\n\n            <div class=\"crn-section-heading\">\n                <div class=\"crn-eyebrow\">Why Clients Choose Us</div>\n                <h2>Reliable service with clear communication</h2>\n            </div>\n\n            <div class=\"crn-benefit-grid\">\n\n                <article class=\"crn-benefit\">\n                    <div class=\"crn-benefit-number\">01</div>\n                    <h3>Transparent Services</h3>\n                    <p>\n                        We provide clear communication throughout consultation, packing, delivery and unpacking, helping clients understand what is included in their moving service.\n                    </p>\n                </article>\n\n                <article class=\"crn-benefit\">\n                    <div class=\"crn-benefit-number\">02</div>\n                    <h3>Experienced Team</h3>\n                    <p>\n                        Our trained professionals are equipped to handle complex spaces, valuable items and different moving challenges with care and professionalism.\n                    </p>\n                </article>\n\n                <article class=\"crn-benefit\">\n                    <div class=\"crn-benefit-number\">03</div>\n                    <h3>Clear Quotes</h3>\n                    <p>\n                        Quotes provide a breakdown of the requested services and associated charges, helping clients understand the moving plan before proceeding.\n                    </p>\n                </article>\n\n                <article class=\"crn-benefit\">\n                    <div class=\"crn-benefit-number\">04</div>\n                    <h3>Secure Handling</h3>\n                    <p>\n                        Belongings are handled carefully and monitored through the moving process, with appropriate protection for different types of valuables.\n                    </p>\n                </article>\n\n                <article class=\"crn-benefit\">\n                    <div class=\"crn-benefit-number\">05</div>\n                    <h3>Available Support</h3>\n                    <p>\n                        Our team is available to assist with residential, commercial and long-distance moving requirements and related consultations.\n                    </p>\n                </article>\n\n                <article class=\"crn-benefit\">\n                    <div class=\"crn-benefit-number\">06</div>\n                    <h3>Tailored Moving Plans</h3>\n                    <p>\n                        Each moving plan can be organized around the client's requirements, belongings and preferred schedule for a more convenient relocation.\n                    </p>\n                </article>\n\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- =========================\n         SECURITY / IMAGE SECTION\n    ========================== -->\n    <section class=\"crn-security\">\n        <div class=\"crn-wrap\">\n\n            <div class=\"crn-security-grid\">\n\n                <div class=\"crn-security-image\">\n\n                    <img src=\"/images/locations/movers-in-cochrane/professional-movers-cochrane-ab-04.jpg\" alt=\"Professional movers handling equipment in Cochrane\" loading=\"lazy\">\n\n                    <div class=\"crn-security-badge\">\n                        <strong>Careful</strong>\n                        <span>Handling from pickup to delivery</span>\n                    </div>\n\n                </div>\n\n                <div class=\"crn-security-content\">\n\n                    <div class=\"crn-eyebrow\">Moving Support</div>\n\n                    <h2>Your valuables deserve careful handling</h2>\n\n                    <p>\n                        Professional movers can help reduce the physical and logistical pressure involved in relocation. Galaxy Movers Calgary provides equipment, trained staff and moving support for different types of belongings.\n                    </p>\n\n                    <ul class=\"crn-security-list\">\n                        <li>Protective handling for fragile belongings</li>\n                        <li>Equipment for heavy and awkward items</li>\n                        <li>Packing materials and organization support</li>\n                        <li>Furniture assembly and disassembly assistance</li>\n                        <li>Transportation for local and long-distance moves</li>\n                        <li>Support with packing and unpacking</li>\n                    </ul>\n\n                    <a class=\"crn-btn-primary\" href=\"/contact-us/\" style=\"margin-top:28px;\">\n                        Contact Our Team\n                    </a>\n\n                </div>\n\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- =========================\n         FAQ\n    ========================== -->\n    <section class=\"crn-faq\">\n        <div class=\"crn-wrap\">\n\n            <div class=\"crn-section-heading\">\n                <div class=\"crn-eyebrow\">FAQ</div>\n                <h2>Common questions about moving</h2>\n            </div>\n\n            <div class=\"crn-faq-list\">\n\n                <div class=\"crn-faq-item active\">\n                    <button class=\"crn-faq-question\" type=\"button\">\n                        When is the best time to move?\n                    </button>\n\n                    <div class=\"crn-faq-answer\">\n                        <p>\n                            The best time to book is at least 2 months ahead of the moving day. This provides enough time to survey the house and valuables, prepare quotes and allow the team to organize the move.\n                        </p>\n                    </div>\n                </div>\n\n                <div class=\"crn-faq-item\">\n                    <button class=\"crn-faq-question\" type=\"button\">\n                        Do professional movers offer packaging materials?\n                    </button>\n\n                    <div class=\"crn-faq-answer\">\n                        <p>\n                            Yes. Packaging materials can include boxes, protective padding and wrapping, organization tools, furniture care materials and more.\n                        </p>\n                    </div>\n                </div>\n\n                <div class=\"crn-faq-item\">\n                    <button class=\"crn-faq-question\" type=\"button\">\n                        What is included in the quote?\n                    </button>\n\n                    <div class=\"crn-faq-answer\">\n                        <p>\n                            The quote includes the requested moving services together with a breakdown of the associated charges.\n                        </p>\n                    </div>\n                </div>\n\n                <div class=\"crn-faq-item\">\n                    <button class=\"crn-faq-question\" type=\"button\">\n                        How are my valuables safeguarded for long-distance moving?\n                    </button>\n\n                    <div class=\"crn-faq-answer\">\n                        <p>\n                            Valuables can be insured, monitored and tracked throughout the journey, with communication available between clients and the moving team.\n                        </p>\n                    </div>\n                </div>\n\n                <div class=\"crn-faq-item\">\n                    <button class=\"crn-faq-question\" type=\"button\">\n                        Do I need to have my own moving equipment?\n                    </button>\n\n                    <div class=\"crn-faq-answer\">\n                        <p>\n                            No. The moving team comes with equipment suitable for awkward, heavy and fragile items as required for the relocation.\n                        </p>\n                    </div>\n                </div>\n\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- =========================\n         PROJECTS\n    ========================== -->\n    <section class=\"crn-projects\">\n\n        <div class=\"crn-wrap\">\n\n            <div class=\"crn-project-head\">\n                <div>\n                    <div class=\"crn-eyebrow\">Our Recent Work</div>\n                    <h2>House Moves Completed Across Cochrane</h2>\n                </div>\n            </div>\n\n            <div class=\"crn-project-slider\" id=\"crnProjectSlider\">\n\n                <div class=\"crn-project-track\" id=\"crnProjectTrack\">\n\n                    <div class=\"crn-project-slide\">\n                        <img src=\"/images/locations/movers-in-cochrane/moving-company-cochrane-ab-05.jpg\" alt=\"Galaxy Movers moving project in Cochrane\" loading=\"lazy\">\n                        <div class=\"crn-project-overlay\">\n                            <span>Project 01</span>\n                            <h3>Organized residential relocation</h3>\n                        </div>\n                    </div>\n\n                    <div class=\"crn-project-slide\">\n                        <img src=\"/images/locations/movers-in-cochrane/professional-movers-cochrane-ab-04.jpg\" alt=\"Professional movers loading equipment in Cochrane\" loading=\"lazy\">\n                        <div class=\"crn-project-overlay\">\n                            <span>Project 02</span>\n                            <h3>Professional moving assistance</h3>\n                        </div>\n                    </div>\n\n                    <div class=\"crn-project-slide\">\n                        <img src=\"/images/locations/movers-in-cochrane/residential-moving-cochrane-ab-03.jpg\" alt=\"Residential moving project in Cochrane\" loading=\"lazy\">\n                        <div class=\"crn-project-overlay\">\n                            <span>Project 03</span>\n                            <h3>Furniture and household moving</h3>\n                        </div>\n                    </div>\n\n                    <div class=\"crn-project-slide\">\n                        <img src=\"/images/locations/movers-in-cochrane/house-movers-cochrane-ab-01.jpg\" alt=\"House movers handling wrapped furniture in Cochrane\" loading=\"lazy\">\n                        <div class=\"crn-project-overlay\">\n                            <span>Project 04</span>\n                            <h3>Careful household relocation</h3>\n                        </div>\n                    </div>\n\n                </div>\n\n                <button class=\"crn-slider-arrow crn-slider-prev\" type=\"button\" aria-label=\"Previous project\">\n                    ‹\n                </button>\n\n                <button class=\"crn-slider-arrow crn-slider-next\" type=\"button\" aria-label=\"Next project\">\n                    ›\n                </button>\n\n            </div>\n\n            <div class=\"crn-slider-dots\" id=\"crnSliderDots\">\n                <button class=\"crn-slider-dot active\" type=\"button\" aria-label=\"Go to project 1\"></button>\n                <button class=\"crn-slider-dot\" type=\"button\" aria-label=\"Go to project 2\"></button>\n                <button class=\"crn-slider-dot\" type=\"button\" aria-label=\"Go to project 3\"></button>\n                <button class=\"crn-slider-dot\" type=\"button\" aria-label=\"Go to project 4\"></button>\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =========================\n         FINAL CTA\n    ========================== -->\n    <section class=\"crn-final\">\n        <div class=\"crn-wrap\">\n\n            <div class=\"crn-final-box\">\n\n                <div class=\"crn-final-content\">\n                    <h2>Your Stress-Free Move Starts With Galaxy Movers Calgary</h2>\n                    <p>\n                        Let our experienced team help make your Cochrane move organized, efficient and manageable.\n                    </p>\n                </div>\n\n                <a class=\"crn-final-btn\" href=\"/contact-us/\">\n                    Get Free Quote Now\n                </a>\n\n            </div>\n\n        </div>\n    </section>\n\n</div>",
+  "category": "location"
+}

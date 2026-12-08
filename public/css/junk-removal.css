@@ -1,0 +1,534 @@
+/**
+ * Junk Removal Page Styles - Galaxy Movers Calgary
+ * Scoped strictly to .junk-removal-page
+ */
+
+.junk-removal-page {
+    color: #1e293b;
+    background-color: #f8fafc;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+}
+
+.junk-removal-page * {
+    box-sizing: border-box;
+}
+
+.junk-container {
+    width: min(1200px, calc(100% - 40px));
+    margin-inline: auto;
+}
+
+/* HERO SECTION */
+.junk-hero {
+    position: relative;
+    padding: 60px 0 65px;
+    background: linear-gradient(135deg, #071b4d 0%, #0d276b 100%);
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.junk-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 85% 20%, rgba(218, 0, 50, 0.22) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.junk-hero__grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.junk-kicker {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #da0032;
+    background: rgba(218, 0, 50, 0.08);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.junk-hero .junk-kicker {
+    color: #ffd6df;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.junk-hero h1 {
+    font-size: clamp(2rem, 3.4vw, 3rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #ffffff;
+    margin: 0 0 18px;
+    letter-spacing: -0.015em;
+}
+
+.junk-hero__lead {
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: #e2e8f0;
+    margin: 0 0 14px;
+    line-height: 1.7;
+}
+
+.junk-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 24px 0 0;
+}
+
+.junk-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 26px;
+    background: #da0032;
+    color: #ffffff !important;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.junk-btn-primary:hover {
+    background: #b8002a;
+    transform: translateY(-2px);
+}
+
+.junk-btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 24px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.junk-btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.junk-hero__visual {
+    display: flex;
+    justify-content: center;
+}
+
+.junk-hero__visual img {
+    max-width: 440px;
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+
+/* CALLOUT BANNER */
+.junk-quote-callout {
+    background: #ffffff;
+    border-left: 5px solid #da0032;
+    border-radius: 12px;
+    padding: 18px 24px;
+    margin-top: 24px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    font-size: 1.05rem;
+    font-style: italic;
+    font-weight: 500;
+    color: #071b4d;
+}
+
+/* COMPACT SECTION SYSTEM */
+.junk-section {
+    padding: 55px 0;
+}
+
+.junk-section--white {
+    background-color: #ffffff;
+}
+
+.junk-section--soft {
+    background-color: #f8fafc;
+}
+
+.junk-section-header {
+    max-width: 840px;
+    margin: 0 auto 36px;
+    text-align: center;
+}
+
+.junk-heading {
+    font-size: clamp(1.75rem, 2.5vw, 2.3rem);
+    font-weight: 700;
+    color: #071b4d;
+    line-height: 1.25;
+    margin: 0 0 12px;
+}
+
+.junk-subheading {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #64748b;
+    line-height: 1.65;
+    margin: 0;
+}
+
+/* 4 CARDS FOR H2 */
+.junk-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.junk-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 26px 22px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.junk-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.07);
+    border-color: rgba(218, 0, 50, 0.35);
+}
+
+.junk-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #071b4d;
+    line-height: 1.35;
+}
+
+.junk-card p {
+    margin: 0;
+    font-size: 0.935rem;
+    font-weight: 400;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* 3 STEPS FOR H3 */
+.junk-steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.junk-step-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 26px 22px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    transition: transform 0.22s ease;
+}
+
+.junk-step-card:hover {
+    transform: translateY(-3px);
+    border-color: #071b4d;
+}
+
+.junk-step-card__num {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #da0032;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.junk-step-card h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #071b4d;
+    margin: 0 0 10px;
+}
+
+.junk-step-card p {
+    font-size: 0.925rem;
+    font-weight: 400;
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* H4 ITEMS TYPES PILLS / CARDS */
+.junk-items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.junk-item-pill {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #da0032;
+    border-radius: 10px;
+    padding: 16px 18px;
+    font-size: 0.935rem;
+    color: #334155;
+    line-height: 1.5;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+}
+
+.junk-item-pill strong {
+    color: #071b4d;
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+/* RETAINED BOX */
+.junk-retained-box {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 34px 30px;
+    margin-bottom: 24px;
+}
+
+.junk-retained-box h2 {
+    font-size: 1.45rem;
+    font-weight: 600;
+    color: #071b4d;
+    margin: 0 0 14px;
+}
+
+.junk-retained-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+}
+
+.junk-retained-list li {
+    background: #f8fafc;
+    border: 1px solid #edf2f7;
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 0.925rem;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.junk-retained-list li strong {
+    color: #071b4d;
+    font-weight: 600;
+}
+
+/* FAQ & FORM SPLIT */
+.junk-faq-form-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.95fr;
+    gap: 30px;
+    align-items: start;
+    margin-top: 24px;
+}
+
+.junk-faq-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.junk-faq-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.2s ease;
+}
+
+.junk-faq-item[open] {
+    border-color: #071b4d;
+    box-shadow: 0 6px 18px rgba(7, 27, 77, 0.06);
+}
+
+.junk-faq-summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 0.975rem;
+    font-weight: 600;
+    color: #071b4d;
+    user-select: none;
+}
+
+.junk-faq-summary::-webkit-details-marker {
+    display: none;
+}
+
+.junk-faq-summary:hover {
+    color: #da0032;
+}
+
+.junk-faq-icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #071b4d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.junk-faq-item[open] .junk-faq-icon {
+    transform: rotate(180deg);
+    background: #da0032;
+    color: #ffffff;
+}
+
+.junk-faq-content {
+    padding: 0 20px 18px;
+    font-size: 0.925rem;
+    font-weight: 400;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.junk-faq-content p {
+    margin: 0;
+}
+
+/* RIGHT QUOTE FORM */
+.junk-form-card {
+    background: linear-gradient(145deg, #071b4d 0%, #0d276b 100%);
+    border-radius: 18px;
+    padding: 28px 24px;
+    color: #ffffff;
+    box-shadow: 0 12px 30px rgba(7, 27, 77, 0.15);
+    position: sticky;
+    top: 90px;
+}
+
+.junk-form-card h3 {
+    margin: 0 0 6px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.junk-form-card p {
+    margin: 0 0 18px;
+    font-size: 0.885rem;
+    color: #cbd5e1;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.junk-form-group {
+    margin-bottom: 13px;
+}
+
+.junk-form-group label {
+    display: block;
+    font-size: 0.785rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #e2e8f0;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.junk-form-group input,
+.junk-form-group textarea {
+    width: 100%;
+    padding: 10px 13px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-size: 0.925rem;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.junk-form-group input:focus,
+.junk-form-group textarea:focus {
+    outline: none;
+    border-color: #da0032;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.junk-form-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background: #da0032;
+    color: #ffffff;
+    border: none;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.junk-form-btn:hover {
+    background: #b8002a;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+    .junk-hero__grid,
+    .junk-faq-form-grid {
+        grid-template-columns: 1fr;
+    }
+    .junk-grid-2,
+    .junk-steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .junk-retained-list {
+        grid-template-columns: 1fr;
+    }
+    .junk-form-card {
+        position: static;
+    }
+}
+
+@media (max-width: 640px) {
+    .junk-grid-2,
+    .junk-steps-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,1347 @@
+{
+  "url": "https://galaxymoverscalgary.ca/long-distance-movers-in-red-deer/",
+  "finalUrl": "https://galaxymoverscalgary.ca/long-distance-movers-in-red-deer/",
+  "route": "/long-distance-movers-in-red-deer/",
+  "slug": "long-distance-movers-in-red-deer",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Long Distance Movers Red Deer AB | Galaxy Movers Inc",
+    "description": "Moving from Red Deer to another city or province? Choose experienced long-distance movers for packing, secure transport and reliable delivery. Get a free quote.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/long-distance-movers-in-red-deer/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/long-distance-movers-in-red-deer/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Long Distance Movers Red Deer AB | Galaxy Movers Inc",
+      "description": "Moving from Red Deer to another city or province? Choose experienced long-distance movers for packing, secure transport and reliable delivery. Get a free quote.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Long Distance Movers Red Deer AB | Galaxy Movers Inc",
+      "description": "Moving from Red Deer to another city or province? Choose experienced long-distance movers for packing, secure transport and reliable delivery. Get a free quote.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Long Distance Movers in Red Deer",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Your New Address May Be Far Away.",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Your Moving Plan Should Still Feel Simple.",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Long Distance Moving Services",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Residential Movers",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Apartment & Condo",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "House Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Commercial & Office",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Packing & Unpacking",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Moving From Red Deer",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "From Pickup to Your New Home",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "A Trusted Long Distance Moving Company in Red Deer",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "10+ Years' Experience",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Packing & Unpacking",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Licensed & Insured",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Furniture Assembly",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "24/7 Support",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Specialty Items",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Long Distance Moving Built Around Your Actual Move",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Long Distance Movers for Families",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Employee Relocations",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Long Distance Moving for Seniors",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Commercial & Office Relocation",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Interprovincial Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Cross-Country Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "How Much Does a Long Distance Move Cost?",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Factors That Can Affect Your Moving Cost",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Prepare Your Long Distance Move From Red Deer",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Declutter Before Packing",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Organize by Room",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Photograph Electronics",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Keep Essentials Accessible",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Answers About Long Distance Movers",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Recent Project Gallery",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Local Moving Services",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Long Distance Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Residential Relocation",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Professional Moving Support",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Your Stress-Free Move Starts With Galaxy Movers Calgary.",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Galaxy Movers Calgary\nLong Distance Movers in Red Deer\nLong Distance Moving in Red Deer\nYour New Address\nMay Be Far Away.\nYour moving plan should still feel simple.\nFrom packing and loading to transportation,\nunloading and setup support, Galaxy Movers Calgary\nhelps organize the practical work behind your\nlong-distance relocation.\nGet Free Quote →\nCall 403-618-9052\nAbout Our Long Distance Movers\nYour Moving Plan\nShould Still\nFeel Simple.\nThe distance is not usually the hardest part of\nmoving. It is everything that has to happen before,\nduring and after the drive.\nGalaxy Movers Calgary provides long-distance moving\nservices in Red Deer for homeowners, renters,\nfamilies, professionals and businesses relocating\nto another city or province.\nWhether you are heading from Red Deer to Calgary,\nEdmonton or farther across Canada, our moving team\ncan help with the practical work that gets your\nbelongings from one address to the next.\nWhether you are heading from Red Deer to Calgary,\nEdmonton or farther across Canada, we can help\norganize the practical work that gets your\nbelongings from one address to the next.\nContact Us →\n10+\nYears of Moving Experience\n24/7\nCustomer Support\nAB\nLong Distance Routes\n100%\nMove-Focused Planning\nOur Services\nLong Distance\nMoving Services\nEvery relocation has different requirements.\nFrom apartment moves to full commercial\nrelocations, the moving plan can be organized\naround your property, belongings, route and\nschedule.\n01\nResidential Movers\nHomes, townhomes, condos and apartments.\nFurniture, appliances, electronics and\nhousehold items.\nLearn More →\n02\nApartment & Condo\nElevators, loading zones, staircases and\nparking restrictions. We help plan around\nthe details.\nLearn More →\n03\nHouse Moving\nBeds, larger furniture, fragile items and\nappliances prepared and loaded for a longer\njourney.\nLearn More →\n04\nCommercial & Office\nFurniture, workstations, computers, equipment\nand documents moved with minimal disruption.\nLearn More →\n05\nPacking & Unpacking\nProfessional packing support for total\npacking or particular belongings that need\nadditional care.\nLearn More →\nPopular Routes\nMoving From Red Deer\nLong-distance service works in both directions.\nTell us where you are starting, where you are\ngoing and what needs to be transported.\n↗\nRed Deer → Calgary\nAlberta\n→\n↗\nRed Deer → Edmonton\nAlberta\n→\n↙\nCalgary → Red Deer\nAlberta\n→\n↙\nEdmonton → Red Deer\nAlberta\n→\n↗\nRed Deer → Another Province\nInterprovincial\n→\n↗\nRed Deer → Across Canada\nCross Country\n→\nOur Process\nFrom Pickup\nto Your New Home\nA clear process helps reduce unnecessary stress\nduring a long-distance relocation.\nGet Free Quote →\n01\nLearn About the Move\nShare your details,\ndestination and\nspecial requirements.\n02\nReview Requirements\nConfirm size, access,\nfragile items and\nservices needed.\n03\nGet Organized\nFinish packing,\nseparate essentials\nand confirm schedule.\n04\nLoad for the Journey\nBelongings are\nprepared and loaded\nfor the long haul.\n05\nComplete at Destination\nUnloading and setup\nsupport based on\nselected services.\nWhy Choose Us\nA Trusted Long Distance\nMoving Company in Red Deer\n★\n10+ Years' Experience\nResidential, commercial and\nlong-distance moves.\n□\nPacking & Unpacking\nProfessional packing assistance\navailable.\n✓\nLicensed & Insured\nProtection for your belongings\nand peace of mind.\n+\nFurniture Assembly\nHelp with setup at your\ndestination.\n24\n24/7 Support\nCustomer support throughout\nyour move.\n◇\nSpecialty Items\nSafe handling for valuable,\nfragile and oversized items.\nMoving Solutions\nLong Distance Moving\nBuilt Around Your Actual Move\nWe do not look at a long-distance move as simply\n“boxes plus kilometres.” We consider where you are\nmoving from, where you are going, how much needs to\nbe transported, the type of property involved and\nthe support you require.\n01 / FAMILIES\nLong Distance Movers for Families\nFamily moves come with more than furniture.\nThere may be children's rooms to pack, work\nschedules to manage, utility connections to\narrange and a new community to prepare for.\nOur team can help with the physical side of\nthe relocation while you handle everything\nelse.\n02 / WORK\nEmployee Relocations\nA job opportunity or company transfer can\nrequire a move on a schedule that is not\ncompletely under your control. Galaxy Movers\nCalgary provides employee relocation services\nalongside its long-distance moving solutions.\n03 / SENIORS\nLong Distance Moving for Seniors\nMoving to another city may involve downsizing,\nfamily coordination and deciding which\nbelongings will make the move. Professional\nmoving assistance can reduce some of the\nphysical workload.\n04 / COMMERCIAL\nCommercial & Office Relocation\nOffice furniture, workstations, computers,\nequipment, documents and other business\nbelongings can be coordinated according to\nthe size of the business and the available\nrelocation schedule.\n05 / INTERPROVINCIAL\nInterprovincial Moving\nMoving into another province introduces\nadditional distance and usually requires\ncareful coordination. Contact our team with\nyour destination, moving date and estimated\nbelongings.\n06 / CROSS COUNTRY\nCross-Country Moving\nBefore a cross-country move, it is important\nto have a realistic inventory, identify items\nrequiring special handling and make sure the\nmoving schedule works with both properties.\nMoving Cost\nHow Much Does\na Long Distance\nMove Cost?\nThere is no responsible way to give every\ncustomer the same long-distance moving price.\nA small apartment moving to Calgary and a large\nhousehold relocating across several provinces\nare completely different jobs.\nYour cost can be influenced by distance,\nquantity of belongings, property access,\npacking requirements and additional moving\nservices.\nFactors That Can Affect Your Moving Cost\nDistance travelled\nQuantity of belongings\nProperty access\nNumber and type of larger items\nPacking requirements\nAdditional moving services\nOverall complexity of the relocation\nRequest Your Quote →\nBefore Moving Day\nPrepare Your Long Distance\nMove From Red Deer\nOne of the easiest ways to reduce unnecessary work\nis to avoid transporting belongings you no longer\nwant. A little organization before moving day can\nmake the entire relocation easier.\nSTEP 01\nDeclutter Before Packing\nGo through storage spaces, closets, basements\nand garages. Decide what you are keeping,\ndonating, selling or disposing of.\nSTEP 02\nOrganize by Room\nOrganize what remains by room and use clear\nlabels that make sense at your destination.\nSTEP 03\nPhotograph Electronics\nPhotograph electronics before disconnecting\ncables so you have a simple reference when\nsetting everything up again.\nSTEP 04\nKeep Essentials Accessible\nKeep important paperwork, medication,\nvaluables, keys and first-night essentials\naccessible rather than packed deep inside\nthe moving truck.\nFrequently Asked Questions\nQuick Answers\nAbout Long Distance Movers\nFind answers to some of the common questions\ncustomers ask before planning a long-distance\nrelocation from or to Red Deer.\nDo you provide long-distance moving services in Red Deer?\nYes. Galaxy Movers Calgary provides\nlong-distance moving services and has a\ndedicated Red Deer service page. Customers\ncan contact the company to discuss\nresidential, commercial and longer-distance\nrelocations.\nCan Galaxy Movers move me from Red Deer to Calgary?\nGalaxy Movers Calgary provides long-distance\nmoving services across Alberta. If you are\nplanning a Red Deer-to-Calgary move, contact\nthe team with your pickup address, destination,\nmoving date and approximate move size for a quote.\nCan you move me from Red Deer to Edmonton?\nYes. Customers planning an Alberta long-distance\nrelocation can contact Galaxy Movers Calgary\nabout moves between Red Deer and Edmonton.\nAvailability and pricing should be confirmed\nfor your moving date.\nDo you provide interprovincial moving from Red Deer?\nGalaxy Movers Calgary offers interprovincial\nand cross-country moving services. Contact\nthe team with your destination so the route\nand specific moving requirements can be reviewed.\nAre Galaxy Movers Calgary licensed and insured?\nGalaxy Movers Calgary states that it is\nlicensed and insured and provides information\nabout insurance and claims on its website.\nCustomers should discuss specific coverage\nquestions or high-value belongings with the\ncompany before moving day.\nCan you pack my home before a long-distance move?\nYes. Packing and unpacking are among the\nservices offered by Galaxy Movers Calgary.\nYou can discuss whether you need complete\npacking assistance or support with particular\nbelongings while arranging your move.\nCan you move an office or business long distance from Red Deer?\nGalaxy Movers Calgary provides business and\ncommercial moving services in addition to\nresidential moving. Speak with the team about\nyour office equipment, furniture, destination\nand preferred moving schedule.\nHow much do long-distance movers in Red Deer charge?\nThe cost depends on the route, volume of\nbelongings, packing requirements, property\naccess and services involved. Request a\npersonalized quote using your actual pickup\nand delivery information.\nHow early should I book my Red Deer long-distance move?\nBooking early is a good idea once your moving\ndate is reasonably certain, especially when\nyour relocation needs to align with possession\ndates, lease deadlines or work commitments.\nCan I get a free moving quote?\nYes. Galaxy Movers Calgary provides an online\nquote request option. Include accurate\ninformation about the starting location,\ndestination and size of your move.\nOur Movers in Red Deer AB\nRecent Project Gallery\n←\n→\nProject 01\nLocal Moving Services\nProject 02\nLong Distance Moving\nProject 03\nResidential Relocation\nProject 04\nProfessional Moving Support\nReady for Your Journey?\nYour Stress-Free Move\nStarts With Galaxy\nMovers Calgary.\nTell us where you are moving from, where you are\ngoing and what you need transported. Our team can\nhelp you plan the practical side of your\nlong-distance relocation.\nGet Free Quote Now →",
+  "contentHtml": "\n\n    <!-- =====================================================\n         SEPARATE PAGE TITLE\n         ===================================================== -->\n\n    <section class=\"rd-page-title\">\n        <span>Galaxy Movers Calgary</span>\n        <h1>Long Distance Movers in Red Deer</h1>\n    </section>\n\n\n    <!-- =====================================================\n         HERO\n         ===================================================== -->\n\n    <section class=\"rd-hero\">\n\n        <div class=\"rd-hero-inner\">\n\n            <div class=\"rd-hero-content\">\n\n                <div class=\"rd-eyebrow\">\n                    Long Distance Moving in Red Deer\n                </div>\n\n                <h2>\n                    Your New Address\n                    <br>\n                    <span>May Be Far Away.</span>\n                </h2>\n\n                <p>\n                    Your moving plan should still feel simple.\n                    From packing and loading to transportation,\n                    unloading and setup support, Galaxy Movers Calgary\n                    helps organize the practical work behind your\n                    long-distance relocation.\n                </p>\n\n                <div class=\"rd-buttons\">\n\n                    <a href=\"/contact-us/\" class=\"rd-btn rd-btn-red\">\n                        Get Free Quote →\n                    </a>\n\n                    <a href=\"tel:4036189052\" class=\"rd-btn rd-btn-outline\">\n                        Call 403-618-9052\n                    </a>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         INTRO\n         ===================================================== -->\n\n    <section class=\"rd-intro\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-intro-grid\">\n\n                <div>\n\n                    <div class=\"rd-section-label\">\n                        About Our Long Distance Movers\n                    </div>\n\n                    <h2>\n                        Your Moving Plan\n                        <br>\n                        Should Still\n                        <br>\n                        Feel Simple.\n                    </h2>\n\n                </div>\n\n\n                <div class=\"rd-intro-copy\">\n\n                    <p>\n                        The distance is not usually the hardest part of\n                        moving. It is everything that has to happen before,\n                        during and after the drive.\n                    </p>\n\n                    <p>\n                        Galaxy Movers Calgary provides long-distance moving\n                        services in Red Deer for homeowners, renters,\n                        families, professionals and businesses relocating\n                        to another city or province.\n                    </p>\n\n                    <p>\n                        Whether you are heading from Red Deer to Calgary,\n                        Edmonton or farther across Canada, our moving team\n                        can help with the practical work that gets your\n                        belongings from one address to the next.\n                    </p>\n\n                    <div class=\"rd-highlight\">\n\n                        <p>\n                            Whether you are heading from Red Deer to Calgary,\n                            Edmonton or farther across Canada, we can help\n                            organize the practical work that gets your\n                            belongings from one address to the next.\n                        </p>\n\n                    </div>\n\n                    <div style=\"margin-top:28px;\">\n\n                        <a href=\"/contact-us/\" class=\"rd-btn rd-btn-red\">\n                            Contact Us →\n                        </a>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         STATS\n         ===================================================== -->\n\n    <section class=\"rd-stats\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-stats-grid\">\n\n                <div class=\"rd-stat\">\n                    <strong>10+</strong>\n                    <span>Years of Moving Experience</span>\n                </div>\n\n                <div class=\"rd-stat\">\n                    <strong>24/7</strong>\n                    <span>Customer Support</span>\n                </div>\n\n                <div class=\"rd-stat\">\n                    <strong>AB</strong>\n                    <span>Long Distance Routes</span>\n                </div>\n\n                <div class=\"rd-stat\">\n                    <strong>100%</strong>\n                    <span>Move-Focused Planning</span>\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         SERVICES\n         ===================================================== -->\n\n    <section class=\"rd-services\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-heading-row\">\n\n                <div>\n\n                    <div class=\"rd-section-label\">\n                        Our Services\n                    </div>\n\n                    <h2>\n                        Long Distance<br>\n                        Moving Services\n                    </h2>\n\n                </div>\n\n                <div class=\"rd-heading-description\">\n\n                    Every relocation has different requirements.\n                    From apartment moves to full commercial\n                    relocations, the moving plan can be organized\n                    around your property, belongings, route and\n                    schedule.\n\n                </div>\n\n            </div>\n\n\n            <div class=\"rd-service-grid\">\n\n                <!-- CARD 1 -->\n                <article class=\"rd-service-card\">\n\n                    <div class=\"rd-service-image\">\n\n                        <img src=\"/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg\" alt=\"Residential long distance movers in Red Deer\">\n\n                    </div>\n\n                    <div class=\"rd-service-content\">\n\n                        <div class=\"rd-service-number\">\n                            01\n                        </div>\n\n                        <h3>\n                            Residential Movers\n                        </h3>\n\n                        <p>\n                            Homes, townhomes, condos and apartments.\n                            Furniture, appliances, electronics and\n                            household items.\n                        </p>\n\n                        <span class=\"rd-service-link\">\n                            Learn More →\n                        </span>\n\n                    </div>\n\n                </article>\n\n\n                <!-- CARD 2 -->\n                <article class=\"rd-service-card\">\n\n                    <div class=\"rd-service-image\">\n\n                        <img src=\"/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg\" alt=\"Apartment and condo movers in Red Deer\">\n\n                    </div>\n\n                    <div class=\"rd-service-content\">\n\n                        <div class=\"rd-service-number\">\n                            02\n                        </div>\n\n                        <h3>\n                            Apartment &amp; Condo\n                        </h3>\n\n                        <p>\n                            Elevators, loading zones, staircases and\n                            parking restrictions. We help plan around\n                            the details.\n                        </p>\n\n                        <span class=\"rd-service-link\">\n                            Learn More →\n                        </span>\n\n                    </div>\n\n                </article>\n\n\n                <!-- CARD 3 -->\n                <article class=\"rd-service-card\">\n\n                    <div class=\"rd-service-image\">\n\n                        <img src=\"/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg\" alt=\"House moving services in Red Deer\">\n\n                    </div>\n\n                    <div class=\"rd-service-content\">\n\n                        <div class=\"rd-service-number\">\n                            03\n                        </div>\n\n                        <h3>\n                            House Moving\n                        </h3>\n\n                        <p>\n                            Beds, larger furniture, fragile items and\n                            appliances prepared and loaded for a longer\n                            journey.\n                        </p>\n\n                        <span class=\"rd-service-link\">\n                            Learn More →\n                        </span>\n\n                    </div>\n\n                </article>\n\n\n                <!-- CARD 4 -->\n                <article class=\"rd-service-card\">\n\n                    <div class=\"rd-service-image\">\n\n                        <img src=\"/images/locations/long-distance-movers-in-red-deer/full-shot-people-logistic-center-1-1024x625.jpg\" alt=\"Commercial office moving services\">\n\n                    </div>\n\n                    <div class=\"rd-service-content\">\n\n                        <div class=\"rd-service-number\">\n                            04\n                        </div>\n\n                        <h3>\n                            Commercial &amp; Office\n                        </h3>\n\n                        <p>\n                            Furniture, workstations, computers, equipment\n                            and documents moved with minimal disruption.\n                        </p>\n\n                        <span class=\"rd-service-link\">\n                            Learn More →\n                        </span>\n\n                    </div>\n\n                </article>\n\n\n                <!-- CARD 5 -->\n                <article class=\"rd-service-card\">\n\n                    <div class=\"rd-service-image\">\n\n                        <img src=\"/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg\" alt=\"Packing and unpacking services\">\n\n                    </div>\n\n                    <div class=\"rd-service-content\">\n\n                        <div class=\"rd-service-number\">\n                            05\n                        </div>\n\n                        <h3>\n                            Packing &amp; Unpacking\n                        </h3>\n\n                        <p>\n                            Professional packing support for total\n                            packing or particular belongings that need\n                            additional care.\n                        </p>\n\n                        <span class=\"rd-service-link\">\n                            Learn More →\n                        </span>\n\n                    </div>\n\n                </article>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         POPULAR ROUTES\n         ===================================================== -->\n\n    <section class=\"rd-routes\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-heading-row\">\n\n                <div>\n\n                    <div class=\"rd-section-label\">\n                        Popular Routes\n                    </div>\n\n                    <h2>\n                        Moving From Red Deer\n                    </h2>\n\n                </div>\n\n                <div class=\"rd-heading-description\">\n\n                    Long-distance service works in both directions.\n                    Tell us where you are starting, where you are\n                    going and what needs to be transported.\n\n                </div>\n\n            </div>\n\n\n            <div class=\"rd-route-grid\">\n\n                <div class=\"rd-route\">\n\n                    <div class=\"rd-route-left\">\n\n                        <div class=\"rd-route-icon\">↗</div>\n\n                        <div>\n                            <strong>Red Deer → Calgary</strong>\n                            <small>Alberta</small>\n                        </div>\n\n                    </div>\n\n                    <div class=\"rd-route-arrow\">→</div>\n\n                </div>\n\n\n                <div class=\"rd-route\">\n\n                    <div class=\"rd-route-left\">\n\n                        <div class=\"rd-route-icon\">↗</div>\n\n                        <div>\n                            <strong>Red Deer → Edmonton</strong>\n                            <small>Alberta</small>\n                        </div>\n\n                    </div>\n\n                    <div class=\"rd-route-arrow\">→</div>\n\n                </div>\n\n\n                <div class=\"rd-route\">\n\n                    <div class=\"rd-route-left\">\n\n                        <div class=\"rd-route-icon\">↙</div>\n\n                        <div>\n                            <strong>Calgary → Red Deer</strong>\n                            <small>Alberta</small>\n                        </div>\n\n                    </div>\n\n                    <div class=\"rd-route-arrow\">→</div>\n\n                </div>\n\n\n                <div class=\"rd-route\">\n\n                    <div class=\"rd-route-left\">\n\n                        <div class=\"rd-route-icon\">↙</div>\n\n                        <div>\n                            <strong>Edmonton → Red Deer</strong>\n                            <small>Alberta</small>\n                        </div>\n\n                    </div>\n\n                    <div class=\"rd-route-arrow\">→</div>\n\n                </div>\n\n\n                <div class=\"rd-route\">\n\n                    <div class=\"rd-route-left\">\n\n                        <div class=\"rd-route-icon\">↗</div>\n\n                        <div>\n                            <strong>Red Deer → Another Province</strong>\n                            <small>Interprovincial</small>\n                        </div>\n\n                    </div>\n\n                    <div class=\"rd-route-arrow\">→</div>\n\n                </div>\n\n\n                <div class=\"rd-route\">\n\n                    <div class=\"rd-route-left\">\n\n                        <div class=\"rd-route-icon\">↗</div>\n\n                        <div>\n                            <strong>Red Deer → Across Canada</strong>\n                            <small>Cross Country</small>\n                        </div>\n\n                    </div>\n\n                    <div class=\"rd-route-arrow\">→</div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROCESS\n         ===================================================== -->\n\n    <section class=\"rd-process\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-process-grid\">\n\n                <div class=\"rd-process-intro\">\n\n                    <div class=\"rd-section-label\">\n                        Our Process\n                    </div>\n\n                    <h2>\n                        From Pickup\n                        <br>\n                        to Your New Home\n                    </h2>\n\n                    <p>\n                        A clear process helps reduce unnecessary stress\n                        during a long-distance relocation.\n                    </p>\n\n                    <a href=\"/contact-us/\" class=\"rd-btn rd-btn-red\">\n                        Get Free Quote →\n                    </a>\n\n                </div>\n\n\n                <div class=\"rd-process-list\">\n\n                    <div class=\"rd-process-step\">\n\n                        <div class=\"rd-step-icon\">\n                            01\n                        </div>\n\n                        <strong>\n                            Learn About the Move\n                        </strong>\n\n                        <p>\n                            Share your details,\n                            destination and\n                            special requirements.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"rd-process-step\">\n\n                        <div class=\"rd-step-icon\">\n                            02\n                        </div>\n\n                        <strong>\n                            Review Requirements\n                        </strong>\n\n                        <p>\n                            Confirm size, access,\n                            fragile items and\n                            services needed.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"rd-process-step\">\n\n                        <div class=\"rd-step-icon\">\n                            03\n                        </div>\n\n                        <strong>\n                            Get Organized\n                        </strong>\n\n                        <p>\n                            Finish packing,\n                            separate essentials\n                            and confirm schedule.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"rd-process-step\">\n\n                        <div class=\"rd-step-icon\">\n                            04\n                        </div>\n\n                        <strong>\n                            Load for the Journey\n                        </strong>\n\n                        <p>\n                            Belongings are\n                            prepared and loaded\n                            for the long haul.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"rd-process-step\">\n\n                        <div class=\"rd-step-icon\">\n                            05\n                        </div>\n\n                        <strong>\n                            Complete at Destination\n                        </strong>\n\n                        <p>\n                            Unloading and setup\n                            support based on\n                            selected services.\n                        </p>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         TRUST SECTION\n         ===================================================== -->\n\n    <section class=\"rd-trust\">\n\n        <div class=\"rd-trust-grid\">\n\n            <div class=\"rd-trust-image\">\n\n                <div class=\"rd-trust-caption\">\n\n                    <div class=\"rd-section-label\">\n                        Why Choose Us\n                    </div>\n\n                    <h2>\n                        A Trusted Long Distance\n                        Moving Company in Red Deer\n                    </h2>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"rd-trust-content\">\n\n                <div class=\"rd-feature-grid\">\n\n                    <div class=\"rd-feature\">\n\n                        <div class=\"rd-feature-icon\">\n                            ★\n                        </div>\n\n                        <div>\n                            <h3>\n                                10+ Years' Experience\n                            </h3>\n\n                            <p>\n                                Residential, commercial and\n                                long-distance moves.\n                            </p>\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"rd-feature\">\n\n                        <div class=\"rd-feature-icon\">\n                            □\n                        </div>\n\n                        <div>\n                            <h3>\n                                Packing &amp; Unpacking\n                            </h3>\n\n                            <p>\n                                Professional packing assistance\n                                available.\n                            </p>\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"rd-feature\">\n\n                        <div class=\"rd-feature-icon\">\n                            ✓\n                        </div>\n\n                        <div>\n                            <h3>\n                                Licensed &amp; Insured\n                            </h3>\n\n                            <p>\n                                Protection for your belongings\n                                and peace of mind.\n                            </p>\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"rd-feature\">\n\n                        <div class=\"rd-feature-icon\">\n                            +\n                        </div>\n\n                        <div>\n                            <h3>\n                                Furniture Assembly\n                            </h3>\n\n                            <p>\n                                Help with setup at your\n                                destination.\n                            </p>\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"rd-feature\">\n\n                        <div class=\"rd-feature-icon\">\n                            24\n                        </div>\n\n                        <div>\n                            <h3>\n                                24/7 Support\n                            </h3>\n\n                            <p>\n                                Customer support throughout\n                                your move.\n                            </p>\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"rd-feature\">\n\n                        <div class=\"rd-feature-icon\">\n                            ◇\n                        </div>\n\n                        <div>\n                            <h3>\n                                Specialty Items\n                            </h3>\n\n                            <p>\n                                Safe handling for valuable,\n                                fragile and oversized items.\n                            </p>\n                        </div>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         MOVING TYPES / ADDITIONAL INFORMATION\n         ===================================================== -->\n\n    <section class=\"rd-content\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-content-header\">\n\n                <div class=\"rd-section-label\">\n                    Moving Solutions\n                </div>\n\n                <h2>\n                    Long Distance Moving\n                    Built Around Your Actual Move\n                </h2>\n\n                <p>\n                    We do not look at a long-distance move as simply\n                    “boxes plus kilometres.” We consider where you are\n                    moving from, where you are going, how much needs to\n                    be transported, the type of property involved and\n                    the support you require.\n                </p>\n\n            </div>\n\n\n            <div class=\"rd-content-grid\">\n\n                <article class=\"rd-info-card\">\n\n                    <span>01 / FAMILIES</span>\n\n                    <h3>\n                        Long Distance Movers for Families\n                    </h3>\n\n                    <p>\n                        Family moves come with more than furniture.\n                        There may be children's rooms to pack, work\n                        schedules to manage, utility connections to\n                        arrange and a new community to prepare for.\n                        Our team can help with the physical side of\n                        the relocation while you handle everything\n                        else.\n                    </p>\n\n                </article>\n\n\n                <article class=\"rd-info-card\">\n\n                    <span>02 / WORK</span>\n\n                    <h3>\n                        Employee Relocations\n                    </h3>\n\n                    <p>\n                        A job opportunity or company transfer can\n                        require a move on a schedule that is not\n                        completely under your control. Galaxy Movers\n                        Calgary provides employee relocation services\n                        alongside its long-distance moving solutions.\n                    </p>\n\n                </article>\n\n\n                <article class=\"rd-info-card\">\n\n                    <span>03 / SENIORS</span>\n\n                    <h3>\n                        Long Distance Moving for Seniors\n                    </h3>\n\n                    <p>\n                        Moving to another city may involve downsizing,\n                        family coordination and deciding which\n                        belongings will make the move. Professional\n                        moving assistance can reduce some of the\n                        physical workload.\n                    </p>\n\n                </article>\n\n\n                <article class=\"rd-info-card\">\n\n                    <span>04 / COMMERCIAL</span>\n\n                    <h3>\n                        Commercial &amp; Office Relocation\n                    </h3>\n\n                    <p>\n                        Office furniture, workstations, computers,\n                        equipment, documents and other business\n                        belongings can be coordinated according to\n                        the size of the business and the available\n                        relocation schedule.\n                    </p>\n\n                </article>\n\n\n                <article class=\"rd-info-card\">\n\n                    <span>05 / INTERPROVINCIAL</span>\n\n                    <h3>\n                        Interprovincial Moving\n                    </h3>\n\n                    <p>\n                        Moving into another province introduces\n                        additional distance and usually requires\n                        careful coordination. Contact our team with\n                        your destination, moving date and estimated\n                        belongings.\n                    </p>\n\n                </article>\n\n\n                <article class=\"rd-info-card\">\n\n                    <span>06 / CROSS COUNTRY</span>\n\n                    <h3>\n                        Cross-Country Moving\n                    </h3>\n\n                    <p>\n                        Before a cross-country move, it is important\n                        to have a realistic inventory, identify items\n                        requiring special handling and make sure the\n                        moving schedule works with both properties.\n                    </p>\n\n                </article>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         COST\n         ===================================================== -->\n\n    <section class=\"rd-cost\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-cost-grid\">\n\n                <div class=\"rd-cost-copy\">\n\n                    <div class=\"rd-section-label\">\n                        Moving Cost\n                    </div>\n\n                    <h2>\n                        How Much Does\n                        a Long Distance\n                        Move Cost?\n                    </h2>\n\n                    <p>\n                        There is no responsible way to give every\n                        customer the same long-distance moving price.\n                        A small apartment moving to Calgary and a large\n                        household relocating across several provinces\n                        are completely different jobs.\n                    </p>\n\n                    <p>\n                        Your cost can be influenced by distance,\n                        quantity of belongings, property access,\n                        packing requirements and additional moving\n                        services.\n                    </p>\n\n                </div>\n\n\n                <div class=\"rd-cost-box\">\n\n                    <h3>\n                        Factors That Can Affect Your Moving Cost\n                    </h3>\n\n                    <ul class=\"rd-cost-list\">\n\n                        <li>\n                            Distance travelled\n                        </li>\n\n                        <li>\n                            Quantity of belongings\n                        </li>\n\n                        <li>\n                            Property access\n                        </li>\n\n                        <li>\n                            Number and type of larger items\n                        </li>\n\n                        <li>\n                            Packing requirements\n                        </li>\n\n                        <li>\n                            Additional moving services\n                        </li>\n\n                        <li>\n                            Overall complexity of the relocation\n                        </li>\n\n                    </ul>\n\n                    <div style=\"margin-top:25px;\">\n\n                        <a href=\"/contact-us/\" class=\"rd-btn rd-btn-red\">\n                            Request Your Quote →\n                        </a>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PREPARATION\n         ===================================================== -->\n\n    <section class=\"rd-content\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-content-header\">\n\n                <div class=\"rd-section-label\">\n                    Before Moving Day\n                </div>\n\n                <h2>\n                    Prepare Your Long Distance\n                    Move From Red Deer\n                </h2>\n\n                <p>\n                    One of the easiest ways to reduce unnecessary work\n                    is to avoid transporting belongings you no longer\n                    want. A little organization before moving day can\n                    make the entire relocation easier.\n                </p>\n\n            </div>\n\n\n            <div class=\"rd-content-grid\">\n\n                <article class=\"rd-info-card\">\n\n                    <span>STEP 01</span>\n\n                    <h3>\n                        Declutter Before Packing\n                    </h3>\n\n                    <p>\n                        Go through storage spaces, closets, basements\n                        and garages. Decide what you are keeping,\n                        donating, selling or disposing of.\n                    </p>\n\n                </article>\n\n\n                <article class=\"rd-info-card\">\n\n                    <span>STEP 02</span>\n\n                    <h3>\n                        Organize by Room\n                    </h3>\n\n                    <p>\n                        Organize what remains by room and use clear\n                        labels that make sense at your destination.\n                    </p>\n\n                </article>\n\n\n                <article class=\"rd-info-card\">\n\n                    <span>STEP 03</span>\n\n                    <h3>\n                        Photograph Electronics\n                    </h3>\n\n                    <p>\n                        Photograph electronics before disconnecting\n                        cables so you have a simple reference when\n                        setting everything up again.\n                    </p>\n\n                </article>\n\n\n                <article class=\"rd-info-card\">\n\n                    <span>STEP 04</span>\n\n                    <h3>\n                        Keep Essentials Accessible\n                    </h3>\n\n                    <p>\n                        Keep important paperwork, medication,\n                        valuables, keys and first-night essentials\n                        accessible rather than packed deep inside\n                        the moving truck.\n                    </p>\n\n                </article>\n\n            </div>\n\n        </div>\n\n    </section>\n\n<!-- Google Map Section -->\n<section class=\"map-section\">\n    <div class=\"map-container\">\n        <iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2441.6007901849257!2d-113.81216409999999!3d52.268794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5374557008b02513%3A0x18dc0d0a65e89720!2sGalaxy%20Movers%20Inc%20-%20Best%20Packers%20%26%20Movers%20in%20Red%20Deer%2C%20Local%20Movers%2C%20Commercial%20Movers%2C%20House%20Movers!5e0!3m2!1sen!2sin!4v1792047901335!5m2!1sen!2sin\" width=\"100%\" height=\"450\" style=\"border: 0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\">\n        </iframe>\n    </div>\n</section>\n<style>\n\n\n/* Google Map Section */\n.map-section {\n    width: 100%;\n    padding: 40px 40px;\n    box-sizing: border-box;\n}\n\n.map-container {\n    width: 100%;\n    max-width: 1300px;\n    margin: 0 auto;\n    border-radius: 15px;\n    overflow: hidden;\n    line-height: 0;\n}\n\n.map-container iframe {\n    display: block;\n    width: 100%;\n    height: 450px;\n    border: none;\n}\n\n\n/* Mobile Responsive */\n@media (max-width: 767px) {\n    .map-section {\n        padding: 25px 15px;\n    }\n\n    .map-container iframe {\n        height: 320px;\n    }\n}\n</style>\n\n    <!-- =====================================================\n         FAQ\n         ===================================================== -->\n\n    <section class=\"rd-faq\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-faq-grid\">\n\n                <div class=\"rd-faq-intro\">\n\n                    <div class=\"rd-section-label\">\n                        Frequently Asked Questions\n                    </div>\n\n                    <h2>\n                        Quick Answers\n                        About Long Distance Movers\n                    </h2>\n\n                    <p>\n                        Find answers to some of the common questions\n                        customers ask before planning a long-distance\n                        relocation from or to Red Deer.\n                    </p>\n\n                </div>\n\n\n                <div class=\"rd-faq-list\">\n\n                    <details open=\"\">\n\n                        <summary>\n                            Do you provide long-distance moving services in Red Deer?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            Yes. Galaxy Movers Calgary provides\n                            long-distance moving services and has a\n                            dedicated Red Deer service page. Customers\n                            can contact the company to discuss\n                            residential, commercial and longer-distance\n                            relocations.\n                        </div>\n\n                    </details>\n\n\n                    <details>\n\n                        <summary>\n                            Can Galaxy Movers move me from Red Deer to Calgary?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            Galaxy Movers Calgary provides long-distance\n                            moving services across Alberta. If you are\n                            planning a Red Deer-to-Calgary move, contact\n                            the team with your pickup address, destination,\n                            moving date and approximate move size for a quote.\n                        </div>\n\n                    </details>\n\n\n                    <details>\n\n                        <summary>\n                            Can you move me from Red Deer to Edmonton?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            Yes. Customers planning an Alberta long-distance\n                            relocation can contact Galaxy Movers Calgary\n                            about moves between Red Deer and Edmonton.\n                            Availability and pricing should be confirmed\n                            for your moving date.\n                        </div>\n\n                    </details>\n\n\n                    <details>\n\n                        <summary>\n                            Do you provide interprovincial moving from Red Deer?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            Galaxy Movers Calgary offers interprovincial\n                            and cross-country moving services. Contact\n                            the team with your destination so the route\n                            and specific moving requirements can be reviewed.\n                        </div>\n\n                    </details>\n\n\n                    <details>\n\n                        <summary>\n                            Are Galaxy Movers Calgary licensed and insured?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            Galaxy Movers Calgary states that it is\n                            licensed and insured and provides information\n                            about insurance and claims on its website.\n                            Customers should discuss specific coverage\n                            questions or high-value belongings with the\n                            company before moving day.\n                        </div>\n\n                    </details>\n\n\n                    <details>\n\n                        <summary>\n                            Can you pack my home before a long-distance move?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            Yes. Packing and unpacking are among the\n                            services offered by Galaxy Movers Calgary.\n                            You can discuss whether you need complete\n                            packing assistance or support with particular\n                            belongings while arranging your move.\n                        </div>\n\n                    </details>\n\n\n                    <details>\n\n                        <summary>\n                            Can you move an office or business long distance from Red Deer?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            Galaxy Movers Calgary provides business and\n                            commercial moving services in addition to\n                            residential moving. Speak with the team about\n                            your office equipment, furniture, destination\n                            and preferred moving schedule.\n                        </div>\n\n                    </details>\n\n\n                    <details>\n\n                        <summary>\n                            How much do long-distance movers in Red Deer charge?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            The cost depends on the route, volume of\n                            belongings, packing requirements, property\n                            access and services involved. Request a\n                            personalized quote using your actual pickup\n                            and delivery information.\n                        </div>\n\n                    </details>\n\n\n                    <details>\n\n                        <summary>\n                            How early should I book my Red Deer long-distance move?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            Booking early is a good idea once your moving\n                            date is reasonably certain, especially when\n                            your relocation needs to align with possession\n                            dates, lease deadlines or work commitments.\n                        </div>\n\n                    </details>\n\n\n                    <details>\n\n                        <summary>\n                            Can I get a free moving quote?\n                        </summary>\n\n                        <div class=\"rd-faq-answer\">\n                            Yes. Galaxy Movers Calgary provides an online\n                            quote request option. Include accurate\n                            information about the starting location,\n                            destination and size of your move.\n                        </div>\n\n                    </details>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROJECT GALLERY CAROUSEL\n         ===================================================== -->\n\n    <section class=\"rd-gallery\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-gallery-header\">\n\n                <div>\n\n                    <div class=\"rd-section-label\">\n                        Our Movers in Red Deer AB\n                    </div>\n\n                    <h2>\n                        Recent Project Gallery\n                    </h2>\n\n                </div>\n\n                <div class=\"rd-gallery-controls\">\n\n                    <button type=\"button\" class=\"rd-gallery-btn\" id=\"rdPrev\" aria-label=\"Previous image\">\n                        ←\n                    </button>\n\n                    <button type=\"button\" class=\"rd-gallery-btn\" id=\"rdNext\" aria-label=\"Next image\">\n                        →\n                    </button>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"rd-carousel\">\n\n                <div class=\"rd-carousel-track\" id=\"rdCarouselTrack\">\n\n                    <!-- IMAGE 1 -->\n                    <div class=\"rd-slide\">\n\n                        <div class=\"rd-slide-inner\">\n\n                            <img src=\"/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg\" alt=\"Local moving services in Red Deer\">\n\n                            <div class=\"rd-slide-overlay\">\n\n                                <span>\n                                    Project 01\n                                </span>\n\n                                <h3>\n                                    Local Moving Services\n                                </h3>\n\n                            </div>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- IMAGE 2 -->\n                    <div class=\"rd-slide\">\n\n                        <div class=\"rd-slide-inner\">\n\n                            <img src=\"/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg\" alt=\"Long distance movers in Red Deer\">\n\n                            <div class=\"rd-slide-overlay\">\n\n                                <span>\n                                    Project 02\n                                </span>\n\n                                <h3>\n                                    Long Distance Moving\n                                </h3>\n\n                            </div>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- IMAGE 3 -->\n                    <div class=\"rd-slide\">\n\n                        <div class=\"rd-slide-inner\">\n\n                            <img src=\"/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg\" alt=\"Movers working in Red Deer\">\n\n                            <div class=\"rd-slide-overlay\">\n\n                                <span>\n                                    Project 03\n                                </span>\n\n                                <h3>\n                                    Residential Relocation\n                                </h3>\n\n                            </div>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- IMAGE 4 -->\n                    <div class=\"rd-slide\">\n\n                        <div class=\"rd-slide-inner\">\n\n                            <img src=\"/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg\" alt=\"Moving company in Red Deer\">\n\n                            <div class=\"rd-slide-overlay\">\n\n                                <span>\n                                    Project 04\n                                </span>\n\n                                <h3>\n                                    Professional Moving Support\n                                </h3>\n\n                            </div>\n\n                        </div>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"rd-dots\">\n\n                <button type=\"button\" class=\"rd-dot active\" data-slide=\"0\" aria-label=\"Go to slide 1\"></button>\n\n                <button type=\"button\" class=\"rd-dot\" data-slide=\"1\" aria-label=\"Go to slide 2\"></button>\n\n                <button type=\"button\" class=\"rd-dot\" data-slide=\"2\" aria-label=\"Go to slide 3\"></button>\n\n                <button type=\"button\" class=\"rd-dot\" data-slide=\"3\" aria-label=\"Go to slide 4\"></button>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL CTA\n         ===================================================== -->\n\n    <section class=\"rd-final\">\n\n        <div class=\"rd-container\">\n\n            <div class=\"rd-final-grid\">\n\n                <div>\n\n                    <div class=\"rd-section-label\">\n                        Ready for Your Journey?\n                    </div>\n\n                    <h2>\n                        Your Stress-Free Move\n                        Starts With Galaxy\n                        Movers Calgary.\n                    </h2>\n\n                    <p>\n                        Tell us where you are moving from, where you are\n                        going and what you need transported. Our team can\n                        help you plan the practical side of your\n                        long-distance relocation.\n                    </p>\n\n                </div>\n\n\n                <div class=\"rd-final-action\">\n\n                    <a href=\"/contact-us/\" class=\"rd-btn\">\n                        Get Free Quote Now →\n                    </a>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg",
+      "localPath": "/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg",
+      "alt": "Residential long distance movers in Red Deer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg",
+      "localPath": "/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg",
+      "alt": "Apartment and condo movers in Red Deer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg",
+      "localPath": "/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg",
+      "alt": "House moving services in Red Deer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/long-distance-movers-in-red-deer/full-shot-people-logistic-center-1-1024x625.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/full-shot-people-logistic-center-1-1024x625.jpg",
+      "localPath": "/images/locations/long-distance-movers-in-red-deer/full-shot-people-logistic-center-1-1024x625.jpg",
+      "alt": "Commercial office moving services",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg",
+      "localPath": "/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg",
+      "alt": "Packing and unpacking services",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg",
+      "localPath": "/images/locations/long-distance-movers-in-red-deer/local-moving-services-red-deer-ab-03.jpg",
+      "alt": "Local moving services in Red Deer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg",
+      "localPath": "/images/locations/long-distance-movers-in-red-deer/long-distance-movers-red-deer-ab-04.jpg",
+      "alt": "Long distance movers in Red Deer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg",
+      "localPath": "/images/locations/long-distance-movers-in-red-deer/movers-red-deer-ab-01.jpg",
+      "alt": "Movers working in Red Deer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg",
+      "localPath": "/images/locations/long-distance-movers-in-red-deer/moving-company-red-deer-ab-05.jpg",
+      "alt": "Moving company in Red Deer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Get Free Quote →",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us →",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Get Free Quote →",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Request Your Quote →",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Get Free Quote Now →",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call 403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/location-long-distance-movers-in-red-deer.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/location-long-distance-movers-in-red-deer.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "src": "/js/location-long-distance-movers-in-red-deer.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/location-long-distance-movers-in-red-deer.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

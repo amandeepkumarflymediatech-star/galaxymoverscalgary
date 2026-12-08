@@ -1,0 +1,195 @@
+{
+  "route": "/insurance-and-policy-claims/",
+  "slug": "insurance-and-policy-claims",
+  "url": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Insurance & Policy Claim - Galaxy Movers",
+    "description": "Learn about moving insurance and claims with Galaxy Movers Calgary. Understand your coverage, how to file a claim, and what to do if your belongings are damaged",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Insurance & Policy Claim - Galaxy Movers",
+      "description": "Learn about moving insurance and claims with Galaxy Movers Calgary. Understand your coverage, how to file a claim, and what to do if your belongings are damaged",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Insurance & Policy Claim - Galaxy Movers",
+      "description": "Learn about moving insurance and claims with Galaxy Movers Calgary. Understand your coverage, how to file a claim, and what to do if your belongings are damaged",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"claims-page\">\n    <section class=\"claims-hero\">\n        <div class=\"home-container claims-hero__grid\">\n            <div class=\"claims-hero__content reveal\">\n                <h1>INSURANCE &amp;<br><span>POLICY CLAIMS</span></h1>\n                <p>If you are moving in the same city or interstate, then it is important for you to understand that your possessions are taken care in the right way. Other than this, you would need to have a backup plan as well in case of loss or damage.</p>\n            </div>\n            <div class=\"claims-hero__visual reveal reveal--delay\">\n                <div class=\"claims-hero__halo\" aria-hidden=\"true\"></div>\n                <img src=\"/images/general/safe-secure.png\" alt=\"Safe and secure moving protection\" width=\"1024\" height=\"1024\">\n            </div>\n        </div>\n    </section>\n\n    <section class=\"claims-intro home-section\">\n        <div class=\"home-container claims-intro__grid\">\n            <div class=\"claims-intro__visual reveal\">\n                <div class=\"claims-intro__image\">\n                    <img src=\"/images/general/mover-with-furniture.png\" alt=\"Galaxy Movers Calgary professional handling furniture\" width=\"1024\" height=\"1024\" loading=\"lazy\">\n                </div>\n            </div>\n            <div class=\"claims-intro__copy reveal reveal--delay\">\n                <p>Most of the moving process would go smooth but there can be times when accidents can take place. Galaxy Movers Calgary would be responsible for all the goods under their possession. Also, we are completely insured and licensed which means that you would compensate in case the item is damaged or lost.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"claims-process\">\n        <div class=\"home-container\">\n            <div class=\"claims-process__heading reveal\">\n                <h2>How a claim can be <span>filed?</span></h2>\n                <p>Filing for the claim with Galaxy Movers Calgary is quite easy and all you would have to do is follow the hassle free and simple process that is mentioned below: –</p>\n            </div>\n            <div class=\"claims-steps\">\n                <article class=\"claims-step reveal\">\n                    <div class=\"claims-step__number\">01</div>\n                    <div>\n                        <h3>Written Details about the damage</h3>\n                        <p>You need to present the detail regarding the damage in written about the items that are missing or got damaged during the process of moving.</p>\n                    </div>\n                </article>\n                <article class=\"claims-step reveal reveal--delay\">\n                    <div class=\"claims-step__number\">02</div>\n                    <div>\n                        <h3>Provide all the necessary details</h3>\n                        <p>You need to provide all the necessary details such as relevant documents, photos as well as description about all the damage that has taken place.</p>\n                    </div>\n                </article>\n                <article class=\"claims-step reveal\">\n                    <div class=\"claims-step__number\">03</div>\n                    <div>\n                        <h3>Review and Resolution</h3>\n                        <p>Once we receive all the information regarding the damage, then our team of expert would review the claim. Once that is done, then we would replace or pay you for the damages or missing items.</p>\n                    </div>\n                </article>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"claims-guidance home-section\">\n        <div class=\"home-container claims-guidance__grid\">\n            <div class=\"claims-guidance__content reveal\">\n                <p>Further, it is recommended that you insure all the items before starting the process of moving. Also, let us know in advance regarding any items that needs extra care or are fragile. In this way, we would handle it lot more carefully.</p>\n            </div>\n            <div class=\"claims-guidance__visual reveal reveal--delay\">\n                <img src=\"/images/general/professional-movers.png\" alt=\"Professional movers ready to handle your belongings\" width=\"1024\" height=\"1024\" loading=\"lazy\">\n                <span aria-hidden=\"true\">↗</span>\n            </div>\n        </div>\n    </section>\n</main>",
+  "category": "core"
+}

@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-carstairs-ab/",
+  "slug": "movers-in-carstairs-ab",
+  "url": "https://galaxymoverscalgary.ca/movers-in-carstairs-ab/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Movers in Carstairs | Local & Commercial Moving Company",
+    "description": "Professional movers in Carstairs AB for houses, apartments, businesses and long distance relocations. Request dependable moving service at competitive rates.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-carstairs-ab/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-carstairs-ab/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Movers in Carstairs | Local & Commercial Moving Company",
+      "description": "Professional movers in Carstairs AB for houses, apartments, businesses and long distance relocations. Request dependable moving service at competitive rates.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Movers in Carstairs | Local & Commercial Moving Company",
+      "description": "Professional movers in Carstairs AB for houses, apartments, businesses and long distance relocations. Request dependable moving service at competitive rates.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-carstairs-ab.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-carstairs-ab.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"cs-page\">\n\n\n<!-- =======================================================\n     01. HERO TITLE\n======================================================= -->\n\n<section class=\"cs-hero\">\n\n    <div class=\"cs-container\">\n\n        <div class=\"cs-hero-content\">\n\n            <div class=\"cs-hero-label\">\n                Professional Moving Services\n            </div>\n\n            <h1>\n                Movers in Carstairs AB\n            </h1>\n\n            <div class=\"cs-hero-line\"></div>\n\n        </div>\n\n    </div>\n\n</section>\n\n\n<!-- =======================================================\n     02. INTRODUCTION\n======================================================= -->\n\n<section class=\"cs-intro\">\n\n    <div class=\"cs-container\">\n\n        <div class=\"cs-intro-grid\">\n\n\n            <div class=\"cs-intro-main\">\n\n                <div class=\"cs-eyebrow\">\n                    Carstairs Moving Experts\n                </div>\n\n                <h2 class=\"cs-title\">\n                    Local and Long-Distance\n                    <span>Movers in Carstairs AB</span>\n                </h2>\n\n                <p>\n                    Looking for dependable local and long-distance movers in Carstairs AB?\n                    Galaxy\n                    <a href=\"/\">\n                        Movers Calgary\n                    </a>\n                    provides professional moving services designed to help residential\n                    and commercial customers relocate safely and efficiently.\n                </p>\n\n                <p>\n                    Carstairs continues to grow as more families and businesses move to\n                    the area for its community atmosphere and convenient Alberta location.\n                    Our experienced movers provide organized relocation support tailored\n                    to each customer’s needs.\n                </p>\n\n            </div>\n\n\n            <div class=\"cs-intro-side\">\n\n                <div class=\"cs-contact-card\">\n\n                    <small>\n                        Ready To Move?\n                    </small>\n\n                    <h3>\n                        Make Your Carstairs Move Simple And Organized.\n                    </h3>\n\n                    <p>\n                        Get professional support for residential and commercial relocation.\n                    </p>\n\n                    <a class=\"cs-btn\" href=\"/contact-us/\">\n                        Contact Us\n                    </a>\n\n                </div>\n\n            </div>\n\n\n        </div>\n\n    </div>\n\n</section>\n\n\n<!-- =======================================================\n     03. MOVING SERVICES\n======================================================= -->\n\n<section class=\"cs-section cs-light\">\n\n    <div class=\"cs-container\">\n\n        <div class=\"cs-services-head\">\n\n            <div class=\"cs-eyebrow\">\n                Moving Services\n            </div>\n\n            <h2 class=\"cs-title\">\n                Our Moving Services\n                <span>in Carstairs</span>\n            </h2>\n\n        </div>\n\n\n        <div class=\"cs-services-grid\">\n\n\n            <ul class=\"cs-service-list\">\n\n                <li>\n                    Residential relocation\n                </li>\n\n                <li>\n                    Commercial moving\n                </li>\n\n                <li>\n                    Apartment moving\n                </li>\n\n                <li>\n                    Office moving\n                </li>\n\n                <li>\n                    Packing and unpacking\n                </li>\n\n                <li>\n                    Furniture transportation\n                </li>\n\n                <li>\n                    Long-distance moving\n                </li>\n\n            </ul>\n\n\n            <div class=\"cs-service-description\">\n\n                <h3>\n                    We Provide Organized Moving Support\n                </h3>\n\n                <p>\n                    Our team carefully handles furniture, electronics, appliances,\n                    office equipment, and fragile belongings using organized\n                    transportation methods.\n                </p>\n\n                <a href=\"/movers-in-carstairs-ab/#\">\n                    Request a free quote →\n                </a>\n\n            </div>\n\n\n        </div>\n\n    </div>\n\n</section>\n\n\n<!-- =======================================================\n     04. RELIABLE MOVING PROFESSIONALS\n======================================================= -->\n\n<section class=\"cs-section\">\n\n    <div class=\"cs-container\">\n\n        <div class=\"cs-reliable-grid\">\n\n\n            <div class=\"cs-image-wrap\">\n\n                <img src=\"/images/locations/movers-in-carstairs-ab/front-view-delivery-men-job-concept-1-1024x576.jpg\" alt=\"Movers in Carstairs AB loading boxes into a van\" loading=\"lazy\">\n\n            </div>\n\n\n            <div>\n\n                <div class=\"cs-eyebrow\">\n                    Reliable Moving Professionals\n                </div>\n\n                <h2 class=\"cs-title\">\n                    Professional Support For A\n                    <span>Smoother Move</span>\n                </h2>\n\n                <p class=\"cs-text\">\n                    At Galaxy Movers Calgary, we focus on delivering dependable moving\n                    services backed by professionalism and customer-focused support.\n                </p>\n\n                <ul class=\"cs-reliable-list\">\n\n                    <li>\n                        Experienced movers\n                    </li>\n\n                    <li>\n                        Transparent pricing\n                    </li>\n\n                    <li>\n                        Safe transportation methods\n                    </li>\n\n                    <li>\n                        Flexible moving schedules\n                    </li>\n\n                    <li>\n                        Reliable customer service\n                    </li>\n\n                </ul>\n\n            </div>\n\n\n        </div>\n\n    </div>\n\n</section>\n\n\n<!-- =======================================================\n     05. LOCAL & LONG DISTANCE\n======================================================= -->\n\n<section class=\"cs-section cs-relocation\">\n\n    <div class=\"cs-container\">\n\n        <div class=\"cs-relocation-grid\">\n\n\n            <div>\n\n                <div class=\"cs-eyebrow\">\n                    Relocation Support\n                </div>\n\n                <h2 class=\"cs-title\">\n                    Stress-Free Local &amp;\n                    <span>Long-Distance Relocation</span>\n                </h2>\n\n                <p class=\"cs-text\">\n                    Whether you are moving locally within Carstairs or planning a\n                    long-distance relocation, our movers are committed to making your\n                    move easier and more organized.\n                </p>\n\n                <p class=\"cs-text\">\n                    We provide careful packing, efficient loading, secure transportation,\n                    and dependable unloading support to help ensure a smooth relocation\n                    experience.\n                </p>\n\n            </div>\n\n\n            <div class=\"cs-relocation-box\">\n\n                <h3>\n                    A More Organized Moving Process\n                </h3>\n\n                <ul class=\"cs-relocation-points\">\n\n                    <li>\n                        Careful packing and preparation\n                    </li>\n\n                    <li>\n                        Efficient loading and unloading\n                    </li>\n\n                    <li>\n                        Secure transportation\n                    </li>\n\n                    <li>\n                        Residential and commercial support\n                    </li>\n\n                </ul>\n\n            </div>\n\n\n        </div>\n\n    </div>\n\n</section>\n\n\n<!-- =======================================================\n     06. CONTACT TODAY\n======================================================= -->\n\n<section class=\"cs-contact-strip\">\n\n    <div class=\"cs-container\">\n\n        <div class=\"cs-contact-strip-inner\">\n\n            <h2>\n                Contact Us Today For\n                <span>Carstairs Moving Services</span>\n            </h2>\n\n            <a class=\"cs-btn\" href=\"/contact-us/\">\n                Contact Us\n            </a>\n\n        </div>\n\n    </div>\n\n</section>\n\n\n<!-- =======================================================\n     07. PROJECTS\n======================================================= -->\n\n<section class=\"cs-section cs-projects\">\n\n    <div class=\"cs-container\">\n\n        <div class=\"cs-project-head\">\n\n            <div class=\"cs-eyebrow\">\n                Recent Moving Work\n            </div>\n\n            <h2 class=\"cs-title\">\n                House Moving Work Across\n                <span>Carstairs</span>\n            </h2>\n\n        </div>\n\n\n        <div class=\"cs-carousel\" id=\"csCarousel\">\n\n            <div class=\"cs-slides\" id=\"csSlides\">\n\n\n                <div class=\"cs-slide\">\n\n                    <img src=\"/images/locations/movers-in-carstairs-ab/professional-movers-carstairs-ab-04.jpg\" alt=\"Moving truck parked in front of modern Calgary homes on a rainy day\" loading=\"lazy\">\n\n                </div>\n\n\n                <div class=\"cs-slide\">\n\n                    <img src=\"/images/locations/movers-in-carstairs-ab/residential-moving-carstairs-ab-03.jpg\" alt=\"Professional movers handling a mattress during a Calgary move\" loading=\"lazy\">\n\n                </div>\n\n\n                <div class=\"cs-slide\">\n\n                    <img src=\"/images/locations/movers-in-carstairs-ab/house-movers-carstairs-ab-01.jpg\" alt=\"Galaxy Movers Calgary team member carrying items outside a house\" loading=\"lazy\">\n\n                </div>\n\n\n                <div class=\"cs-slide\">\n\n                    <img src=\"/images/locations/movers-in-carstairs-ab/local-moving-services-carstairs-ab-02.jpg\" alt=\"Moving truck with packed boxes and furniture for Calgary relocation\" loading=\"lazy\">\n\n                </div>\n\n\n            </div>\n\n\n            <button class=\"cs-arrow cs-prev\" id=\"csPrev\" type=\"button\" aria-label=\"Previous image\">\n                ❮\n            </button>\n\n\n            <button class=\"cs-arrow cs-next\" id=\"csNext\" type=\"button\" aria-label=\"Next image\">\n                ❯\n            </button>\n\n        </div>\n\n\n        <div class=\"cs-dots\">\n\n            <button class=\"cs-dot active\" type=\"button\" aria-label=\"Go to slide 1\">\n            </button>\n\n            <button class=\"cs-dot\" type=\"button\" aria-label=\"Go to slide 2\">\n            </button>\n\n            <button class=\"cs-dot\" type=\"button\" aria-label=\"Go to slide 3\">\n            </button>\n\n            <button class=\"cs-dot\" type=\"button\" aria-label=\"Go to slide 4\">\n            </button>\n\n        </div>\n\n\n        <div class=\"cs-project-btn\">\n\n            <a class=\"cs-btn\" href=\"/contact-us/\">\n                Contact Us\n            </a>\n\n        </div>\n\n    </div>\n\n</section>\n\n\n<!-- =======================================================\n     08. FINAL CTA\n======================================================= -->\n\n<section class=\"cs-final\">\n\n    <div class=\"cs-container\">\n\n        <div class=\"cs-final-inner\">\n\n            <h2>\n                Your Stress-Free Move Starts With\n                <span>Galaxy Movers Calgary</span>\n            </h2>\n\n            <a class=\"cs-btn\" href=\"/contact-us/\">\n                Get Free Quote Now\n            </a>\n\n        </div>\n\n    </div>\n\n</section>\n\n\n</div>",
+  "category": "location"
+}

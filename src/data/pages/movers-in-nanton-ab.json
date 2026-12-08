@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-nanton-ab/",
+  "slug": "movers-in-nanton-ab",
+  "url": "https://galaxymoverscalgary.ca/movers-in-nanton-ab/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Nanton | Reliable Commercial & Residential Movers",
+    "description": "Galaxy Movers provides reliable movers in Nanton AB for home, commercial and long distance relocations with efficient service and competitive pricing.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-nanton-ab/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-nanton-ab/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Nanton | Reliable Commercial & Residential Movers",
+      "description": "Galaxy Movers provides reliable movers in Nanton AB for home, commercial and long distance relocations with efficient service and competitive pricing.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Nanton | Reliable Commercial & Residential Movers",
+      "description": "Galaxy Movers provides reliable movers in Nanton AB for home, commercial and long distance relocations with efficient service and competitive pricing.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-nanton-ab.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-nanton-ab.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"nanton-page\">\n\n  <!-- HERO -->\n  <section class=\"nanton-hero\">\n    <div class=\"nanton-container\">\n\n      <div class=\"nanton-hero-content\">\n\n        <div class=\"nanton-eyebrow\">\n          Movers in Nanton AB\n        </div>\n\n        <h1>\n          Local and Long-Distance Movers in Nanton AB\n        </h1>\n\n        <p>\n          Reliable moving support for residential and commercial relocations in Nanton and beyond. From careful packing to safe transportation, our professional team helps make your move organized, secure, and stress-free.\n        </p>\n\n        <div class=\"nanton-buttons\">\n\n          <a class=\"nanton-btn nanton-btn-primary\" href=\"/contact-us/\">\n            Contact Us\n          </a>\n\n          <a class=\"nanton-btn nanton-btn-outline\" href=\"/movers-in-nanton-ab/#\">\n            Get Free Quote\n          </a>\n\n        </div>\n\n      </div>\n\n    </div>\n  </section>\n\n\n  <!-- INTRO -->\n  <section class=\"nanton-intro\">\n    <div class=\"nanton-container\">\n\n      <div class=\"nanton-intro-grid\">\n\n        <div>\n\n          <div class=\"nanton-kicker\">\n            Moving Made Simple\n          </div>\n\n          <h2>\n            Dependable Moving Support For Every Move\n          </h2>\n\n        </div>\n\n        <div class=\"nanton-intro-copy\">\n\n          <p>\n            Moving can be stressful when you have to manage packing, transportation, loading, and unloading on your own. Our professional movers provide reliable support for local and long-distance relocations in Nanton.\n          </p>\n\n          <p>\n            Whether you are moving a home, apartment, office, or commercial space, our team focuses on careful handling and organized transportation while keeping your belongings protected throughout the process.\n          </p>\n\n        </div>\n\n      </div>\n\n    </div>\n  </section>\n\n\n  <!-- SERVICES -->\n  <section class=\"nanton-services\">\n    <div class=\"nanton-container\">\n\n      <div class=\"nanton-section-head\">\n\n        <div class=\"nanton-kicker\">\n          Our Services\n        </div>\n\n        <h2>\n          Moving Services Available in Nanton\n        </h2>\n\n        <p>\n          Choose professional moving assistance based on the size, distance, and requirements of your relocation.\n        </p>\n\n      </div>\n\n\n      <div class=\"nanton-service-grid\">\n\n        <div class=\"nanton-service\">\n          <div class=\"nanton-service-number\">01</div>\n          <h3>Residential Moving</h3>\n        </div>\n\n        <div class=\"nanton-service\">\n          <div class=\"nanton-service-number\">02</div>\n          <h3>Commercial Relocation</h3>\n        </div>\n\n        <div class=\"nanton-service\">\n          <div class=\"nanton-service-number\">03</div>\n          <h3>Apartment Moving</h3>\n        </div>\n\n        <div class=\"nanton-service\">\n          <div class=\"nanton-service-number\">04</div>\n          <h3>Office Moving</h3>\n        </div>\n\n        <div class=\"nanton-service\">\n          <div class=\"nanton-service-number\">05</div>\n          <h3>Packing Services</h3>\n        </div>\n\n        <div class=\"nanton-service\">\n          <div class=\"nanton-service-number\">06</div>\n          <h3>Furniture Assembly &amp; Disassembly</h3>\n        </div>\n\n        <div class=\"nanton-service\">\n          <div class=\"nanton-service-number\">07</div>\n          <h3>Long-Distance Transportation</h3>\n        </div>\n\n        <div class=\"nanton-service\">\n          <div class=\"nanton-service-number\">08</div>\n          <h3>Careful Loading &amp; Unloading</h3>\n        </div>\n\n      </div>\n\n    </div>\n  </section>\n\n\n  <!-- TRUST -->\n  <section class=\"nanton-trust\">\n    <div class=\"nanton-container\">\n\n      <div class=\"nanton-trust-grid\">\n\n        <div class=\"nanton-trust-image\"></div>\n\n        <div class=\"nanton-trust-content\">\n\n          <div class=\"nanton-kicker\">\n            Why Choose Us\n          </div>\n\n          <h2>\n            Professional Moving Support You Can Depend On\n          </h2>\n\n          <p>\n            Our moving team focuses on organized planning, safe handling, reliable transportation, and clear communication throughout your relocation.\n          </p>\n\n          <ul class=\"nanton-check-list\">\n\n            <li>Professional moving crews</li>\n            <li>Transparent pricing</li>\n            <li>Safe handling techniques</li>\n            <li>Reliable transportation</li>\n            <li>Flexible scheduling</li>\n\n          </ul>\n\n        </div>\n\n      </div>\n\n    </div>\n  </section>\n\n\n  <!-- QUOTE -->\n  <section class=\"nanton-quote\">\n\n    <div class=\"nanton-container\">\n\n      <div class=\"nanton-quote-inner\">\n\n        <div>\n\n          <h2>\n            Ready To Plan Your Move?\n          </h2>\n\n          <p>\n            Request a free quote and discuss your moving requirements with our team.\n          </p>\n\n        </div>\n\n        <a class=\"nanton-btn nanton-btn-primary\" href=\"/movers-in-nanton-ab/#\">\n          Request Free Quote\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- LOCAL / LONG DISTANCE -->\n  <section class=\"nanton-relocation\">\n\n    <div class=\"nanton-container\">\n\n      <div class=\"nanton-relocation-grid\">\n\n        <div>\n\n          <div class=\"nanton-kicker\">\n            Local &amp; Long Distance\n          </div>\n\n          <h2>\n            Stress-Free Local &amp; Long-Distance Moving\n          </h2>\n\n          <p>\n            Every move requires proper organization, from loading your belongings to ensuring they reach the destination safely.\n          </p>\n\n          <p>\n            Our team uses professional equipment and organized loading techniques to help make residential and commercial relocations more efficient and secure.\n          </p>\n\n          <a class=\"nanton-btn\" style=\"background:#C71111;color:#fff!important;margin-top:10px;\" href=\"/contact-us/\">\n            Contact Galaxy Movers Calgary\n          </a>\n\n        </div>\n\n        <div class=\"nanton-relocation-image\"></div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- CONTACT -->\n  <section class=\"nanton-contact\">\n\n    <div class=\"nanton-container\">\n\n      <div class=\"nanton-contact-box\">\n\n        <div>\n\n          <h2>\n            Contact Galaxy Movers Calgary\n          </h2>\n\n          <p>\n            Let our experienced moving team help you organize your next relocation in Nanton. Get in touch with us to discuss your moving needs.\n          </p>\n\n        </div>\n\n        <a class=\"nanton-btn nanton-btn-primary\" href=\"/contact-us/\">\n          Contact Us\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- PROJECTS -->\n  <section class=\"nanton-projects\">\n\n    <div class=\"nanton-container\">\n\n      <div class=\"nanton-section-head\">\n\n        <div>\n\n          <div class=\"nanton-kicker\">\n            Recent Work\n          </div>\n\n          <h2>\n            House Moving Projects Completed in Nanton\n          </h2>\n\n        </div>\n\n        <div class=\"nanton-slider-controls\">\n\n          <button class=\"nanton-arrow nanton-prev\" type=\"button\" aria-label=\"Previous project\">\n            ←\n          </button>\n\n          <button class=\"nanton-arrow nanton-next\" type=\"button\" aria-label=\"Next project\">\n            →\n          </button>\n\n        </div>\n\n      </div>\n\n\n      <div class=\"nanton-slider\">\n\n        <div class=\"nanton-track\">\n\n          <div class=\"nanton-slide\">\n\n            <img src=\"/images/locations/movers-in-nanton-ab/local-movers-nanton-ab-02.jpg\" alt=\"Local movers in Nanton AB\" loading=\"lazy\">\n\n            <div class=\"nanton-slide-caption\">\n\n              <span>\n                Local Moving Services\n              </span>\n\n              <small>\n                01 / 04\n              </small>\n\n            </div>\n\n          </div>\n\n\n          <div class=\"nanton-slide\">\n\n            <img src=\"/images/locations/movers-in-nanton-ab/moving-company-nanton-ab-05-scaled.jpg\" alt=\"Moving company in Nanton AB\" loading=\"lazy\">\n\n            <div class=\"nanton-slide-caption\">\n\n              <span>\n                Professional Moving Support\n              </span>\n\n              <small>\n                02 / 04\n              </small>\n\n            </div>\n\n          </div>\n\n\n          <div class=\"nanton-slide\">\n\n            <img src=\"/images/locations/movers-in-nanton-ab/professional-movers-nanton-ab-04.jpg\" alt=\"Professional movers in Nanton AB\" loading=\"lazy\">\n\n            <div class=\"nanton-slide-caption\">\n\n              <span>\n                Professional Movers\n              </span>\n\n              <small>\n                03 / 04\n              </small>\n\n            </div>\n\n          </div>\n\n\n          <div class=\"nanton-slide\">\n\n            <img src=\"/images/locations/movers-in-nanton-ab/residential-moving-nanton-ab-03.jpg\" alt=\"Residential moving in Nanton AB\" loading=\"lazy\">\n\n            <div class=\"nanton-slide-caption\">\n\n              <span>\n                Residential Moving\n              </span>\n\n              <small>\n                04 / 04\n              </small>\n\n            </div>\n\n          </div>\n\n        </div>\n\n      </div>\n\n\n      <div class=\"nanton-dots\">\n\n        <button class=\"nanton-dot active\" type=\"button\" aria-label=\"Go to project 1\"></button>\n\n        <button class=\"nanton-dot\" type=\"button\" aria-label=\"Go to project 2\"></button>\n\n        <button class=\"nanton-dot\" type=\"button\" aria-label=\"Go to project 3\"></button>\n\n        <button class=\"nanton-dot\" type=\"button\" aria-label=\"Go to project 4\"></button>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- FINAL CTA -->\n  <section class=\"nanton-final\">\n\n    <div class=\"nanton-container\">\n\n      <div class=\"nanton-final-inner\">\n\n        <h2>\n          Your Stress-Free Move Starts With Galaxy Movers Calgary\n        </h2>\n\n        <p>\n          Make your next move easier with professional support, careful handling, and reliable transportation.\n        </p>\n\n        <a class=\"nanton-btn nanton-btn-primary\" href=\"/contact-us/\">\n          Get Free Quote Now\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n</div>",
+  "category": "location"
+}

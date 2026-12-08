@@ -1,0 +1,199 @@
+{
+  "route": "/cross-country-moving/",
+  "slug": "cross-country-moving",
+  "url": "https://galaxymoverscalgary.ca/cross-country-moving/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Cross Country Moving Service Calgary | Expert Movers Alberta",
+    "description": "Need trusted cross country moving service in Calgary? Galaxy Movers offers expert, efficient, and stress-free moving services across Canada at reliable rates.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/cross-country-moving/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Cross Country Moving Service Calgary | Expert Movers Alberta",
+      "description": "Need trusted cross country moving service in Calgary? Galaxy Movers offers expert, efficient, and stress-free moving services across Canada at reliable rates.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Cross Country Moving Service Calgary | Expert Movers Alberta",
+      "description": "Need trusted cross country moving service in Calgary? Galaxy Movers offers expert, efficient, and stress-free moving services across Canada at reliable rates.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/cross-country-moving.css"
+  ],
+  "pageJs": [
+    "/js/cross-country-moving.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"cross-country-page\">\n    <section class=\"factory-hero\">\n        <img src=\"/images/services/long-distance-moving-photo.webp\" alt=\"Cross country moving services in Calgary\">\n        <div class=\"factory-hero-overlay\"></div>\n        <div class=\"factory-container factory-hero-content\">\n            <div class=\"factory-hero-inner\">\n                <div class=\"factory-hero-label\"><span></span>Nationwide Long Distance Movers</div>\n                <h1>Affordable Cross Country <span>Movers Calgary</span></h1>\n                <p>Reliable and safe cross country moving services with nationwide coverage and professional handling of your personal belongings.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"factory-intro\">\n        <div class=\"factory-container\">\n            <div class=\"factory-intro-heading\">\n                <div class=\"factory-label\">Cross Country Moving Services</div>\n                <h2 class=\"factory-heading\">Best Cross Country Moving services in Calgary</h2>\n            </div>\n            <div class=\"factory-intro-content\">\n                <div class=\"factory-highlight\">\n                    It is seen that cross country moving needs a lot of resources, planning and time. Further, it can be difficult to find cross country moving services in Calgary who can perhaps handle all the personal items with a lot of care. So, when you hire Galaxy Movers Calgary for our services, then you can be rest assured that all your expensive and fragile items will arrive in a proper condition in which it was packed.\n                </div>\n                <p>We at Galaxy Movers Calgary have been providing reliable and safe services to our customers for a long span of time without putting stress into your life. Other than this, we provide coverage nationwide and have years of experience under our belt in terms of providing cross country moving services in Calgary.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"factory-services\">\n        <div class=\"factory-container\">\n            <div class=\"factory-section-top\">\n                <div>\n                    <div class=\"factory-label\">Our Moving Services</div>\n                    <h2 class=\"factory-heading\">Our Cross Country Moving Services in Calgary includes:</h2>\n                </div>\n                <p class=\"factory-section-description\">Comprehensive end-to-end solutions for long-distance relocations, from packing and loading to unloading and unpacking at your destination.</p>\n            </div>\n            <div class=\"factory-service-grid\">\n                <article class=\"factory-service\">\n                    <div class=\"factory-service-number\">01</div>\n                    <h3>Packing</h3>\n                    <p>By availing our packing services, you would be getting assistance and supplies when it comes to packing such that the workload can be reduced.</p>\n                </article>\n                <article class=\"factory-service\">\n                    <div class=\"factory-service-number\">02</div>\n                    <h3>Loading</h3>\n                    <p>We load all your items and make sure that all your belongings are secure and you won’t be moving or shifting on the trip.</p>\n                </article>\n                <article class=\"factory-service\">\n                    <div class=\"factory-service-number\">03</div>\n                    <h3>Moving</h3>\n                    <p>You would have a worry free moving experience with us while we would be providing safe and reliable services to you.</p>\n                </article>\n                <article class=\"factory-service\">\n                    <div class=\"factory-service-number\">04</div>\n                    <h3>Unloading</h3>\n                    <p>You can avoid back strain as well as any other kind of physical injuries as we would be unloading the items for you.</p>\n                </article>\n                <article class=\"factory-service\">\n                    <div class=\"factory-service-number\">05</div>\n                    <h3>Unpacking</h3>\n                    <p>We would unpack the items for you once it reaches your destination.</p>\n                </article>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"factory-process\">\n        <div class=\"factory-container factory-process-grid\">\n            <div>\n                <div class=\"factory-label\">Customizable Services</div>\n                <h2 class=\"factory-heading\">Customizable Cross Country Moving Services in Calgary</h2>\n                <p class=\"factory-process-description\">Once you opt for cross country moving services in Calgary, then you can be rest assured that you would be getting expert guidance and care from us. So, contact us today to know more about our customizable packages and a wide range of services that we offer.</p>\n                <div class=\"factory-steps\">\n                    <div class=\"factory-step\"><span aria-hidden=\"true\">✓</span>Expert Guidance</div>\n                    <div class=\"factory-step\"><span aria-hidden=\"true\">✓</span>Professional Care</div>\n                    <div class=\"factory-step\"><span aria-hidden=\"true\">✓</span>Customizable Packages</div>\n                    <div class=\"factory-step\"><span aria-hidden=\"true\">✓</span>Nationwide Coverage</div>\n                </div>\n            </div>\n            <div class=\"factory-process-box\">\n                <small>Cross Country Moving</small>\n                <h3>Reliable support for your long-distance move.</h3>\n                <p>Galaxy Movers Calgary provides reliable and safe cross country moving services with experienced handling, planning and support throughout the relocation process.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"factory-cta\">\n        <div class=\"factory-container\">\n            <div class=\"factory-cta-inner\">\n                <div>\n                    <h2>Need Cross Country Moving Services in Calgary?</h2>\n                    <p>Contact Galaxy Movers Calgary today to know more about our customizable packages and wide range of cross country moving services.</p>\n                </div>\n                <a href=\"/contact-us/\">Get a Moving Quote <span aria-hidden=\"true\">→</span></a>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"factory-showcase\">\n        <div class=\"factory-container\">\n            <div class=\"factory-showcase-top\">\n                <div>\n                    <div class=\"factory-label\">Portfolio &amp; Showcase</div>\n                    <h2 class=\"factory-heading\">Recent Cross Country Moving Work Showcase</h2>\n                    <p>By Trusted Moving Company in Calgary, AB</p>\n                </div>\n                <div class=\"factory-controls\">\n                    <button type=\"button\" id=\"factoryPrev\" aria-label=\"Previous showcase image\">←</button>\n                    <button type=\"button\" id=\"factoryNext\" aria-label=\"Next showcase image\">→</button>\n                </div>\n            </div>\n            <div class=\"factory-carousel\" aria-live=\"polite\">\n                <article class=\"factory-slide active\">\n                    <img src=\"/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg\" alt=\"Calgary cross country moving work\">\n                    <div class=\"factory-slide-overlay\"></div>\n                    <div class=\"factory-slide-content\">\n                        <span class=\"factory-slide-tag\">Long Distance</span>\n                        <h3>Nationwide Household Relocation</h3>\n                        <p>Safe and secure long-distance transportation from Calgary across provinces.</p>\n                    </div>\n                </article>\n                <article class=\"factory-slide\">\n                    <img src=\"/images/gallery/15-Calgary-movers-work-3.jpeg\" alt=\"Professional packing and securing in Calgary\">\n                    <div class=\"factory-slide-overlay\"></div>\n                    <div class=\"factory-slide-content\">\n                        <span class=\"factory-slide-tag\">Safe Transit</span>\n                        <h3>Professional Packing &amp; Securing</h3>\n                        <p>Carefully packed fragile and expensive items arriving safely at destination.</p>\n                    </div>\n                </article>\n                <article class=\"factory-slide\">\n                    <img src=\"/images/gallery/14-galaxy-movers-work-3.jpeg\" alt=\"Tailored moving solutions in Calgary\">\n                    <div class=\"factory-slide-overlay\"></div>\n                    <div class=\"factory-slide-content\">\n                        <span class=\"factory-slide-tag\">Custom Plan</span>\n                        <h3>Tailored Moving Solutions</h3>\n                        <p>Customizable packages to meet specific cross country timelines and needs.</p>\n                    </div>\n                </article>\n                <article class=\"factory-slide\">\n                    <img src=\"/images/gallery/13-Calgary-galaxy-movers-work-1-scaled.jpeg\" alt=\"Expert loading and unloading in Calgary\">\n                    <div class=\"factory-slide-overlay\"></div>\n                    <div class=\"factory-slide-content\">\n                        <span class=\"factory-slide-tag\">Heavy Lifting</span>\n                        <h3>Expert Loading &amp; Unloading</h3>\n                        <p>Preventing injury and fatigue with dedicated loading and unloading crews.</p>\n                    </div>\n                </article>\n                <article class=\"factory-slide\">\n                    <img src=\"/images/gallery/03-Calgary-movers-work-4.jpeg\" alt=\"Complete unpacking and setup in Calgary\">\n                    <div class=\"factory-slide-overlay\"></div>\n                    <div class=\"factory-slide-content\">\n                        <span class=\"factory-slide-tag\">Full Service</span>\n                        <h3>Complete Unpacking &amp; Setup</h3>\n                        <p>Helping you settle in swiftly without the burden of stress or strain.</p>\n                    </div>\n                </article>\n            </div>\n            <div class=\"factory-dots\" aria-label=\"Showcase slides\">\n                <button type=\"button\" class=\"factory-dot active\" data-slide=\"0\" aria-label=\"Showcase slide 1\"></button>\n                <button type=\"button\" class=\"factory-dot\" data-slide=\"1\" aria-label=\"Showcase slide 2\"></button>\n                <button type=\"button\" class=\"factory-dot\" data-slide=\"2\" aria-label=\"Showcase slide 3\"></button>\n                <button type=\"button\" class=\"factory-dot\" data-slide=\"3\" aria-label=\"Showcase slide 4\"></button>\n                <button type=\"button\" class=\"factory-dot\" data-slide=\"4\" aria-label=\"Showcase slide 5\"></button>\n            </div>\n        </div>\n    </section>\n</main>",
+  "category": "long-distance"
+}

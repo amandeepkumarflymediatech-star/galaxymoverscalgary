@@ -1,0 +1,254 @@
+{
+  "route": "/floor-plan-before-moving-how-doorway-stairwell-measurements-help-in-quick-moves/",
+  "slug": "floor-plan-before-moving-how-doorway-stairwell-measurements-help-in-quick-moves",
+  "url": "https://galaxymoverscalgary.ca/floor-plan-before-moving-how-doorway-stairwell-measurements-help-in-quick-moves/",
+  "lastmod": "2026-11-26",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Floor Plan Before Moving: How Doorway & Stairwell Measurements Help in Quick Moves",
+    "description": "Learn how measuring furniture, doorways, stairwells and room dimensions before moving can reduce delays, prevent damage and simplify furniture placement.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/floor-plan-before-moving-how-doorway-stairwell-measurements-help-in-quick-moves/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/floor-plan-before-moving-how-doorway-stairwell-measurements-help-in-quick-moves/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Floor Plan Before Moving: How Doorway & Stairwell Measurements Help in Quick Moves",
+      "description": "Learn how measuring furniture, doorways, stairwells and room dimensions before moving can reduce delays, prevent damage and simplify furniture placement.",
+      "image": "https://galaxymoverscalgary.ca/images/uploads/blog/4da8d2ee35a83607377b32c059e38435.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Floor Plan Before Moving: How Doorway & Stairwell Measurements Help in Quick Moves",
+      "description": "Learn how measuring furniture, doorways, stairwells and room dimensions before moving can reduce delays, prevent damage and simplify furniture placement.",
+      "image": "https://galaxymoverscalgary.ca/images/uploads/blog/4da8d2ee35a83607377b32c059e38435.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "headline": "Blog post title",
+            "author": {
+              "@type": "Organization",
+              "name": "Galaxy Movers Calgary"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Galaxy Movers Calgary"
+            },
+            "datePublished": "2026-11-11",
+            "description": "",
+            "image": ""
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How to measure the awkward furniture before the moving process?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can start measuring the awkward furniture in terms of its width and length, along with measuring the walls, hallways and entry points, providing an accurate idea regarding the furniture placement."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which tools do I need to gather to start with furniture measuring in my room?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can start by gathering a tape measure, painter’s tape, a pencil and a piece of paper to take accurate furniture dimensions for a room."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can I measure the sofa before moving?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Make sure to take the correct dimensions of the sofa and compare them with the dimensions of hallways and entry points to prevent it from falling down or getting stuck in between."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the simple way of writing down the furniture dimensions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The simple way to write down the furniture dimensions is width x Depth X height; thus, it looks like 34\"W x 30\"D x 34\"H, giving you a precise idea of the exact dimensions."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"blog-page blog-post-page\">\n    <article class=\"blog-post\">\n        <header class=\"blog-post__header\">\n            <div class=\"home-container\">\n                <a class=\"blog-post__back\" href=\"/blog/\">← Back to blog</a>\n                <p class=\"blog-post__label\">Practical moving guide</p>\n                <div class=\"blog-card__meta\">\n                    <span>Moving tips</span>\n                    <span>5 min read</span>\n                </div>\n                <h1>Floor Plan Before Moving: How Doorway &amp; Stairwell Measurements Help in Quick Moves</h1>\n                <p class=\"blog-post__excerpt\">Learn how measuring furniture, doorways, stairwells and room dimensions before moving can reduce delays, prevent damage and simplify furniture placement.</p>            </div>\n        </header>\n        <div class=\"blog-post__layout home-container\">\n            <div class=\"blog-post__main\">\n                <img class=\"blog-post__featured-image\" src=\"/images/uploads/blog/4da8d2ee35a83607377b32c059e38435.png\" alt=\"Floor Plan Before Moving: How Doorway &amp; Stairwell Measurements Help in Quick Moves\">                <div class=\"blog-rich-content\"><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Whenever you plan to relocate, whether it's beyond the city or within the city, calling in </span><span style=\"color: rgb(17, 85, 204); background-color: transparent;\">professional</span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">s and taking their help with packing and loading can solve all your moving hurdles. However, there’s one major point that you might be missing out on, which can make your move faster and smoother. It's about making a floor plan, including </span><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">measuring </strong><strong style=\"color: rgb(17, 85, 204); background-color: transparent;\">furniture</strong><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\"> before moving</strong><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">, so that heavy and bulky belongings can move smoothly through the doors. Also, the doorways and staircases are measured before the move with the purpose of allowing the smooth transition of heavier furniture through them.&nbsp;</span></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Measuring furniture or doorways might look boring and time-consuming, but it holds plenty of benefits. Moving heavy furniture without a floor plan can result in higher labor costs, stuck furniture and more manual effort, which can altogether add up to delayed moves.&nbsp;</span></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Welcome to this blog post, where you’ll be introduced to the benefits of choosing furniture measuring before actually making a move, in terms of speeding up the moving process, along with the right ways to follow it.&nbsp;</span></p><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">An expert's advice: Considering the accurate dimensions of your furniture against the new space is crucial to protect your walls and belongings. This can give an appropriate idea regarding </strong><strong style=\"color: rgb(17, 85, 204); background-color: transparent;\"><u><a href=\"https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/\" rel=\"noopener noreferrer\" target=\"_blank\">placing the furniture</a></u></strong><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\"> by making it enter through hallways and entry points.</strong></p><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">First, understand how the pre-move floor plan is taken.&nbsp;</strong></p><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Start measuring your new space</strong><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">.</span></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">The successful house relocation begins with the correct measuring of the furniture and new space, where you’ll be settling down in the future.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Make sure to remember each room's dimensions appropriately in order to prevent your belongings from falling down and getting scratched by the edges.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">When you accurately gather the furniture or new space dimensions, moving in can become quite easy and simple.</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Make points of dimensions or sketch it out.</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">You can make a separate notebook of the dimensions you keep measuring, including corners and windows.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">You can prefer both ways; label the furniture or the floor to make it precise before furniture placement.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Also, sketching out the dimensions with the right measurements can make it simpler for you.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Keep in mind the blockage of natural light by the furniture; thus, take the right measurements.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Take the measurements accordingly so that the furniture won't create any tight spaces.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Writing down the window size is also important to place beds and sofas accurately.</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Keep measuring the elevator and entry points.</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Passing the furniture through the staircase and doorways is common; therefore, take accurate measurements of them.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Entry points must be measured appropriately to let the furniture easily pass during the moving day.</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">Keep furniture dimensions &amp; locate them room-by-room</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">After being done with the floor and new space measurements, come to the furniture measuring process.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Follow the important steps, including measuring the width and length of each piece of furniture before placing it.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Before actually placing them down, make sure that the furniture dimensions are mentioned in your notebook.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">The bedrooms, sofas, and other large furniture need to be measured to make them pass through the entry pathways of the rooms.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">The armchairs and any other furniture that gets stuck while passing through the room entry pathways must be measured beforehand.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Most importantly, you can start unloading your major large furniture first, such as bedrooms or sofas, to make them adjust in your new home according to the dimensions already marked.&nbsp;</span></li></ol><p><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\">The expert movers' advice: Preferring pre-move floor plans can result in seamless and smooth transitions!</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Creating and following a pre-move floor plan can help prevent large and heavy furniture from being wedged out.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Also, with the right room dimensions, you can get an accurate idea of which furniture would be placed in the designated room, allowing you to sell or donate the ones that would only cost you more labor.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Your walls and belongings remain protected, as moving without a floor plan results in gouged drywall and scuffed paint.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">With the already created moving plan, there’s no need to move hither and thither; instead, you can simply place the furniture in the room, providing a relaxing and comfortable environment.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">Most importantly, a structured pre-move floor plan can speed up the entire moving process, letting you move in and settle down in your new place in no time.&nbsp;</span></li></ol><p><strong style=\"color: rgb(17, 85, 204); background-color: transparent;\"><u><a href=\"https://galaxymoverscalgary.ca/\" rel=\"noopener noreferrer\" target=\"_blank\">Galaxy Movers Calgary</a></u></strong><strong style=\"color: rgb(14, 16, 26); background-color: transparent;\"> – Your Trustworthy Moving Partner in Canada</strong></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">No doubt, you can prepare your pre-move floor plan on your own as well; however, a professional touch is something else, with the appropriate guidance from our experts. Jagminder Bhangu, our mover, has successfully handled local, </span><span style=\"color: rgb(17, 85, 204); background-color: transparent;\">long-distance</span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">, and other types of relocation processes, and we can show you how gentle hands with a smart approach can make it super easy.&nbsp;</span></p><p><span style=\"color: rgb(14, 16, 26); background-color: transparent;\">You can simply </span><span style=\"color: rgb(17, 85, 204); background-color: transparent;\">contact us</span><span style=\"color: rgb(14, 16, 26); background-color: transparent;\"> at 403-618-9052 or visit our office at 396 Cornerstone Passage NE, Calgary, AB T3N1G1, Canada to get your moving quotes and begin your moving journey. We also provide our moving services across Alberta, including High River, Chestermere, Okotoks, Red Deer and many more, helping thousands of people relocate to their designated areas. </span></p><p><br></p></div>\n                                    <section class=\"blog-post__faqs\">\n                        <h2>Frequently Asked Questions</h2>\n                                                                                    <details>\n                                    <summary>How to measure the awkward furniture before the moving process?</summary>\n                                    <p>You can start measuring the awkward furniture in terms of its width and length, along with measuring the walls, hallways and entry points, providing an accurate idea regarding the furniture placement.</p>\n                                </details>\n                                                                                                                <details>\n                                    <summary>Which tools do I need to gather to start with furniture measuring in my room?</summary>\n                                    <p>You can start by gathering a tape measure, painter’s tape, a pencil and a piece of paper to take accurate furniture dimensions for a room.</p>\n                                </details>\n                                                                                                                <details>\n                                    <summary>How can I measure the sofa before moving?</summary>\n                                    <p>Make sure to take the correct dimensions of the sofa and compare them with the dimensions of hallways and entry points to prevent it from falling down or getting stuck in between.</p>\n                                </details>\n                                                                                                                <details>\n                                    <summary>What is the simple way of writing down the furniture dimensions?</summary>\n                                    <p>The simple way to write down the furniture dimensions is width x Depth X height; thus, it looks like 34\"W x 30\"D x 34\"H, giving you a precise idea of the exact dimensions.</p>\n                                </details>\n                                                                        </section>\n                                                                    <section class=\"blog-related\">\n                        <h2>Related Articles</h2>\n                        <div class=\"blog-related__grid\">\n                                                            <a class=\"blog-related__card\" href=\"/moving-insurance-in-canada-released-value-replacement-coverage-and-what-to-ask-y/\">\n                                                                            <img src=\"/images/uploads/blog/9f42c6cbaccaac6880a79afc105d078b.png\" alt=\"Moving Insurance in Canada: Released Value, Replacement Coverage and What to Ask Your Mover\" loading=\"lazy\">\n                                                                        <span>Moving Insurance in Canada: Released Value, Replacement Coverage and What to Ask Your Mover</span>\n                                </a>\n                                                            <a class=\"blog-related__card\" href=\"/dealing-with-move-in-dates-delayed-how-temporary-storage-offers-a-quick-solution/\">\n                                                                            <img src=\"/images/uploads/blog/9e68888604bf9766937ca44b526f9084.png\" alt=\"Dealing With Move-In Dates Delayed? How Temporary Storage Offers a Quick Solution\" loading=\"lazy\">\n                                                                        <span>Dealing With Move-In Dates Delayed? How Temporary Storage Offers a Quick Solution</span>\n                                </a>\n                                                            <a class=\"blog-related__card\" href=\"/need-movers-asap-how-to-find-last-minute-movers-in-calgary/\">\n                                                                            <img src=\"/images/uploads/blog/1dec616671a2005e4cfb6fd0886a362e.jpg\" alt=\"Need Movers ASAP? How to Find Last-Minute Movers in Calgary\" loading=\"lazy\">\n                                                                        <span>Need Movers ASAP? How to Find Last-Minute Movers in Calgary</span>\n                                </a>\n                                                    </div>\n                    </section>\n                            </div>\n            <aside class=\"blog-post__aside\">\n                <div class=\"blog-post__aside-card\">\n                    <span class=\"eyebrow\">Planning a move?</span>\n                    <h2>Talk with a local moving team.</h2>\n                    <p>Tell us what you are moving and we will help you plan the next step.</p>\n                    <a href=\"/contact-us/\" class=\"blog-post__aside-link\">Request a free quote <span aria-hidden=\"true\">↗</span></a>\n                    <a href=\"tel:4036189052\" class=\"blog-post__aside-phone\">403-618-9052</a>\n                </div>\n            </aside>\n        </div>\n    </article>\n</main>",
+  "category": "blog-post"
+}

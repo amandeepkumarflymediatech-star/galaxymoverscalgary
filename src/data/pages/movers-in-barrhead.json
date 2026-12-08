@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-barrhead/",
+  "slug": "movers-in-barrhead",
+  "url": "https://galaxymoverscalgary.ca/movers-in-barrhead/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Movers in Barrhead AB | Residential & Commercial Movers",
+    "description": "Book movers in Barrhead for residential, office and commercial moving. Long distance moving services are also available throughout Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-barrhead/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-barrhead/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Movers in Barrhead AB | Residential & Commercial Movers",
+      "description": "Book movers in Barrhead for residential, office and commercial moving. Long distance moving services are also available throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Movers in Barrhead AB | Residential & Commercial Movers",
+      "description": "Book movers in Barrhead for residential, office and commercial moving. Long distance moving services are also available throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-barrhead.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-barrhead.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"barrhead-page\">\n\n    <!-- =====================================================\n         HERO\n    ====================================================== -->\n\n    <section class=\"bh-hero\">\n\n        <div class=\"bh-hero-inner\">\n\n            <div class=\"bh-hero-copy\">\n\n                <div class=\"bh-hero-tag\">\n                    Barrhead Moving Specialists\n                </div>\n\n                <h1>\n                    Movers\n                    <span>in Barrhead</span>\n                </h1>\n\n                <p class=\"bh-hero-intro\">\n                    Moving to a new home, apartment or business location\n                    can bring plenty of challenges. Professional movers\n                    can simplify the process by taking care of packing,\n                    loading, transportation and unloading while keeping\n                    your belongings protected throughout the move.\n                </p>\n\n                <div class=\"bh-hero-buttons\">\n\n                    <a href=\"/contact-us/\" class=\"bh-btn-red\">\n                        Contact Us\n                    </a>\n\n                    <a href=\"#barrhead-services\" class=\"bh-btn-outline\">\n                        Explore Services\n                    </a>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"bh-hero-visual\">\n\n                <img src=\"/images/locations/movers-in-barrhead/local-moving-services-barrhead-ab-02-2-scaled.jpg\" alt=\"Professional movers in Barrhead\">\n\n                <div class=\"bh-hero-number\">\n                    <strong>01</strong>\n                    <span>\n                        Move With Care\n                    </span>\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         RED INTRO STRIP\n    ====================================================== -->\n\n    <section class=\"bh-intro-strip\">\n\n        <div class=\"bh-intro-strip-inner\">\n\n            <strong>\n                Experience Stress-Free\n                And Affordable Moving\n            </strong>\n\n            <p>\n                From the initial packing and loading process to\n                transportation and final unloading, professional\n                moving support can help make your Barrhead relocation\n                more organized, convenient and secure.\n            </p>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         ABOUT\n    ====================================================== -->\n\n    <section class=\"bh-section\">\n\n        <div class=\"bh-container\">\n\n            <div class=\"bh-about-grid\">\n\n                <div class=\"bh-section-label\">\n\n                    <div class=\"small\">\n                        01 / Residential Moving\n                    </div>\n\n                    <h2>\n                        Make Your House Relocation Trouble-Free.\n                    </h2>\n\n                </div>\n\n\n                <div class=\"bh-about-content\">\n\n                    <p>\n                        Our professional residential moving services can\n                        simplify the house relocation process by managing\n                        the major logistics involved in your move.\n                    </p>\n\n                    <p>\n                        Household moves often involve delicate belongings,\n                        expensive furniture and personal possessions that\n                        require careful handling. Our professional team can\n                        use suitable, high-quality packing materials to\n                        provide additional protection during transportation.\n                    </p>\n\n                    <p>\n                        From loading your belongings to unloading them at\n                        your destination, our residential movers coordinate\n                        the moving process to help reduce interruptions and\n                        make your transition smoother.\n                    </p>\n\n                    <p>\n                        Whether you are relocating your family, moving\n                        between apartments or shifting into a new house,\n                        proper planning and careful handling can make a\n                        significant difference to your moving experience.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         RESIDENTIAL / COMMERCIAL\n    ====================================================== -->\n\n    <section class=\"bh-section bh-move-section\" id=\"barrhead-services\">\n\n        <div class=\"bh-container\">\n\n            <div class=\"bh-section-heading\">\n\n                <div class=\"eyebrow\">\n                    Moving Services\n                </div>\n\n                <h2>\n                    From Homes To Businesses, We Move It.\n                </h2>\n\n                <p>\n                    Every relocation has different requirements. Residential\n                    and commercial moves require careful preparation,\n                    appropriate equipment and a coordinated approach.\n                </p>\n\n            </div>\n\n\n            <div class=\"bh-move-grid\">\n\n                <!-- RESIDENTIAL -->\n\n                <div class=\"bh-move-card\">\n\n                    <img src=\"/images/locations/movers-in-barrhead/happy-young-couple-new-house-moving-boxes-stacked-cardboard-boxes-rental-apartment-1-1024x683.jpg\" alt=\"Residential moving in Barrhead\">\n\n                    <div class=\"bh-move-content\">\n\n                        <div class=\"bh-move-number\">\n                            01 / RESIDENTIAL\n                        </div>\n\n                        <h3>\n                            A Smoother Start To Your New Home.\n                        </h3>\n\n                        <p>\n                            Careful packing, loading, transportation and\n                            unloading can help protect household belongings\n                            while making your family relocation easier to\n                            manage.\n                        </p>\n\n                    </div>\n\n                </div>\n\n\n                <!-- COMMERCIAL -->\n\n                <div class=\"bh-move-card\">\n\n                    <img src=\"/images/locations/movers-in-barrhead/woman-holding-cardboard-box-with-plants-1-1024x683.jpg\" alt=\"Commercial moving support in Barrhead\">\n\n                    <div class=\"bh-move-content\">\n\n                        <div class=\"bh-move-number\">\n                            02 / COMMERCIAL\n                        </div>\n\n                        <h3>\n                            Keep Your Business Moving Forward.\n                        </h3>\n\n                        <p>\n                            Offices, warehouses and commercial spaces require\n                            organized relocation planning to help minimize\n                            downtime and protect furniture, equipment, files\n                            and other business assets.\n                        </p>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         COMMERCIAL DETAIL\n    ====================================================== -->\n\n    <section class=\"bh-section\">\n\n        <div class=\"bh-container\">\n\n            <div class=\"bh-about-grid\">\n\n                <div class=\"bh-section-label\">\n\n                    <div class=\"small\">\n                        02 / Commercial Moving\n                    </div>\n\n                    <h2>\n                        Business Moving Without Unnecessary Downtime.\n                    </h2>\n\n                </div>\n\n\n                <div class=\"bh-about-content\">\n\n                    <p>\n                        Relocating a business requires careful planning to\n                        maintain productivity and reduce unnecessary\n                        interruptions. Professional commercial movers can\n                        help coordinate the movement of offices, warehouses\n                        and other commercial facilities.\n                    </p>\n\n                    <p>\n                        Our team can assist with moving office furniture,\n                        files, equipment and fragile materials while using\n                        appropriate moving equipment and protective\n                        techniques.\n                    </p>\n\n                    <p>\n                        Time is an important part of every business\n                        relocation. Our team can coordinate the moving\n                        schedule around your requirements to help minimize\n                        disruption during the transition.\n                    </p>\n\n                    <p>\n                        Commercial environments often contain valuable\n                        assets. Experienced moving teams can use specialized\n                        tools and appropriate handling methods to help keep\n                        those belongings protected during transportation.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         LOCAL / LONG DISTANCE\n    ====================================================== -->\n\n    <section class=\"bh-section bh-distance\">\n\n        <div class=\"bh-container\">\n\n            <div class=\"bh-distance-head\">\n\n                <h2>\n                    Local Or Long Distance.\n                    One Organized Move.\n                </h2>\n\n                <p>\n                    Whether you are moving nearby or relocating much farther\n                    away, proper planning, transportation and delivery\n                    coordination are important parts of a successful move.\n                </p>\n\n            </div>\n\n\n            <div class=\"bh-distance-grid\">\n\n                <div class=\"bh-distance-card\">\n\n                    <div class=\"num\">\n                        01 / LOCAL\n                    </div>\n\n                    <h3>\n                        Local Moving Services\n                    </h3>\n\n                    <p>\n                        Local moves still require detailed preparation.\n                        Our team can help coordinate packing, loading,\n                        transportation and unloading according to your\n                        moving requirements.\n                    </p>\n\n                    <div class=\"bh-distance-list\">\n\n                        <div>\n                            <span>✓</span>\n                            Planned packing\n                        </div>\n\n                        <div>\n                            <span>✓</span>\n                            Organized loading\n                        </div>\n\n                        <div>\n                            <span>✓</span>\n                            Secure transportation\n                        </div>\n\n                        <div>\n                            <span>✓</span>\n                            Careful unloading\n                        </div>\n\n                    </div>\n\n                </div>\n\n\n                <div class=\"bh-distance-card\">\n\n                    <div class=\"num\">\n                        02 / LONG DISTANCE\n                    </div>\n\n                    <h3>\n                        Long-Distance Moving Services\n                    </h3>\n\n                    <p>\n                        Longer relocations require additional attention to\n                        route planning, transportation and delivery timing.\n                        Our team can help organize these details around your\n                        move.\n                    </p>\n\n                    <div class=\"bh-distance-list\">\n\n                        <div>\n                            <span>✓</span>\n                            Detailed moving planning\n                        </div>\n\n                        <div>\n                            <span>✓</span>\n                            Transportation coordination\n                        </div>\n\n                        <div>\n                            <span>✓</span>\n                            Tracking and updates\n                        </div>\n\n                        <div>\n                            <span>✓</span>\n                            Scheduled delivery support\n                        </div>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         WHY CHOOSE US\n    ====================================================== -->\n\n    <section class=\"bh-section bh-why\">\n\n        <div class=\"bh-container\">\n\n            <div class=\"bh-why-grid\">\n\n                <div class=\"bh-why-intro\">\n\n                    <div class=\"eyebrow\">\n                        Why Choose Us?\n                    </div>\n\n                    <h2>\n                        Experience Makes The Difference.\n                    </h2>\n\n                    <p>\n                        Our trained team understands the challenges involved\n                        in different types of moves and uses appropriate\n                        equipment and handling techniques to help protect\n                        your belongings.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bh-benefits\">\n\n                    <div class=\"bh-benefit\">\n\n                        <div class=\"number\">\n                            01 / CARE\n                        </div>\n\n                        <h3>\n                            Careful Handling\n                        </h3>\n\n                        <p>\n                            From delicate belongings to heavy furniture,\n                            items can be handled with appropriate care\n                            throughout the moving process.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"bh-benefit\">\n\n                        <div class=\"number\">\n                            02 / EQUIPMENT\n                        </div>\n\n                        <h3>\n                            Proper Equipment\n                        </h3>\n\n                        <p>\n                            Suitable moving and protective equipment can\n                            help make loading, transportation and unloading\n                            more organized.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"bh-benefit\">\n\n                        <div class=\"number\">\n                            03 / TIME\n                        </div>\n\n                        <h3>\n                            Efficient Planning\n                        </h3>\n\n                        <p>\n                            Organized planning helps reduce unnecessary\n                            delays and allows you to focus on other parts\n                            of your relocation.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"bh-benefit\">\n\n                        <div class=\"number\">\n                            04 / EXPERIENCE\n                        </div>\n\n                        <h3>\n                            Trained Team\n                        </h3>\n\n                        <p>\n                            Experienced movers understand how to approach\n                            different residential and commercial moving\n                            requirements.\n                        </p>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CONCLUSION\n    ====================================================== -->\n\n    <section class=\"bh-section\">\n\n        <div class=\"bh-container\">\n\n            <div class=\"bh-about-grid\">\n\n                <div class=\"bh-section-label\">\n\n                    <div class=\"small\">\n                        03 / Our Approach\n                    </div>\n\n                    <h2>\n                        Your Belongings. Our Responsibility.\n                    </h2>\n\n                </div>\n\n\n                <div class=\"bh-about-content\">\n\n                    <p>\n                        A successful relocation requires more than simply\n                        transporting belongings from one location to another.\n                        Proper packing, organized loading, suitable equipment\n                        and careful transportation all contribute to a\n                        smoother moving experience.\n                    </p>\n\n                    <p>\n                        Our trained team has the knowledge and equipment to\n                        handle different types of moves, from delicate\n                        household belongings to heavy furniture and\n                        commercial equipment.\n                    </p>\n\n                    <p>\n                        If you are planning a residential or commercial move\n                        in Barrhead, Galaxy Movers Calgary can help you\n                        organize the process. Our expert, Jagminder Bhangu,\n                        focuses on providing a safe and professional moving\n                        experience so you can remain focused on the next\n                        chapter of your relocation.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FAQ\n    ====================================================== -->\n\n    <section class=\"bh-section bh-faq\">\n\n        <div class=\"bh-container\">\n\n            <div class=\"bh-faq-grid\">\n\n                <div class=\"bh-faq-title\">\n\n                    <h2>\n                        Questions Before You Move?\n                    </h2>\n\n                    <p>\n                        Here are answers to some common questions about\n                        packing, residential and commercial relocation,\n                        and long-distance moving.\n                    </p>\n\n                </div>\n\n\n                <div class=\"bh-faq-list\">\n\n                    <details class=\"bh-faq-item\">\n\n                        <summary>\n                            How can you provide professional packing services?\n                        </summary>\n\n                        <div class=\"bh-faq-answer\">\n                            Our team can pack your belongings using suitable,\n                            high-quality packing materials and careful\n                            techniques, helping save time and provide\n                            additional protection during the move.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"bh-faq-item\">\n\n                        <summary>\n                            How will you handle both residential and commercial moving services?\n                        </summary>\n\n                        <div class=\"bh-faq-answer\">\n                            We have trained and experienced moving teams that\n                            can assist with both residential and commercial\n                            relocations, including homes, apartments, offices\n                            and other business spaces.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"bh-faq-item\">\n\n                        <summary>\n                            Which area do you cover for long-distance moving?\n                        </summary>\n\n                        <div class=\"bh-faq-answer\">\n                            We provide long-distance moving support across\n                            cities and provinces and can discuss your\n                            specific destination and moving requirements\n                            with you.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"bh-faq-item\">\n\n                        <summary>\n                            Are you able to offer relocation services for business outside of business hours?\n                        </summary>\n\n                        <div class=\"bh-faq-answer\">\n                            Yes. Our team can coordinate with you according\n                            to your business requirements and discuss a\n                            flexible schedule, including moves outside\n                            regular office hours.\n                        </div>\n\n                    </details>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROJECTS CAROUSEL\n    ====================================================== -->\n\n    <section class=\"bh-section bh-projects\">\n\n        <div class=\"bh-container\">\n\n            <div class=\"bh-project-heading\">\n\n                <h2>\n                    Professional Moving Work In Barrhead.\n                </h2>\n\n                <p>\n                    Explore real moving activity in Barrhead and see how\n                    our team combines proper equipment, careful handling\n                    and practical experience on moving day.\n                </p>\n\n            </div>\n\n\n            <div class=\"bh-carousel\">\n\n                <div class=\"bh-carousel-track\" id=\"bhCarouselTrack\">\n\n                    <!-- IMAGE 1 -->\n\n                    <div class=\"bh-carousel-slide\">\n\n                        <img src=\"/images/locations/movers-in-barrhead/local-moving-services-barrhead-ab-02-2-scaled.jpg\" alt=\"Galaxy Movers team loading furniture in Barrhead\">\n\n                        <div class=\"bh-slide-content\">\n\n                            <span>\n                                Project 01\n                            </span>\n\n                            <h3>\n                                Local Moving Services\n                            </h3>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- IMAGE 2 -->\n\n                    <div class=\"bh-carousel-slide\">\n\n                        <img src=\"/images/locations/movers-in-barrhead/moving-company-barrhead-ab-05-2-scaled.jpg\" alt=\"Moving company project in Barrhead\">\n\n                        <div class=\"bh-slide-content\">\n\n                            <span>\n                                Project 02\n                            </span>\n\n                            <h3>\n                                Professional Moving Support\n                            </h3>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- IMAGE 3 -->\n\n                    <div class=\"bh-carousel-slide\">\n\n                        <img src=\"/images/locations/movers-in-barrhead/professional-movers-barrhead-ab-01-1-scaled.jpg\" alt=\"Professional movers working in Barrhead\">\n\n                        <div class=\"bh-slide-content\">\n\n                            <span>\n                                Project 03\n                            </span>\n\n                            <h3>\n                                Professional Movers\n                            </h3>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- IMAGE 4 -->\n\n                    <div class=\"bh-carousel-slide\">\n\n                        <img src=\"/images/locations/movers-in-barrhead/furniture-moving-barrhead-ab-04-2-scaled.jpg\" alt=\"Furniture moving project in Barrhead\">\n\n                        <div class=\"bh-slide-content\">\n\n                            <span>\n                                Project 04\n                            </span>\n\n                            <h3>\n                                Furniture Moving Services\n                            </h3>\n\n                        </div>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"bh-carousel-controls\">\n\n                <div class=\"bh-carousel-dots\">\n\n                    <div class=\"bh-dot active\" data-slide=\"0\"></div>\n\n                    <div class=\"bh-dot\" data-slide=\"1\"></div>\n\n                    <div class=\"bh-dot\" data-slide=\"2\"></div>\n\n                    <div class=\"bh-dot\" data-slide=\"3\"></div>\n\n                </div>\n\n\n                <div class=\"bh-carousel-buttons\">\n\n                    <button type=\"button\" class=\"bh-carousel-btn\" id=\"bhPrev\" aria-label=\"Previous project\">\n                        ←\n                    </button>\n\n                    <button type=\"button\" class=\"bh-carousel-btn\" id=\"bhNext\" aria-label=\"Next project\">\n                        →\n                    </button>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL CTA\n    ====================================================== -->\n\n    <section class=\"bh-cta\">\n\n        <div class=\"bh-cta-inner\">\n\n            <div class=\"eyebrow\">\n                Ready To Move?\n            </div>\n\n            <h2>\n                Your Stress-Free Move Starts With Galaxy Movers Calgary\n            </h2>\n\n            <p>\n                Make your Barrhead relocation more organized and convenient\n                with professional moving support from planning through\n                transportation and unloading.\n            </p>\n\n            <a href=\"/contact-us/\" class=\"bh-btn-red\">\n                Get Free Quote Now\n            </a>\n\n        </div>\n\n    </section>\n\n</div>",
+  "category": "location"
+}

@@ -1,0 +1,1207 @@
+{
+  "url": "https://galaxymoverscalgary.ca/movers-in-bonnyville/",
+  "finalUrl": "https://galaxymoverscalgary.ca/movers-in-bonnyville/",
+  "route": "/movers-in-bonnyville/",
+  "slug": "movers-in-bonnyville",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Movers in Bonnyville AB | Trusted Long Distance Movers",
+    "description": "Looking for movers in Bonnyville? Choose experienced residential, commercial and long distance movers for efficient relocations throughout Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-bonnyville/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-bonnyville/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Movers in Bonnyville AB | Trusted Long Distance Movers",
+      "description": "Looking for movers in Bonnyville? Choose experienced residential, commercial and long distance movers for efficient relocations throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Movers in Bonnyville AB | Trusted Long Distance Movers",
+      "description": "Looking for movers in Bonnyville? Choose experienced residential, commercial and long distance movers for efficient relocations throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Movers in Bonnyville",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "A smoother way to move in Bonnyville",
+      "id": null,
+      "className": "gm-section-title"
+    },
+    {
+      "tag": "h2",
+      "text": "Moving support built around your requirements",
+      "id": null,
+      "className": "gm-section-title"
+    },
+    {
+      "tag": "h3",
+      "text": "House Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Apartment & Condo Moves",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Commercial Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Long-Distance Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Heavy & Speciality Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Senior Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Experience a smooth booking process",
+      "id": null,
+      "className": "gm-section-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Initial Inquiry",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Confirm Booking",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Meet Your Movers",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Sit Back & Enjoy",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Moving should feel organised, not overwhelming.",
+      "id": null,
+      "className": "gm-section-title"
+    },
+    {
+      "tag": "h3",
+      "text": "On-Time Service",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Clear Communication",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Wide Range of Services",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Reliable Support",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Questions about your move?",
+      "id": null,
+      "className": "gm-section-title"
+    },
+    {
+      "tag": "h2",
+      "text": "Bonnyville moving projects",
+      "id": null,
+      "className": "gm-section-title"
+    },
+    {
+      "tag": "h3",
+      "text": "Furniture Protection",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Professional Moving Team",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h3",
+      "text": "House Moving Services",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Your stress-free move starts with Galaxy Movers Calgary.",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Home\nAbout Us\nAbout Us\nAbout UsLocationsOur WorkBlogLicenseTestimonialsInsurance and Policy Claims\nResidential\nResidential\nHouse RemovalStorage ServicesManpower OnlyAppliances MovingPiano MovingSeniors MovingStudent MovingPackaging MaterialsJunk RemovalAntique and Art MovingFurniture TransportationCondo and Apartment Moving\nBusiness Moving\nBusiness Moving\nCommercial MovingBusiness Factory MovingOffice RelocationsOffice Furniture MovingWhite Gloves Service For B2BTransportation of ItemsIT and Computer Equipment MovingSchool Moving and Public Areas MovingInstallation and Removal of Furniture\nLong Distance\nLong Distance\nEmployee RelocationCross Country MovingInterprovincial MovingLong Distance Moving and Packing\nContact Us\nGet a Free Quote\nMenu\nHome\nAbout Us\nAbout Us\nLocations\nOur Work\nBlog\nLicense\nTestimonials\nInsurance and Policy Claims\nResidential\nHouse Removal\nStorage Services\nManpower Only\nAppliances Moving\nPiano Moving\nSeniors Moving\nStudent Moving\nPackaging Materials\nJunk Removal\nAntique and Art Moving\nFurniture Transportation\nCondo and Apartment Moving\nBusiness Moving\nCommercial Moving\nBusiness Factory Moving\nOffice Relocations\nOffice Furniture Moving\nWhite Gloves Service For B2B\nTransportation of Items\nIT and Computer Equipment Moving\nSchool Moving and Public Areas Moving\nInstallation and Removal of Furniture\nLong Distance\nEmployee Relocation\nCross Country Moving\nInterprovincial Moving\nLong Distance Moving and Packing\nContact Us\nGet a Free Quote\nProfessional Moving Services\nMovers in Bonnyville\nMake your next move easier with a professional moving team\nequipped to handle residential, commercial, local and\nlong-distance relocations with care.\nGet Free Quote\nExplore Our Services\nLocal & Long Distance\nMoving solutions for different relocation needs.\nResidential & Commercial\nSupport for homes, offices, condos and businesses.\nProfessional Moving Team\nTrained movers and suitable equipment for your move.\n01\nA structured approach to making your move easier.\nAbout Galaxy Movers Calgary\nA smoother way to move in Bonnyville\nPlan your local or long-distance move with\nGalaxy Movers Calgary\nand experience a more organised relocation process.\nOur team provides moving support for residential and\ncommercial clients while helping with the different\nstages of relocation.\nFrom packing and transporting belongings to\ndisassembling, installations and unpacking, our\nexperienced team works to make your moving day more\nconvenient. We use suitable packing equipment,\ntransportation vehicles and structured processes to\nhelp protect your belongings throughout the move.\nHouse Moves\nApartment & Condo Moves\nOffice Moves\nLong-Distance Moves\nHeavy Equipment Moving\nSenior Moving\nMoving Services\nMoving support built around your requirements\nWhether you're moving a home, office or specialised\nequipment, our services can be adapted to the requirements\nof your relocation.\n01 / HOME\nHouse Moving\nProfessional assistance for relocating household\nbelongings safely and efficiently.\n02 / RESIDENTIAL\nApartment & Condo Moves\nMoving support designed for apartments, condos and\nother residential spaces.\n03 / BUSINESS\nCommercial Moving\nHelp businesses relocate office furniture, equipment\nand other workplace items.\n04 / DISTANCE\nLong-Distance Moving\nOrganised transportation and moving assistance for\nrelocations beyond your local area.\n05 / SPECIALITY\nHeavy & Speciality Moving\nSupport for moving heavy, fragile or complex items\nthat require additional care.\n06 / SUPPORT\nSenior Moving\nConvenient moving assistance designed to reduce the\nphysical workload during relocation.\nHow It Works\nExperience a smooth booking process\nFrom your first inquiry to the final stage of your move,\nour team works around a structured process to keep\neverything organised.\n01\nInitial Inquiry\nDiscuss your moving requirements with our team.\nWe understand your needs, prepare a suitable schedule\nand provide information about the expected services.\n02\nConfirm Booking\nOnce the schedule and quote have been reviewed,\nyou can confirm your moving service and receive\nthe relevant booking details.\n03\nMeet Your Movers\nOn moving day, the team arrives with the required\nequipment and packing materials to begin the planned\nrelocation process.\n04\nSit Back & Enjoy\nLet the moving team handle the heavy work while you\ndirect the placement of your belongings and focus on\nsettling into your new space.\nWhy Galaxy Movers\nMoving should feel organised, not overwhelming.\nRelocation involves many details, from planning and\npacking to transportation and unpacking. Our team\nfocuses on keeping each stage organised while\nmaintaining communication with our clients.\n01\nOn-Time Service\nWe respect your schedule and work according to\nthe agreed moving timeline.\n02\nClear Communication\nStay informed throughout the different stages\nof your relocation.\n03\nWide Range of Services\nFrom furniture removal to installations and\nunpacking, multiple services are available.\n04\nReliable Support\nOur team is available to support clients through\nthe moving process.\nFAQs\nQuestions about your move?\nHere are answers to some common questions about\nprofessional moving services in Bonnyville.\nWhat happens when the professional movers cancel?\nWhenever the professional movers cancel, your\ndown payment is secure. It can be refunded, or\nthe moving service can be rescheduled.\nHow do I file a claim when something is damaged or goes missing?\nIf something is damaged or missing, report the\nissue to the movers along with the relevant\ninventory information. The mover's insurance\nrepresentative can then assist with the claim\nprocess.\nHow do you guarantee that there are no hidden charges?\nWe provide a binding document that outlines the\nagreed quote and services so that the expected\ncharges are clearly communicated.\nWhat's the guarantee that your services are legit?\nGalaxy Movers Calgary provides licensed and\ninsured moving services for local and\nlong-distance moves. Relevant company and\nlicensing information can be provided for\nverification.\nLocal Moving Projects\nBonnyville moving projects\nBrowse completed moving jobs from Bonnyville and see\nour moving crew handling furniture, boxes and household\nbelongings through different stages of relocation.\nBonnyville Project 01\nFurniture Protection\nBonnyville Project 02\nProfessional Moving Team\nBonnyville Project 03\nResidential Moving\nBonnyville Project 04\nHouse Moving Services\n❮\n❯\nYour stress-free move starts with Galaxy Movers Calgary.\nPlanning a move in Bonnyville? Speak with our team about\nyour requirements and get started with a moving plan\ndesigned around your relocation.\nGet Free Quote Now",
+  "contentHtml": "<html><head></head><body>\n\n<div class=\"main-navigation\">\n    <div class=\"site-header__container main-navigation__inner\">\n        <nav class=\"desktop-navigation\" aria-label=\"Primary navigation\">\n            <ul class=\"nav-list\">\n                <li class=\"nav-item\">\n                    <a class=\"nav-link\" href=\"/\">Home</a>\n                </li>\n\n                                                        <li class=\"nav-item nav-item--has-dropdown\" data-nav-dropdown=\"\">\n                        <button class=\"nav-link nav-trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"desktop-dropdown-about\">\n                            About Us                            <svg class=\"nav-trigger__chevron\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m3.5 6 4.5 4.5L12.5 6\"></path></svg>\n                        </button>\n                        <div class=\"dropdown-menu dropdown-menu--about\" id=\"desktop-dropdown-about\">\n                            <div class=\"dropdown-menu__eyebrow\">About Us</div>\n                            <div class=\"dropdown-grid\">\n                                <a class=\"dropdown-link\" href=\"/about-us/\"><span>About Us</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/locations/\"><span>Locations</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/photo-gallery/\"><span>Our Work</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/blog/\"><span>Blog</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/business-license/\"><span>License</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/testimonials/\"><span>Testimonials</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/insurance-and-policy-claims/\"><span>Insurance and Policy Claims</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a>                            </div>\n                        </div>\n                    </li>\n                                                        <li class=\"nav-item nav-item--has-dropdown\" data-nav-dropdown=\"\">\n                        <button class=\"nav-link nav-trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"desktop-dropdown-residential\">\n                            Residential                            <svg class=\"nav-trigger__chevron\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m3.5 6 4.5 4.5L12.5 6\"></path></svg>\n                        </button>\n                        <div class=\"dropdown-menu dropdown-menu--mega\" id=\"desktop-dropdown-residential\">\n                            <div class=\"dropdown-menu__eyebrow\">Residential</div>\n                            <div class=\"dropdown-grid\">\n                                <a class=\"dropdown-link\" href=\"/house-removal/\"><span>House Removal</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/storage-services/\"><span>Storage Services</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/manpower-only/\"><span>Manpower Only</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/appliances-moving/\"><span>Appliances Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/piano-moving/\"><span>Piano Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/seniors-moving/\"><span>Seniors Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/student-moving/\"><span>Student Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/packaging-materials/\"><span>Packaging Materials</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/junk-removal/\"><span>Junk Removal</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/antique-and-art-moving/\"><span>Antique and Art Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/furniture-transportation/\"><span>Furniture Transportation</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/condo-and-apartment-moving/\"><span>Condo and Apartment Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a>                            </div>\n                        </div>\n                    </li>\n                                                        <li class=\"nav-item nav-item--has-dropdown\" data-nav-dropdown=\"\">\n                        <button class=\"nav-link nav-trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"desktop-dropdown-business\">\n                            Business Moving                            <svg class=\"nav-trigger__chevron\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m3.5 6 4.5 4.5L12.5 6\"></path></svg>\n                        </button>\n                        <div class=\"dropdown-menu dropdown-menu--mega\" id=\"desktop-dropdown-business\">\n                            <div class=\"dropdown-menu__eyebrow\">Business Moving</div>\n                            <div class=\"dropdown-grid\">\n                                <a class=\"dropdown-link\" href=\"/commercial-moving/\"><span>Commercial Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/business-factory-move/\"><span>Business Factory Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/office-relocations/\"><span>Office Relocations</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/office-furniture-moving/\"><span>Office Furniture Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/white-gloves-service-for-b2b/\"><span>White Gloves Service For B2B</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/transportation-of-items/\"><span>Transportation of Items</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/it-and-computer-equipment-moving/\"><span>IT and Computer Equipment Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/school-moving-and-public-areas-moving/\"><span>School Moving and Public Areas Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/installation-and-removal-of-furniture/\"><span>Installation and Removal of Furniture</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a>                            </div>\n                        </div>\n                    </li>\n                                                        <li class=\"nav-item nav-item--has-dropdown\" data-nav-dropdown=\"\">\n                        <button class=\"nav-link nav-trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"desktop-dropdown-long-distance\">\n                            Long Distance                            <svg class=\"nav-trigger__chevron\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m3.5 6 4.5 4.5L12.5 6\"></path></svg>\n                        </button>\n                        <div class=\"dropdown-menu dropdown-menu--long-distance\" id=\"desktop-dropdown-long-distance\">\n                            <div class=\"dropdown-menu__eyebrow\">Long Distance</div>\n                            <div class=\"dropdown-grid\">\n                                <a class=\"dropdown-link\" href=\"/employee-relocation/\"><span>Employee Relocation</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/cross-country-moving/\"><span>Cross Country Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/interprovincial-moving/\"><span>Interprovincial Moving</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a><a class=\"dropdown-link\" href=\"/long-distance-moving-and-packing/\"><span>Long Distance Moving and Packing</span><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 3 5 5-5 5\"></path></svg></a>                            </div>\n                        </div>\n                    </li>\n                \n                <li class=\"nav-item\">\n                    <a class=\"nav-link\" href=\"/contact-us/\">Contact Us</a>\n                </li>\n            </ul>\n\n            <a class=\"quote-button\" href=\"/get-a-free-quote/\">\n                <span>Get a Free Quote</span>\n                <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 8h9M8.5 4.5 12 8l-3.5 3.5\"></path></svg>\n            </a>\n        </nav>\n    </div>\n</div>\n\n<div class=\"mobile-menu-backdrop\" data-mobile-menu-backdrop=\"\"></div>\n<aside class=\"mobile-menu\" id=\"mobile-menu\" aria-label=\"Mobile navigation\" aria-hidden=\"true\" inert=\"\" data-mobile-menu=\"\">\n    <div class=\"mobile-menu__header\">\n        <span class=\"mobile-menu__title\">Menu</span>\n        <button class=\"mobile-menu__close\" type=\"button\" aria-label=\"Close navigation menu\" data-mobile-menu-close=\"\">\n            <span aria-hidden=\"true\"></span>\n            <span aria-hidden=\"true\"></span>\n        </button>\n    </div>\n\n    <nav class=\"mobile-navigation\" aria-label=\"Mobile primary navigation\">\n        <ul class=\"mobile-nav-list\">\n            <li><a class=\"mobile-nav-link\" href=\"/\">Home</a></li>\n                                            <li class=\"mobile-nav-group\">\n                    <details>\n                        <summary class=\"mobile-nav-link\">\n                            <span>About Us</span>\n                            <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m3.5 6 4.5 4.5L12.5 6\"></path></svg>\n                        </summary>\n                        <ul class=\"mobile-subnav-list\">\n                            <li><a class=\"mobile-subnav-link\" href=\"/about-us/\">About Us</a></li><li><a class=\"mobile-subnav-link\" href=\"/locations/\">Locations</a></li><li><a class=\"mobile-subnav-link\" href=\"/photo-gallery/\">Our Work</a></li><li><a class=\"mobile-subnav-link\" href=\"/blog/\">Blog</a></li><li><a class=\"mobile-subnav-link\" href=\"/business-license/\">License</a></li><li><a class=\"mobile-subnav-link\" href=\"/testimonials/\">Testimonials</a></li><li><a class=\"mobile-subnav-link\" href=\"/insurance-and-policy-claims/\">Insurance and Policy Claims</a></li>                        </ul>\n                    </details>\n                </li>\n                                            <li class=\"mobile-nav-group\">\n                    <details>\n                        <summary class=\"mobile-nav-link\">\n                            <span>Residential</span>\n                            <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m3.5 6 4.5 4.5L12.5 6\"></path></svg>\n                        </summary>\n                        <ul class=\"mobile-subnav-list\">\n                            <li><a class=\"mobile-subnav-link\" href=\"/house-removal/\">House Removal</a></li><li><a class=\"mobile-subnav-link\" href=\"/storage-services/\">Storage Services</a></li><li><a class=\"mobile-subnav-link\" href=\"/manpower-only/\">Manpower Only</a></li><li><a class=\"mobile-subnav-link\" href=\"/appliances-moving/\">Appliances Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/piano-moving/\">Piano Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/seniors-moving/\">Seniors Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/student-moving/\">Student Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/packaging-materials/\">Packaging Materials</a></li><li><a class=\"mobile-subnav-link\" href=\"/junk-removal/\">Junk Removal</a></li><li><a class=\"mobile-subnav-link\" href=\"/antique-and-art-moving/\">Antique and Art Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/furniture-transportation/\">Furniture Transportation</a></li><li><a class=\"mobile-subnav-link\" href=\"/condo-and-apartment-moving/\">Condo and Apartment Moving</a></li>                        </ul>\n                    </details>\n                </li>\n                                            <li class=\"mobile-nav-group\">\n                    <details>\n                        <summary class=\"mobile-nav-link\">\n                            <span>Business Moving</span>\n                            <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m3.5 6 4.5 4.5L12.5 6\"></path></svg>\n                        </summary>\n                        <ul class=\"mobile-subnav-list\">\n                            <li><a class=\"mobile-subnav-link\" href=\"/commercial-moving/\">Commercial Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/business-factory-move/\">Business Factory Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/office-relocations/\">Office Relocations</a></li><li><a class=\"mobile-subnav-link\" href=\"/office-furniture-moving/\">Office Furniture Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/white-gloves-service-for-b2b/\">White Gloves Service For B2B</a></li><li><a class=\"mobile-subnav-link\" href=\"/transportation-of-items/\">Transportation of Items</a></li><li><a class=\"mobile-subnav-link\" href=\"/it-and-computer-equipment-moving/\">IT and Computer Equipment Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/school-moving-and-public-areas-moving/\">School Moving and Public Areas Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/installation-and-removal-of-furniture/\">Installation and Removal of Furniture</a></li>                        </ul>\n                    </details>\n                </li>\n                                            <li class=\"mobile-nav-group\">\n                    <details>\n                        <summary class=\"mobile-nav-link\">\n                            <span>Long Distance</span>\n                            <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m3.5 6 4.5 4.5L12.5 6\"></path></svg>\n                        </summary>\n                        <ul class=\"mobile-subnav-list\">\n                            <li><a class=\"mobile-subnav-link\" href=\"/employee-relocation/\">Employee Relocation</a></li><li><a class=\"mobile-subnav-link\" href=\"/cross-country-moving/\">Cross Country Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/interprovincial-moving/\">Interprovincial Moving</a></li><li><a class=\"mobile-subnav-link\" href=\"/long-distance-moving-and-packing/\">Long Distance Moving and Packing</a></li>                        </ul>\n                    </details>\n                </li>\n                        <li><a class=\"mobile-nav-link\" href=\"/contact-us/\">Contact Us</a></li>\n            <li class=\"mobile-nav-cta\"><a class=\"quote-button quote-button--mobile\" href=\"/get-a-free-quote/\">Get a Free Quote <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 8h9M8.5 4.5 12 8l-3.5 3.5\"></path></svg></a></li>\n        </ul>\n    </nav>\n</aside>\n\n<link rel=\"stylesheet\" href=\"/css/location-movers-in-bonnyville.css\">\n\n<div class=\"bonnyville-page\">\n\n\n    <!-- =====================================================\n         HERO\n    ====================================================== -->\n\n    <section class=\"gm-hero\">\n\n        <div class=\"gm-hero-content\">\n\n            <span class=\"gm-hero-tag\">\n                Professional Moving Services\n            </span>\n\n            <h1>\n                Movers in <span>Bonnyville</span>\n            </h1>\n\n            <p>\n                Make your next move easier with a professional moving team\n                equipped to handle residential, commercial, local and\n                long-distance relocations with care.\n            </p>\n\n            <div class=\"gm-hero-buttons\">\n\n                <a href=\"/contact-us/\" class=\"gm-btn gm-btn-primary\">\n                    Get Free Quote\n                </a>\n\n                <a href=\"/\" class=\"gm-btn gm-btn-outline\">\n                    Explore Our Services\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         QUICK INFO\n    ====================================================== -->\n\n    <section class=\"gm-info-strip\">\n\n        <div class=\"gm-container\">\n\n            <div class=\"gm-info-grid\">\n\n                <div class=\"gm-info-item\">\n                    <strong>Local &amp; Long Distance</strong>\n                    <span>\n                        Moving solutions for different relocation needs.\n                    </span>\n                </div>\n\n                <div class=\"gm-info-item\">\n                    <strong>Residential &amp; Commercial</strong>\n                    <span>\n                        Support for homes, offices, condos and businesses.\n                    </span>\n                </div>\n\n                <div class=\"gm-info-item\">\n                    <strong>Professional Moving Team</strong>\n                    <span>\n                        Trained movers and suitable equipment for your move.\n                    </span>\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         ABOUT\n    ====================================================== -->\n\n    <section class=\"gm-about\">\n\n        <div class=\"gm-container\">\n\n            <div class=\"gm-about-grid\">\n\n                <div class=\"gm-about-image\">\n\n                    <img src=\"/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg\" alt=\"Professional movers in Bonnyville\">\n\n                    <div class=\"gm-image-badge\">\n                        <strong>01</strong>\n                        <span>\n                            A structured approach to making your move easier.\n                        </span>\n                    </div>\n\n                </div>\n\n\n                <div class=\"gm-about-content\">\n\n                    <span class=\"gm-label\">\n                        About Galaxy Movers Calgary\n                    </span>\n\n                    <h2 class=\"gm-section-title\">\n                        A smoother way to move in Bonnyville\n                    </h2>\n\n                    <p class=\"gm-section-text\">\n                        Plan your local or long-distance move with\n                        <a href=\"/\">\n                            Galaxy Movers Calgary\n                        </a>\n                        and experience a more organised relocation process.\n                        Our team provides moving support for residential and\n                        commercial clients while helping with the different\n                        stages of relocation.\n                    </p>\n\n                    <p class=\"gm-section-text\">\n                        From packing and transporting belongings to\n                        disassembling, installations and unpacking, our\n                        experienced team works to make your moving day more\n                        convenient. We use suitable packing equipment,\n                        transportation vehicles and structured processes to\n                        help protect your belongings throughout the move.\n                    </p>\n\n                    <div class=\"gm-service-mini\">\n\n                        <div>House Moves</div>\n                        <div>Apartment &amp; Condo Moves</div>\n                        <div>Office Moves</div>\n                        <div>Long-Distance Moves</div>\n                        <div>Heavy Equipment Moving</div>\n                        <div>Senior Moving</div>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         SERVICES\n    ====================================================== -->\n\n    <section class=\"gm-services\">\n\n        <div class=\"gm-container\">\n\n            <div class=\"gm-services-head\">\n\n                <span class=\"gm-label\">\n                    Moving Services\n                </span>\n\n                <h2 class=\"gm-section-title\">\n                    Moving support built around your requirements\n                </h2>\n\n                <p class=\"gm-section-text\">\n                    Whether you're moving a home, office or specialised\n                    equipment, our services can be adapted to the requirements\n                    of your relocation.\n                </p>\n\n            </div>\n\n\n            <div class=\"gm-services-grid\">\n\n                <article class=\"gm-service-card\">\n\n                    <div class=\"gm-service-number\">\n                        01 / HOME\n                    </div>\n\n                    <h3>House Moving</h3>\n\n                    <p>\n                        Professional assistance for relocating household\n                        belongings safely and efficiently.\n                    </p>\n\n                </article>\n\n\n                <article class=\"gm-service-card\">\n\n                    <div class=\"gm-service-number\">\n                        02 / RESIDENTIAL\n                    </div>\n\n                    <h3>Apartment &amp; Condo Moves</h3>\n\n                    <p>\n                        Moving support designed for apartments, condos and\n                        other residential spaces.\n                    </p>\n\n                </article>\n\n\n                <article class=\"gm-service-card\">\n\n                    <div class=\"gm-service-number\">\n                        03 / BUSINESS\n                    </div>\n\n                    <h3>Commercial Moving</h3>\n\n                    <p>\n                        Help businesses relocate office furniture, equipment\n                        and other workplace items.\n                    </p>\n\n                </article>\n\n\n                <article class=\"gm-service-card\">\n\n                    <div class=\"gm-service-number\">\n                        04 / DISTANCE\n                    </div>\n\n                    <h3>Long-Distance Moving</h3>\n\n                    <p>\n                        Organised transportation and moving assistance for\n                        relocations beyond your local area.\n                    </p>\n\n                </article>\n\n\n                <article class=\"gm-service-card\">\n\n                    <div class=\"gm-service-number\">\n                        05 / SPECIALITY\n                    </div>\n\n                    <h3>Heavy &amp; Speciality Moving</h3>\n\n                    <p>\n                        Support for moving heavy, fragile or complex items\n                        that require additional care.\n                    </p>\n\n                </article>\n\n\n                <article class=\"gm-service-card\">\n\n                    <div class=\"gm-service-number\">\n                        06 / SUPPORT\n                    </div>\n\n                    <h3>Senior Moving</h3>\n\n                    <p>\n                        Convenient moving assistance designed to reduce the\n                        physical workload during relocation.\n                    </p>\n\n                </article>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROCESS\n    ====================================================== -->\n\n    <section class=\"gm-process\">\n\n        <div class=\"gm-container\">\n\n            <div class=\"gm-process-heading\">\n\n                <div>\n\n                    <span class=\"gm-label\">\n                        How It Works\n                    </span>\n\n                    <h2 class=\"gm-section-title\">\n                        Experience a smooth booking process\n                    </h2>\n\n                </div>\n\n                <p class=\"gm-section-text\">\n                    From your first inquiry to the final stage of your move,\n                    our team works around a structured process to keep\n                    everything organised.\n                </p>\n\n            </div>\n\n\n            <div class=\"gm-process-list\">\n\n                <div class=\"gm-process-step\">\n\n                    <div class=\"gm-step-number\">01</div>\n\n                    <h3>Initial Inquiry</h3>\n\n                    <p>\n                        Discuss your moving requirements with our team.\n                        We understand your needs, prepare a suitable schedule\n                        and provide information about the expected services.\n                    </p>\n\n                </div>\n\n\n                <div class=\"gm-process-step\">\n\n                    <div class=\"gm-step-number\">02</div>\n\n                    <h3>Confirm Booking</h3>\n\n                    <p>\n                        Once the schedule and quote have been reviewed,\n                        you can confirm your moving service and receive\n                        the relevant booking details.\n                    </p>\n\n                </div>\n\n\n                <div class=\"gm-process-step\">\n\n                    <div class=\"gm-step-number\">03</div>\n\n                    <h3>Meet Your Movers</h3>\n\n                    <p>\n                        On moving day, the team arrives with the required\n                        equipment and packing materials to begin the planned\n                        relocation process.\n                    </p>\n\n                </div>\n\n\n                <div class=\"gm-process-step\">\n\n                    <div class=\"gm-step-number\">04</div>\n\n                    <h3>Sit Back &amp; Enjoy</h3>\n\n                    <p>\n                        Let the moving team handle the heavy work while you\n                        direct the placement of your belongings and focus on\n                        settling into your new space.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         WHY US\n    ====================================================== -->\n\n    <section class=\"gm-why\">\n\n        <div class=\"gm-container\">\n\n            <div class=\"gm-why-grid\">\n\n                <div class=\"gm-why-content\">\n\n                    <span class=\"gm-label\">\n                        Why Galaxy Movers\n                    </span>\n\n                    <h2 class=\"gm-section-title\">\n                        Moving should feel organised, not overwhelming.\n                    </h2>\n\n                    <p>\n                        Relocation involves many details, from planning and\n                        packing to transportation and unpacking. Our team\n                        focuses on keeping each stage organised while\n                        maintaining communication with our clients.\n                    </p>\n\n                </div>\n\n\n                <div class=\"gm-why-cards\">\n\n                    <div class=\"gm-why-card\">\n\n                        <div class=\"gm-why-icon\">01</div>\n\n                        <h3>On-Time Service</h3>\n\n                        <p>\n                            We respect your schedule and work according to\n                            the agreed moving timeline.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"gm-why-card\">\n\n                        <div class=\"gm-why-icon\">02</div>\n\n                        <h3>Clear Communication</h3>\n\n                        <p>\n                            Stay informed throughout the different stages\n                            of your relocation.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"gm-why-card\">\n\n                        <div class=\"gm-why-icon\">03</div>\n\n                        <h3>Wide Range of Services</h3>\n\n                        <p>\n                            From furniture removal to installations and\n                            unpacking, multiple services are available.\n                        </p>\n\n                    </div>\n\n\n                    <div class=\"gm-why-card\">\n\n                        <div class=\"gm-why-icon\">04</div>\n\n                        <h3>Reliable Support</h3>\n\n                        <p>\n                            Our team is available to support clients through\n                            the moving process.\n                        </p>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FAQ\n    ====================================================== -->\n\n    <section class=\"gm-faq\">\n\n        <div class=\"gm-container\">\n\n            <div class=\"gm-faq-grid\">\n\n                <div class=\"gm-faq-intro\">\n\n                    <span class=\"gm-label\">\n                        FAQs\n                    </span>\n\n                    <h2 class=\"gm-section-title\">\n                        Questions about your move?\n                    </h2>\n\n                    <p class=\"gm-section-text\">\n                        Here are answers to some common questions about\n                        professional moving services in Bonnyville.\n                    </p>\n\n                </div>\n\n\n                <div class=\"gm-faq-list\">\n\n                    <details class=\"gm-faq-item\">\n\n                        <summary>\n                            What happens when the professional movers cancel?\n                        </summary>\n\n                        <div class=\"gm-faq-answer\">\n                            Whenever the professional movers cancel, your\n                            down payment is secure. It can be refunded, or\n                            the moving service can be rescheduled.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"gm-faq-item\">\n\n                        <summary>\n                            How do I file a claim when something is damaged or goes missing?\n                        </summary>\n\n                        <div class=\"gm-faq-answer\">\n                            If something is damaged or missing, report the\n                            issue to the movers along with the relevant\n                            inventory information. The mover's insurance\n                            representative can then assist with the claim\n                            process.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"gm-faq-item\">\n\n                        <summary>\n                            How do you guarantee that there are no hidden charges?\n                        </summary>\n\n                        <div class=\"gm-faq-answer\">\n                            We provide a binding document that outlines the\n                            agreed quote and services so that the expected\n                            charges are clearly communicated.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"gm-faq-item\">\n\n                        <summary>\n                            What's the guarantee that your services are legit?\n                        </summary>\n\n                        <div class=\"gm-faq-answer\">\n                            Galaxy Movers Calgary provides licensed and\n                            insured moving services for local and\n                            long-distance moves. Relevant company and\n                            licensing information can be provided for\n                            verification.\n                        </div>\n\n                    </details>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         BONNYVILLE PROJECT CAROUSEL\n    ====================================================== -->\n\n    <section class=\"gm-gallery\">\n\n        <div class=\"gm-container\">\n\n            <div class=\"gm-gallery-head\">\n\n                <div>\n\n                    <span class=\"gm-label\">\n                        Local Moving Projects\n                    </span>\n\n                    <h2 class=\"gm-section-title\">\n                        Bonnyville moving projects\n                    </h2>\n\n                </div>\n\n                <p>\n                    Browse completed moving jobs from Bonnyville and see\n                    our moving crew handling furniture, boxes and household\n                    belongings through different stages of relocation.\n                </p>\n\n            </div>\n\n\n            <div class=\"gm-carousel\">\n\n                <div class=\"gm-carousel-window\">\n\n                    <div class=\"gm-carousel-track\" id=\"gmCarouselTrack\">\n\n\n                        <!-- SLIDE 1 -->\n\n                        <div class=\"gm-carousel-slide\">\n\n                            <img src=\"/images/locations/movers-in-bonnyville/moving-company-bonnyville-ab-03-scaled.jpg\" alt=\"Mover wrapping furniture during a Bonnyville move\">\n\n                            <div class=\"gm-carousel-caption\">\n\n                                <span>\n                                    Bonnyville Project 01\n                                </span>\n\n                                <h3>\n                                    Furniture Protection\n                                </h3>\n\n                            </div>\n\n                        </div>\n\n\n                        <!-- SLIDE 2 -->\n\n                        <div class=\"gm-carousel-slide\">\n\n                            <img src=\"/images/locations/movers-in-bonnyville/professional-movers-bonnyville-ab-05-scaled.jpg\" alt=\"Professional movers working in Bonnyville\">\n\n                            <div class=\"gm-carousel-caption\">\n\n                                <span>\n                                    Bonnyville Project 02\n                                </span>\n\n                                <h3>\n                                    Professional Moving Team\n                                </h3>\n\n                            </div>\n\n                        </div>\n\n\n                        <!-- SLIDE 3 -->\n\n                        <div class=\"gm-carousel-slide\">\n\n                            <img src=\"/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg\" alt=\"Residential moving service in Bonnyville\">\n\n                            <div class=\"gm-carousel-caption\">\n\n                                <span>\n                                    Bonnyville Project 03\n                                </span>\n\n                                <h3>\n                                    Residential Moving\n                                </h3>\n\n                            </div>\n\n                        </div>\n\n\n                        <!-- SLIDE 4 -->\n\n                        <div class=\"gm-carousel-slide\">\n\n                            <img src=\"/images/locations/movers-in-bonnyville/house-moving-services-bonnyville-ab-04-scaled.jpg\" alt=\"House moving services in Bonnyville\">\n\n                            <div class=\"gm-carousel-caption\">\n\n                                <span>\n                                    Bonnyville Project 04\n                                </span>\n\n                                <h3>\n                                    House Moving Services\n                                </h3>\n\n                            </div>\n\n                        </div>\n\n\n                    </div>\n\n                </div>\n\n\n                <!-- PREVIOUS -->\n\n                <button type=\"button\" class=\"gm-carousel-arrow gm-carousel-prev\" id=\"gmCarouselPrev\" aria-label=\"Previous image\">\n                    ❮\n                </button>\n\n\n                <!-- NEXT -->\n\n                <button type=\"button\" class=\"gm-carousel-arrow gm-carousel-next\" id=\"gmCarouselNext\" aria-label=\"Next image\">\n                    ❯\n                </button>\n\n\n                <!-- DOTS -->\n\n                <div class=\"gm-carousel-dots\">\n\n                    <button type=\"button\" class=\"gm-carousel-dot active\" data-slide=\"0\" aria-label=\"Go to image 1\">\n                    </button>\n\n                    <button type=\"button\" class=\"gm-carousel-dot\" data-slide=\"1\" aria-label=\"Go to image 2\">\n                    </button>\n\n                    <button type=\"button\" class=\"gm-carousel-dot\" data-slide=\"2\" aria-label=\"Go to image 3\">\n                    </button>\n\n                    <button type=\"button\" class=\"gm-carousel-dot\" data-slide=\"3\" aria-label=\"Go to image 4\">\n                    </button>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL CTA\n    ====================================================== -->\n\n    <section class=\"gm-final-cta\">\n\n        <div class=\"gm-container\">\n\n            <div class=\"gm-cta-box\">\n\n                <h2>\n                    Your stress-free move starts with Galaxy Movers Calgary.\n                </h2>\n\n                <p>\n                    Planning a move in Bonnyville? Speak with our team about\n                    your requirements and get started with a moving plan\n                    designed around your relocation.\n                </p>\n\n                <a href=\"/contact-us/\" class=\"gm-btn\">\n                    Get Free Quote Now\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n</div>\n\n\n\n\n\n<!-- Floating WhatsApp Button -->\n<a href=\"https://wa.me/14036189052\" class=\"whatsapp-float\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Chat with us on WhatsApp\">\n  <svg viewBox=\"0 0 32 32\" aria-hidden=\"true\">\n    <path fill=\"currentColor\" d=\"M16.04 2.67A13.25 13.25 0 0 0 4.67 22.74L2.8 29.33l6.75-1.77a13.3 13.3 0 0 0 6.48 1.68h.01c7.33 0 13.29-5.96 13.3-13.29a13.2 13.2 0 0 0-3.9-9.4 13.2 13.2 0 0 0-9.4-3.88Zm0 24.34a11.1 11.1 0 0 1-5.65-1.54l-.4-.24-4.01 1.05 1.07-3.91-.26-.41a11.03 11.03 0 1 1 9.25 5.05Zm6.06-8.27c-.33-.17-1.95-.96-2.25-1.07-.3-.11-.52-.17-.74.17-.22.33-.85 1.07-1.04 1.29-.19.22-.39.25-.72.08-.33-.17-1.4-.52-2.67-1.65-.99-.88-1.66-1.96-1.85-2.29-.19-.33-.02-.51.14-.67.15-.15.33-.39.5-.58.16-.2.22-.33.33-.55.11-.22.06-.42-.03-.58-.08-.17-.74-1.79-1.02-2.45-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.58.08-.88.41-.3.33-1.15 1.13-1.15 2.75s1.18 3.19 1.35 3.41c.16.22 2.32 3.54 5.62 4.96.79.34 1.4.54 1.87.69.79.25 1.5.22 2.07.13.63-.09 1.95-.8 2.23-1.57.27-.77.27-1.43.19-1.57-.08-.14-.3-.22-.63-.38Z\"></path>\n  </svg>\n</a>\n\n\n\n\n\n\n\n\n\n\n</body></html>",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg",
+      "localPath": "/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg",
+      "alt": "Professional movers in Bonnyville",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-bonnyville/moving-company-bonnyville-ab-03-scaled.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-bonnyville/moving-company-bonnyville-ab-03-scaled.jpg",
+      "localPath": "/images/locations/movers-in-bonnyville/moving-company-bonnyville-ab-03-scaled.jpg",
+      "alt": "Mover wrapping furniture during a Bonnyville move",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-bonnyville/professional-movers-bonnyville-ab-05-scaled.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-bonnyville/professional-movers-bonnyville-ab-05-scaled.jpg",
+      "localPath": "/images/locations/movers-in-bonnyville/professional-movers-bonnyville-ab-05-scaled.jpg",
+      "alt": "Professional movers working in Bonnyville",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg",
+      "localPath": "/images/locations/movers-in-bonnyville/residential-moving-bonnyville-ab-02-scaled.jpg",
+      "alt": "Residential moving service in Bonnyville",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/locations/movers-in-bonnyville/house-moving-services-bonnyville-ab-04-scaled.jpg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/locations/movers-in-bonnyville/house-moving-services-bonnyville-ab-04-scaled.jpg",
+      "localPath": "/images/locations/movers-in-bonnyville/house-moving-services-bonnyville-ab-04-scaled.jpg",
+      "alt": "House moving services in Bonnyville",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Get Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Explore Our Services",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Galaxy Movers Calgary",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Get Free Quote Now",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    },
+    {
+      "href": "/css/location-movers-in-bonnyville.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/location-movers-in-bonnyville.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "src": "/js/location-movers-in-bonnyville.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/location-movers-in-bonnyville.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

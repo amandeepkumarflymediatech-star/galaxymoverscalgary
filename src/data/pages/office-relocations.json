@@ -1,0 +1,199 @@
+{
+  "route": "/office-relocations/",
+  "slug": "office-relocations",
+  "url": "https://galaxymoverscalgary.ca/office-relocations/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Office Relocations Calgary | Reliable Office Movers Alberta",
+    "description": "Are you planning an office relocation in Calgary? Trust Galaxy Movers, the best office movers near you, for affordable and professional office moving services.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/office-relocations/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/office-relocations/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Office Relocations Calgary | Reliable Office Movers Alberta",
+      "description": "Are you planning an office relocation in Calgary? Trust Galaxy Movers, the best office movers near you, for affordable and professional office moving services.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Office Relocations Calgary | Reliable Office Movers Alberta",
+      "description": "Are you planning an office relocation in Calgary? Trust Galaxy Movers, the best office movers near you, for affordable and professional office moving services.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/long-distance-service.css"
+  ],
+  "pageJs": [
+    "/js/long-distance-service.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"long-distance-service-page\">\n    <section class=\"service-page-hero\">\n        <img src=\"/images/services/commercial-moving-photo.webp\" alt=\"Office Relocation Services in Calgary\">\n        <div class=\"service-page-hero-overlay\"></div>\n        <div class=\"service-page-hero-content\"><h1>Office Movers Calgary</h1></div>\n    </section>\n    <div class=\"service-page-container service-content\">\n        <section class=\"service-intro-card\">\n            <div class=\"service-badge\"><span class=\"service-badge-mark\" aria-hidden=\"true\">↗</span>Corporate &amp; Office Relocation Specialists</div>\n            <h2>Elevate your business with our Office Relocation Services in Calgary</h2>\n            <div class=\"service-copy\">\n                <p>If you want to take your business to the next level, then it is advised that you take our office relocation services in Calgary. At Galaxy Movers Calgary, we are having a team of experts who use a combination of precision, speed and care such that the complete office relocation can be made exciting and seamless.</p>\n                <p>Proper disassembly as well as transportation of the office items would be done and it would be reassembled at a new location as per the scheduled timeline. Hence, you can focus on other important aspects of your business. Thus, the downtime would be minimum while your productivity would be maximized while ensuring that office relocation is hassle free and smooth.</p>\n            </div>\n        </section>\n        <section class=\"service-factors\">\n            <div class=\"service-section-heading\"><h2>Why Opt for our Office Relocation Services in Calgary?</h2><p>Key advantages of partnering with Galaxy Movers Calgary for commercial &amp; office relocations</p></div>\n            <div class=\"service-factor-grid\">\n                <article class=\"service-factor-card\"><div class=\"service-icon\" aria-hidden=\"true\">$</div><h3>Cost Effective solution</h3><p>The office relocation service offered by us is cost effective and thus you would be able to save a lot of money and time.</p></article>\n                <article class=\"service-factor-card\"><div class=\"service-icon\" aria-hidden=\"true\">✓</div><h3>Safety and Security</h3><p>We are the most reliable and safest organization that you would find in and around the Calgary, CA area.</p></article>\n                <article class=\"service-factor-card\"><div class=\"service-icon\" aria-hidden=\"true\">↗</div><h3>Personalized Services</h3><p>One of the USP of our organization is that we offer personalized services to our customers as per their need.</p></article>\n                <article class=\"service-factor-card\"><div class=\"service-icon service-icon--dark\" aria-hidden=\"true\">⚡</div><h3>Lowest Downtime</h3><p>It is often seen that office relocation can lead to operational disruptions through which downtime and productivity can be lost. Hence, the downtime offered by us is the lowest.</p></article>\n            </div>\n        </section>\n        <section class=\"service-conclusion-card\">\n            <div class=\"service-icon\" aria-hidden=\"true\">↗</div><h2>Hire reliable organization for office relocation services in Calgary</h2>\n            <p>We at Galaxy Movers Calgary can very well assist you in office relocation services. Our team of experts would make the complete process of office relocation accessible and friendly. Likewise, we are also backed with talented crew as well as specialized equipment such that the entire process can be made smooth. Thus, it is recommended that you connect with us right away so that you can get proper estimate for your project.</p>\n        </section>\n        <section class=\"service-showcase\" data-service-carousel=\"\" aria-label=\"Office relocation showcase\">\n            <div class=\"service-showcase-heading\"><div><span class=\"service-kicker\">Portfolio &amp; Showcase</span><h2>Recent Office Move Work Completed</h2><p>By Trusted Moving Company in Calgary, AB</p></div><div class=\"service-carousel-controls\"><button type=\"button\" data-carousel-prev=\"\" aria-label=\"Previous slide\">←</button><button type=\"button\" data-carousel-next=\"\" aria-label=\"Next slide\">→</button></div></div>\n            <div class=\"service-carousel-frame\" aria-live=\"polite\">\n                <article class=\"service-slide active\"><img src=\"/images/gallery/04-calgary-area-galaxy-movers-work-1.jpeg\" alt=\"Calgary Office Move Work 1\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Disassembly &amp; Setup</span><h3>Corporate Workstation Relocation</h3><p>Careful disassembly, secure packaging, and efficient setup at new commercial facilities.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg\" alt=\"Calgary Office Move Work 2\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Safe Transportation</span><h3>Office Furniture &amp; IT Asset Handling</h3><p>Safe transport of sensitive electronics, office furniture, and essential business assets.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg\" alt=\"Calgary Office Move Work 3\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Lowest Downtime</span><h3>Scheduled Off-Hours Moving</h3><p>Streamlined relocation process designed to minimize operational disruption and downtime.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg\" alt=\"Calgary Office Move Work 4\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Specialized Crew</span><h3>Expert Commercial Movers</h3><p>Experienced moving crew utilizing specialized equipment for seamless transit.</p></div></article>\n                <article class=\"service-slide\"><img src=\"/images/gallery/06-Calgary-galaxy-movers-area-wor1.jpeg\" alt=\"Calgary Office Move Work 5\"><div class=\"service-slide-overlay\"></div><div class=\"service-slide-content\"><span class=\"service-slide-tag\">Personalized Services</span><h3>Tailored Office Relocation Plans</h3><p>Customized moving solutions matching the specific timelines and needs of your company.</p></div></article>\n            </div>\n            <div class=\"service-carousel-dots\" aria-label=\"Office relocation slides\"><button type=\"button\" class=\"service-carousel-dot active\" aria-label=\"Go to slide 1\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 2\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 3\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 4\"></button><button type=\"button\" class=\"service-carousel-dot\" aria-label=\"Go to slide 5\"></button></div>\n        </section>\n    </div>\n</main>",
+  "category": "business"
+}

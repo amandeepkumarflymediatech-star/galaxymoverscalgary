@@ -1,0 +1,199 @@
+{
+  "route": "/installation-and-removal-of-furniture/",
+  "slug": "installation-and-removal-of-furniture",
+  "url": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Furniture Removal & Installation Service in Calgary, Alberta",
+    "description": "Looking for reliable furniture removal services in Calgary? Galaxy Movers Calgary specializes in removing sofas, couches, mattresses, beds, and more.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Furniture Removal & Installation Service in Calgary, Alberta",
+      "description": "Looking for reliable furniture removal services in Calgary? Galaxy Movers Calgary specializes in removing sofas, couches, mattresses, beds, and more.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Furniture Removal & Installation Service in Calgary, Alberta",
+      "description": "Looking for reliable furniture removal services in Calgary? Galaxy Movers Calgary specializes in removing sofas, couches, mattresses, beds, and more.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/cross-country-moving.css"
+  ],
+  "pageJs": [
+    "/js/cross-country-moving.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"cross-country-page\">\n    <section class=\"factory-hero\"><img src=\"/images/services/commercial-moving-photo.webp\" alt=\"Furniture Removal and Installation Calgary\"><div class=\"factory-hero-overlay\"></div><div class=\"factory-container factory-hero-content\"><div class=\"factory-hero-inner\"><div class=\"factory-hero-label\"><span></span>Furniture Assembly &amp; Removal Specialists</div><h1>Furniture Removal <span>and Installation Calgary</span></h1><p>Professional furniture installation and removal services for homes and offices, with careful handling, efficient planning and reliable moving support.</p></div></div></section>\n    <section class=\"factory-intro\"><div class=\"factory-container\"><div class=\"factory-intro-heading\"><div class=\"factory-label\">Furniture Moving Services</div><h2 class=\"factory-heading\">Quick Installation and Removal of furniture services in Calgary</h2></div><div class=\"factory-intro-content\"><div class=\"factory-highlight\">Moving the furniture for home or office would need a lot of care and precision. Thus, when it comes to installation and removal of furniture, then there are a number of organizations that tend to offer their services but the one that truly stands out is Galaxy Movers Calgary.</div><p>We can turn out to be your best partners when it comes to smooth transition. With our best in class moving services, you can be rest assured that all your furniture would be handled in a professional manner. Also, the moving service that we provide, tend to use new methods and technologies such that maximum utility and flexibility can be provided. Hence, due to our professional expertise smooth transition is possible.</p></div></div></section>\n    <section class=\"factory-services\"><div class=\"factory-container\"><div class=\"factory-section-top\"><div><div class=\"factory-label\">Our Services</div><h2 class=\"factory-heading\">Our Furniture Removal and installation services in Calgary include:</h2></div><p class=\"factory-section-description\">End-to-end Solutions tailored for residential and commercial spaces.</p></div><div class=\"factory-service-grid\">\n        <article class=\"factory-service\"><div class=\"factory-service-number\">01</div><h3>Project Execution &amp; Planning</h3><p>Detailed scheduling and strategic plan execution for flawless workflow.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">02</div><h3>Disassembly &amp; Secure Packing</h3><p>Expert dismantling of complex furniture with protective wrap.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">03</div><h3>Efficient Delivery &amp; Pickup</h3><p>Punctual transport and precise loading/unloading services.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">04</div><h3>On-Site Reconfiguration &amp; Installation</h3><p>Professional assembly and setup tailored to your floor plan.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">05</div><h3>Secure Warehouse Storage Option</h3><p>Climate-controlled and monitored storage for all your items.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">06</div><h3>Security Systems &amp; CCTV Installation</h3><p>Enhanced safety setups for commercial and residential premises.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">07</div><h3>Eco-Friendly Disposal &amp; Recycling</h3><p>Responsible eco-conscious removal of unwanted furniture.</p></article>\n        <article class=\"factory-service\"><div class=\"factory-service-number\">08</div><h3>Continuous Support</h3><p>Dedicated support team to guide you through every step.</p></article>\n    </div></div></section>\n    <section class=\"factory-process\"><div class=\"factory-container factory-process-grid\"><div><div class=\"factory-label\">Benefits</div><h2 class=\"factory-heading\">Benefits of Furniture Removal and installation services in Calgary</h2><p class=\"factory-process-description\">Why Calgary businesses and homeowners trust Galaxy Movers.</p><div class=\"factory-steps\"><div class=\"factory-step\"><span>✓</span>Downtime is Minimized</div><div class=\"factory-step\"><span>✓</span>Eco-Friendly Services</div><div class=\"factory-step\"><span>✓</span>Reliable and Trusted</div></div></div><div class=\"factory-process-box\"><small>Furniture Services Calgary</small><h3>Professional furniture removal and installation support.</h3><p>Galaxy Movers Calgary provides professional furniture handling services designed to make home and office transitions smoother while ensuring that furniture is handled with care throughout the process.</p></div></div></section>\n    <section class=\"factory-benefits\"><div class=\"factory-container\"><div class=\"factory-benefits-grid\"><article><h3>Downtime is Minimized</h3><p>At our organization, we tend to prioritize efficiency such that disruption can be reduced in our operations.</p></article><article><h3>Eco-Friendly Services</h3><p>One of the good aspect of our organization is that we present our customers with solutions that are eco-friendly. These includes unwanted items disposal as well as recycling.</p></article><article><h3>Reliable and Trusted</h3><p>We as an organization are backed with experienced professionals who provide round the clock services to our customers. In addition, our pricing is also quite transparent and hence you won’t have to pay any extra charges.</p></article></div></div></section>\n    <section class=\"factory-cta\"><div class=\"factory-container\"><div class=\"factory-cta-inner\"><div><h2>Connect with us today for installation and removal of furniture services in Calgary</h2><p>Reach out to us today if you are looking out for installation and removal of furniture services in Calgary, CA. We have an experienced team who would assist you in the best possible manner.</p></div><a href=\"/contact-us/\">Get In Touch <span aria-hidden=\"true\">→</span></a></div></div></section>\n    <section class=\"factory-showcase\"><div class=\"factory-container\"><div class=\"factory-showcase-top\"><div><div class=\"factory-label\">Portfolio Showcase</div><h2 class=\"factory-heading\">Recent Installation &amp; Removal Of Furniture Services</h2><p>by Trusted Moving Company in Calgary, AB</p></div><div class=\"factory-controls\"><button type=\"button\" id=\"factoryPrev\" aria-label=\"Previous showcase image\">←</button><button type=\"button\" id=\"factoryNext\" aria-label=\"Next showcase image\">→</button></div></div><div class=\"factory-carousel\" aria-live=\"polite\">\n        <article class=\"factory-slide active\"><img src=\"/images/gallery/11-Calgary-galaxy-movers-work.jpeg\" alt=\"Commercial office and home furniture setup\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Assembly &amp; Installation</span><h3>Commercial Office &amp; Home Furniture Setup</h3><p>Precision assembly and strategic reconfiguration for seamless transition.</p></div></article>\n        <article class=\"factory-slide\"><img src=\"/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg\" alt=\"Home furniture disassembly and setup\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Residential Care</span><h3>Home Furniture Disassembly &amp; Setup</h3><p>Careful handling and wrap protection during household transitions.</p></div></article>\n        <article class=\"factory-slide\"><img src=\"/images/gallery/29-Calgary-movers-work-2.jpeg\" alt=\"Eco-friendly removal and recycling\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Eco Disposal</span><h3>Eco-Friendly Removal &amp; Recycling</h3><p>Responsible removal and recycling of unwanted furniture across Calgary.</p></div></article>\n        <article class=\"factory-slide\"><img src=\"/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg\" alt=\"Pickup storage and delivery\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Warehouse Logistics</span><h3>Pickup, Storage &amp; Delivery</h3><p>Secure climate-controlled warehouse options and efficient transit solutions.</p></div></article>\n        <article class=\"factory-slide\"><img src=\"/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg\" alt=\"Minimized downtime execution\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Calgary Specialists</span><h3>Minimized Downtime Execution</h3><p>Fast and organized service designed to minimize disruption to your schedule.</p></div></article>\n    </div><div class=\"factory-dots\" aria-label=\"Showcase slides\"><button type=\"button\" class=\"factory-dot active\" data-slide=\"0\" aria-label=\"Showcase slide 1\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"1\" aria-label=\"Showcase slide 2\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"2\" aria-label=\"Showcase slide 3\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"3\" aria-label=\"Showcase slide 4\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"4\" aria-label=\"Showcase slide 5\"></button></div></div></section>\n</main>",
+  "category": "business"
+}

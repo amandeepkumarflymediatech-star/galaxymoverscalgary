@@ -1,0 +1,1354 @@
+{
+  "url": "https://galaxymoverscalgary.ca/photo-gallery/",
+  "finalUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+  "route": "/photo-gallery/",
+  "slug": "photo-gallery",
+  "status": 200,
+  "source": "sitemap",
+  "inSitemap": true,
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Photo Gallery - Galaxy Movers",
+    "description": "Explore our photo gallery to see Galaxy Movers in action! Check it out!",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/photo-gallery/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Photo Gallery - Galaxy Movers",
+      "description": "Explore our photo gallery to see Galaxy Movers in action! Check it out!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Photo Gallery - Galaxy Movers",
+      "description": "Explore our photo gallery to see Galaxy Movers in action! Check it out!",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Our Moving WorkAcross Calgary",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Packed with purpose.",
+      "id": "photo-gallery-heading",
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Residential Moving",
+      "id": null,
+      "className": null
+    },
+    {
+      "tag": "h2",
+      "text": "Business & Long Distance",
+      "id": null,
+      "className": null
+    }
+  ],
+  "textContent": "Real work. Careful moves.\nOur Moving Work\nAcross Calgary\nA look at the people, packing, and planning behind the moves we complete every day.\n29\nRecent project\nphotos\nGalaxy Movers Calgary\nPacked with purpose.\nFrom carefully wrapped furniture to organized truck loading, these images show the professional moving service we bring to homes and businesses in Calgary.\n↗\n01\nCalgary Movers Work\nProfessional moving services in Calgary with secure packing and transportation.\n↗\n02\nProfessional Moving Company in Calgary\nGalaxy Movers team safely carries a large, wrapped box down the stairs in a residential home.\n↗\n03\nProfessional Movers Loading Large Equipment\nProfessional appliance moving services in Calgary by Galaxy Movers.\n↗\n04\nGalaxy Movers Packing and Moving Service\nExpert Calgary movers preparing for a smooth relocation.\n↗\n05\nMoving Supplies and Furniture in Room\nProfessional packing and moving services in Calgary.\n↗\n06\nModern Living Room with Moving Furniture\nModern Calgary apartment with furniture and packing supplies for a smooth move.\n↗\n07\nProfessional Moving Supplies Setup in Living Room\nProfessional moving supplies ready for a smooth relocation process.\n↗\n08\nMoving Boxes and Furniture in a Home\nProfessional local movers preparing for a move in Calgary.\n↗\n09\nGalaxy Movers Stainless Steel Storage Unit\nProfessional movers handling a large stainless steel storage container outside a residential garage in Calgary.\n↗\n10\nWrapped Sofa Ready for Moving\nFurniture moving preparation with wrapped sofa and packing materials in Calgary.\n↗\n11\nCalgary Galaxy Movers Work\nInterior of a modern living room with furniture wrapped for moving, showcasing careful handling by Galaxy Movers in Calgary.\n↗\n12\nMovers Loading a Truck in Calgary\nProfessional Calgary movers loading furniture into a moving truck.\n↗\n13\nGalaxy Movers Calgary Team\nProfessional movers ready for local and long-distance moves in Calgary.\n↗\n14\nMoving Day Packing in a Calgary Home\nProfessional movers protecting furniture during a local move.\n↗\n15\nGalaxy Movers Loading Equipment\nGalaxy Movers team carefully loading furniture into a moving truck in Calgary for a smooth relocation.\n↗\n16\nProfessional Moving Company Packing Boxes\nProfessional movers packing and organizing household items in a moving truck.\n↗\n17\nPacked Moving Truck with Boxes and Equipment\nProfessional moving company packing and transporting household items in Calgary.\n↗\n18\nPacked Apartment Ready for Moving\nProfessional moving company preparing for a move in Calgary.\n↗\n19\nProfessional Movers Packing Items in Calgary\nProfessional movers packing household items in Calgary for a smooth relocation process.\n↗\n20\nProfessional Calgary Moving Services\nProfessional movers packing a truck with household items for a smooth relocation.\n↗\n21\nOrganized Moving Truck\nOrganized moving truck with boxes, storage bins, and equipment ready for a move in Calgary.\n↗\n22\nGalaxy Movers Calgary Truck Loading Scene\nMoving trucks from Galaxy Movers Calgary are shown during a loading process in a commercial area.\n↗\n23\nMoving Boxes Ready for Transport\nMoving boxes packed for a move in a bright room with large windows, ready for transport.\n↗\n24\nCalgary Moving Company Interior\nGalaxy Movers offers reliable and efficient moving services in Calgary.\n↗\n25\nLarge Mirror Wrapped for Moving\nProfessional moving services by Galaxy Movers in Calgary.\n↗\n26\nMattress and Box Spring Ready for Moving\nFurniture packed in plastic wrap ready for moving, showcasing professional packing services by Galaxy Movers in Calgary.\n↗\n27\nFurniture Packed for Moving in Calgary\nFurniture and household items securely packed in a moving truck by Galaxy Movers Calgary.\n↗\n28\nGalaxy Movers Calgary Loading Truck\nTeam of movers preparing a truck for a seamless move in Calgary.\n↗\n29\nEfficient Moving Truck Packed for Calgary Move\nMoving truck packed with furniture, boxes, and supplies ready for a Calgary move.",
+  "contentHtml": "\n    <section class=\"photo-gallery-hero\">\n        <div class=\"home-container photo-gallery-hero__inner\">\n            <div>\n                <p class=\"eyebrow\">Real work. Careful moves.</p>\n                <h1>Our Moving Work<br><span>Across Calgary</span></h1>\n                <p class=\"photo-gallery-hero__intro\">A look at the people, packing, and planning behind the moves we complete every day.</p>\n            </div>\n            <div class=\"photo-gallery-hero__count\" aria-label=\"29 gallery images\">\n                <strong>29</strong>\n                <span>Recent project<br>photos</span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"photo-gallery-section\" aria-labelledby=\"photo-gallery-heading\">\n        <div class=\"home-container\">\n            <div class=\"photo-gallery-section__heading\">\n                <div>\n                    <p class=\"eyebrow\">Galaxy Movers Calgary</p>\n                    <h2 id=\"photo-gallery-heading\">Packed with <span>purpose.</span></h2>\n                </div>\n                <p>From carefully wrapped furniture to organized truck loading, these images show the professional moving service we bring to homes and businesses in Calgary.</p>\n            </div>\n\n            <div class=\"photo-gallery__grid\" data-photo-gallery=\"\">\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/01-Calgary-movers-work.jpeg\" alt=\"Moving boxes packed securely in a moving truck for a professional Calgary relocation.\" loading=\"eager\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"0\" aria-label=\"Open Calgary Movers Work photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">01</span>\n                            <span>\n                                <strong>Calgary Movers Work</strong>\n                                <small>Professional moving services in Calgary with secure packing and transportation.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg\" alt=\"Reliable Calgary moving company with professional packing and moving services.\" loading=\"eager\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"1\" aria-label=\"Open Professional Moving Company in Calgary photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">02</span>\n                            <span>\n                                <strong>Professional Moving Company in Calgary</strong>\n                                <small>Galaxy Movers team safely carries a large, wrapped box down the stairs in a residential home.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/03-Calgary-movers-work-4.jpeg\" alt=\"Heavy-duty movers carefully load a large stainless steel appliance onto a moving truck in Calgary.\" loading=\"eager\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"2\" aria-label=\"Open Professional Movers Loading Large Equipment photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">03</span>\n                            <span>\n                                <strong>Professional Movers Loading Large Equipment</strong>\n                                <small>Professional appliance moving services in Calgary by Galaxy Movers.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/04-calgary-area-galaxy-movers-work-1.jpeg\" alt=\"Moving professionals packing furniture with blue moving blankets in a home.\" loading=\"eager\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"3\" aria-label=\"Open Galaxy Movers Packing and Moving Service photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">04</span>\n                            <span>\n                                <strong>Galaxy Movers Packing and Moving Service</strong>\n                                <small>Expert Calgary movers preparing for a smooth relocation.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/05-house-Calgary-galaxy-movers-work-3.jpeg\" alt=\"Moving supplies and furniture wrapped for a Calgary move by Galaxy Movers.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"4\" aria-label=\"Open Moving Supplies and Furniture in Room photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">05</span>\n                            <span>\n                                <strong>Moving Supplies and Furniture in Room</strong>\n                                <small>Professional packing and moving services in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/06-Calgary-galaxy-movers-area-wor1.jpeg\" alt=\"Moving truck interior with furniture and packing materials in a modern apartment in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"5\" aria-label=\"Open Modern Living Room with Moving Furniture photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">06</span>\n                            <span>\n                                <strong>Modern Living Room with Moving Furniture</strong>\n                                <small>Modern Calgary apartment with furniture and packing supplies for a smooth move.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/07-galaxy-movers-work-2.jpeg\" alt=\"Moving boxes prepared for a professional move in a modern living room with fireplace in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"6\" aria-label=\"Open Professional Moving Supplies Setup in Living Room photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">07</span>\n                            <span>\n                                <strong>Professional Moving Supplies Setup in Living Room</strong>\n                                <small>Professional moving supplies ready for a smooth relocation process.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/08-Calgary-movers-work-5.jpeg\" alt=\"Moving boxes and packing supplies in a cozy home setting in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"7\" aria-label=\"Open Moving Boxes and Furniture in a Home photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">08</span>\n                            <span>\n                                <strong>Moving Boxes and Furniture in a Home</strong>\n                                <small>Professional local movers preparing for a move in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/09-galaxy-movers-work-in-calgary-2.jpeg\" alt=\"Heavy-duty stainless steel moving storage container being transported by movers in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"8\" aria-label=\"Open Galaxy Movers Stainless Steel Storage Unit photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">09</span>\n                            <span>\n                                <strong>Galaxy Movers Stainless Steel Storage Unit</strong>\n                                <small>Professional movers handling a large stainless steel storage container outside a residential garage in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg\" alt=\"Moving sofa wrapped in plastic for protection during relocation in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"9\" aria-label=\"Open Wrapped Sofa Ready for Moving photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">10</span>\n                            <span>\n                                <strong>Wrapped Sofa Ready for Moving</strong>\n                                <small>Furniture moving preparation with wrapped sofa and packing materials in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/11-Calgary-galaxy-movers-work.jpeg\" alt=\"Moving furniture in a Calgary home with Galaxy Movers professional moving services.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"10\" aria-label=\"Open Calgary Galaxy Movers Work photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">11</span>\n                            <span>\n                                <strong>Calgary Galaxy Movers Work</strong>\n                                <small>Interior of a modern living room with furniture wrapped for moving, showcasing careful handling by Galaxy Movers in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/12-galaxy-movers-work-in-calgary.jpeg\" alt=\"Moving truck with professional movers loading furniture in Calgary, Alberta.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"11\" aria-label=\"Open Movers Loading a Truck in Calgary photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">12</span>\n                            <span>\n                                <strong>Movers Loading a Truck in Calgary</strong>\n                                <small>Professional Calgary movers loading furniture into a moving truck.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/13-Calgary-galaxy-movers-work-1-scaled.jpeg\" alt=\"Moving team members in Galaxy Movers Calgary uniforms standing in front of a moving truck in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"12\" aria-label=\"Open Galaxy Movers Calgary Team photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">13</span>\n                            <span>\n                                <strong>Galaxy Movers Calgary Team</strong>\n                                <small>Professional movers ready for local and long-distance moves in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/14-galaxy-movers-work-3.jpeg\" alt=\"Moving company packing furniture with blue covers in a residential room in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"13\" aria-label=\"Open Moving Day Packing in a Calgary Home photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">14</span>\n                            <span>\n                                <strong>Moving Day Packing in a Calgary Home</strong>\n                                <small>Professional movers protecting furniture during a local move.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/15-Calgary-movers-work-3.jpeg\" alt=\"Professional movers loading furniture into a moving truck in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"14\" aria-label=\"Open Galaxy Movers Loading Equipment photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">15</span>\n                            <span>\n                                <strong>Galaxy Movers Loading Equipment</strong>\n                                <small>Galaxy Movers team carefully loading furniture into a moving truck in Calgary for a smooth relocation.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/16-calgary-area-galaxy-movers-work.jpeg\" alt=\"Moving company professional packing boxes in a truck for Calgary relocation services.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"15\" aria-label=\"Open Professional Moving Company Packing Boxes photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">16</span>\n                            <span>\n                                <strong>Professional Moving Company Packing Boxes</strong>\n                                <small>Professional movers packing and organizing household items in a moving truck.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/17-Calgary-galaxy-movers-area-work-3.jpeg\" alt=\"Moving boxes and packing supplies inside a moving truck for local Calgary relocation services.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"16\" aria-label=\"Open Packed Moving Truck with Boxes and Equipment photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">17</span>\n                            <span>\n                                <strong>Packed Moving Truck with Boxes and Equipment</strong>\n                                <small>Professional moving company packing and transporting household items in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/18-house-Calgary-galaxy-movers-work-1.jpeg\" alt=\"Moving boxes and furniture packed in a modern apartment for a professional move in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"17\" aria-label=\"Open Packed Apartment Ready for Moving photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">18</span>\n                            <span>\n                                <strong>Packed Apartment Ready for Moving</strong>\n                                <small>Professional moving company preparing for a move in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg\" alt=\"Secure packing and moving in Calgary with Galaxy Movers professional team handling furniture.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"18\" aria-label=\"Open Professional Movers Packing Items in Calgary photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">19</span>\n                            <span>\n                                <strong>Professional Movers Packing Items in Calgary</strong>\n                                <small>Professional movers packing household items in Calgary for a smooth relocation process.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/20-Calgary-galaxy-movers-area-work.jpeg\" alt=\"Moving truck interior with packed furniture and boxes, ready for a move in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"19\" aria-label=\"Open Professional Calgary Moving Services photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">20</span>\n                            <span>\n                                <strong>Professional Calgary Moving Services</strong>\n                                <small>Professional movers packing a truck with household items for a smooth relocation.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg\" alt=\"Efficient moving truck packed with boxes and storage bins in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"20\" aria-label=\"Open Organized Moving Truck photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">21</span>\n                            <span>\n                                <strong>Organized Moving Truck</strong>\n                                <small>Organized moving truck with boxes, storage bins, and equipment ready for a move in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/22-Calgary-galaxy-movers-work-3.jpeg\" alt=\"Reliable Calgary moving trucks for local and long-distance relocations by Galaxy Movers.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"21\" aria-label=\"Open Galaxy Movers Calgary Truck Loading Scene photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">22</span>\n                            <span>\n                                <strong>Galaxy Movers Calgary Truck Loading Scene</strong>\n                                <small>Moving trucks from Galaxy Movers Calgary are shown during a loading process in a commercial area.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/23-galaxy-movers-work.jpeg\" alt=\"Moving boxes packed for a move in a bright room with large windows, ready for transport.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"22\" aria-label=\"Open Moving Boxes Ready for Transport photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">23</span>\n                            <span>\n                                <strong>Moving Boxes Ready for Transport</strong>\n                                <small>Moving boxes packed for a move in a bright room with large windows, ready for transport.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/24-galaxy-movers-work-in-calgary-3.jpeg\" alt=\"Professional Calgary moving company interior with modern decor and a blue moving path.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"23\" aria-label=\"Open Calgary Moving Company Interior photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">24</span>\n                            <span>\n                                <strong>Calgary Moving Company Interior</strong>\n                                <small>Galaxy Movers offers reliable and efficient moving services in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/25-house-Calgary-galaxy-movers-work.jpeg\" alt=\"Moving wardrobe wrapped in plastic for protection during a move in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"24\" aria-label=\"Open Large Mirror Wrapped for Moving photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">25</span>\n                            <span>\n                                <strong>Large Mirror Wrapped for Moving</strong>\n                                <small>Professional moving services by Galaxy Movers in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/26-Calgary-galaxy-movers-work-2.jpeg\" alt=\"Wrapped furniture and moving boxes in a home for safe transport in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"25\" aria-label=\"Open Mattress and Box Spring Ready for Moving photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">26</span>\n                            <span>\n                                <strong>Mattress and Box Spring Ready for Moving</strong>\n                                <small>Furniture packed in plastic wrap ready for moving, showcasing professional packing services by Galaxy Movers in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/27-Calgary-galaxy-movers-area-work-2-scaled.jpeg\" alt=\"Heavy furniture and boxes packed in a moving truck ready for transport in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"26\" aria-label=\"Open Furniture Packed for Moving in Calgary photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">27</span>\n                            <span>\n                                <strong>Furniture Packed for Moving in Calgary</strong>\n                                <small>Furniture and household items securely packed in a moving truck by Galaxy Movers Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/28-galaxy-movers-work-in-calgary-4.jpeg\" alt=\"Moving professionals loading a moving truck in Calgary for local and long-distance moves.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"27\" aria-label=\"Open Galaxy Movers Calgary Loading Truck photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">28</span>\n                            <span>\n                                <strong>Galaxy Movers Calgary Loading Truck</strong>\n                                <small>Team of movers preparing a truck for a seamless move in Calgary.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                                    <figure class=\"photo-gallery__item\" data-photo-gallery-item=\"\">\n                        <div class=\"photo-gallery__media\">\n                            <img src=\"/images/gallery/29-Calgary-movers-work-2.jpeg\" alt=\"Fully loaded moving truck with furniture and boxes in Calgary.\" loading=\"lazy\">\n                            <button class=\"photo-gallery__trigger\" type=\"button\" data-photo-gallery-open=\"28\" aria-label=\"Open Efficient Moving Truck Packed for Calgary Move photo\">\n                                <span class=\"photo-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                            </button>\n                        </div>\n                        <figcaption>\n                            <span class=\"photo-gallery__number\">29</span>\n                            <span>\n                                <strong>Efficient Moving Truck Packed for Calgary Move</strong>\n                                <small>Moving truck packed with furniture, boxes, and supplies ready for a Calgary move.</small>\n                            </span>\n                        </figcaption>\n                    </figure>\n                            </div>\n        </div>\n    </section>\n",
+  "headerHtml": "<header class=\"site-header\">\n    <div class=\"site-header__top site-header__top--desktop\">\n        <div class=\"site-header__container site-header__top-inner\">\n            <div class=\"header-contact\">\n                <span class=\"header-contact__label\">Phone</span>\n                <a class=\"header-contact__number\" href=\"tel:4036189052\">403-618-9052</a>\n            </div>\n\n            <a class=\"site-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n            </a>\n\n            <div class=\"header-top__right\">\n                <span class=\"header-status\">\n                    <span class=\"header-status__dot\" aria-hidden=\"true\"></span>\n                    Open 24 Hours                </span>\n                <div class=\"social-links social-links--header\" aria-label=\"Social media links\">\n                    <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                    </a>\n                    <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                    </a>\n                    <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"site-header__mobile\">\n        <button class=\"mobile-menu-toggle\" type=\"button\" aria-controls=\"mobile-menu\" aria-expanded=\"false\" aria-label=\"Open navigation menu\" data-mobile-menu-toggle=\"\">\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n            <span class=\"mobile-menu-toggle__bar\"></span>\n        </button>\n\n        <a class=\"site-brand site-brand--mobile\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n            <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n        </a>\n\n        <a class=\"mobile-call-link\" href=\"tel:4036189052\" aria-label=\"Call Galaxy Movers Calgary\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.2 3.5 9.5 3a1.5 1.5 0 0 1 1.7 1l1 3a1.5 1.5 0 0 1-.4 1.5l-1.4 1.1a14.7 14.7 0 0 0 4 4l1.1-1.4a1.5 1.5 0 0 1 1.5-.4l3 1a1.5 1.5 0 0 1 1 1.7l-.5 2.3a2.5 2.5 0 0 1-2.7 2C10.2 17.7 6.3 13.8 4.7 7.2a2.5 2.5 0 0 1 2.5-3.7Z\"></path></svg>\n            <span>Call</span>\n        </a>\n    </div>\n</header>",
+  "footerHtml": "<footer class=\"site-footer\" id=\"site-footer\">\n    <div class=\"site-header__container\">\n        <div class=\"footer-grid\">\n            <div class=\"footer-brand-column\">\n                <a class=\"footer-brand\" href=\"/\" aria-label=\"Galaxy Movers Calgary home\">\n                    <img src=\"/images/logo/galaxy-movers-logo.png\" alt=\"Galaxy Movers Calgary\" width=\"220\" height=\"49\">\n                </a>\n                <p class=\"footer-description\">Galaxy Movers Calgary is a trusted moving company offering reliable and professional moving services for homes, offices, antiques, pianos, furniture, and heavy equipment. We specialize in long-distance, commercial, senior, student, and corporate relocations with white glove service. We are your go-to packers and movers in Calgary.</p>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Quick Links</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/about-us/\">About Us</a></li>\n                    <li><a href=\"/locations/\">Locations</a></li>\n                    <li><a href=\"/photo-gallery/\">Our Work</a></li>\n                    <li><a href=\"/blog/\">Blog</a></li>\n                    <li><a href=\"/testimonials/\">Testimonials</a></li>\n                    <li><a href=\"/contact-us/\">Contact Us</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Residential Moving</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/house-removal/\">House Removal</a></li>\n                    <li><a href=\"/storage-services/\">Storage Services</a></li>\n                    <li><a href=\"/manpower-only/\">Manpower Only</a></li>\n                    <li><a href=\"/appliances-moving/\">Appliances Moving</a></li>\n                    <li><a href=\"/piano-moving/\">Piano Moving</a></li>\n                    <li><a href=\"/seniors-moving/\">Senior Moving</a></li>\n                    <li><a href=\"/student-moving/\">Student Moving</a></li>\n                    <li><a href=\"/furniture-transportation/\">Furniture Transportation</a></li>\n                </ul>\n            </div>\n\n            <div class=\"footer-column\">\n                <h2>Business &amp; Long Distance</h2>\n                <ul class=\"footer-links\">\n                    <li><a href=\"/commercial-moving/\">Commercial Moving</a></li>\n                    <li><a href=\"/office-relocations/\">Office Relocations</a></li>\n                    <li><a href=\"/business-factory-move/\">Business Factory Moving</a></li>\n                    <li><a href=\"/employee-relocation/\">Employee Relocation</a></li>\n                    <li><a href=\"/cross-country-moving/\">Cross Country Moving</a></li>\n                    <li><a href=\"/interprovincial-moving/\">Interprovincial Moving</a></li>\n                    <li><a href=\"/long-distance-moving-and-packing/\">Long Distance Moving</a></li>\n                </ul>\n            </div>\n        </div>\n\n        <section class=\"footer-contact-strip\" aria-label=\"Contact details\">\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Call us</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"tel:4036189052\">403-618-9052</a>\n                                            <a href=\"tel:5874299052\">587-429-9052</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Hours</span>\n                <span class=\"footer-contact-strip__value\"><span class=\"footer-hours__dot\" aria-hidden=\"true\"></span> Open 24 Hours</span>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Email</span>\n                <div class=\"footer-contact-strip__values\">\n                                            <a href=\"mailto:Info@galaxymoverscalgary.ca\">Info@galaxymoverscalgary.ca</a>\n                                            <a href=\"mailto:Galaxymovers21@gmail.com\">Galaxymovers21@gmail.com</a>\n                                            <a href=\"mailto:Jagminder98030@gmail.com\">Jagminder98030@gmail.com</a>\n                                    </div>\n            </div>\n            <div class=\"footer-contact-strip__item\">\n                <span class=\"footer-contact-strip__label\">Address</span>\n                <div class=\"footer-contact-strip__values\">\n                                              <a href=\"https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA\" target=\"_blank\" rel=\"noopener\">396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada</a>\n                                       \n                </div>\n            </div>\n        </section>\n\n        <div class=\"footer-social-row\">\n            <span class=\"footer-social-row__label\">Follow Galaxy Movers</span>\n            <div class=\"social-links social-links--footer\" aria-label=\"Social media links\">\n                <a href=\"https://www.facebook.com/galaxymoversinc\" class=\"social-link\" aria-label=\"Facebook\" title=\"Facebook\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z\"></path></svg>\n                </a>\n                <a href=\"https://www.instagram.com/galaxymoverscalgary\" class=\"social-link\" aria-label=\"Instagram\" title=\"Instagram\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><circle class=\"social-icon__dot\" cx=\"17.3\" cy=\"6.7\" r=\"1\"></circle></svg>\n                </a>\n                <a href=\"https://www.youtube.com/@GalaxyMoversCalgary-u9v\" class=\"social-link\" aria-label=\"YouTube\" title=\"YouTube\" target=\"_blank\" rel=\"noopener noreferrer\">\n                    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 12s0-3.3-.4-4.9a2.5 2.5 0 0 0-1.8-1.8C18.2 4.8 12 4.8 12 4.8s-6.2 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.9a2.5 2.5 0 0 0 1.8 1.8c1.6.5 7.8.5 7.8.5s6.2 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9Z\"></path><path d=\"m10 15.5 5-3.5-5-3.5v7Z\"></path></svg>\n                </a>\n            </div>\n        </div>\n\n        <div class=\"footer-bottom\">\n            <span>© Galaxy Movers Calgary. All Rights Reserved.</span>\n            \n        </div>\n    </div>\n    \n    \n</footer>",
+  "images": [
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/gallery/01-Calgary-movers-work.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/01-Calgary-movers-work.jpeg",
+      "localPath": "/images/gallery/01-Calgary-movers-work.jpeg",
+      "alt": "Moving boxes packed securely in a moving truck for a professional Calgary relocation.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg",
+      "localPath": "/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg",
+      "alt": "Reliable Calgary moving company with professional packing and moving services.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/03-Calgary-movers-work-4.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/03-Calgary-movers-work-4.jpeg",
+      "localPath": "/images/gallery/03-Calgary-movers-work-4.jpeg",
+      "alt": "Heavy-duty movers carefully load a large stainless steel appliance onto a moving truck in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/04-calgary-area-galaxy-movers-work-1.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/04-calgary-area-galaxy-movers-work-1.jpeg",
+      "localPath": "/images/gallery/04-calgary-area-galaxy-movers-work-1.jpeg",
+      "alt": "Moving professionals packing furniture with blue moving blankets in a home.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/05-house-Calgary-galaxy-movers-work-3.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/05-house-Calgary-galaxy-movers-work-3.jpeg",
+      "localPath": "/images/gallery/05-house-Calgary-galaxy-movers-work-3.jpeg",
+      "alt": "Moving supplies and furniture wrapped for a Calgary move by Galaxy Movers.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/06-Calgary-galaxy-movers-area-wor1.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/06-Calgary-galaxy-movers-area-wor1.jpeg",
+      "localPath": "/images/gallery/06-Calgary-galaxy-movers-area-wor1.jpeg",
+      "alt": "Moving truck interior with furniture and packing materials in a modern apartment in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/07-galaxy-movers-work-2.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/07-galaxy-movers-work-2.jpeg",
+      "localPath": "/images/gallery/07-galaxy-movers-work-2.jpeg",
+      "alt": "Moving boxes prepared for a professional move in a modern living room with fireplace in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/08-Calgary-movers-work-5.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/08-Calgary-movers-work-5.jpeg",
+      "localPath": "/images/gallery/08-Calgary-movers-work-5.jpeg",
+      "alt": "Moving boxes and packing supplies in a cozy home setting in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/09-galaxy-movers-work-in-calgary-2.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/09-galaxy-movers-work-in-calgary-2.jpeg",
+      "localPath": "/images/gallery/09-galaxy-movers-work-in-calgary-2.jpeg",
+      "alt": "Heavy-duty stainless steel moving storage container being transported by movers in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg",
+      "localPath": "/images/gallery/10-house-Calgary-galaxy-movers-work-2.jpeg",
+      "alt": "Moving sofa wrapped in plastic for protection during relocation in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/11-Calgary-galaxy-movers-work.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/11-Calgary-galaxy-movers-work.jpeg",
+      "localPath": "/images/gallery/11-Calgary-galaxy-movers-work.jpeg",
+      "alt": "Moving furniture in a Calgary home with Galaxy Movers professional moving services.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/12-galaxy-movers-work-in-calgary.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/12-galaxy-movers-work-in-calgary.jpeg",
+      "localPath": "/images/gallery/12-galaxy-movers-work-in-calgary.jpeg",
+      "alt": "Moving truck with professional movers loading furniture in Calgary, Alberta.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/13-Calgary-galaxy-movers-work-1-scaled.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/13-Calgary-galaxy-movers-work-1-scaled.jpeg",
+      "localPath": "/images/gallery/13-Calgary-galaxy-movers-work-1-scaled.jpeg",
+      "alt": "Moving team members in Galaxy Movers Calgary uniforms standing in front of a moving truck in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/14-galaxy-movers-work-3.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/14-galaxy-movers-work-3.jpeg",
+      "localPath": "/images/gallery/14-galaxy-movers-work-3.jpeg",
+      "alt": "Moving company packing furniture with blue covers in a residential room in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/15-Calgary-movers-work-3.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/15-Calgary-movers-work-3.jpeg",
+      "localPath": "/images/gallery/15-Calgary-movers-work-3.jpeg",
+      "alt": "Professional movers loading furniture into a moving truck in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/16-calgary-area-galaxy-movers-work.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/16-calgary-area-galaxy-movers-work.jpeg",
+      "localPath": "/images/gallery/16-calgary-area-galaxy-movers-work.jpeg",
+      "alt": "Moving company professional packing boxes in a truck for Calgary relocation services.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/17-Calgary-galaxy-movers-area-work-3.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/17-Calgary-galaxy-movers-area-work-3.jpeg",
+      "localPath": "/images/gallery/17-Calgary-galaxy-movers-area-work-3.jpeg",
+      "alt": "Moving boxes and packing supplies inside a moving truck for local Calgary relocation services.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/18-house-Calgary-galaxy-movers-work-1.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/18-house-Calgary-galaxy-movers-work-1.jpeg",
+      "localPath": "/images/gallery/18-house-Calgary-galaxy-movers-work-1.jpeg",
+      "alt": "Moving boxes and furniture packed in a modern apartment for a professional move in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg",
+      "localPath": "/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg",
+      "alt": "Secure packing and moving in Calgary with Galaxy Movers professional team handling furniture.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/20-Calgary-galaxy-movers-area-work.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/20-Calgary-galaxy-movers-area-work.jpeg",
+      "localPath": "/images/gallery/20-Calgary-galaxy-movers-area-work.jpeg",
+      "alt": "Moving truck interior with packed furniture and boxes, ready for a move in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg",
+      "localPath": "/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg",
+      "alt": "Efficient moving truck packed with boxes and storage bins in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/22-Calgary-galaxy-movers-work-3.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/22-Calgary-galaxy-movers-work-3.jpeg",
+      "localPath": "/images/gallery/22-Calgary-galaxy-movers-work-3.jpeg",
+      "alt": "Reliable Calgary moving trucks for local and long-distance relocations by Galaxy Movers.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/23-galaxy-movers-work.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/23-galaxy-movers-work.jpeg",
+      "localPath": "/images/gallery/23-galaxy-movers-work.jpeg",
+      "alt": "Moving boxes packed for a move in a bright room with large windows, ready for transport.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/24-galaxy-movers-work-in-calgary-3.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/24-galaxy-movers-work-in-calgary-3.jpeg",
+      "localPath": "/images/gallery/24-galaxy-movers-work-in-calgary-3.jpeg",
+      "alt": "Professional Calgary moving company interior with modern decor and a blue moving path.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/25-house-Calgary-galaxy-movers-work.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/25-house-Calgary-galaxy-movers-work.jpeg",
+      "localPath": "/images/gallery/25-house-Calgary-galaxy-movers-work.jpeg",
+      "alt": "Moving wardrobe wrapped in plastic for protection during a move in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/26-Calgary-galaxy-movers-work-2.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/26-Calgary-galaxy-movers-work-2.jpeg",
+      "localPath": "/images/gallery/26-Calgary-galaxy-movers-work-2.jpeg",
+      "alt": "Wrapped furniture and moving boxes in a home for safe transport in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/27-Calgary-galaxy-movers-area-work-2-scaled.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/27-Calgary-galaxy-movers-area-work-2-scaled.jpeg",
+      "localPath": "/images/gallery/27-Calgary-galaxy-movers-area-work-2-scaled.jpeg",
+      "alt": "Heavy furniture and boxes packed in a moving truck ready for transport in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/28-galaxy-movers-work-in-calgary-4.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/28-galaxy-movers-work-in-calgary-4.jpeg",
+      "localPath": "/images/gallery/28-galaxy-movers-work-in-calgary-4.jpeg",
+      "alt": "Moving professionals loading a moving truck in Calgary for local and long-distance moves.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": "/images/gallery/29-Calgary-movers-work-2.jpeg",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/gallery/29-Calgary-movers-work-2.jpeg",
+      "localPath": "/images/gallery/29-Calgary-movers-work-2.jpeg",
+      "alt": "Fully loaded moving truck with furniture and boxes in Calgary.",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "className": null
+    },
+    {
+      "src": null,
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": null,
+      "localPath": null,
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "className": null
+    },
+    {
+      "src": "/images/logo/galaxy-movers-logo.png",
+      "dataSrc": null,
+      "srcset": null,
+      "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+      "localPath": "/images/logo/galaxy-movers-logo.png",
+      "alt": "Galaxy Movers Calgary",
+      "title": null,
+      "width": "220",
+      "height": "49",
+      "loading": null,
+      "className": null
+    }
+  ],
+  "media": [],
+  "forms": [],
+  "internalLinks": [
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/business-license/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-license/",
+      "text": "License",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/insurance-and-policy-claims/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/insurance-and-policy-claims/",
+      "text": "Insurance and Policy Claims",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Seniors Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/packaging-materials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/packaging-materials/",
+      "text": "Packaging Materials",
+      "rel": null
+    },
+    {
+      "href": "/junk-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/junk-removal/",
+      "text": "Junk Removal",
+      "rel": null
+    },
+    {
+      "href": "/antique-and-art-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/antique-and-art-moving/",
+      "text": "Antique and Art Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/condo-and-apartment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/condo-and-apartment-moving/",
+      "text": "Condo and Apartment Moving",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/office-furniture-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-furniture-moving/",
+      "text": "Office Furniture Moving",
+      "rel": null
+    },
+    {
+      "href": "/white-gloves-service-for-b2b/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/white-gloves-service-for-b2b/",
+      "text": "White Gloves Service For B2B",
+      "rel": null
+    },
+    {
+      "href": "/transportation-of-items/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/transportation-of-items/",
+      "text": "Transportation of Items",
+      "rel": null
+    },
+    {
+      "href": "/it-and-computer-equipment-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/it-and-computer-equipment-moving/",
+      "text": "IT and Computer Equipment Moving",
+      "rel": null
+    },
+    {
+      "href": "/school-moving-and-public-areas-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/school-moving-and-public-areas-moving/",
+      "text": "School Moving and Public Areas Moving",
+      "rel": null
+    },
+    {
+      "href": "/installation-and-removal-of-furniture/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/installation-and-removal-of-furniture/",
+      "text": "Installation and Removal of Furniture",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving and Packing",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/get-a-free-quote/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/get-a-free-quote/",
+      "text": "Get a Free Quote",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "",
+      "rel": null
+    },
+    {
+      "href": "/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/",
+      "text": "Home",
+      "rel": null
+    },
+    {
+      "href": "/about-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/about-us/",
+      "text": "About Us",
+      "rel": null
+    },
+    {
+      "href": "/locations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/locations/",
+      "text": "Locations",
+      "rel": null
+    },
+    {
+      "href": "/photo-gallery/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/photo-gallery/",
+      "text": "Our Work",
+      "rel": null
+    },
+    {
+      "href": "/blog/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/blog/",
+      "text": "Blog",
+      "rel": null
+    },
+    {
+      "href": "/testimonials/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/testimonials/",
+      "text": "Testimonials",
+      "rel": null
+    },
+    {
+      "href": "/contact-us/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/contact-us/",
+      "text": "Contact Us",
+      "rel": null
+    },
+    {
+      "href": "/house-removal/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/house-removal/",
+      "text": "House Removal",
+      "rel": null
+    },
+    {
+      "href": "/storage-services/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/storage-services/",
+      "text": "Storage Services",
+      "rel": null
+    },
+    {
+      "href": "/manpower-only/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/manpower-only/",
+      "text": "Manpower Only",
+      "rel": null
+    },
+    {
+      "href": "/appliances-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/appliances-moving/",
+      "text": "Appliances Moving",
+      "rel": null
+    },
+    {
+      "href": "/piano-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/piano-moving/",
+      "text": "Piano Moving",
+      "rel": null
+    },
+    {
+      "href": "/seniors-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/seniors-moving/",
+      "text": "Senior Moving",
+      "rel": null
+    },
+    {
+      "href": "/student-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/student-moving/",
+      "text": "Student Moving",
+      "rel": null
+    },
+    {
+      "href": "/furniture-transportation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/furniture-transportation/",
+      "text": "Furniture Transportation",
+      "rel": null
+    },
+    {
+      "href": "/commercial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/commercial-moving/",
+      "text": "Commercial Moving",
+      "rel": null
+    },
+    {
+      "href": "/office-relocations/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/office-relocations/",
+      "text": "Office Relocations",
+      "rel": null
+    },
+    {
+      "href": "/business-factory-move/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "text": "Business Factory Moving",
+      "rel": null
+    },
+    {
+      "href": "/employee-relocation/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/employee-relocation/",
+      "text": "Employee Relocation",
+      "rel": null
+    },
+    {
+      "href": "/cross-country-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/cross-country-moving/",
+      "text": "Cross Country Moving",
+      "rel": null
+    },
+    {
+      "href": "/interprovincial-moving/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/interprovincial-moving/",
+      "text": "Interprovincial Moving",
+      "rel": null
+    },
+    {
+      "href": "/long-distance-moving-and-packing/",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/",
+      "text": "Long Distance Moving",
+      "rel": null
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://wa.me/14036189052",
+      "resolvedUrl": "https://wa.me/14036189052",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "resolvedUrl": "https://maps.app.goo.gl/1Q9SV4aCcSfCwvwDA",
+      "text": "396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada",
+      "rel": "noopener"
+    },
+    {
+      "href": "https://www.facebook.com/galaxymoversinc",
+      "resolvedUrl": "https://www.facebook.com/galaxymoversinc",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.instagram.com/galaxymoverscalgary",
+      "resolvedUrl": "https://www.instagram.com/galaxymoverscalgary",
+      "text": "",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "href": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "resolvedUrl": "https://www.youtube.com/@GalaxyMoversCalgary-u9v",
+      "text": "",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "specialLinks": [
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "Call"
+    },
+    {
+      "href": "tel:4036189052",
+      "text": "403-618-9052"
+    },
+    {
+      "href": "tel:5874299052",
+      "text": "587-429-9052"
+    },
+    {
+      "href": "mailto:Info@galaxymoverscalgary.ca",
+      "text": "Info@galaxymoverscalgary.ca"
+    },
+    {
+      "href": "mailto:Galaxymovers21@gmail.com",
+      "text": "Galaxymovers21@gmail.com"
+    },
+    {
+      "href": "mailto:Jagminder98030@gmail.com",
+      "text": "Jagminder98030@gmail.com"
+    }
+  ],
+  "stylesheets": [
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap",
+      "resolvedUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
+    },
+    {
+      "href": "/css/style.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/style.css"
+    },
+    {
+      "href": "/css/responsive.css",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/css/responsive.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/js/main.js",
+      "resolvedUrl": "https://galaxymoverscalgary.ca/js/main.js",
+      "defer": true,
+      "async": false
+    },
+    {
+      "src": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "resolvedUrl": "https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ",
+      "defer": false,
+      "async": true
+    },
+    {
+      "inline": "window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-DFYZP4G3KZ');"
+    },
+    {
+      "inline": "// Global Form Guard: Prevent past date selection on all date pickers across the entire site\ndocument.addEventListener('DOMContentLoaded', function() {\n    var todayStr = new Date().toISOString().split('T')[0];\n    document.querySelectorAll('input[type=\"date\"]').forEach(function(input) {\n        if (!input.getAttribute('min')) {\n            input.setAttribute('min', todayStr);\n        }\n    });\n});"
+    },
+    {
+      "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "resolvedUrl": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "defer": true,
+      "async": true
+    }
+  ]
+}

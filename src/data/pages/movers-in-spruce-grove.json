@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-spruce-grove/",
+  "slug": "movers-in-spruce-grove",
+  "url": "https://galaxymoverscalgary.ca/movers-in-spruce-grove/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Movers in Spruce Grove | Local Home & Commercial Movers",
+    "description": "Find dependable movers in Spruce Grove for houses, apartments, offices and commercial moves, plus long distance moving throughout Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-spruce-grove/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-spruce-grove/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Movers in Spruce Grove | Local Home & Commercial Movers",
+      "description": "Find dependable movers in Spruce Grove for houses, apartments, offices and commercial moves, plus long distance moving throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Movers in Spruce Grove | Local Home & Commercial Movers",
+      "description": "Find dependable movers in Spruce Grove for houses, apartments, offices and commercial moves, plus long distance moving throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-spruce-grove.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-spruce-grove.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"sg-movers-page\">\n\n  <!-- HERO -->\n  <section class=\"sg-opening\">\n    <div class=\"sg-opening-inner\">\n\n      <div class=\"sg-opening-label\">\n        <span></span>\n        Movers in Spruce Grove\n      </div>\n\n      <h1>Your Trusted Local Moving Experts in <em>Spruce Grove</em></h1>\n\n      <div class=\"sg-opening-bottom\">\n\n        <div class=\"sg-opening-copy\">\n          Are you looking for an affordable, reliable and efficient moving company in Spruce Grove? Galaxy Movers provides professional residential and commercial moving services designed to make your relocation easier, safer and more organized.\n        </div>\n\n        <div class=\"sg-opening-actions\">\n          <a class=\"sg-opening-btn\" href=\"/contact-us/\">\n            Contact Us\n          </a>\n\n          <a class=\"sg-opening-btn alt\" href=\"/movers-in-spruce-grove/#\">\n            Request a Free Quote\n          </a>\n        </div>\n\n      </div>\n\n    </div>\n  </section>\n\n\n  <!-- INTRODUCTION -->\n  <section class=\"sg-introduction\">\n\n    <div class=\"sg-intro-grid\">\n\n      <div class=\"sg-intro-side\">\n        <span>Moving Support</span>\n        <strong>Built Around Your Move</strong>\n      </div>\n\n      <div class=\"sg-intro-content\">\n\n        <h2>Moving should feel like a <span>new beginning</span>, not a stressful task.</h2>\n\n        <p>\n          Galaxy Movers, a well-known mover in Spruce Grove, has built its reputation through continuous and dependable moving services. We provide both commercial and residential moves for customers looking for careful handling and efficient relocation support.\n        </p>\n\n        <p>\n          Whether you are moving to a new home or shifting your business, our experienced local team focuses on practical planning, safe transportation and a smooth moving experience.\n        </p>\n\n        <a class=\"sg-intro-link\" href=\"/contact-us/\">\n          Speak With Our Moving Team\n        </a>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- BENEFITS -->\n  <section class=\"sg-benefits\">\n\n    <div class=\"sg-benefits-inner\">\n\n      <div class=\"sg-section-heading\">\n        <small>Why Choose Galaxy Movers</small>\n        <h2>A moving process designed around reliability and care.</h2>\n        <p>\n          From the first planning stage to delivery at your new location, our team focuses on keeping your move organized.\n        </p>\n      </div>\n\n      <div class=\"sg-benefit-list\">\n\n        <article class=\"sg-benefit-card\">\n          <div class=\"sg-benefit-number\">01</div>\n          <h3>Experienced Local Professionals</h3>\n          <p>\n            Our local movers understand Spruce Grove streets, neighbourhoods and traffic patterns to help make moving day more efficient.\n          </p>\n        </article>\n\n        <article class=\"sg-benefit-card\">\n          <div class=\"sg-benefit-number\">02</div>\n          <h3>Fully Insured &amp; Bonded</h3>\n          <p>\n            We focus on protecting your belongings throughout the moving process, from the beginning of the move through successful delivery.\n          </p>\n        </article>\n\n        <article class=\"sg-benefit-card\">\n          <div class=\"sg-benefit-number\">03</div>\n          <h3>Transparent Pricing</h3>\n          <p>\n            Our moving quotes are designed to provide clear information about the logistics involved without unnecessary hidden costs.\n          </p>\n        </article>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- SERVICES -->\n  <section class=\"sg-service-area\">\n\n    <div class=\"sg-service-top\">\n\n      <div class=\"sg-service-heading\">\n        <h2>Comprehensive moving services <span>in Spruce Grove</span></h2>\n\n        <p>\n          Whether your move involves a small home, apartment, office or commercial space, our team provides practical relocation support from start to finish.\n        </p>\n      </div>\n\n      <div class=\"sg-service-note\">\n        <strong>One team for different moving needs.</strong>\n\n        <p>\n          From packing and transportation to furniture assembly and long-distance relocation, we can help simplify the physical and logistical side of your move.\n        </p>\n      </div>\n\n    </div>\n\n\n    <div class=\"sg-service-grid\">\n\n      <div class=\"sg-service-item\">\n        <strong>01</strong>\n        <span>Residential Moving</span>\n      </div>\n\n      <div class=\"sg-service-item\">\n        <strong>02</strong>\n        <span>Commercial &amp; Office Relocation</span>\n      </div>\n\n      <div class=\"sg-service-item\">\n        <strong>03</strong>\n        <span>Packing &amp; Unpacking</span>\n      </div>\n\n      <div class=\"sg-service-item\">\n        <strong>04</strong>\n        <span>Assembly &amp; Disassembly</span>\n      </div>\n\n      <div class=\"sg-service-item\">\n        <strong>05</strong>\n        <span>Local &amp; Long-Distance Moving</span>\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- IMAGE + CONTENT -->\n  <section class=\"sg-feature\">\n\n    <div class=\"sg-feature-wrap\">\n\n      <div class=\"sg-feature-image\">\n        <img src=\"/images/locations/movers-in-spruce-grove/IMG_4880.jpg\" alt=\"Movers in Spruce Grove loading boxes into a moving truck\">\n      </div>\n\n      <div class=\"sg-feature-content\">\n\n        <small>Moving With Less Stress</small>\n\n        <h2>We handle the heavy work while you focus on your next chapter.</h2>\n\n        <p>\n          Moving does not have to become a stressful event. Our dedicated team is trained to turn complicated moving tasks into a more organized and positive experience.\n        </p>\n\n        <div class=\"sg-feature-points\">\n\n          <div>Careful furniture handling</div>\n          <div>Safe loading methods</div>\n          <div>Professional transportation</div>\n          <div>Residential relocation</div>\n          <div>Commercial moving</div>\n          <div>Flexible moving support</div>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- SERVICE DETAILS -->\n  <section class=\"sg-detail\">\n\n    <div class=\"sg-detail-header\">\n\n      <h2>Moving solutions for homes, offices and businesses.</h2>\n\n      <p>\n        Our services are structured to help reduce downtime, simplify logistics and keep your belongings organized throughout the relocation.\n      </p>\n\n    </div>\n\n\n    <div class=\"sg-detail-row\">\n\n      <div class=\"sg-detail-block\">\n\n        <h3><span>Residential</span> Moving</h3>\n\n        <p>\n          We provide residential moving support for everything from smaller homes to larger apartments, with careful handling of heavy and valuable belongings.\n        </p>\n\n      </div>\n\n\n      <div class=\"sg-detail-block\">\n\n        <h3><span>Commercial</span> Relocation</h3>\n\n        <p>\n          Our commercial moving services are designed to help businesses relocate efficiently while reducing unnecessary downtime and disruption.\n        </p>\n\n      </div>\n\n\n      <div class=\"sg-detail-block\">\n\n        <h3><span>Packing</span> &amp; Unpacking</h3>\n\n        <p>\n          We can assist with packing belongings for transportation and unpacking them at the destination so you do not have to manage every step alone.\n        </p>\n\n      </div>\n\n\n      <div class=\"sg-detail-block\">\n\n        <h3><span>Furniture</span> Assembly</h3>\n\n        <p>\n          Large furniture can be difficult to transport. Our team can assist with disassembly before transportation and assembly after reaching the new location.\n        </p>\n\n      </div>\n\n\n      <div class=\"sg-detail-block\">\n\n        <h3><span>Long-Distance</span> Moving</h3>\n\n        <p>\n          Moving beyond Spruce Grove does not have to be complicated. We provide local and long-distance relocation support according to your moving requirements.\n        </p>\n\n      </div>\n\n\n      <div class=\"sg-detail-block\">\n\n        <h3><span>Organized</span> Logistics</h3>\n\n        <p>\n          We coordinate loading, transportation and unloading with attention to your belongings and the requirements of your new location.\n        </p>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- RED CTA STRIP -->\n  <section class=\"sg-relief\">\n\n    <div class=\"sg-relief-inner\">\n\n      <div>\n        <h2>Ready to make your Spruce Grove move easier?</h2>\n\n        <p>\n          Let Galaxy Movers handle the physical work and moving logistics while you focus on settling into your new home or getting your business ready.\n        </p>\n      </div>\n\n      <a class=\"sg-relief-button\" href=\"/contact-us/\">\n        Contact Us\n      </a>\n\n    </div>\n\n  </section>\n\n\n  <!-- TRUST / EXPERIENCE -->\n  <section class=\"sg-trust\">\n\n    <div class=\"sg-trust-grid\">\n\n      <div class=\"sg-trust-title\">\n\n        <small>Stress-Free Relocation</small>\n\n        <h2>Move with confidence and focus on what's ahead.</h2>\n\n      </div>\n\n\n      <div class=\"sg-trust-content\">\n\n        <p>\n          Moving can involve many different tasks at once, from organizing belongings and handling furniture to coordinating transportation and preparing your new space.\n        </p>\n\n        <p>\n          Galaxy Movers combines professional service with friendly care to help make the entire process easier. Our team works carefully with household essentials, furniture and other belongings so they can be transported safely and efficiently.\n        </p>\n\n        <p>\n          By trusting our team with the moving logistics, you can spend more time focusing on the excitement of moving into your new space instead of managing every physical task yourself.\n        </p>\n\n        <div class=\"sg-trust-highlight\">\n\n          <strong>A practical approach to every move.</strong>\n\n          <span>\n            Careful handling, organized transportation and moving support tailored to residential and commercial requirements.\n          </span>\n\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- FAQ -->\n  <section class=\"sg-faq-area\">\n\n    <div class=\"sg-faq-inner\">\n\n      <div class=\"sg-faq-heading\">\n\n        <small>Frequently Asked Questions</small>\n\n        <h2>Questions about moving in Spruce Grove?</h2>\n\n      </div>\n\n\n      <div class=\"sg-faq-item\">\n\n        <button class=\"sg-faq-question\" type=\"button\">\n          How do you protect my furniture and home during the move?\n          <span>+</span>\n        </button>\n\n        <div class=\"sg-faq-answer\">\n          Our movers wrap belongings using protective materials such as bubble wrap or blankets. We also take care to protect your floors during the moving process.\n        </div>\n\n      </div>\n\n\n      <div class=\"sg-faq-item\">\n\n        <button class=\"sg-faq-question\" type=\"button\">\n          How far in advance should I book my move?\n          <span>+</span>\n        </button>\n\n        <div class=\"sg-faq-answer\">\n          We recommend booking as soon as you have your moving date. However, we can also accommodate urgent moves depending on availability, including flexible weekend or evening requirements.\n        </div>\n\n      </div>\n\n\n      <div class=\"sg-faq-item\">\n\n        <button class=\"sg-faq-question\" type=\"button\">\n          Do you offer packing services?\n          <span>+</span>\n        </button>\n\n        <div class=\"sg-faq-answer\">\n          Yes. We offer packing services for both commercial and residential moves to help reduce the workload involved in preparing your belongings for transportation.\n        </div>\n\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- PROJECTS -->\n  <section class=\"sg-project-zone\">\n\n    <div class=\"sg-project-inner\">\n\n      <div class=\"sg-project-heading\">\n\n        <div>\n          <small>Recent Projects</small>\n          <h2>Moving Spruce Grove With Care and Experience</h2>\n        </div>\n\n      </div>\n\n\n      <div class=\"sg-carousel-shell\">\n\n        <div class=\"sg-carousel-track\" id=\"sgCarouselTrack\">\n\n          <div class=\"sg-carousel-card\">\n            <img src=\"/images/locations/movers-in-spruce-grove/moving-company-spruce-grove-ab-05.jpg\" alt=\"Mover loading boxes into a moving truck in Spruce Grove\">\n            <div class=\"sg-carousel-caption\">\n              Professional moving support in Spruce Grove\n            </div>\n          </div>\n\n\n          <div class=\"sg-carousel-card\">\n            <img src=\"/images/locations/movers-in-spruce-grove/residential-moving-spruce-grove-ab-02.jpg\" alt=\"Moving truck with Galaxy Movers logo in Spruce Grove\">\n            <div class=\"sg-carousel-caption\">\n              Residential relocation services\n            </div>\n          </div>\n\n\n          <div class=\"sg-carousel-card\">\n            <img src=\"/images/locations/movers-in-spruce-grove/trusted-movers-spruce-grove-ab-01-scaled.jpg\" alt=\"Moving supplies and storage containers\">\n            <div class=\"sg-carousel-caption\">\n              Organized loading and transportation\n            </div>\n          </div>\n\n\n          <div class=\"sg-carousel-card\">\n            <img src=\"/images/locations/movers-in-spruce-grove/house-movers-spruce-grove-ab-04.jpg\" alt=\"Moving truck parked in front of a house in Spruce Grove\">\n            <div class=\"sg-carousel-caption\">\n              House moving services in Spruce Grove\n            </div>\n          </div>\n\n        </div>\n\n\n        <button class=\"sg-carousel-arrow prev\" id=\"sgPrev\" type=\"button\" aria-label=\"Previous project\">\n          ‹\n        </button>\n\n        <button class=\"sg-carousel-arrow next\" id=\"sgNext\" type=\"button\" aria-label=\"Next project\">\n          ›\n        </button>\n\n      </div>\n\n\n      <div class=\"sg-carousel-dots\">\n\n        <button class=\"sg-carousel-dot active\" type=\"button\" data-slide=\"0\" aria-label=\"Slide 1\"></button>\n\n        <button class=\"sg-carousel-dot\" type=\"button\" data-slide=\"1\" aria-label=\"Slide 2\"></button>\n\n        <button class=\"sg-carousel-dot\" type=\"button\" data-slide=\"2\" aria-label=\"Slide 3\"></button>\n\n        <button class=\"sg-carousel-dot\" type=\"button\" data-slide=\"3\" aria-label=\"Slide 4\"></button>\n\n      </div>\n\n\n      <div class=\"sg-project-contact\">\n        <a href=\"/contact-us/\">\n          Contact Us\n        </a>\n      </div>\n\n    </div>\n\n  </section>\n\n\n  <!-- FINAL CTA -->\n  <section class=\"sg-final\">\n\n    <div class=\"sg-final-inner\">\n\n      <small>Start Your Move</small>\n\n      <h2>Your Stress-Free Move Starts With Galaxy Movers Calgary</h2>\n\n      <p>\n        Let our experienced moving team help make your Spruce Grove relocation organized, efficient and easier from beginning to end.\n      </p>\n\n      <a class=\"sg-final-button\" href=\"/contact-us/\">\n        Get Free Quote Now\n      </a>\n\n    </div>\n\n  </section>\n\n</div>",
+  "category": "location"
+}

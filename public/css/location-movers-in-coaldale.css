@@ -1,0 +1,950 @@
+/* =========================================================
+   GALAXY MOVERS CALGARY
+   COALDALE MOVERS PAGE
+   THEME COLOR: #DA0032
+   ========================================================= */
+
+:root {
+    --coaldale-red: #da0032;
+    --coaldale-red-dark: #b40029;
+    --coaldale-red-light: #fff1f4;
+    --coaldale-black: #080d14;
+    --coaldale-dark: #111923;
+    --coaldale-gray: #68727d;
+    --coaldale-light: #f5f6f8;
+    --coaldale-border: #e2e5e9;
+    --coaldale-white: #fff;
+}
+
+.coaldale-page {
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    color: var(--coaldale-black);
+    background: #fff;
+    overflow: hidden;
+}
+
+.coaldale-page *,
+.coaldale-page *::before,
+.coaldale-page *::after {
+    box-sizing: border-box;
+}
+
+.coaldale-page a {
+    text-decoration: none;
+}
+
+.coaldale-container {
+    width: min(1180px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   COMMON
+   ========================================================= */
+
+.coaldale-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--coaldale-red);
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: 1.7px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.coaldale-eyebrow::before {
+    content: "";
+    width: 30px;
+    height: 2px;
+    background: var(--coaldale-red);
+}
+
+.coaldale-heading {
+    margin: 0 0 18px;
+    font-size: clamp(34px, 4.5vw, 57px);
+    line-height: 1.02;
+    letter-spacing: -2px;
+    font-weight: 900;
+}
+
+.coaldale-text {
+    margin: 0;
+    color: var(--coaldale-gray);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.coaldale-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0 24px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 850;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+    transition: .25s ease;
+}
+
+.coaldale-btn-red {
+    background: var(--coaldale-red);
+    color: #fff;
+}
+
+.coaldale-btn-red:hover {
+    background: var(--coaldale-red-dark);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.coaldale-btn-dark {
+    background: var(--coaldale-black);
+    color: #fff;
+}
+
+.coaldale-btn-dark:hover {
+    background: var(--coaldale-red);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.coaldale-hero {
+    background: var(--coaldale-black);
+    color: #fff;
+    padding: 0;
+}
+
+.coaldale-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 670px;
+}
+
+.coaldale-hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 90px 65px 90px 0;
+}
+
+.coaldale-hero-label {
+    display: inline-flex;
+    width: fit-content;
+    padding: 8px 13px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(255,255,255,.2);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.coaldale-hero h1 {
+    margin: 0 0 25px;
+    font-size: clamp(48px, 6vw, 78px);
+    line-height: .92;
+    letter-spacing: -4px;
+    font-weight: 900;
+}
+
+.coaldale-hero h1 span {
+    display: block;
+    color: var(--coaldale-red);
+}
+
+.coaldale-hero-description {
+    max-width: 650px;
+    margin: 0 0 32px;
+    color: rgba(255,255,255,.72);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.coaldale-hero-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.coaldale-hero-image {
+    position: relative;
+    min-height: 670px;
+    overflow: hidden;
+}
+
+.coaldale-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.coaldale-hero-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            var(--coaldale-black) 0%,
+            transparent 25%
+        );
+}
+
+.coaldale-hero-number {
+    position: absolute;
+    z-index: 3;
+    right: 30px;
+    bottom: 30px;
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    background: var(--coaldale-red);
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 850;
+    line-height: 1.4;
+    border: 7px solid rgba(0,0,0,.15);
+}
+
+
+/* =========================================================
+   QUICK INTRO BAR
+   ========================================================= */
+
+.coaldale-intro-bar {
+    background: var(--coaldale-red);
+    color: #fff;
+}
+
+.coaldale-intro-bar-grid {
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 50px;
+    align-items: center;
+    padding: 32px 0;
+}
+
+.coaldale-intro-bar p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(255,255,255,.9);
+}
+
+.coaldale-intro-bar strong {
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.coaldale-intro-stat {
+    text-align: right;
+}
+
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+
+.coaldale-about {
+    padding: 105px 0;
+}
+
+.coaldale-about-grid {
+    display: grid;
+    grid-template-columns: .75fr 1.25fr;
+    gap: 85px;
+    align-items: start;
+}
+
+.coaldale-about-side {
+    position: sticky;
+    top: 100px;
+}
+
+.coaldale-about-side h2 {
+    margin: 0;
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.coaldale-about-content p {
+    margin: 0 0 19px;
+    color: var(--coaldale-gray);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.coaldale-about-content a {
+    color: var(--coaldale-red);
+    font-weight: 750;
+}
+
+.coaldale-about-note {
+    margin-top: 30px;
+    padding: 20px;
+    border-left: 3px solid var(--coaldale-red);
+    background: var(--coaldale-red-light);
+    color: var(--coaldale-dark);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   PACKING TIPS
+   ========================================================= */
+
+.coaldale-packing {
+    padding: 100px 0;
+    background: var(--coaldale-light);
+}
+
+.coaldale-packing-header {
+    max-width: 720px;
+    margin-bottom: 55px;
+}
+
+.coaldale-packing-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.coaldale-tip {
+    position: relative;
+    min-height: 270px;
+    padding: 32px;
+    background: #fff;
+    border: 1px solid var(--coaldale-border);
+    transition: .25s ease;
+}
+
+.coaldale-tip:hover {
+    border-color: rgba(218,0,50,.4);
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.06);
+}
+
+.coaldale-tip:nth-child(2),
+.coaldale-tip:nth-child(4),
+.coaldale-tip:nth-child(6) {
+    background: var(--coaldale-black);
+    color: #fff;
+    border-color: var(--coaldale-black);
+}
+
+.coaldale-tip-number {
+    font-size: 44px;
+    font-weight: 900;
+    color: var(--coaldale-red);
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+.coaldale-tip h3 {
+    margin: 0 0 12px;
+    font-size: 19px;
+    line-height: 1.25;
+}
+
+.coaldale-tip p {
+    margin: 0;
+    color: var(--coaldale-gray);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.coaldale-tip:nth-child(2) p,
+.coaldale-tip:nth-child(4) p,
+.coaldale-tip:nth-child(6) p {
+    color: rgba(255,255,255,.68);
+}
+
+
+/* =========================================================
+   WHITE GLOVE SECTION
+   ========================================================= */
+
+.coaldale-special {
+    padding: 100px 0;
+}
+
+.coaldale-special-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 520px;
+}
+
+.coaldale-special-image {
+    overflow: hidden;
+}
+
+.coaldale-special-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 520px;
+    object-fit: cover;
+    display: block;
+}
+
+.coaldale-special-content {
+    padding: 65px;
+    background: var(--coaldale-black);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.coaldale-special-content .coaldale-eyebrow {
+    color: #ff5575;
+}
+
+.coaldale-special-content .coaldale-eyebrow::before {
+    background: #ff5575;
+}
+
+.coaldale-special-content h2 {
+    margin: 0 0 20px;
+    font-size: clamp(34px, 4vw, 52px);
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.coaldale-special-content p {
+    margin: 0 0 22px;
+    color: rgba(255,255,255,.7);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.coaldale-special-list {
+    display: grid;
+    gap: 10px;
+}
+
+.coaldale-special-item {
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.coaldale-special-item::before {
+    content: "✓";
+    color: var(--coaldale-red);
+    margin-right: 10px;
+}
+
+
+/* =========================================================
+   CONCLUSION
+   ========================================================= */
+
+.coaldale-conclusion {
+    padding: 80px 0;
+    background: var(--coaldale-red-light);
+}
+
+.coaldale-conclusion-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.coaldale-conclusion h2 {
+    margin: 0;
+    font-size: clamp(32px, 4vw, 50px);
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.coaldale-conclusion p {
+    margin: 0 0 20px;
+    color: var(--coaldale-gray);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   FAQ
+   ========================================================= */
+
+.coaldale-faq {
+    padding: 100px 0;
+}
+
+.coaldale-faq-grid {
+    display: grid;
+    grid-template-columns: .7fr 1.3fr;
+    gap: 80px;
+}
+
+.coaldale-faq-left {
+    max-width: 400px;
+}
+
+.coaldale-faq-list {
+    border-top: 1px solid var(--coaldale-border);
+}
+
+.coaldale-faq-item {
+    border-bottom: 1px solid var(--coaldale-border);
+}
+
+.coaldale-faq-item summary {
+    position: relative;
+    list-style: none;
+    cursor: pointer;
+    padding: 23px 45px 23px 0;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.coaldale-faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.coaldale-faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: 16px;
+    color: var(--coaldale-red);
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.coaldale-faq-item[open] summary::after {
+    content: "−";
+}
+
+.coaldale-faq-answer {
+    padding: 0 45px 23px 0;
+    color: var(--coaldale-gray);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   PROJECT CAROUSEL
+   ========================================================= */
+
+.coaldale-projects {
+    padding: 100px 0;
+    background: var(--coaldale-black);
+    color: #fff;
+}
+
+.coaldale-project-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.coaldale-project-heading h2 {
+    margin: 0;
+    font-size: clamp(35px, 4vw, 55px);
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.coaldale-project-heading p {
+    max-width: 390px;
+    margin: 0;
+    color: rgba(255,255,255,.6);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* carousel */
+
+.coaldale-carousel {
+    position: relative;
+}
+
+.coaldale-carousel-window {
+    overflow: hidden;
+}
+
+.coaldale-carousel-track {
+    display: flex;
+    transition: transform .6s cubic-bezier(.22,.61,.36,1);
+}
+
+.coaldale-project-slide {
+    position: relative;
+    flex: 0 0 100%;
+    min-width: 100%;
+    height: 570px;
+    overflow: hidden;
+}
+
+.coaldale-project-slide img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.coaldale-project-slide:hover img {
+    transform: scale(1.025);
+}
+
+.coaldale-project-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: end;
+    padding: 45px;
+    background: linear-gradient(
+        transparent 45%,
+        rgba(0,0,0,.88)
+    );
+}
+
+.coaldale-project-caption {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+}
+
+.coaldale-project-caption small {
+    color: #ff5575;
+    font-size: 10px;
+    font-weight: 850;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.coaldale-project-caption h3 {
+    margin: 7px 0 0;
+    font-size: 28px;
+}
+
+.coaldale-project-caption span {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-size: 18px;
+}
+
+
+/* arrows */
+
+.coaldale-carousel-arrow {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 52px;
+    height: 52px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--coaldale-black);
+    cursor: pointer;
+    font-size: 20px;
+    transition: .25s ease;
+}
+
+.coaldale-carousel-arrow:hover {
+    background: var(--coaldale-red);
+    color: #fff;
+}
+
+.coaldale-prev {
+    left: 20px;
+}
+
+.coaldale-next {
+    right: 20px;
+}
+
+
+/* dots */
+
+.coaldale-dots {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 22px;
+}
+
+.coaldale-dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,.25);
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.coaldale-dot.active {
+    width: 30px;
+    border-radius: 10px;
+    background: var(--coaldale-red);
+}
+
+
+/* =========================================================
+   FINAL CTA
+   ========================================================= */
+
+.coaldale-final {
+    padding: 90px 0;
+}
+
+.coaldale-final-box {
+    position: relative;
+    overflow: hidden;
+    padding: 70px;
+    background: var(--coaldale-red);
+    color: #fff;
+}
+
+.coaldale-final-box::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 50%;
+    right: -180px;
+    top: -250px;
+}
+
+.coaldale-final-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+}
+
+.coaldale-final-box h2 {
+    margin: 0 0 16px;
+    font-size: clamp(35px, 5vw, 62px);
+    line-height: .98;
+    letter-spacing: -2.5px;
+}
+
+.coaldale-final-box p {
+    max-width: 650px;
+    margin: 0 0 27px;
+    color: rgba(255,255,255,.82);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.coaldale-final-box .coaldale-btn {
+    background: #fff;
+    color: var(--coaldale-black);
+}
+
+.coaldale-final-box .coaldale-btn:hover {
+    background: var(--coaldale-black);
+    color: #fff;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .coaldale-hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coaldale-hero-content {
+        padding: 80px 0 55px;
+        min-height: auto;
+    }
+
+    .coaldale-hero-image {
+        min-height: 500px;
+    }
+
+    .coaldale-about-grid,
+    .coaldale-conclusion-grid,
+    .coaldale-faq-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coaldale-about-side {
+        position: static;
+    }
+
+    .coaldale-special-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coaldale-special-image img {
+        min-height: 450px;
+    }
+
+    .coaldale-special-content {
+        padding: 60px 45px;
+    }
+}
+
+
+@media (max-width: 750px) {
+
+    .coaldale-container {
+        width: min(100% - 30px, 1180px);
+    }
+
+    .coaldale-intro-bar-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .coaldale-intro-stat {
+        text-align: left;
+    }
+
+    .coaldale-packing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coaldale-project-heading {
+        display: block;
+    }
+
+    .coaldale-project-heading p {
+        margin-top: 18px;
+    }
+
+    .coaldale-project-slide {
+        height: 470px;
+    }
+
+    .coaldale-project-caption {
+        align-items: center;
+    }
+
+    .coaldale-project-caption h3 {
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .coaldale-hero h1 {
+        font-size: 50px;
+        letter-spacing: -2.5px;
+    }
+
+    .coaldale-hero-description {
+        font-size: 14px;
+    }
+
+    .coaldale-hero-actions {
+        flex-direction: column;
+    }
+
+    .coaldale-hero-actions .coaldale-btn {
+        width: 100%;
+    }
+
+    .coaldale-hero-image {
+        min-height: 390px;
+    }
+
+    .coaldale-hero-number {
+        width: 90px;
+        height: 90px;
+        right: 15px;
+        bottom: 15px;
+        font-size: 9px;
+    }
+
+    .coaldale-about,
+    .coaldale-packing,
+    .coaldale-special,
+    .coaldale-faq,
+    .coaldale-projects {
+        padding: 65px 0;
+    }
+
+    .coaldale-special-content {
+        padding: 45px 25px;
+    }
+
+    .coaldale-special-image img {
+        min-height: 330px;
+    }
+
+    .coaldale-project-slide {
+        height: 390px;
+    }
+
+    .coaldale-project-overlay {
+        padding: 25px 20px;
+    }
+
+    .coaldale-project-caption h3 {
+        font-size: 20px;
+    }
+
+    .coaldale-project-caption span {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+    }
+
+    .coaldale-carousel-arrow {
+        width: 42px;
+        height: 42px;
+    }
+
+    .coaldale-prev {
+        left: 10px;
+    }
+
+    .coaldale-next {
+        right: 10px;
+    }
+
+    .coaldale-final {
+        padding: 50px 0;
+    }
+
+    .coaldale-final-box {
+        padding: 45px 25px;
+    }
+}

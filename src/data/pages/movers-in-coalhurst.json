@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-coalhurst/",
+  "slug": "movers-in-coalhurst",
+  "url": "https://galaxymoverscalgary.ca/movers-in-coalhurst/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Movers in Coalhurst | Residential & Commercial Moving",
+    "description": "Book professional movers in Coalhurst AB for home, apartment, office and commercial moves, plus long distance relocation services across Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-coalhurst/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-coalhurst/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Movers in Coalhurst | Residential & Commercial Moving",
+      "description": "Book professional movers in Coalhurst AB for home, apartment, office and commercial moves, plus long distance relocation services across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Movers in Coalhurst | Residential & Commercial Moving",
+      "description": "Book professional movers in Coalhurst AB for home, apartment, office and commercial moves, plus long distance relocation services across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-coalhurst.css"
+  ],
+  "pageJs": [
+    "/js/location-coalhurst.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"coal-page\">\n\n    <!-- =====================================================\n         HERO / TITLE SECTION\n         ===================================================== -->\n\n    <section class=\"coal-hero\">\n        <div class=\"coal-container\">\n            <div class=\"coal-hero-inner\">\n\n                <div class=\"coal-eyebrow\">\n                    <span></span>\n                    Movers in Coalhurst\n                </div>\n\n                <h1>\n                    Moving Through Winter,\n                    <strong>Made Easier</strong>\n                </h1>\n\n                <div class=\"coal-hero-line\"></div>\n\n                <p>\n                    Discover practical winter moving strategies designed to\n                    keep your belongings protected and your relocation\n                    organized during cold Alberta weather.\n                </p>\n\n                <div class=\"coal-hero-buttons\">\n                    <a href=\"/contact-us/\" class=\"coal-btn coal-btn-primary\">\n                        Contact Us\n                    </a>\n\n                    <a href=\"/movers-in-coalhurst/\" class=\"coal-btn coal-btn-outline\">\n                        Request a Free Quote\n                    </a>\n                </div>\n\n            </div>\n        </div>\n    </section>\n\n\n    <!-- =====================================================\n         INTRODUCTION\n         ===================================================== -->\n\n    <section class=\"coal-intro\">\n        <div class=\"coal-container\">\n\n            <div class=\"coal-intro-grid\">\n\n                <div>\n                    <div class=\"coal-intro-label\">\n                        Winter Moving Guide\n                    </div>\n\n                    <h2>\n                        Make Your Winter Move\n                        <span>Less Stressful</span>\n                    </h2>\n                </div>\n\n                <div class=\"coal-intro-content\">\n\n                    <p>\n                        Moving into a new place during winter can be a\n                        challenging task. Cold temperatures, wind chills,\n                        slippery sidewalks and frozen conditions can make\n                        packing, labelling and carrying belongings more\n                        difficult.\n                    </p>\n\n                    <p>\n                        Cold hands can make it harder to hold moving boxes,\n                        while ice around indoor and outdoor areas can create\n                        additional obstacles. Electronic items also require\n                        extra attention when they are exposed to extremely\n                        cold conditions.\n                    </p>\n\n                    <p>\n                        With a carefully planned moving strategy, you can\n                        reduce these challenges and make the entire process\n                        more organized. The following tips can help make a\n                        winter relocation easier and safer.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n    </section>\n\n\n    <!-- =====================================================\n         WINTER TIPS\n         ===================================================== -->\n\n    <section class=\"coal-tips\">\n\n        <div class=\"coal-container\">\n\n            <div class=\"coal-section-head\">\n\n                <div class=\"coal-kicker\">\n                    Essential Tips\n                </div>\n\n                <h2>\n                    Four Smart Ways To Handle A\n                    <span>Winter Move</span>\n                </h2>\n\n                <p>\n                    Following a few practical strategies can help you stay\n                    comfortable while protecting your belongings throughout\n                    the moving process.\n                </p>\n\n            </div>\n\n\n            <div class=\"coal-tip-grid\">\n\n                <!-- CARD 01 -->\n                <article class=\"coal-tip\">\n\n                    <div class=\"coal-tip-number\">\n                        01\n                    </div>\n\n                    <h3>\n                        Use Insulated Gloves\n                    </h3>\n\n                    <p>\n                        Invest in insulated gloves with a better grip to keep\n                        your hands warm while handling moving boxes. Avoid\n                        overly thick gloves that can make it difficult to\n                        hold and carry your belongings.\n                    </p>\n\n                </article>\n\n\n                <!-- CARD 02 -->\n                <article class=\"coal-tip\">\n\n                    <div class=\"coal-tip-number\">\n                        02\n                    </div>\n\n                    <h3>\n                        Increase Blood Flow\n                    </h3>\n\n                    <p>\n                        Cold hands can slow down the moving process. Make\n                        small fists between tasks, release them and shake\n                        your hands and arms regularly to help maintain\n                        circulation while working.\n                    </p>\n\n                </article>\n\n\n                <!-- CARD 03 -->\n                <article class=\"coal-tip\">\n\n                    <div class=\"coal-tip-number\">\n                        03\n                    </div>\n\n                    <h3>\n                        Opt For Heating Solutions\n                    </h3>\n\n                    <p>\n                        Keep your hands warm during loading by using\n                        air-activated warmers in your pockets. Taking short\n                        moments to warm your hands can also make the loading\n                        process more comfortable.\n                    </p>\n\n                </article>\n\n\n                <!-- CARD 04 -->\n                <article class=\"coal-tip\">\n\n                    <div class=\"coal-tip-number\">\n                        04\n                    </div>\n\n                    <h3>\n                        Follow A Strategic Plan\n                    </h3>\n\n                    <p>\n                        Move belongings step-by-step rather than rushing.\n                        Transport boxes from rooms to doorways and then to\n                        the truck carefully to reduce the possibility of\n                        damaging fragile belongings.\n                    </p>\n\n                </article>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CONTACT STRIP\n         ===================================================== -->\n\n    <section class=\"coal-strip\">\n\n        <div class=\"coal-container\">\n\n            <div class=\"coal-strip-inner\">\n\n                <div>\n                    <h3>\n                        Planning A Winter Move In Coalhurst?\n                    </h3>\n\n                    <p>\n                        Let Galaxy Movers Calgary help make your relocation\n                        more organized.\n                    </p>\n                </div>\n\n                <a href=\"/contact-us/\" class=\"coal-btn\">\n                    Contact Us\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CONCLUSION\n         ===================================================== -->\n\n    <section class=\"coal-conclusion\">\n\n        <div class=\"coal-container\">\n\n            <div class=\"coal-conclusion-grid\">\n\n                <div class=\"coal-conclusion-side\">\n\n                    <small>\n                        Professional Support\n                    </small>\n\n                    <h3>\n                        A Better Plan Can Make A Cold Move Easier.\n                    </h3>\n\n                </div>\n\n\n                <div class=\"coal-conclusion-content\">\n\n                    <h2>\n                        Conclusion\n                    </h2>\n\n                    <p>\n                        Moving during winter can be a daunting task;\n                        however, with a strategic moving plan, along with\n                        managing the warmth of your hands, you can experience\n                        a hassle-free move even during the cold days.\n                    </p>\n\n                    <p>\n                        The above-mentioned points demonstrate specific tips\n                        for an easier move during cold weather, including\n                        using insulated gloves for cold hands and keeping\n                        your hands warm throughout the moving process.\n                    </p>\n\n                    <p>\n                        Engaging with professionals for a stress-free move\n                        during winter can also provide relief from the\n                        strenuous task of packing and moving heavy furniture\n                        on your own.\n                    </p>\n\n                    <p>\n                        If you have been looking for professional\n                        <a href=\"/\" style=\"color:#C71111;font-weight:700;text-decoration:none;\">\n                            movers\n                        </a>,\n                        Galaxy Movers <strong>Coalhurst</strong> can help\n                        eliminate many moving challenges during winter.\n                        Our expert, <strong>Jagminder Bhangu</strong>,\n                        focuses on planning a strategic move while using\n                        appropriate moving equipment.\n                    </p>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FAQ\n         ===================================================== -->\n\n    <section class=\"coal-faq\">\n\n        <div class=\"coal-container\">\n\n            <div class=\"coal-faq-layout\">\n\n                <div class=\"coal-faq-title\">\n\n                    <div class=\"coal-kicker\">\n                        Common Questions\n                    </div>\n\n                    <h2>\n                        Winter Moving\n                        <span>FAQ</span>\n                    </h2>\n\n                </div>\n\n\n                <div class=\"coal-faq-list\">\n\n                    <!-- FAQ 01 -->\n                    <div class=\"coal-faq-item\">\n\n                        <button class=\"coal-faq-question\" type=\"button\">\n\n                            <span>\n                                Do professionals also help in moving if it's snowing?\n                            </span>\n\n                            <span class=\"coal-faq-icon\">\n                                +\n                            </span>\n\n                        </button>\n\n                        <div class=\"coal-faq-answer\">\n\n                            <div class=\"coal-faq-answer-inner\">\n                                Yes, professionals ensure to help with your\n                                moving process even if it’s snowing by\n                                thoroughly clearing the routes.\n                            </div>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- FAQ 02 -->\n                    <div class=\"coal-faq-item\">\n\n                        <button class=\"coal-faq-question\" type=\"button\">\n\n                            <span>\n                                Can we reschedule the moving task if the weather is too cold?\n                            </span>\n\n                            <span class=\"coal-faq-icon\">\n                                +\n                            </span>\n\n                        </button>\n\n                        <div class=\"coal-faq-answer\">\n\n                            <div class=\"coal-faq-answer-inner\">\n                                Yes, you can reschedule your moving task if\n                                the weather remains extremely cold in order\n                                to protect your belongings.\n                            </div>\n\n                        </div>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROJECTS\n         ===================================================== -->\n\n    <section class=\"coal-projects\">\n\n        <div class=\"coal-container\">\n\n            <div class=\"coal-project-head\">\n\n                <h2>\n                    Recent Local Moves Across\n                    <span>Coalhurst</span>\n                </h2>\n\n                <div class=\"coal-project-controls\">\n\n                    <button class=\"coal-project-arrow coal-prev\" type=\"button\" aria-label=\"Previous image\">\n                        ←\n                    </button>\n\n                    <button class=\"coal-project-arrow coal-next\" type=\"button\" aria-label=\"Next image\">\n                        →\n                    </button>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"coal-carousel\">\n\n                <div class=\"coal-track\">\n\n                    <!-- SLIDE 1 -->\n                    <div class=\"coal-slide\">\n\n                        <img src=\"/images/locations/coalhurst/residential-moving-coalhurst-ab-02.jpg\" alt=\"Movers packed the furniture to move\" loading=\"lazy\">\n\n                    </div>\n\n\n                    <!-- SLIDE 2 -->\n                    <div class=\"coal-slide\">\n\n                        <img src=\"/images/locations/coalhurst/house-moving-coalhurst-ab-03.jpg\" alt=\"Galaxy Movers Inc moving service in Coalhurst\" loading=\"lazy\">\n\n                    </div>\n\n\n                    <!-- SLIDE 3 -->\n                    <div class=\"coal-slide\">\n\n                        <img src=\"/images/locations/coalhurst/local-movers-coalhurst-ab-01.jpg\" alt=\"Team of Galaxy Movers loading into a truck\" loading=\"lazy\">\n\n                    </div>\n\n\n                    <!-- SLIDE 4 -->\n                    <div class=\"coal-slide\">\n\n                        <img src=\"/images/locations/coalhurst/moving-company-coalhurst-ab-05.jpg\" alt=\"Moving truck with Galaxy Movers branding in Calgary, Alberta\" loading=\"lazy\">\n\n                    </div>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"coal-dots\">\n\n                <button class=\"coal-dot active\" type=\"button\" aria-label=\"Go to slide 1\"></button>\n\n                <button class=\"coal-dot\" type=\"button\" aria-label=\"Go to slide 2\"></button>\n\n                <button class=\"coal-dot\" type=\"button\" aria-label=\"Go to slide 3\"></button>\n\n                <button class=\"coal-dot\" type=\"button\" aria-label=\"Go to slide 4\"></button>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL CTA\n         ===================================================== -->\n\n    <section class=\"coal-final\">\n\n        <div class=\"coal-container\">\n\n            <div class=\"coal-final-inner\">\n\n                <h2>\n                    Your Stress-Free Move Starts With\n                    <span>Galaxy Movers Calgary</span>\n                </h2>\n\n                <a href=\"/contact-us/\" class=\"coal-btn\">\n                    Get Free Quote Now\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n</div>",
+  "category": "location"
+}

@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-canmore-ab/",
+  "slug": "movers-in-canmore-ab",
+  "url": "https://galaxymoverscalgary.ca/movers-in-canmore-ab/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Best Movers in Canmore | Residential & Office Moving Company",
+    "description": "Find professional movers in Canmore AB for home, office and commercial moves, plus dependable long distance moving services across Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-canmore-ab/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-canmore-ab/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Best Movers in Canmore | Residential & Office Moving Company",
+      "description": "Find professional movers in Canmore AB for home, office and commercial moves, plus dependable long distance moving services across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Best Movers in Canmore | Residential & Office Moving Company",
+      "description": "Find professional movers in Canmore AB for home, office and commercial moves, plus dependable long distance moving services across Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-movers-in-canmore-ab.css"
+  ],
+  "pageJs": [
+    "/js/location-movers-in-canmore-ab.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"cm-page\">\n\n\n    <!-- =====================================================\n         HERO\n         ===================================================== -->\n\n    <section class=\"cm-hero\">\n\n        <div class=\"cm-hero-inner\">\n\n            <div class=\"cm-hero-content\">\n\n                <div class=\"cm-eyebrow\">\n                    Galaxy Movers Calgary\n                </div>\n\n                <h1>\n                    Local and Long-Distance\n                    <span>Movers in Canmore AB</span>\n                </h1>\n\n                <p class=\"cm-hero-text\">\n                    Searching for trusted local and long-distance movers\n                    in Canmore AB? Galaxy Movers Calgary provides\n                    dependable moving services tailored to residential\n                    and commercial customers relocating throughout Alberta.\n                </p>\n\n                <div class=\"cm-hero-buttons\">\n\n                    <a href=\"/contact-us/\" class=\"cm-btn-primary\">\n                        Contact Us\n                    </a>\n\n                    <a href=\"#canmore-services\" class=\"cm-btn-secondary\">\n                        Explore Our Services\n                    </a>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         INTRO\n         NO IMAGE IN THIS SECTION\n         ===================================================== -->\n\n    <section class=\"cm-intro\">\n\n        <div class=\"cm-intro-grid\">\n\n            <div class=\"cm-intro-copy\">\n\n                <span class=\"cm-section-label\">\n                    Movers in Canmore\n                </span>\n\n                <h2>\n                    Reliable Moving Support Across Canmore\n                </h2>\n\n                <p>\n                    Canmore’s mountain lifestyle and growing residential\n                    communities make it a popular place for families,\n                    professionals, and businesses. Our movers help\n                    customers relocate safely with organized\n                    transportation and professional moving support.\n                </p>\n\n                <a href=\"/contact-us/\" class=\"cm-text-link\">\n                    Contact Us\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         SERVICES\n         ===================================================== -->\n\n    <section class=\"cm-services\" id=\"canmore-services\">\n\n        <div class=\"cm-services-inner\">\n\n            <div class=\"cm-services-heading\">\n\n                <span class=\"cm-section-label\">\n                    What We Do\n                </span>\n\n                <h2>\n                    Canmore Moving Services\n                </h2>\n\n                <p>\n                    From residential relocations to commercial moves,\n                    our services are designed to make moving in and\n                    around Canmore more organized and convenient.\n                </p>\n\n            </div>\n\n\n            <div class=\"cm-service-grid\">\n\n\n                <div class=\"cm-service-item\">\n\n                    <span class=\"cm-service-number\">\n                        01\n                    </span>\n\n                    <h3>\n                        Residential Relocation\n                    </h3>\n\n                </div>\n\n\n                <div class=\"cm-service-item\">\n\n                    <span class=\"cm-service-number\">\n                        02\n                    </span>\n\n                    <h3>\n                        Apartment Moving\n                    </h3>\n\n                </div>\n\n\n                <div class=\"cm-service-item\">\n\n                    <span class=\"cm-service-number\">\n                        03\n                    </span>\n\n                    <h3>\n                        Commercial Moving\n                    </h3>\n\n                </div>\n\n\n                <div class=\"cm-service-item\">\n\n                    <span class=\"cm-service-number\">\n                        04\n                    </span>\n\n                    <h3>\n                        Office Relocation\n                    </h3>\n\n                </div>\n\n\n                <div class=\"cm-service-item\">\n\n                    <span class=\"cm-service-number\">\n                        05\n                    </span>\n\n                    <h3>\n                        Packing Services\n                    </h3>\n\n                </div>\n\n\n                <div class=\"cm-service-item\">\n\n                    <span class=\"cm-service-number\">\n                        06\n                    </span>\n\n                    <h3>\n                        Furniture Transportation\n                    </h3>\n\n                </div>\n\n\n                <div class=\"cm-service-item\">\n\n                    <span class=\"cm-service-number\">\n                        07\n                    </span>\n\n                    <h3>\n                        Long-Distance Moving\n                    </h3>\n\n                </div>\n\n\n            </div>\n\n\n            <div class=\"cm-services-bottom\">\n\n                <p>\n                    Our movers carefully transport furniture, appliances,\n                    electronics, office equipment, and valuable belongings.\n                </p>\n\n                <a href=\"/movers-in-canmore-ab/#\" class=\"cm-text-link\">\n                    Request a Free Quote\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         STRESS-FREE RELOCATION\n         ===================================================== -->\n\n    <section class=\"cm-why\">\n\n        <div class=\"cm-why-grid\">\n\n\n            <div class=\"cm-image-card\">\n\n                <img src=\"/images/locations/movers-in-canmore-ab/professional-movers-doing-home-relocation-1-1024x683.jpg\" alt=\"Mover with a hand truck lifting boxes while a woman supervises.\">\n\n            </div>\n\n\n            <div class=\"cm-why-content\">\n\n                <span class=\"cm-section-label\">\n                    Stress-Free Relocation\n                </span>\n\n                <h2>\n                    Stress-Free Relocation Services\n                </h2>\n\n                <p>\n                    At Galaxy Movers Calgary, we understand the challenges\n                    associated with mountain-area moving and long-distance\n                    transportation.\n                </p>\n\n\n                <div class=\"cm-benefits\">\n\n                    <div class=\"cm-benefit\">\n\n                        <span class=\"cm-benefit-icon\">\n                            ✓\n                        </span>\n\n                        Experienced movers\n\n                    </div>\n\n\n                    <div class=\"cm-benefit\">\n\n                        <span class=\"cm-benefit-icon\">\n                            ✓\n                        </span>\n\n                        Safe transportation methods\n\n                    </div>\n\n\n                    <div class=\"cm-benefit\">\n\n                        <span class=\"cm-benefit-icon\">\n                            ✓\n                        </span>\n\n                        Reliable scheduling\n\n                    </div>\n\n\n                    <div class=\"cm-benefit\">\n\n                        <span class=\"cm-benefit-icon\">\n                            ✓\n                        </span>\n\n                        Organized moving support\n\n                    </div>\n\n\n                    <div class=\"cm-benefit\">\n\n                        <span class=\"cm-benefit-icon\">\n                            ✓\n                        </span>\n\n                        Affordable pricing\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         LOCAL & LONG-DISTANCE\n         ===================================================== -->\n\n    <section class=\"cm-support\">\n\n        <div class=\"cm-support-grid\">\n\n\n            <div class=\"cm-support-content\">\n\n                <span class=\"cm-section-label\">\n                    Moving Support\n                </span>\n\n                <h2>\n                    Local &amp; Long-Distance Moving Experts\n                </h2>\n\n                <p>\n                    Whether you are relocating locally within Canmore or\n                    moving to another Alberta city, our movers focus on\n                    careful planning and efficient transportation to help\n                    simplify the process.\n                </p>\n\n                <p>\n                    Our goal is to provide reliable moving services that\n                    help customers move confidently.\n                </p>\n\n            </div>\n\n\n            <div class=\"cm-support-image\">\n\n                <img src=\"/images/locations/movers-in-canmore-ab/man-delivering-boxes-house-move-1024x683.jpg\" alt=\"Mover carrying a box in a modern living room for local moving services.\">\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CONTACT STRIP\n         ===================================================== -->\n\n    <section class=\"cm-contact-strip\">\n\n        <div class=\"cm-contact-strip-inner\">\n\n            <div>\n\n                <h2>\n                    Contact Us Today\n                </h2>\n\n                <p>\n                    Book dependable moving services in Canmore AB\n                    with Galaxy Movers Calgary.\n                </p>\n\n            </div>\n\n\n            <a href=\"/contact-us/\" class=\"cm-contact-btn\">\n                Contact Us\n            </a>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CANMORE PROJECTS\n         ===================================================== -->\n\n    <section class=\"cm-projects\">\n\n        <div class=\"cm-projects-inner\">\n\n            <div class=\"cm-projects-heading\">\n\n                <span class=\"cm-section-label\">\n                    Our Work\n                </span>\n\n                <h2>\n                    See Our Canmore\n                    <span>Movers at Work</span>\n                </h2>\n\n            </div>\n\n\n            <!-- CAROUSEL -->\n\n            <div class=\"cm-project-carousel\" id=\"cmProjectCarousel\">\n\n                <div class=\"cm-project-track\">\n\n\n                    <!-- IMAGE 1 -->\n\n                    <div class=\"cm-project-slide active\">\n\n                        <img src=\"/images/locations/movers-in-canmore-ab/professional-movers-canmore-ab-01-scaled.jpg\" alt=\"Stacked moving boxes and containers inside a moving truck in Calgary.\">\n\n                    </div>\n\n\n                    <!-- IMAGE 2 -->\n\n                    <div class=\"cm-project-slide\">\n\n                        <img src=\"/images/locations/movers-in-canmore-ab/residential-moving-canmore-ab-03-scaled.jpg\" alt=\"Mover carrying large furniture into a home for relocation.\">\n\n                    </div>\n\n\n                    <!-- IMAGE 3 -->\n\n                    <div class=\"cm-project-slide\">\n\n                        <img src=\"/images/locations/movers-in-canmore-ab/house-movers-canmore-ab-04-scaled.jpg\" alt=\"Movers carrying furniture in Calgary for professional relocation service.\">\n\n                    </div>\n\n\n                    <!-- IMAGE 4 -->\n\n                    <div class=\"cm-project-slide\">\n\n                        <img src=\"/images/locations/movers-in-canmore-ab/local-moving-services-canmore-ab-02-scaled.jpg\" alt=\"Local moving services in Canmore AB.\">\n\n                    </div>\n\n                </div>\n\n\n                <!-- PREVIOUS BUTTON -->\n\n                <button type=\"button\" class=\"cm-project-prev\" aria-label=\"Previous project\">\n                    ‹\n                </button>\n\n\n                <!-- NEXT BUTTON -->\n\n                <button type=\"button\" class=\"cm-project-next\" aria-label=\"Next project\">\n                    ›\n                </button>\n\n\n                <!-- DOTS -->\n\n                <div class=\"cm-project-dots\">\n\n                    <button type=\"button\" class=\"cm-project-dot active\" aria-label=\"Go to project 1\"></button>\n\n                    <button type=\"button\" class=\"cm-project-dot\" aria-label=\"Go to project 2\"></button>\n\n                    <button type=\"button\" class=\"cm-project-dot\" aria-label=\"Go to project 3\"></button>\n\n                    <button type=\"button\" class=\"cm-project-dot\" aria-label=\"Go to project 4\"></button>\n\n                </div>\n\n            </div>\n\n\n            <!-- CONTACT BUTTON BELOW CAROUSEL -->\n\n            <div class=\"cm-project-contact\">\n\n                <a href=\"/contact-us/\">\n                    Contact Us\n                </a>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINAL CTA\n         ===================================================== -->\n\n    <section class=\"cm-final-cta\">\n\n        <div class=\"cm-final-cta-inner\">\n\n            <h2>\n                Your Stress-Free Move Starts With Galaxy Movers Calgary\n            </h2>\n\n            <a href=\"/contact-us/\" class=\"cm-final-btn\">\n                Get Free Quote Now\n            </a>\n\n        </div>\n\n    </section>\n\n\n</div>\n\n\n<!-- =========================================================\n     CAROUSEL JAVASCRIPT\n     ========================================================= -->",
+  "category": "location"
+}

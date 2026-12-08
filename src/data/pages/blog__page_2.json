@@ -1,0 +1,202 @@
+{
+  "route": "/blog/?page=2",
+  "slug": "blog__page_2",
+  "url": "https://galaxymoverscalgary.ca/blog/?page=2",
+  "lastmod": null,
+  "seo": {
+    "lang": "en-CA",
+    "title": "Blogs - Galaxy Movers Calgary",
+    "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/blog/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/blog/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Blogs - Galaxy Movers Calgary",
+      "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Blogs - Galaxy Movers Calgary",
+      "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Blogs - Galaxy Movers Calgary",
+        "description": "Stay informed with the Galaxy Movers blog. From moving checklists to storage tips, we cover everything you need for a safe, smooth, and affordable move.",
+        "url": "https://galaxymoverscalgary.ca/blog/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [],
+  "pageJs": [],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"blog-page\">\n    <section class=\"blog-hero\">\n        <div class=\"home-container\">\n            <p class=\"eyebrow\">Galaxy Movers Calgary</p>\n            <h1>Moving Advice That<br><span>Helps You Plan Better.</span></h1>\n            <p>Practical guidance for packing, relocation, storage, and moving with more confidence.</p>\n            <div class=\"blog-hero__stats\" aria-label=\"Blog highlights\">\n                <span><strong>26</strong> practical guides</span>\n                <span><strong>Calgary</strong> local expertise</span>\n                <span><strong>24/7</strong> moving support</span>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"blog-listing home-section\">\n        <div class=\"home-container\">\n            <div class=\"blog-listing__toolbar\">\n                <div>\n                    <p class=\"eyebrow\">From our team</p>\n                    <h2>Latest articles</h2>\n                    <p class=\"blog-listing__summary\">Straightforward tips for the move ahead, from first box to final room.</p>\n                </div>\n                                    <nav class=\"blog-category-nav\" aria-label=\"Blog categories\">\n                            <a class=\"is-active\" href=\"/blog/\">All</a>\n                                                    <a class=\"\" href=\"/blog/?category=Movers\">Movers</a>\n                                            </nav>\n                            </div>\n\n                                                <article class=\"blog-featured\">\n                        <a class=\"blog-featured__image\" href=\"/what-questions-should-you-ask-before-booking-interstate-movers/\">\n                                                            <img src=\"/images/uploads/blog/eeeed23c56c50c3fc5232afcdaf3576f.jpg\" alt=\"What Questions Should You Ask Before Booking Interstate Movers\">\n                                                    </a>\n                        <div class=\"blog-featured__body\">\n                            <div class=\"blog-card__meta\">\n                                <span>Featured guide</span>\n                                <span>Moving tips</span>\n                            </div>\n                            <h3><a href=\"/what-questions-should-you-ask-before-booking-interstate-movers/\">What Questions Should You Ask Before Booking Interstate Movers</a></h3>\n                            <p>When you select a local moving company, you entrust them with your possessions. Since people move infrequently, it’s simple to assume and pick a loca…</p>\n                            <div class=\"blog-featured__footer\">\n                                <span>3 min read · Sep 23, 2026</span>\n                                <a class=\"blog-card__link\" href=\"/what-questions-should-you-ask-before-booking-interstate-movers/\">Open guide <span aria-hidden=\"true\">↗</span></a>\n                            </div>\n                        </div>\n                    </article>\n                                                    <div class=\"blog-grid\">\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/what-are-the-main-challenges-in-safely-moving-a-piano/\">\n                                                                            <img src=\"/images/uploads/blog/b74d65796318e0893b1622f4755b3c67.jpg\" alt=\"What Are The Main Challenges in Safely Moving A Piano?\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/what-are-the-main-challenges-in-safely-moving-a-piano/\">What Are The Main Challenges in Safely Moving A Piano?</a></h3>\n                                    <p>Moving your piano may seem like a simple solution, but reality is different. It is good to save money, so don’t end up hurting yourself. This gets wo…</p>\n                                    <a class=\"blog-card__link\" href=\"/what-are-the-main-challenges-in-safely-moving-a-piano/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/how-can-house-removal-services-help-you-out-during-the-move/\">\n                                                                            <img src=\"/images/uploads/blog/9118ae15c3574bf291dc2958bdf1340a.jpg\" alt=\"How can House Removal Services Help You Out During the Move?\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/how-can-house-removal-services-help-you-out-during-the-move/\">How can House Removal Services Help You Out During the Move?</a></h3>\n                                    <p>If you are planning to move to a new house, then the process can be both stressful and exciting. However, there are a few things that you can do for …</p>\n                                    <a class=\"blog-card__link\" href=\"/how-can-house-removal-services-help-you-out-during-the-move/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/how-to-find-the-best-furniture-movers-for-your-next-big-move/\">\n                                                                            <img src=\"/images/uploads/blog/f39941f4919321b7e36c14e0dff35666.jpg\" alt=\"How to Find the Best Furniture Movers for Your Next Big Move?\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>4 min read</span>\n                                    </div>\n                                    <h3><a href=\"/how-to-find-the-best-furniture-movers-for-your-next-big-move/\">How to Find the Best Furniture Movers for Your Next Big Move?</a></h3>\n                                    <p>Planning a residential move on the go? Wait! Before anything else, you’ll need to find a reliable and professional moving company that does the job s…</p>\n                                    <a class=\"blog-card__link\" href=\"/how-to-find-the-best-furniture-movers-for-your-next-big-move/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/how-to-move-house-efficiently-plan-pack-and-relocate-with-ease/\">\n                                                                            <img src=\"/images/uploads/blog/4731b4ad5fccd15b420020cd030372c7.jpg\" alt=\"How to Move House Efficiently: Plan, Pack, and Relocate with Ease\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/how-to-move-house-efficiently-plan-pack-and-relocate-with-ease/\">How to Move House Efficiently: Plan, Pack, and Relocate with Ease</a></h3>\n                                    <p>Moving to a new house can be fun and seems like a puzzle at the same time. Because it might be adventurous as you shift to a completely new space and…</p>\n                                    <a class=\"blog-card__link\" href=\"/how-to-move-house-efficiently-plan-pack-and-relocate-with-ease/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/how-are-movers-helpful-in-transporting-items-from-one-place-to-another-read-to-know-more/\">\n                                                                            <img src=\"/images/uploads/blog/f2e8d6007602d51235295b86c11ae0be.jpg\" alt=\"How Are Movers Helpful In Transporting Items From One Place To Another? Read To Know More\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>4 min read</span>\n                                    </div>\n                                    <h3><a href=\"/how-are-movers-helpful-in-transporting-items-from-one-place-to-another-read-to-know-more/\">How Are Movers Helpful In Transporting Items From One Place To Another? Read To Know More</a></h3>\n                                    <p>In day-to-day life, people are really willing to move to different places because of many reasons, like their job or to live. They need a proper arra…</p>\n                                    <a class=\"blog-card__link\" href=\"/how-are-movers-helpful-in-transporting-items-from-one-place-to-another-read-to-know-more/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/how-experts-ease-the-hassle-of-moving-washers-and-dryers/\">\n                                                                            <img src=\"/images/uploads/blog/82ade6b5c5716be2f20c8338af583d03.jpg\" alt=\"How Experts Ease The Hassle Of Moving Washers And Dryers?\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>4 min read</span>\n                                    </div>\n                                    <h3><a href=\"/how-experts-ease-the-hassle-of-moving-washers-and-dryers/\">How Experts Ease The Hassle Of Moving Washers And Dryers?</a></h3>\n                                    <p>Are you planning to relocate to a new house? If yes, then many of you might be in a hassle of carrying the heavy and bulky items, such as laundry equ…</p>\n                                    <a class=\"blog-card__link\" href=\"/how-experts-ease-the-hassle-of-moving-washers-and-dryers/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/how-do-professionals-help-in-moving-commercial-gym-equipment-safely/\">\n                                                                            <img src=\"/images/uploads/blog/16510aa18739927c0f90eabcd8d0fbcb.jpg\" alt=\"How Do Professionals Help In Moving Commercial Gym Equipment Safely?\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>4 min read</span>\n                                    </div>\n                                    <h3><a href=\"/how-do-professionals-help-in-moving-commercial-gym-equipment-safely/\">How Do Professionals Help In Moving Commercial Gym Equipment Safely?</a></h3>\n                                    <p>Carrying commercial gym equipment safely and precisely requires proper knowledge of handling it during transit. Gym equipment such as treadmills and …</p>\n                                    <a class=\"blog-card__link\" href=\"/how-do-professionals-help-in-moving-commercial-gym-equipment-safely/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                                    <article class=\"blog-card\">\n                                <a class=\"blog-card__image\" href=\"/what-are-different-types-of-boxes-that-are-used-by-professional-movers-and-packe/\">\n                                                                            <img src=\"/images/uploads/blog/e527bb4b91c7e04f34ed57d2c8df3e2f.jpg\" alt=\"What Are Different Types Of Boxes That Are Used By Professional Movers And Packers?\" loading=\"lazy\">\n                                                                    </a>\n                                <div class=\"blog-card__body\">\n                                    <div class=\"blog-card__meta\">\n                                        <span>Moving tips</span>\n                                        <span>3 min read</span>\n                                    </div>\n                                    <h3><a href=\"/what-are-different-types-of-boxes-that-are-used-by-professional-movers-and-packe/\">What Are Different Types Of Boxes That Are Used By Professional Movers And Packers?</a></h3>\n                                    <p>Moving from one place to another with household furniture and other essentials can be a challenging task. Most of the time, this task can exhaust an individual and even result in damage to the quality of fragile items. However, one can simplify their moving task by engaging with the best professiona</p>\n                                    <a class=\"blog-card__link\" href=\"/what-are-different-types-of-boxes-that-are-used-by-professional-movers-and-packe/\">Read article <span aria-hidden=\"true\">↗</span></a>\n                                </div>\n                            </article>\n                                            </div>\n                                                    <nav class=\"blog-pagination\" aria-label=\"Blog pagination\">\n                                                    <a href=\"?page=1\">← Previous</a>\n                                                                                                                                                                                <a href=\"?page=1\">1</a>\n                                                                                                                                                                                                                    <span class=\"is-current\">2</span>\n                                                                                                                                                                                                                    <a href=\"?page=3\">3</a>\n                                                                                                                                        <a href=\"?page=3\">Next →</a>\n                                            </nav>\n                                    </div>\n    </section>\n</main>",
+  "category": "blog-index"
+}

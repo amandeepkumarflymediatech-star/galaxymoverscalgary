@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /ajax/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /storage/
+Sitemap: https://galaxymoverscalgary.ca/sitemap.xml

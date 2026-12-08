@@ -1,0 +1,199 @@
+{
+  "route": "/movers-in-cold-lake/",
+  "slug": "movers-in-cold-lake",
+  "url": "https://galaxymoverscalgary.ca/movers-in-cold-lake/",
+  "lastmod": "2026-11-16",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Top Movers in Cold Lake AB | Long Distance Moving Company",
+    "description": "Need movers in Cold Lake? Choose a professional moving company for residential, commercial and long distance relocations throughout Alberta.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/movers-in-cold-lake/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/movers-in-cold-lake/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Top Movers in Cold Lake AB | Long Distance Moving Company",
+      "description": "Need movers in Cold Lake? Choose a professional moving company for residential, commercial and long distance relocations throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Top Movers in Cold Lake AB | Long Distance Moving Company",
+      "description": "Need movers in Cold Lake? Choose a professional moving company for residential, commercial and long distance relocations throughout Alberta.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/location-cold-lake.css"
+  ],
+  "pageJs": [
+    "/js/location-cold-lake.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<div class=\"coldlake-page\">\n\n\n    <!-- =====================================================\n         HERO\n    ====================================================== -->\n\n    <section class=\"cl-hero\">\n\n        <div class=\"cl-hero-inner\">\n\n            <div class=\"cl-hero-content\">\n\n                <div class=\"cl-eyebrow\">\n                    <span></span>\n                    Cold Lake Moving Services\n                </div>\n\n                <h1>\n                    Movers<br>\n                    in <em>Cold Lake</em>\n                </h1>\n\n                <p class=\"cl-hero-text\">\n                    Moving your residence requires more than simply packing\n                    boxes. With the right checklist, planning and professional\n                    support, you can protect your belongings and make your\n                    transition to a new home much easier.\n                </p>\n\n                <div class=\"cl-hero-buttons\">\n\n                    <a href=\"/contact-us/\" class=\"cl-btn-primary\">\n                        Contact Us\n                    </a>\n\n                    <a href=\"#moving-checklist\" class=\"cl-btn-outline\">\n                        Explore Checklist\n                    </a>\n\n                </div>\n\n            </div>\n\n\n            <div class=\"cl-hero-visual\">\n\n                <div class=\"cl-hero-image\">\n\n                    <img src=\"/images/locations/cold-lake/moving-company-cold-lake-ab-01.jpg\" alt=\"Professional movers in Cold Lake\">\n\n                </div>\n\n                <div class=\"cl-hero-number\">\n\n                    <strong>01</strong>\n\n                    <span>\n                        Plan Before You Move\n                    </span>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         INTRO STRIP\n    ====================================================== -->\n\n    <section class=\"cl-intro-strip\">\n\n        <div class=\"cl-intro-inner\">\n\n            <p>\n                A successful move starts weeks before moving day.\n                Planning, decluttering, packaging and organizing can\n                make the entire process smoother.\n            </p>\n\n            <div class=\"cl-intro-label\">\n                Cold Lake Moving Guide\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CHECKLIST\n    ====================================================== -->\n\n    <section class=\"cl-section cl-checklist-intro\" id=\"moving-checklist\">\n\n        <div class=\"cl-container\">\n\n            <div class=\"cl-checklist-layout\">\n\n                <div class=\"cl-sticky-title\">\n\n                    <div class=\"number\">\n                        04\n                    </div>\n\n                    <h2>\n                        Build Your Moving Checklist\n                    </h2>\n\n                    <p>\n                        Most moving problems happen when preparation is\n                        left until the last moment. Break your move into\n                        clear stages and handle each one before moving day.\n                    </p>\n\n                </div>\n\n\n                <div class=\"cl-checklist\">\n\n\n                    <!-- Planning -->\n\n                    <div class=\"cl-check-item\">\n\n                        <div class=\"cl-check-number\">\n                            01\n                        </div>\n\n                        <div class=\"cl-check-content\">\n\n                            <h3>\n                                Planning\n                            </h3>\n\n                            <p>\n                                Start planning at least six to nine weeks\n                                before moving day. This gives you enough\n                                time to compare multiple moving quotes,\n                                choose professional movers and schedule\n                                your move without unnecessary delays.\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- Packaging -->\n\n                    <div class=\"cl-check-item\">\n\n                        <div class=\"cl-check-number\">\n                            02\n                        </div>\n\n                        <div class=\"cl-check-content\">\n\n                            <h3>\n                                Packaging &amp; Decluttering\n                            </h3>\n\n                            <p>\n                                Begin packaging around four to five weeks\n                                before the move. Keep important contracts,\n                                receipts and new-house documents in one\n                                dedicated folder. Declutter before packing\n                                and use different labels or colour stickers\n                                for items you want to sell, donate, keep or\n                                discard.\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- Finalizing -->\n\n                    <div class=\"cl-check-item\">\n\n                        <div class=\"cl-check-number\">\n                            03\n                        </div>\n\n                        <div class=\"cl-check-content\">\n\n                            <h3>\n                                Finalizing Everything\n                            </h3>\n\n                            <p>\n                                Reconfirm the moving date and time with your\n                                professional movers two to three weeks\n                                beforehand. Photograph high-value items for\n                                reference, clean your new home before\n                                moving furniture and prepare a separate\n                                first-day essentials bag.\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- Moving Day -->\n\n                    <div class=\"cl-check-item\">\n\n                        <div class=\"cl-check-number\">\n                            04\n                        </div>\n\n                        <div class=\"cl-check-content\">\n\n                            <h3>\n                                Moving Day\n                            </h3>\n\n                            <p>\n                                Before leaving, inspect drawers, cabinets\n                                and storage areas for anything that may have\n                                been missed. Keep fragile items carefully\n                                protected, recount your boxes during\n                                unloading and organize everything according\n                                to your labels.\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         MOVING DAY\n    ====================================================== -->\n\n    <section class=\"cl-section cl-moving-day\">\n\n        <div class=\"cl-container\">\n\n            <div class=\"cl-moving-layout\">\n\n                <div class=\"cl-moving-image\">\n\n                    <img src=\"/images/locations/cold-lake/professional-movers-cold-lake-ab-05.jpg\" alt=\"Professional movers loading a moving truck\">\n\n                </div>\n\n\n                <div class=\"cl-moving-content\">\n\n                    <div class=\"small\">\n                        Moving Day Preparation\n                    </div>\n\n                    <h2>\n                        Don't Let Moving Day Become Chaos.\n                    </h2>\n\n                    <p>\n                        The final day should be about completing the move,\n                        not searching for forgotten belongings or trying to\n                        organize everything at the last minute.\n                    </p>\n\n\n                    <div class=\"cl-moving-list\">\n\n                        <div>\n\n                            <span>✓</span>\n\n                            <div>\n                                Check every drawer, cabinet and storage area\n                                before leaving.\n                            </div>\n\n                        </div>\n\n\n                        <div>\n\n                            <span>✓</span>\n\n                            <div>\n                                Keep fragile and high-value belongings\n                                properly protected.\n                            </div>\n\n                        </div>\n\n\n                        <div>\n\n                            <span>✓</span>\n\n                            <div>\n                                Recount boxes when they are unloaded at the\n                                new property.\n                            </div>\n\n                        </div>\n\n\n                        <div>\n\n                            <span>✓</span>\n\n                            <div>\n                                Assemble and organize belongings according\n                                to your labels.\n                            </div>\n\n                        </div>\n\n\n                        <div>\n\n                            <span>✓</span>\n\n                            <div>\n                                Keep first-day essentials easily accessible.\n                            </div>\n\n                        </div>\n\n                    </div>\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FINALIZING\n    ====================================================== -->\n\n    <section class=\"cl-section cl-finalizing\">\n\n        <div class=\"cl-container\">\n\n            <div class=\"cl-section-heading\">\n\n                <div class=\"small\">\n                    Before You Move\n                </div>\n\n                <h2>\n                    Small Details.<br>\n                    Big Difference.\n                </h2>\n\n                <p>\n                    A few simple preparations can make your residential\n                    move much easier and reduce unnecessary stress.\n                </p>\n\n            </div>\n\n\n            <div class=\"cl-finalizing-grid\">\n\n\n                <div class=\"cl-final-card\">\n\n                    <div class=\"icon\">\n                        01\n                    </div>\n\n                    <h3>\n                        Photograph Valuables\n                    </h3>\n\n                    <p>\n                        Take photographs of high-value belongings before\n                        the move so you have a clear reference for their\n                        condition.\n                    </p>\n\n                </div>\n\n\n                <div class=\"cl-final-card\">\n\n                    <div class=\"icon\">\n                        02\n                    </div>\n\n                    <h3>\n                        Prepare Essentials\n                    </h3>\n\n                    <p>\n                        Keep chargers, snacks, comfortable clothing,\n                        bedding and toiletries separately for your first\n                        day at the new house.\n                    </p>\n\n                </div>\n\n\n                <div class=\"cl-final-card\">\n\n                    <div class=\"icon\">\n                        03\n                    </div>\n\n                    <h3>\n                        Confirm Services\n                    </h3>\n\n                    <p>\n                        Confirm loading, unloading and packaging services\n                        with your professional movers before moving day.\n                    </p>\n\n                </div>\n\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CONCLUSION\n    ====================================================== -->\n\n    <section class=\"cl-conclusion\">\n\n        <div class=\"cl-conclusion-inner\">\n\n            <div class=\"quote-mark\">\n                “\n            </div>\n\n            <h2>\n                A Better Move Starts With Better Preparation.\n            </h2>\n\n            <p>\n                The above points collectively form a practical checklist\n                covering the important things people can forget or pack in\n                the wrong manner. Moving to a new house is not as simple as\n                it seems. Unprofessional packaging, missing labels and poor\n                organization can lead to misplaced or damaged belongings.\n                Adding your own priorities to this checklist can make it\n                even more useful.\n\n                <br><br>\n\n                If you are planning a residential move, you can consider\n                Galaxy Movers Cold Lake. Our expert, Jagminder Bhangu,\n                focuses on handling your belongings with care and helping\n                make the moving experience safe, organized and stress-free.\n            </p>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         FAQ\n    ====================================================== -->\n\n    <section class=\"cl-section cl-faq\">\n\n        <div class=\"cl-container\">\n\n            <div class=\"cl-faq-grid\">\n\n\n                <div class=\"cl-faq-intro\">\n\n                    <div class=\"cl-section-heading\">\n\n                        <div class=\"small\">\n                            Frequently Asked Questions\n                        </div>\n\n                        <h2>\n                            Questions Before Your Move?\n                        </h2>\n\n                        <p>\n                            Here are answers to some common questions\n                            about professional moving and packaging\n                            services.\n                        </p>\n\n                    </div>\n\n                </div>\n\n\n                <div class=\"cl-faq-list\">\n\n\n                    <details class=\"cl-faq-item\">\n\n                        <summary>\n                            Will a moving company provide packaging services?\n                        </summary>\n\n                        <div class=\"cl-faq-answer\">\n                            Yes. Professional moving companies can provide\n                            packaging services using quality materials such\n                            as bubble wrap, packing materials and heavy-duty\n                            tape to help protect belongings during transit.\n                        </div>\n\n                    </details>\n\n\n                    <details class=\"cl-faq-item\">\n\n                        <summary>\n                            Is it possible to calculate the moving cost before booking?\n                        </summary>\n\n                        <div class=\"cl-faq-answer\">\n                            Moving costs are generally determined by factors\n                            such as distance, the number of movers, the\n                            quantity and weight of belongings and the services\n                            required. You can request a quote from the moving\n                            company to understand the expected cost and\n                            necessary details of the move.\n                        </div>\n\n                    </details>\n\n\n                </div>\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         PROJECTS CAROUSEL\n    ====================================================== -->\n\n    <section class=\"cl-section cl-projects\">\n\n        <div class=\"cl-container\">\n\n\n            <div class=\"cl-projects-header\">\n\n                <div>\n\n                    <div class=\"cl-section-heading\" style=\"margin-bottom:0;\">\n\n                        <div class=\"small\">\n                            Our Cold Lake Moving Projects\n                        </div>\n\n                        <h2>\n                            Moving In Action.\n                        </h2>\n\n                    </div>\n\n                </div>\n\n\n                <p>\n                    See our moving team at work across Cold Lake, with\n                    examples of furniture protection, organized loading\n                    and residential moving support.\n                </p>\n\n            </div>\n\n\n            <div class=\"cl-carousel\">\n\n                <div class=\"cl-carousel-track\" id=\"clCarouselTrack\">\n\n\n                    <!-- Slide 1 -->\n\n                    <div class=\"cl-slide\">\n\n                        <img src=\"/images/locations/cold-lake/moving-company-cold-lake-ab-01.jpg\" alt=\"Movers loading furniture in Cold Lake\">\n\n                        <div class=\"cl-slide-overlay\">\n\n                            <span>\n                                Project 01\n                            </span>\n\n                            <h3>\n                                Organized Furniture Loading\n                            </h3>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- Slide 2 -->\n\n                    <div class=\"cl-slide\">\n\n                        <img src=\"/images/locations/cold-lake/professional-movers-cold-lake-ab-05.jpg\" alt=\"Professional movers in Cold Lake\">\n\n                        <div class=\"cl-slide-overlay\">\n\n                            <span>\n                                Project 02\n                            </span>\n\n                            <h3>\n                                Professional Moving Support\n                            </h3>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- Slide 3 -->\n\n                    <div class=\"cl-slide\">\n\n                        <img src=\"/images/locations/cold-lake/residential-moving-cold-lake-ab-03.jpg\" alt=\"Residential moving services in Cold Lake\">\n\n                        <div class=\"cl-slide-overlay\">\n\n                            <span>\n                                Project 03\n                            </span>\n\n                            <h3>\n                                Residential Moving Services\n                            </h3>\n\n                        </div>\n\n                    </div>\n\n\n                    <!-- Slide 4 -->\n\n                    <div class=\"cl-slide\">\n\n                        <img src=\"/images/locations/cold-lake/house-moving-cold-lake-ab-04.jpg\" alt=\"House moving services in Cold Lake\">\n\n                        <div class=\"cl-slide-overlay\">\n\n                            <span>\n                                Project 04\n                            </span>\n\n                            <h3>\n                                Safe House Moving\n                            </h3>\n\n                        </div>\n\n                    </div>\n\n\n                </div>\n\n            </div>\n\n\n            <div class=\"cl-carousel-controls\">\n\n\n                <div class=\"cl-dots\">\n\n                    <div class=\"cl-dot active\" data-slide=\"0\"></div>\n\n                    <div class=\"cl-dot\" data-slide=\"1\"></div>\n\n                    <div class=\"cl-dot\" data-slide=\"2\"></div>\n\n                    <div class=\"cl-dot\" data-slide=\"3\"></div>\n\n                </div>\n\n\n                <div class=\"cl-carousel-arrows\">\n\n                    <button class=\"cl-carousel-btn\" id=\"clPrev\" type=\"button\" aria-label=\"Previous project\">\n                        ←\n                    </button>\n\n                    <button class=\"cl-carousel-btn\" id=\"clNext\" type=\"button\" aria-label=\"Next project\">\n                        →\n                    </button>\n\n                </div>\n\n\n            </div>\n\n        </div>\n\n    </section>\n\n\n    <!-- =====================================================\n         CTA\n    ====================================================== -->\n\n    <section class=\"cl-cta\">\n\n        <div class=\"cl-cta-inner\">\n\n            <div class=\"small\">\n                Ready To Move?\n            </div>\n\n            <h2>\n                Your Stress-Free Move Starts With Galaxy Movers Calgary\n            </h2>\n\n            <p>\n                Plan your Cold Lake move with professional support and\n                take the stress out of transporting your belongings.\n            </p>\n\n            <a href=\"/contact-us/\" class=\"cl-btn-primary\">\n                Get Free Quote Now\n            </a>\n\n        </div>\n\n    </section>\n\n\n</div>",
+  "category": "location"
+}

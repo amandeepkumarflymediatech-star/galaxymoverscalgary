@@ -1,0 +1,199 @@
+{
+  "route": "/business-factory-move/",
+  "slug": "business-factory-move",
+  "url": "https://galaxymoverscalgary.ca/business-factory-move/",
+  "lastmod": "2026-09-24",
+  "seo": {
+    "lang": "en-CA",
+    "title": "Business Factory Mover Calgary | Local Movers Near Me",
+    "description": "We are professionals in business factory movers in Calgary, Alberta. Galaxy Movers provides reliable factory relocation service in Calgary.",
+    "keywords": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoverscalgary.ca/business-factory-move/",
+    "openGraph": {
+      "type": "website",
+      "url": "https://galaxymoverscalgary.ca/business-factory-move/",
+      "site_name": "Galaxy Movers Calgary",
+      "title": "Business Factory Mover Calgary | Local Movers Near Me",
+      "description": "We are professionals in business factory movers in Calgary, Alberta. Galaxy Movers provides reliable factory relocation service in Calgary.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png",
+      "locale": "en_CA"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Business Factory Mover Calgary | Local Movers Near Me",
+      "description": "We are professionals in business factory movers in Calgary, Alberta. Galaxy Movers provides reliable factory relocation service in Calgary.",
+      "image": "https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY"
+      }
+    ],
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/images/logo/galaxy-movers-logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "resolvedUrl": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "localPath": "/images/logo/galaxy-movers-logo.png"
+      }
+    ],
+    "alternates": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "@id": "https://galaxymoverscalgary.ca/#movingcompany",
+        "name": "Galaxy Movers Calgary",
+        "url": "https://galaxymoverscalgary.ca/",
+        "image": "https://galaxymoverscalgary.ca/images/logo/galaxy-movers-logo.png",
+        "description": "Galaxy Movers Calgary provides residential, commercial, packing, storage, specialty and long-distance moving services for homes, offices and businesses in Calgary and across Alberta.",
+        "telephone": "+1-403-618-9052",
+        "email": "Info@galaxymoverscalgary.ca",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "396 Cornerstone Passage NE",
+          "addressLocality": "Calgary",
+          "addressRegion": "AB",
+          "postalCode": "T3N 1G1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.16360418113623,
+          "longitude": -113.94362235582103
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-403-618-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-587-429-9052",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": "English"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Moving Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential Moving",
+                "url": "https://galaxymoverscalgary.ca/house-removal/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial Moving",
+                "url": "https://galaxymoverscalgary.ca/commercial-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Long Distance Moving",
+                "url": "https://galaxymoverscalgary.ca/long-distance-moving-and-packing/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Storage Services",
+                "url": "https://galaxymoverscalgary.ca/storage-services/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Piano Moving",
+                "url": "https://galaxymoverscalgary.ca/piano-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Moving",
+                "url": "https://galaxymoverscalgary.ca/seniors-moving/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Packing Services",
+                "url": "https://galaxymoverscalgary.ca/packaging-materials/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageCss": [
+    "/css/cross-country-moving.css"
+  ],
+  "pageJs": [
+    "/js/cross-country-moving.js"
+  ],
+  "inlineStyles": [],
+  "hasTurnstile": false,
+  "contentHtml": "<main class=\"cross-country-page\">\n    <section class=\"factory-hero\">\n        <img src=\"/images/services/commercial-moving-photo.webp\" alt=\"Business Factory Moving Services in Calgary\">\n        <div class=\"factory-hero-overlay\"></div>\n        <div class=\"factory-container factory-hero-content\">\n            <div class=\"factory-hero-inner\">\n                <div class=\"factory-hero-label\"><span></span>Industrial &amp; Plant Relocation</div>\n                <h1>Business Factory <span>Mover Calgary</span></h1>\n                <p>Reliable factory relocation solutions for machinery, production lines and industrial equipment, with careful planning and professional handling.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"factory-intro\">\n        <div class=\"factory-container\">\n            <div class=\"factory-intro-heading\"><div class=\"factory-label\">Factory Moving Services</div><h2 class=\"factory-heading\">Affordable Business Factory Moving Services in Calgary</h2></div>\n            <div class=\"factory-intro-content\">\n                <div class=\"factory-highlight\">If we talk about business factory relocation service, then a lot of precision handling and expertise is needed. Further, we at Galaxy Movers Calgary have great expertise when it comes to business factory moving services in Calgary, CA.</div>\n                <p>Our company ensures that the equipment, machinery as well as production lines are transported and reinstalled in the right manner such that the downtime can be minimized. In this way, the operations of your business can be maintained in the right manner.</p>\n                <p>Till date, we have managed a number of business factory relocation projects while handling every aspect such as full scale factory relocations as well as individual machinery moves.</p>\n                <p>Also, we are backed with a very strong team who follows all the best practices of the industry as well as the safety protocols. Hence, smooth transition takes place between manufacturing and industrial businesses.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"factory-services\">\n        <div class=\"factory-container\">\n            <div class=\"factory-section-top\"><div><div class=\"factory-label\">Why Choose Us</div><h2 class=\"factory-heading\">Complete Factory Moving Support</h2></div><p class=\"factory-section-description\">From planning and dismantling to transportation, reinstallation and storage, our team supports the different requirements of industrial relocation.</p></div>\n            <div class=\"factory-service-grid\">\n                <article class=\"factory-service\"><div class=\"factory-service-number\">01</div><h3>Expertise</h3><p>We have hands on experience when it comes to plant relocations, factory removals as well as industrial machinery moving.</p></article>\n                <article class=\"factory-service\"><div class=\"factory-service-number\">02</div><h3>Project Management</h3><p>Our team of experts handles everything which includes dismantling, planning, reinstallation, transport and testing.</p></article>\n                <article class=\"factory-service\"><div class=\"factory-service-number\">03</div><h3>Disruption is Minimized</h3><p>We tend to follow relocation schedule through which transition can be done in a seamless manner while making sure that the downtime is minimum.</p></article>\n                <article class=\"factory-service\"><div class=\"factory-service-number\">04</div><h3>Transport of Machinery &amp; Heavy Equipment</h3><p>Transport and safe handling of manufacturing tools, equipment as well as automated system is being done by us.</p></article>\n                <article class=\"factory-service\"><div class=\"factory-service-number\">05</div><h3>Secure Storage &amp; Warehousing Solutions</h3><p>We offer both short as well as long term storage solutions for our customers for production assets as well as factory equipment.</p></article>\n                <article class=\"factory-service\"><div class=\"factory-service-number\">06</div><h3>Safe Industrial Relocation</h3><p>Our team follows structured handling and safety practices throughout the factory relocation process.</p></article>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"factory-process\">\n        <div class=\"factory-container factory-process-grid\">\n            <div><div class=\"factory-label\">Our Approach</div><h2 class=\"factory-heading\">A smoother transition<br>for your business</h2><p class=\"factory-process-description\">Factory relocation requires careful coordination. Our experienced team handles the different stages involved in moving industrial equipment and assets.</p><div class=\"factory-steps\"><div class=\"factory-step\"><span>✓</span>Relocation Planning</div><div class=\"factory-step\"><span>✓</span>Equipment Dismantling</div><div class=\"factory-step\"><span>✓</span>Machinery Transport</div><div class=\"factory-step\"><span>✓</span>Reinstallation</div></div></div>\n            <div class=\"factory-process-box\"><small>Industrial Relocation</small><h3>From individual machinery moves to complete factory relocation.</h3><p>At Galaxy Movers Calgary, we understand the challenges which come alongside with factory moving. Hence, we provide our customers with expert driven as well as completely managed industrial moving solutions.</p></div>\n        </div>\n    </section>\n\n    <section class=\"factory-cta\"><div class=\"factory-container\"><div class=\"factory-cta-inner\"><div><h2>Planning a Factory Relocation?</h2><p>Connect with Galaxy Movers Calgary to discuss your industrial moving requirements and relocation needs.</p></div><a href=\"/contact-us/\">Get a Moving Quote <span aria-hidden=\"true\">→</span></a></div></div></section>\n\n    <section class=\"factory-showcase\"><div class=\"factory-container\">\n        <div class=\"factory-showcase-top\"><div><div class=\"factory-label\">Portfolio &amp; Showcase</div><h2 class=\"factory-heading\">Recent Business Factory Move Work</h2><p>By Trusted Moving Company in Calgary, AB</p></div><div class=\"factory-controls\"><button type=\"button\" id=\"factoryPrev\" aria-label=\"Previous showcase image\">←</button><button type=\"button\" id=\"factoryNext\" aria-label=\"Next showcase image\">→</button></div></div>\n        <div class=\"factory-carousel\" aria-live=\"polite\">\n            <article class=\"factory-slide active\"><img src=\"/images/gallery/19-calgary-area-galaxy-movers-work-5.jpeg\" alt=\"Full-scale plant relocation\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Heavy Machinery</span><h3>Full-Scale Plant Relocation</h3><p>Precision handling, dismantling, and reinstallation of industrial manufacturing assets.</p></div></article>\n            <article class=\"factory-slide\"><img src=\"/images/gallery/02-calgary-area-galaxy-movers-work-4.jpeg\" alt=\"Seamless production transition\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Project Management</span><h3>Seamless Production Transition</h3><p>Meticulous planning to keep operational downtime minimal for factory equipment.</p></div></article>\n            <article class=\"factory-slide\"><img src=\"/images/gallery/17-Calgary-galaxy-movers-area-work-3.jpeg\" alt=\"Automated system and equipment moves\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Safe Transport</span><h3>Automated System &amp; Equipment Moves</h3><p>Strict adherence to industry safety protocols for complex machinery moves.</p></div></article>\n            <article class=\"factory-slide\"><img src=\"/images/gallery/21-WhatsApp-Image-2025-08-11-at-11.38.45-PM-scaled.jpeg\" alt=\"Secure asset and machinery storage\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Warehousing</span><h3>Secure Asset &amp; Machinery Storage</h3><p>Short &amp; long-term storage solutions for factory equipment and manufacturing tools.</p></div></article>\n            <article class=\"factory-slide\"><img src=\"/images/gallery/27-Calgary-galaxy-movers-area-work-2-scaled.jpeg\" alt=\"Managed industrial moving solutions\"><div class=\"factory-slide-overlay\"></div><div class=\"factory-slide-content\"><span class=\"factory-slide-tag\">Managed Solutions</span><h3>Industrial Moving Excellence</h3><p>Fully managed factory relocations tailored to industrial business requirements in Calgary.</p></div></article>\n        </div>\n        <div class=\"factory-dots\" aria-label=\"Showcase slides\"><button type=\"button\" class=\"factory-dot active\" data-slide=\"0\" aria-label=\"Showcase slide 1\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"1\" aria-label=\"Showcase slide 2\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"2\" aria-label=\"Showcase slide 3\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"3\" aria-label=\"Showcase slide 4\"></button><button type=\"button\" class=\"factory-dot\" data-slide=\"4\" aria-label=\"Showcase slide 5\"></button></div>\n    </div></section>\n</main>",
+  "category": "business"
+}
