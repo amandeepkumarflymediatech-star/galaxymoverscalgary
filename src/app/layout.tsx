@@ -7,19 +7,27 @@ import WhatsAppFloat from '@/components/WhatsAppFloat';
 import { getSiteSettings } from '@/lib/settings';
 import './globals.css';
 
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://galaxymoverscalgary.ca').replace(/\/+$/, '');
+const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || 'Galaxy Movers Calgary';
+const GOOGLE_VERIFICATION =
+  process.env.GOOGLE_SITE_VERIFICATION || 'J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY';
+const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-DFYZP4G3KZ';
+
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://galaxymoverscalgary.ca'),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Best Movers in Calgary | Local Calgary Moving Company',
+    default: `Best Movers in Calgary | Local Calgary Moving Company`,
     template: '%s',
   },
   description:
-    'Galaxy Movers Calgary is a trusted local moving company offering house, commercial, and long-distance moving services at an affordable rates. Book Now!',
-  verification: {
-    google: 'J60yTLOs-elRmaVnI5zATZ9VagmKmsbUGL4gDVYCHhY',
-  },
+    `${SITE_NAME} is a trusted local moving company offering house, commercial, and long-distance moving services at an affordable rates. Book Now!`,
+  verification: GOOGLE_VERIFICATION
+    ? {
+        google: GOOGLE_VERIFICATION,
+      }
+    : undefined,
   icons: {
     icon: [{ url: '/images/logo/galaxy-movers-logo.png', type: 'image/png' }],
   },
@@ -52,18 +60,22 @@ export default async function RootLayout({
         <WhatsAppFloat />
         <SiteFooter />
 
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-DFYZP4G3KZ"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-DFYZP4G3KZ');
-          `}
-        </Script>
+        {GA_ID && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="google-analytics" strategy="afterInteractive">
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', '${GA_ID}');
+              `}
+            </Script>
+          </>
+        )}
         <Script
           src="https://challenges.cloudflare.com/turnstile/v0/api.js"
           strategy="afterInteractive"

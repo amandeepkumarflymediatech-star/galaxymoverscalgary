@@ -421,9 +421,13 @@ export default function PageRenderer({ page }: PageRendererProps) {
     }
 
     // 9. Turnstile widget rendering on SPA navigation
-    if (page.hasTurnstile && window.turnstile) {
+    const configuredSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
+    if (page.hasTurnstile) {
       root.querySelectorAll('.cf-turnstile').forEach((el) => {
-        if (!el.hasChildNodes()) {
+        if (configuredSiteKey) {
+          el.setAttribute('data-sitekey', configuredSiteKey);
+        }
+        if (window.turnstile && !el.hasChildNodes()) {
           try {
             window.turnstile?.render(el);
           } catch {

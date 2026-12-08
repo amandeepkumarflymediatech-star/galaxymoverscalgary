@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import type { ResultSetHeader } from 'mysql2';
+import nodemailer from 'nodemailer';
 import { ensureMysqlSchema, getPool, isMysqlConfigured } from '@/lib/db';
 
 function str(val: unknown): string | null {
@@ -100,6 +101,82 @@ export async function POST(request: Request) {
         ]
       );
       submissionId = result.insertId;
+    }
+
+    const leadSummaryText = [
+      `Submission ID: ${submissionId ?? 'N/A'}`,
+      `Form Type: ${formType}`,
+      `Source Route: ${sourceRoute || '/'}`,
+      `Name: ${name}`,
+      `Email: ${email || 'N/A'}`,
+      `Phone: ${phone || 'N/A'}`,
+      `Subject: ${str(body.subject) || 'N/A'}`,
+      `Move Type: ${str(body.move_type) || 'N/A'}`,
+      `Home Size: ${str(body.home_size) || 'N/A'}`,
+      `Pickup: ${str(body.pickup_location) || 'N/A'}`,
+      `Delivery: ${str(body.delivery_location) || 'N/A'}`,
+      `Move Date: ${str(body.move_date) || 'N/A'}`,
+      `Services: ${services ? services.join(', ') : 'N/A'}`,
+      `Message: ${message || 'N/A'}`,
+    ].join('\n');
+
+    // Nodemailer SMTP delivery (supports comma/semicolon-separated multiple MAIL_TO recipients)
+    const smtpHost = process.env.SMTP_HOST;
+    const smtpUser = process.env.SMTP_USER;
+    const smtpPass = process.env.SMTP_PASS;
+    const mailTo = process.env.MAIL_TO || process.env.QUOTE_EMAIL_TO;
+    const mailFrom =
+      process.env.MAIL_FROM ||
+      process.env.QUOTE_EMAIL_FROM ||
+      'Galaxy Movers Calgary <info@galaxymoverscalgary.ca>';
+
+    if (smtpHost && smtpUser && smtpPass && mailTo) {
+      const transporter = nodemailer.createTransport({
+        host: smtpHost,
+        port: Number(process.env.SMTP_PORT || 587),
+        secure: process.env.SMTP_SECURE === 'true',
+        auth: {
+          user: smtpUser,
+          pass: smtpPass,
+        },
+      });
+
+      await transporter.sendMail({
+        from: mailFrom,
+        to: mailTo
+          .split(/[,;]+/)
+          .map((s) => s.trim())
+          .filter(Boolean),
+        replyTo: email || undefined,
+        subject: `New ${formType} lead from ${name}`,
+        text: leadSummaryText,
+      });
+    }
+
+    // Optional Resend email notification (if configured instead of SMTP)
+    const resendKey = process.env.RESEND_API_KEY;
+    const resendTo = process.env.QUOTE_EMAIL_TO || process.env.MAIL_TO;
+    const resendFrom =
+      process.env.QUOTE_EMAIL_FROM ||
+      process.env.MAIL_FROM ||
+      'Galaxy Movers <onboarding@resend.dev>';
+    if (resendKey && resendTo) {
+      await fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${resendKey}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          from: resendFrom,
+          to: resendTo
+            .split(/[,;]+/)
+            .map((s) => s.trim())
+            .filter(Boolean),
+          subject: `New ${formType} lead from ${name}`,
+          text: leadSummaryText,
+        }),
+      });
     }
 
     // Optional webhook forwarding (e.g., Zapier / Make / custom CRM / email relay)
