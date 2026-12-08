@@ -5,6 +5,7 @@ import { Suspense, useCallback, useEffect, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Pagination from '@/components/admin/Pagination';
 import FaqSectionEditor from '@/components/admin/FaqSectionEditor';
+import ImageUploadField from '@/components/admin/ImageUploadField';
 
 const CKEditorField = dynamic(() => import('@/components/admin/CKEditorField'), {
   ssr: false,
@@ -646,16 +647,16 @@ function PagesManagerInner() {
                     />
                   </div>
                   <div className="adm-field">
-                    <label>Open Graph Image</label>
+                    <label>Twitter Title</label>
                     <input
                       className="adm-input"
-                      value={(editingPage.seo.openGraph?.image as string) || ''}
+                      value={editingPage.seo.twitter?.title || ''}
                       onChange={(e) =>
                         setEditingPage({
                           ...editingPage,
                           seo: {
                             ...editingPage.seo,
-                            openGraph: { ...editingPage.seo.openGraph, image: e.target.value },
+                            twitter: { ...editingPage.seo.twitter, title: e.target.value },
                           },
                         })
                       }
@@ -685,38 +686,42 @@ function PagesManagerInner() {
                 </div>
 
                 <div className="adm-grid-2">
-                  <div className="adm-field">
-                    <label>Twitter Title</label>
-                    <input
-                      className="adm-input"
-                      value={editingPage.seo.twitter?.title || ''}
-                      onChange={(e) =>
-                        setEditingPage({
-                          ...editingPage,
-                          seo: {
-                            ...editingPage.seo,
-                            twitter: { ...editingPage.seo.twitter, title: e.target.value },
-                          },
-                        })
-                      }
-                    />
-                  </div>
-                  <div className="adm-field">
-                    <label>Twitter Image</label>
-                    <input
-                      className="adm-input"
-                      value={editingPage.seo.twitter?.image || ''}
-                      onChange={(e) =>
-                        setEditingPage({
-                          ...editingPage,
-                          seo: {
-                            ...editingPage.seo,
-                            twitter: { ...editingPage.seo.twitter, image: e.target.value },
-                          },
-                        })
-                      }
-                    />
-                  </div>
+                  <ImageUploadField
+                    label="Open Graph (OG) Image"
+                    folder="seo"
+                    value={(editingPage.seo.openGraph?.image as string) || ''}
+                    onChange={(url) =>
+                      setEditingPage({
+                        ...editingPage,
+                        seo: {
+                          ...editingPage.seo,
+                          openGraph: { ...editingPage.seo.openGraph, image: url },
+                        },
+                      })
+                    }
+                    onUploaded={(url) =>
+                      setNotice({ type: 'success', text: `Uploaded OG image: ${url}` })
+                    }
+                    onError={(msg) => setNotice({ type: 'error', text: msg })}
+                  />
+                  <ImageUploadField
+                    label="Twitter Card Image"
+                    folder="seo"
+                    value={editingPage.seo.twitter?.image || ''}
+                    onChange={(url) =>
+                      setEditingPage({
+                        ...editingPage,
+                        seo: {
+                          ...editingPage.seo,
+                          twitter: { ...editingPage.seo.twitter, image: url },
+                        },
+                      })
+                    }
+                    onUploaded={(url) =>
+                      setNotice({ type: 'success', text: `Uploaded Twitter image: ${url}` })
+                    }
+                    onError={(msg) => setNotice({ type: 'error', text: msg })}
+                  />
                 </div>
               </>
             )}
