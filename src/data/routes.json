@@ -296,7 +296,7 @@
     "hasPageCss": false,
     "hasPageJs": false,
     "category": "blog-post",
-    "viewCount": 1
+    "viewCount": 2
   },
   {
     "route": "/floor-plan-before-moving-how-doorway-stairwell-measurements-help-in-quick-moves/",
@@ -332,7 +332,8 @@
     "title": "How to Move Home Gym Equipment Safely in Calgary | Galaxy Movers",
     "hasPageCss": false,
     "hasPageJs": false,
-    "category": "blog-post"
+    "category": "blog-post",
+    "viewCount": 1
   },
   {
     "route": "/house-removal/",

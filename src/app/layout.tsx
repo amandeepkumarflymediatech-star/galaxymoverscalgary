@@ -33,7 +33,7 @@ export default async function RootLayout({
   const siteSettings = await getSiteSettings();
 
   return (
-    <html lang="en-CA">
+    <html lang="en-CA" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -46,7 +46,7 @@ export default async function RootLayout({
         <link rel="stylesheet" href="/css/blog.css" />
         <GlobalScripts html={siteSettings.header_scripts} placement="head" />
       </head>
-      <body>
+      <body suppressHydrationWarning>
         <SiteHeader />
         {children}
         <WhatsAppFloat />

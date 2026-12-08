@@ -1,9 +1,15 @@
 'use client';
 
+import dynamic from 'next/dynamic';
 import { Suspense, useCallback, useEffect, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Pagination from '@/components/admin/Pagination';
 import FaqSectionEditor from '@/components/admin/FaqSectionEditor';
+
+const CKEditorField = dynamic(() => import('@/components/admin/CKEditorField'), {
+  ssr: false,
+  loading: () => <div className="adm-card">Loading CKEditor...</div>,
+});
 import {
   extractFaqFromJsonLd,
   injectOrReplaceDynamicFaqHtml,
@@ -76,6 +82,7 @@ function PagesManagerInner() {
   const [mode, setMode] = useState<'list' | 'form'>('list');
   const [isCreating, setIsCreating] = useState(false);
   const [editTab, setEditTab] = useState<'seo' | 'social' | 'html' | 'faq' | 'schema'>('seo');
+  const [contentMode, setContentMode] = useState<'ckeditor' | 'html'>('ckeditor');
   const [editingPage, setEditingPage] = useState<CompiledPage | null>(null);
   const [jsonLdText, setJsonLdText] = useState('[]');
   const [faqItems, setFaqItems] = useState<FaqItem[]>([]);
@@ -112,6 +119,8 @@ function PagesManagerInner() {
       setFaqItems(extractFaqFromJsonLd(data.page.seo.jsonLd));
       setFaqHeading('Frequently Asked Questions');
       setShowFaqOnPage((data.page.contentHtml || '').includes('dynamic-faq-section'));
+      const isComplexLayout = /<section|<form|<svg/i.test(data.page.contentHtml || '');
+      setContentMode(isComplexLayout ? 'html' : 'ckeditor');
       setIsCreating(false);
       setEditTab('seo');
       setMode('form');
@@ -127,6 +136,7 @@ function PagesManagerInner() {
     setFaqItems([]);
     setFaqHeading('Frequently Asked Questions');
     setShowFaqOnPage(true);
+    setContentMode('ckeditor');
     setIsCreating(true);
     setEditTab('seo');
     setMode('form');
@@ -714,34 +724,76 @@ function PagesManagerInner() {
             {editTab === 'html' && (
               <div className="adm-field" style={{ marginBottom: 0 }}>
                 <div className="adm-card__header" style={{ marginBottom: 6 }}>
-                  <label>Page Content HTML</label>
-                  <button
-                    type="button"
-                    className="adm-btn adm-btn--ghost adm-btn--sm"
-                    onClick={() => setShowPreview((p) => !p)}
-                  >
-                    {showPreview ? 'Hide Preview' : 'Show Live Preview'}
-                  </button>
+                  <label>Page Content</label>
+                  <div className="adm-actions">
+                    <button
+                      type="button"
+                      className={`adm-btn adm-btn--sm ${
+                        contentMode === 'ckeditor' ? 'adm-btn--navy' : 'adm-btn--ghost'
+                      }`}
+                      onClick={() => setContentMode('ckeditor')}
+                    >
+                      CKEditor (Visual)
+                    </button>
+                    <button
+                      type="button"
+                      className={`adm-btn adm-btn--sm ${
+                        contentMode === 'html' ? 'adm-btn--navy' : 'adm-btn--ghost'
+                      }`}
+                      onClick={() => setContentMode('html')}
+                    >
+                      Raw HTML
+                    </button>
+                    {contentMode === 'html' && (
+                      <button
+                        type="button"
+                        className="adm-btn adm-btn--ghost adm-btn--sm"
+                        onClick={() => setShowPreview((p) => !p)}
+                      >
+                        {showPreview ? 'Hide Preview' : 'Show Live Preview'}
+                      </button>
+                    )}
+                  </div>
                 </div>
-                <textarea
-                  className="adm-textarea adm-textarea--code"
-                  rows={12}
-                  value={editingPage.contentHtml}
-                  onChange={(e) =>
-                    setEditingPage({ ...editingPage, contentHtml: e.target.value })
-                  }
-                />
-                {showPreview && (
-                  <div
-                    style={{
-                      border: '1px solid #cbd5e1',
-                      borderRadius: 10,
-                      padding: 14,
-                      marginTop: 10,
-                      background: '#ffffff',
-                    }}
-                    dangerouslySetInnerHTML={{ __html: editingPage.contentHtml }}
-                  />
+
+                {contentMode === 'ckeditor' ? (
+                  <>
+                    {!isCreating && /<section|<form|<svg/i.test(editingPage.contentHtml || '') && (
+                      <small style={{ color: '#b45309' }}>
+                        Note: This page uses custom layout sections/forms. Switching to Raw HTML preserves
+                        all custom classes and SVG icons.
+                      </small>
+                    )}
+                    <CKEditorField
+                      value={editingPage.contentHtml}
+                      onChange={(html) =>
+                        setEditingPage({ ...editingPage, contentHtml: html })
+                      }
+                    />
+                  </>
+                ) : (
+                  <>
+                    <textarea
+                      className="adm-textarea adm-textarea--code"
+                      rows={12}
+                      value={editingPage.contentHtml}
+                      onChange={(e) =>
+                        setEditingPage({ ...editingPage, contentHtml: e.target.value })
+                      }
+                    />
+                    {showPreview && (
+                      <div
+                        style={{
+                          border: '1px solid #cbd5e1',
+                          borderRadius: 10,
+                          padding: 14,
+                          marginTop: 10,
+                          background: '#ffffff',
+                        }}
+                        dangerouslySetInnerHTML={{ __html: editingPage.contentHtml }}
+                      />
+                    )}
+                  </>
                 )}
               </div>
             )}
