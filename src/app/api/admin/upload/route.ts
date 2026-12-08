@@ -36,14 +36,16 @@ export async function POST(request: Request) {
       );
     }
 
+    const rawFolder = formData.get('folder');
+    const safeFolder = rawFolder === 'seo' ? 'seo' : 'blog';
     const filename = `${crypto.randomBytes(12).toString('hex')}${ext}`;
-    const uploadDir = path.join(process.cwd(), 'public', 'images', 'uploads', 'blog');
+    const uploadDir = path.join(process.cwd(), 'public', 'images', 'uploads', safeFolder);
     await fs.mkdir(uploadDir, { recursive: true });
     await fs.writeFile(path.join(uploadDir, filename), bytes);
 
     return NextResponse.json({
       ok: true,
-      url: `/images/uploads/blog/${filename}`,
+      url: `/images/uploads/${safeFolder}/${filename}`,
     });
   } catch (err) {
     return NextResponse.json(

@@ -5,6 +5,7 @@ import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Pagination from '@/components/admin/Pagination';
 import FaqSectionEditor from '@/components/admin/FaqSectionEditor';
+import ImageUploadField from '@/components/admin/ImageUploadField';
 import { extractFaqFromJsonLd, upsertFaqIntoJsonLd, type FaqItem } from '@/lib/faq';
 import type { CompiledPage, RouteSummary } from '@/lib/pages';
 
@@ -775,19 +776,6 @@ function BlogsManagerInner() {
                     />
                   </div>
                   <div className="adm-field">
-                    <label>Open Graph Image URL</label>
-                    <input
-                      className="adm-input"
-                      value={form.ogImage}
-                      onChange={(e) =>
-                        setForm((prev) => ({ ...prev, ogImage: e.target.value }))
-                      }
-                    />
-                  </div>
-                </div>
-
-                <div className="adm-grid-2">
-                  <div className="adm-field">
                     <label>Twitter Title</label>
                     <input
                       className="adm-input"
@@ -797,16 +785,29 @@ function BlogsManagerInner() {
                       }
                     />
                   </div>
-                  <div className="adm-field">
-                    <label>Twitter Image URL</label>
-                    <input
-                      className="adm-input"
-                      value={form.twitterImage}
-                      onChange={(e) =>
-                        setForm((prev) => ({ ...prev, twitterImage: e.target.value }))
-                      }
-                    />
-                  </div>
+                </div>
+
+                <div className="adm-grid-2">
+                  <ImageUploadField
+                    label="Open Graph (OG) Image"
+                    folder="seo"
+                    value={form.ogImage}
+                    onChange={(url) => setForm((prev) => ({ ...prev, ogImage: url }))}
+                    onUploaded={(url) =>
+                      setNotice({ type: 'success', text: `Uploaded OG image: ${url}` })
+                    }
+                    onError={(msg) => setNotice({ type: 'error', text: msg })}
+                  />
+                  <ImageUploadField
+                    label="Twitter Card Image"
+                    folder="seo"
+                    value={form.twitterImage}
+                    onChange={(url) => setForm((prev) => ({ ...prev, twitterImage: url }))}
+                    onUploaded={(url) =>
+                      setNotice({ type: 'success', text: `Uploaded Twitter image: ${url}` })
+                    }
+                    onError={(msg) => setNotice({ type: 'error', text: msg })}
+                  />
                 </div>
               </>
             )}

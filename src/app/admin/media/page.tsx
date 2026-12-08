@@ -99,7 +99,7 @@ export default function AdminMediaPage() {
               }}
             >
               <option value="all">All Folders</option>
-              <option value="uploads">Blog Uploads</option>
+              <option value="uploads">Uploaded Images</option>
               <option value="hero">Hero</option>
               <option value="services">Services</option>
               <option value="locations">Locations</option>
