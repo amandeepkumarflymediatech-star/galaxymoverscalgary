@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import ChristmasTree from '@/components/ChristmasTree';
 
 export default function SiteFooter() {
   const pathname = usePathname();
@@ -9,6 +10,7 @@ export default function SiteFooter() {
 
   return (
     <footer className="site-footer" id="site-footer">
+      <div className="xmas-footer-garland" aria-hidden="true" />
       <div className="site-header__container">
         <div className="footer-grid">
           <div className="footer-brand-column">
@@ -152,6 +154,10 @@ export default function SiteFooter() {
 
         <div className="footer-bottom">
           <span>© Galaxy Movers Calgary. All Rights Reserved.</span>
+          <span className="xmas-footer-wish">
+            <ChristmasTree className="xmas-tree--footer" />
+            <span>Happy Holidays &amp; Safe Winter Moves in Calgary</span>
+          </span>
         </div>
       </div>
     </footer>

@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import GlobalScripts from '@/components/GlobalScripts';
+import ChristmasTheme from '@/components/ChristmasTheme';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import { getSiteSettings } from '@/lib/settings';
 import './globals.css';
+import './christmas.css';
 
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://galaxymoverscalgary.ca').replace(/\/+$/, '');
 const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || 'Galaxy Movers Calgary';
@@ -52,9 +54,15 @@ export default async function RootLayout({
         <link rel="stylesheet" href="/css/style.css" />
         <link rel="stylesheet" href="/css/responsive.css" />
         <link rel="stylesheet" href="/css/blog.css" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{if(!location.pathname.startsWith('/admin')){var r=document.documentElement;r.classList.add('christmas-theme');if(localStorage.getItem('gm_christmas_motion_paused')==='1'){r.classList.add('christmas-motion-paused');}}}catch(e){}})();`,
+          }}
+        />
         <GlobalScripts html={siteSettings.header_scripts} placement="head" />
       </head>
       <body suppressHydrationWarning>
+        <ChristmasTheme />
         <SiteHeader />
         {children}
         <WhatsAppFloat />
