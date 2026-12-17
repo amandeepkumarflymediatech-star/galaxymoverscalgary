@@ -10,11 +10,18 @@ export default function WhatsAppFloat() {
   return (
     <a
       href={`https://wa.me/${whatsappNumber}`}
-      className="whatsapp-float"
+      className="whatsapp-float whatsapp-float--xmas"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp"
     >
+      <span className="xmas-wa-hat" aria-hidden="true">
+        <svg viewBox="0 0 36 30" fill="none">
+          <path d="M7 23c1.5-10 8.5-18 18-18.5 4.5-.2 7.5 2.4 8 6 .7 3-1.5 6-3.8 5.2-3-.8-3.8-4.5-7.6-3.7-3.8.8-6 5.4-6.8 11H7Z" fill="#c71111" />
+          <rect x="4" y="21" width="21" height="6" rx="3" fill="#ffffff" stroke="#e2e8f0" strokeWidth="1" />
+          <circle cx="30" cy="14" r="3.6" fill="#ffffff" stroke="#e2e8f0" strokeWidth="1" />
+        </svg>
+      </span>
       <svg viewBox="0 0 32 32" aria-hidden="true">
         <path
           fill="currentColor"

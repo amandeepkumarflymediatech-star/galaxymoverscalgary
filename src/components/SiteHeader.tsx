@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
+import ChristmasTree from '@/components/ChristmasTree';
 
 interface NavLinkItem {
   label: string;
@@ -166,7 +167,14 @@ export default function SiteHeader() {
               </a>
             </div>
 
-            <Link className="site-brand" href="/" aria-label="Galaxy Movers Calgary home">
+            <Link className="site-brand site-brand--xmas" href="/" aria-label="Galaxy Movers Calgary home">
+              <span className="xmas-santa-hat" aria-hidden="true">
+                <svg viewBox="0 0 48 40" fill="none">
+                  <path d="M10 31c2-13 11-23 23-24 6-.5 10 3 11 8 1 4-2 8-5 7-4-1-5-6-10-5-5 1-8 7-9 14H10Z" fill="#c71111" />
+                  <rect x="6" y="29" width="28" height="8" rx="4" fill="#ffffff" stroke="#e2e8f0" strokeWidth="1.2" />
+                  <circle cx="41" cy="19" r="5" fill="#ffffff" stroke="#e2e8f0" strokeWidth="1.2" />
+                </svg>
+              </span>
               <img
                 src="/images/logo/galaxy-movers-logo.png"
                 alt="Galaxy Movers Calgary"
@@ -176,6 +184,7 @@ export default function SiteHeader() {
             </Link>
 
             <div className="header-top__right">
+              <ChristmasTree className="xmas-tree--header" />
               <span className="header-status">
                 <span className="header-status__dot" aria-hidden="true" />
                 Open 24 Hours
@@ -241,10 +250,17 @@ export default function SiteHeader() {
           </button>
 
           <Link
-            className="site-brand site-brand--mobile"
+            className="site-brand site-brand--mobile site-brand--xmas"
             href="/"
             aria-label="Galaxy Movers Calgary home"
           >
+            <span className="xmas-santa-hat xmas-santa-hat--mobile" aria-hidden="true">
+              <svg viewBox="0 0 48 40" fill="none">
+                <path d="M10 31c2-13 11-23 23-24 6-.5 10 3 11 8 1 4-2 8-5 7-4-1-5-6-10-5-5 1-8 7-9 14H10Z" fill="#c71111" />
+                <rect x="6" y="29" width="28" height="8" rx="4" fill="#ffffff" stroke="#e2e8f0" strokeWidth="1.2" />
+                <circle cx="41" cy="19" r="5" fill="#ffffff" stroke="#e2e8f0" strokeWidth="1.2" />
+              </svg>
+            </span>
             <img
               src="/images/logo/galaxy-movers-logo.png"
               alt="Galaxy Movers Calgary"
@@ -348,6 +364,11 @@ export default function SiteHeader() {
               </svg>
             </Link>
           </nav>
+        </div>
+        <div className="xmas-lights" aria-hidden="true">
+          {Array.from({ length: 24 }, (_, idx) => (
+            <span key={idx} className="xmas-lights__bulb" />
+          ))}
         </div>
       </div>
 

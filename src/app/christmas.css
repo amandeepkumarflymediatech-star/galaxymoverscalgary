@@ -1,0 +1,811 @@
+/*
+ * Galaxy Movers Calgary — Full-Website Christmas & Winter Holiday Theme
+ * Scoped to html.christmas-theme so /admin remains untouched.
+ */
+
+html.christmas-theme {
+  --color-white: #ffffff;
+  --color-soft: #f2f7fc;
+  --color-navy: #072822;
+  --color-navy-deep: #041916;
+  --color-red: #c4161c;
+  --color-red-bright: #dc2626;
+  --color-pink: #d97706;
+  --color-border: #d8e4ef;
+  --xmas-pine: #0b3b2e;
+  --xmas-pine-deep: #051e18;
+  --xmas-midnight: #071b4d;
+  --xmas-cranberry: #c4161c;
+  --xmas-gold: #e7b94c;
+  --xmas-gold-light: #fde68a;
+  --xmas-snow-bg: #f4f8fc;
+  --xmas-frost-border: #d4e2ef;
+}
+
+html.christmas-theme body {
+  background-color: var(--xmas-snow-bg);
+}
+
+/* ==========================================================================
+   1. TOP HOLIDAY RIBBON & ACCESSIBLE MOTION TOGGLE
+   ========================================================================== */
+
+.xmas-ribbon {
+  position: relative;
+  z-index: 105;
+  color: #ffffff;
+  background: linear-gradient(90deg, #06251d 0%, #0d4233 48%, #7f1018 100%);
+  border-bottom: 2px solid rgba(231, 185, 76, 0.55);
+  font-size: 0.8rem;
+}
+
+.xmas-ribbon__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 40px;
+  padding-block: 6px;
+}
+
+.xmas-ribbon__text {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  color: #f8fafc;
+  line-height: 1.35;
+}
+
+.xmas-ribbon__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  color: #051e18;
+  background: linear-gradient(135deg, #fde68a 0%, #e7b94c 100%);
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.xmas-ribbon__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.xmas-ribbon__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  color: #ffffff;
+  background: #c4161c;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.xmas-ribbon__cta:hover,
+.xmas-ribbon__cta:focus-visible {
+  color: #ffffff;
+  background: #dc2626;
+  transform: translateY(-1px);
+}
+
+.xmas-motion-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  color: #f8fafc;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.xmas-motion-toggle:hover,
+.xmas-motion-toggle:focus-visible {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(253, 230, 138, 0.75);
+}
+
+/* ==========================================================================
+   2. SNOWFALL OVERLAY (COMPOSITOR-ONLY, RESPECTS REDUCED MOTION & PAUSE)
+   ========================================================================== */
+
+.xmas-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.xmas-snowflake {
+  position: absolute;
+  top: -24px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ffffff 0%, #dbeafe 65%, rgba(255, 255, 255, 0.15) 100%);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.55);
+  will-change: transform;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.christmas-theme:not(.christmas-motion-paused) .xmas-snowflake {
+    animation: xmas-snow-fall var(--xmas-fall-duration, 16s) linear var(--xmas-fall-delay, 0s) infinite;
+  }
+}
+
+html.christmas-theme.christmas-motion-paused .xmas-snow {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-snow {
+    display: none;
+  }
+}
+
+@keyframes xmas-snow-fall {
+  0% {
+    transform: translate3d(0, -10px, 0);
+  }
+  50% {
+    transform: translate3d(var(--xmas-sway, 16px), 52vh, 0);
+  }
+  100% {
+    transform: translate3d(calc(var(--xmas-sway, 16px) * -0.4), 106vh, 0);
+  }
+}
+
+/* ==========================================================================
+   3. HEADER, LOGO SANTA HAT & TWINKLING STRING LIGHTS
+   ========================================================================== */
+
+html.christmas-theme .site-header__top {
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9fd 100%);
+  border-bottom-color: var(--xmas-frost-border);
+}
+
+html.christmas-theme .site-header__mobile {
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9fd 100%);
+  border-bottom-color: var(--xmas-frost-border);
+}
+
+.site-brand--xmas {
+  position: relative;
+}
+
+.xmas-santa-hat {
+  position: absolute;
+  top: -12px;
+  left: -13px;
+  z-index: 3;
+  width: 34px;
+  height: 28px;
+  transform: rotate(-16deg);
+  pointer-events: none;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.16));
+}
+
+.xmas-santa-hat--mobile {
+  top: -9px;
+  left: -9px;
+  width: 24px;
+  height: 20px;
+}
+
+html.christmas-theme .header-status__dot,
+html.christmas-theme .footer-hours__dot {
+  background: #15803d;
+  box-shadow: 0 0 0 4px rgba(21, 128, 61, 0.15);
+}
+
+html.christmas-theme .main-navigation {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  border-bottom: 1px solid #d5e2ef;
+}
+
+html.christmas-theme .nav-link::after {
+  background: linear-gradient(90deg, #c4161c 0%, #e7b94c 50%, #15803d 100%);
+}
+
+html.christmas-theme .dropdown-menu {
+  border-color: var(--xmas-frost-border);
+  box-shadow: 0 20px 44px rgba(5, 30, 24, 0.16);
+}
+
+html.christmas-theme .dropdown-link:hover,
+html.christmas-theme .dropdown-link:focus-visible {
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
+html.christmas-theme .quote-button,
+html.christmas-theme .mobile-call-link {
+  background: linear-gradient(135deg, #c4161c 0%, #a31015 100%);
+  border: 1px solid rgba(253, 230, 138, 0.42);
+  box-shadow: 0 8px 20px rgba(196, 22, 28, 0.22);
+}
+
+html.christmas-theme .quote-button:hover,
+html.christmas-theme .quote-button:focus-visible,
+html.christmas-theme .mobile-call-link:hover,
+html.christmas-theme .mobile-call-link:focus-visible {
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+  border-color: rgba(253, 230, 138, 0.78);
+}
+
+/* Twinkling String Lights Garland along Navigation Bottom */
+.xmas-lights {
+  position: absolute;
+  right: 0;
+  bottom: -10px;
+  left: 0;
+  z-index: 25;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 0 20px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.xmas-lights::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #0b3b2e, #14532d, #0b3b2e);
+  content: "";
+}
+
+.xmas-lights__bulb {
+  position: relative;
+  display: block;
+  width: 9px;
+  height: 12px;
+  margin-top: 2px;
+  border-radius: 50% 50% 55% 55%;
+  opacity: 0.9;
+}
+
+.xmas-lights__bulb::before {
+  position: absolute;
+  top: -3px;
+  left: 2px;
+  width: 5px;
+  height: 3px;
+  background: #14532d;
+  border-radius: 1px;
+  content: "";
+}
+
+.xmas-lights__bulb:nth-child(4n + 1) {
+  background: #ef4444;
+  box-shadow: 0 3px 9px rgba(239, 68, 68, 0.75);
+}
+
+.xmas-lights__bulb:nth-child(4n + 2) {
+  background: #f59e0b;
+  box-shadow: 0 3px 9px rgba(245, 158, 11, 0.75);
+}
+
+.xmas-lights__bulb:nth-child(4n + 3) {
+  background: #16a34a;
+  box-shadow: 0 3px 9px rgba(22, 163, 74, 0.7);
+}
+
+.xmas-lights__bulb:nth-child(4n + 4) {
+  background: #bae6fd;
+  box-shadow: 0 3px 9px rgba(186, 230, 253, 0.85);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.christmas-theme:not(.christmas-motion-paused) .xmas-lights__bulb:nth-child(odd) {
+    animation: xmas-twinkle 3.6s ease-in-out infinite;
+  }
+
+  html.christmas-theme:not(.christmas-motion-paused) .xmas-lights__bulb:nth-child(even) {
+    animation: xmas-twinkle 4.2s ease-in-out 1.8s infinite;
+  }
+}
+
+@keyframes xmas-twinkle {
+  0%, 100% {
+    opacity: 0.98;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.56;
+    transform: scale(0.92);
+  }
+}
+
+/* ==========================================================================
+   4. FULL-SITE HEROES (HOME, SERVICES, BLOG, QUOTE, ABOUT, ALL LOCATIONS)
+   ========================================================================== */
+
+html.christmas-theme :is(
+  .home-hero,
+  .about-hero,
+  .license-hero,
+  .claims-hero,
+  .photo-gallery-hero,
+  .contact-page-title,
+  .blog-hero,
+  .quote-hero,
+  .house-hero,
+  .appliance-hero,
+  .piano-hero,
+  .service-hero,
+  .airdrie-hero-area,
+  .ath-hero,
+  .banff-hero,
+  .bh-hero,
+  .bm-hero-area,
+  .br-title-hero,
+  .cam-hero,
+  .cd-hero,
+  .cf-hero,
+  .chm-hero,
+  .cl-hero,
+  .claresholm-hero,
+  .cm-hero,
+  .coal-hero,
+  .coaldale-hero,
+  .cor-hero,
+  .crn-hero,
+  .cs-hero,
+  .ct-hero,
+  .edm-hero,
+  .gm-hero,
+  .hvr-hero,
+  .junk-hero,
+  .langdon-hero,
+  .leduc-hero,
+  .leduc-hero-wrap,
+  .lh-hero,
+  .nanton-hero,
+  .okt-hero,
+  .rd-hero,
+  .reddeer-hero-area,
+  .route-hero-a,
+  .route-hero-c,
+  .stalbert-hero,
+  .story-hero,
+  .strathmore-hero,
+  .sylvanlake-hero
+) {
+  background:
+    radial-gradient(circle at 86% 16%, rgba(231, 185, 76, 0.2), transparent 30%),
+    radial-gradient(circle at 12% 88%, rgba(196, 22, 28, 0.22), transparent 32%),
+    linear-gradient(125deg, #041916 0%, #093328 50%, #071d44 100%);
+}
+
+html.christmas-theme :is(
+  .factory-hero-overlay,
+  .service-page-hero-overlay,
+  .residential-feature__overlay
+) {
+  background: linear-gradient(
+    95deg,
+    rgba(4, 25, 22, 0.92) 0%,
+    rgba(9, 51, 40, 0.78) 52%,
+    rgba(7, 30, 70, 0.42) 100%
+  );
+}
+
+html.christmas-theme .home-hero__line {
+  background: linear-gradient(90deg, #c4161c 0 32%, #e7b94c 32% 64%, #15803d 64% 100%);
+}
+
+html.christmas-theme :is(
+  .home-hero h1 span,
+  .about-hero h1 span,
+  .license-hero h1 span,
+  .claims-hero h1 span,
+  .blog-hero h1 span,
+  .blog-post__header h1 span,
+  .quote-hero h1 span
+) {
+  color: var(--xmas-gold-light);
+}
+
+html.christmas-theme :is(
+  .home-hero .eyebrow,
+  .about-hero .eyebrow,
+  .license-hero .eyebrow,
+  .claims-hero .eyebrow,
+  .contact-page-title__kicker
+) {
+  color: var(--xmas-gold-light);
+}
+
+html.christmas-theme .home-hero__visual-glow {
+  background: rgba(231, 185, 76, 0.14);
+  border-color: rgba(253, 230, 138, 0.22);
+}
+
+html.christmas-theme .home-hero__visual-glow::after {
+  border-color: rgba(231, 185, 76, 0.35);
+}
+
+html.christmas-theme .home-hero__visual-tag {
+  background: rgba(6, 37, 29, 0.88);
+  border-color: rgba(253, 230, 138, 0.32);
+}
+
+html.christmas-theme .home-hero__visual-note {
+  background: linear-gradient(135deg, #c4161c 0%, #991b1b 100%);
+  border: 1px solid rgba(253, 230, 138, 0.38);
+}
+
+html.christmas-theme .quote-pill-badge {
+  color: #fde68a;
+  background: rgba(196, 22, 28, 0.24);
+  border-color: rgba(231, 185, 76, 0.45);
+}
+
+/* ==========================================================================
+   5. DARK SECTIONS & CTA BANNERS ACROSS ALL PAGES
+   ========================================================================== */
+
+html.christmas-theme :is(
+  .home-services--dark,
+  .home-why__intro,
+  .specialty-section,
+  .long-distance-section__content,
+  .home-cta,
+  .claims-process,
+  .service-cta,
+  .about-cta,
+  .banff-cta,
+  .bh-cta,
+  .cf-cta,
+  .chm-final-cta,
+  .cl-cta,
+  .cm-final-cta,
+  .edm-final-cta,
+  .factory-cta,
+  .gm-final-cta,
+  .lh-final-cta,
+  .okt-cta,
+  .route-cta-banner-dark,
+  .route-final-cta,
+  .appliance-cta-banner,
+  .airdrie-promo-banner,
+  .sylvanlake-promo-banner
+) {
+  background:
+    radial-gradient(circle at 86% 18%, rgba(231, 185, 76, 0.18), transparent 28%),
+    radial-gradient(circle at 14% 85%, rgba(196, 22, 28, 0.18), transparent 28%),
+    linear-gradient(135deg, #041916 0%, #0b3b2e 55%, #071e46 100%);
+}
+
+html.christmas-theme :is(
+  .home-services__heading h2 span,
+  .home-why__intro h2 span,
+  .specialty-section h2 span,
+  .long-distance-section__content h2 span,
+  .home-cta h2 span,
+  .claims-process h2 span
+) {
+  color: var(--xmas-gold-light);
+}
+
+html.christmas-theme :is(
+  .home-services--dark .eyebrow,
+  .home-why__intro .eyebrow,
+  .specialty-section .eyebrow,
+  .long-distance-section__content .eyebrow,
+  .home-cta .eyebrow,
+  .claims-process .eyebrow
+) {
+  color: var(--xmas-gold-light);
+}
+
+html.christmas-theme .service-feature {
+  background: #083026;
+  border-color: rgba(253, 230, 138, 0.22);
+}
+
+html.christmas-theme .service-feature__image {
+  background: #06251d;
+}
+
+html.christmas-theme .service-index,
+html.christmas-theme .service-feature__link,
+html.christmas-theme .service-links small,
+html.christmas-theme .service-links b {
+  color: var(--xmas-gold-light);
+}
+
+html.christmas-theme .service-links a:hover {
+  color: var(--xmas-gold-light);
+}
+
+html.christmas-theme .long-distance-section__content {
+  box-shadow: 22px 22px 0 rgba(196, 22, 28, 0.22);
+}
+
+/* ==========================================================================
+   6. LIGHT SECTIONS, CARDS, BUTTONS, FAQ & BLOG
+   ========================================================================== */
+
+html.christmas-theme .trust-strip {
+  background: #ffffff;
+  border-color: var(--xmas-frost-border);
+  box-shadow: 0 22px 44px rgba(5, 30, 24, 0.11);
+}
+
+html.christmas-theme .trust-item__icon {
+  color: var(--xmas-cranberry);
+}
+
+html.christmas-theme :is(.home-about__callout) {
+  background: #fef6f6;
+  border-left-color: var(--xmas-cranberry);
+}
+
+html.christmas-theme :is(
+  .home-about__mini-block,
+  .business-feature__stamp,
+  .process-step:nth-child(even) > span
+) {
+  background: linear-gradient(135deg, #c4161c 0%, #991b1b 100%);
+  border: 1px solid rgba(253, 230, 138, 0.45);
+}
+
+html.christmas-theme :is(
+  .home-button--primary,
+  .house-btn-primary
+) {
+  background: linear-gradient(135deg, #c4161c 0%, #9f1217 100%);
+  border: 1px solid rgba(253, 230, 138, 0.4);
+  box-shadow: 0 10px 24px rgba(196, 22, 28, 0.22);
+}
+
+html.christmas-theme :is(
+  .home-button--primary:hover,
+  .home-button--primary:focus-visible,
+  .house-btn-primary:hover,
+  .house-btn-primary:focus-visible
+) {
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+  border-color: rgba(253, 230, 138, 0.72);
+}
+
+html.christmas-theme :is(
+  .home-why__benefits,
+  .reviews-section,
+  .home-section--soft,
+  .claims-guidance
+) {
+  background: #eff5fb;
+}
+
+html.christmas-theme :is(
+  .testimonial-card,
+  .blog-card,
+  .locations-directory__card,
+  .dynamic-faq-list .faq-item,
+  .quote-card
+) {
+  border-color: var(--xmas-frost-border);
+}
+
+html.christmas-theme :is(
+  .testimonial-card:hover,
+  .blog-card:hover,
+  .locations-directory__card:hover,
+  .locations-directory__card:focus-visible
+) {
+  border-color: rgba(196, 22, 28, 0.42);
+  box-shadow: 0 16px 34px rgba(5, 30, 24, 0.1);
+}
+
+html.christmas-theme .blog-category-nav a:hover,
+html.christmas-theme .blog-category-nav a.is-active {
+  background: linear-gradient(135deg, #c4161c 0%, #9f1217 100%);
+  border-color: #c4161c;
+}
+
+html.christmas-theme .dynamic-faq-section .eyebrow,
+html.christmas-theme .dynamic-faq-list .faq-item summary b,
+html.christmas-theme .page-kicker {
+  color: var(--xmas-cranberry);
+}
+
+html.christmas-theme .dynamic-faq-section h2,
+html.christmas-theme .dynamic-faq-list .faq-item summary {
+  color: var(--xmas-pine);
+}
+
+/* ==========================================================================
+   7. FOOTER FROST GARLAND & HOLIDAY WISH
+   ========================================================================== */
+
+html.christmas-theme .site-footer {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(231, 185, 76, 0.18), transparent 27%),
+    radial-gradient(circle at 10% 84%, rgba(196, 22, 28, 0.16), transparent 26%),
+    linear-gradient(135deg, #041916 0%, #093328 58%, #071e46 100%);
+}
+
+html.christmas-theme .site-footer::after {
+  border-color: rgba(231, 185, 76, 0.18);
+}
+
+.xmas-footer-garland {
+  height: 5px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    -45deg,
+    #c4161c 0 14px,
+    #ffffff 14px 28px,
+    #15803d 28px 42px,
+    #e7b94c 42px 56px
+  );
+  opacity: 0.9;
+}
+
+.xmas-footer-wish {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #fde68a;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   8. CHRISTMAS TREE ILLUSTRATIONS & TWINKLING ORNAMENTS
+   ========================================================================== */
+
+.xmas-tree {
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  line-height: 0;
+  pointer-events: none;
+}
+
+.xmas-tree svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.xmas-tree--header {
+  width: 36px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 3px 6px rgba(5, 30, 24, 0.14));
+}
+
+.xmas-tree--footer {
+  width: 32px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.35));
+}
+
+.xmas-tree--corner {
+  display: none;
+}
+
+@media (min-width: 1460px) {
+  html.christmas-theme .xmas-tree--corner {
+    position: fixed;
+    left: 16px;
+    bottom: 0;
+    z-index: 9985;
+    display: inline-flex;
+    width: 106px;
+    filter: drop-shadow(0 10px 22px rgba(4, 25, 22, 0.32));
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.christmas-theme:not(.christmas-motion-paused) .xmas-tree__ornament--a {
+    animation: xmas-ornament-glow 3.4s ease-in-out infinite;
+  }
+
+  html.christmas-theme:not(.christmas-motion-paused) .xmas-tree__ornament--b {
+    animation: xmas-ornament-glow 4.1s ease-in-out 1.2s infinite;
+  }
+
+  html.christmas-theme:not(.christmas-motion-paused) .xmas-tree__ornament--c {
+    animation: xmas-ornament-glow 3.8s ease-in-out 2.1s infinite;
+  }
+
+  html.christmas-theme:not(.christmas-motion-paused) .xmas-tree__star-glow {
+    animation: xmas-ornament-glow 3.2s ease-in-out infinite;
+  }
+}
+
+@keyframes xmas-ornament-glow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+/* ==========================================================================
+   9. WHATSAPP FLOAT FESTIVE SANTA HAT
+   ========================================================================== */
+
+.whatsapp-float--xmas {
+  box-shadow: 0 6px 18px rgba(5, 30, 24, 0.3), 0 0 0 3px rgba(231, 185, 76, 0.45);
+}
+
+.xmas-wa-hat {
+  position: absolute;
+  top: -13px;
+  right: -4px;
+  width: 28px;
+  height: 24px;
+  transform: rotate(12deg);
+  pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.2));
+}
+
+/* ==========================================================================
+   10. RESPONSIVE ADJUSTMENTS & FORCED COLORS MODE
+   ========================================================================== */
+
+@media (max-width: 767px) {
+  .xmas-ribbon__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding-block: 8px;
+  }
+
+  .xmas-ribbon__text {
+    font-size: 0.74rem;
+  }
+
+  .xmas-lights {
+    display: none;
+  }
+
+  .xmas-wa-hat {
+    top: -11px;
+    right: -3px;
+    width: 24px;
+    height: 20px;
+  }
+}
+
+@media (forced-colors: active) {
+  .xmas-ribbon,
+  .xmas-ribbon__cta,
+  .xmas-motion-toggle {
+    border: 1px solid ButtonText;
+    forced-color-adjust: auto;
+  }
+
+  .xmas-snow,
+  .xmas-lights,
+  .xmas-footer-garland,
+  .xmas-tree--corner {
+    display: none;
+  }
+}
