@@ -57,7 +57,7 @@ export default function PageRenderer({ page }: PageRendererProps) {
       }
 
       try {
-        const targetUrl = new URL(href, window.location.origin);
+        const targetUrl = new URL(href, window.location.href);
         if (
           targetUrl.origin === window.location.origin ||
           targetUrl.hostname === 'galaxymoverscalgary.ca' ||
@@ -524,7 +524,7 @@ export default function PageRenderer({ page }: PageRendererProps) {
       cancelled = true;
       cleanups.forEach((fn) => fn());
     };
-  }, [page.route, page.pageJs, page.hasTurnstile, router]);
+  }, [page.route, page.contentHtml, page.pageJs, page.hasTurnstile, router]);
 
   return (
     <>

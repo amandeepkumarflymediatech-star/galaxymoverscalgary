@@ -4,6 +4,8 @@ import JsonLdScripts from '@/components/JsonLdScripts';
 import PageRenderer from '@/components/PageRenderer';
 import { buildNextMetadata, getBlogPage } from '@/lib/pages';
 
+export const dynamic = 'force-dynamic';
+
 interface BlogPageProps {
   searchParams: Promise<{
     page?: string;

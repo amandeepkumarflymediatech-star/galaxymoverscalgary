@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 import * as cheerio from 'cheerio';
 import type { RowDataPacket } from 'mysql2';
 import { ensureMysqlSchema, getPool, isMysqlConfigured } from '@/lib/db';
-import { buildBlogCardHtml } from '@/lib/blog-template';
+import { buildBlogCardHtml, buildBlogFeaturedHtml } from '@/lib/blog-template';
 
 export interface BlogMeta {
   title?: string;
@@ -267,87 +267,359 @@ async function getDynamicBlogPosts(): Promise<CompiledPage[]> {
     for (const file of files) {
       const raw = await fs.readFile(path.join(PAGES_DIR, file), 'utf8');
       const parsed = JSON.parse(raw) as CompiledPage;
-      if (parsed.category === 'blog-post' && parsed.isPublished !== false && parsed.seo?.blogMeta) {
+      if (parsed.category === 'blog-post' && parsed.isPublished !== false) {
         posts.push({ ...parsed, viewCount: parsed.viewCount ?? 0 });
       }
     }
+    posts.sort((a, b) => {
+      const dateA = a.seo?.blogMeta?.publishedDate || a.lastmod || '';
+      const dateB = b.seo?.blogMeta?.publishedDate || b.lastmod || '';
+      return dateB.localeCompare(dateA);
+    });
     return posts;
   } catch {
     return [];
   }
 }
 
+interface BlogListItem {
+  route: string;
+  title: string;
+  excerpt: string;
+  featuredImage?: string;
+  category: string;
+  readTime: string;
+  publishedDate: string;
+  viewCount: number;
+}
+
+function escapeHtmlAttr(text: string): string {
+  return text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function normalizeBlogRoute(href: string): string {
+  if (!href) return '';
+  const clean = href.split(/[?#]/)[0];
+  const withLead = clean.startsWith('/') ? clean : `/${clean}`;
+  return withLead.endsWith('/') ? withLead : `${withLead}/`;
+}
+
+function buildBlogListingHref(pageNum: number, category?: string): string {
+  const params = new URLSearchParams();
+  if (category) params.set('category', category);
+  if (pageNum > 1) params.set('page', String(pageNum));
+  const qs = params.toString();
+  return qs ? `/blog/?${qs}` : '/blog/';
+}
+
+function extractSeededBlogItems(html: string): BlogListItem[] {
+  const $ = cheerio.load(html, null, false);
+  const items: BlogListItem[] = [];
+
+  $('.blog-featured, .blog-card').each((_, el) => {
+    const node = $(el);
+    const isFeatured = node.hasClass('blog-featured');
+    const rawHref =
+      node.find('h3 a[href]').first().attr('href') ||
+      node.find('a[href]').first().attr('href') ||
+      '';
+    const route = normalizeBlogRoute(rawHref);
+    if (!route) return;
+
+    const title = node.find('h3').first().text().trim();
+    const excerpt = node.find('p').first().text().trim();
+    const featuredImage = node.find('img').first().attr('src') || '';
+    const metaSpans = node
+      .find('.blog-card__meta span')
+      .map((__, span) => $(span).text().trim())
+      .get();
+
+    let category = 'Movers';
+    let readTime = '3 min read';
+    let publishedDate = '';
+
+    if (isFeatured) {
+      category = metaSpans[1] || metaSpans[0] || 'Movers';
+      const footerRaw = node.find('.blog-featured__footer > span').first().text().trim();
+      if (footerRaw) {
+        const parts = footerRaw.split('·').map((s) => s.trim());
+        readTime = parts[0] || readTime;
+        publishedDate = parts[1] || '';
+      }
+    } else {
+      category = metaSpans[0] || 'Moving tips';
+      const readRaw = metaSpans[1] || '';
+      if (readRaw) {
+        const parts = readRaw.split('·').map((s) => s.trim());
+        readTime = parts[0] || readTime;
+        publishedDate = parts[1] || '';
+      }
+    }
+
+    items.push({
+      route,
+      title,
+      excerpt,
+      featuredImage,
+      category,
+      readTime,
+      publishedDate,
+      viewCount: 0,
+    });
+  });
+
+  return items;
+}
+
+function getPaginationTokens(currentPage: number, totalPages: number): Array<number | 'ellipsis'> {
+  if (totalPages <= 7) {
+    return Array.from({ length: totalPages }, (_, i) => i + 1);
+  }
+  const tokens: Array<number | 'ellipsis'> = [1];
+  const windowStart = Math.max(2, currentPage - 1);
+  const windowEnd = Math.min(totalPages - 1, currentPage + 1);
+
+  if (windowStart > 2) tokens.push('ellipsis');
+  for (let p = windowStart; p <= windowEnd; p += 1) {
+    tokens.push(p);
+  }
+  if (windowEnd < totalPages - 1) tokens.push('ellipsis');
+  tokens.push(totalPages);
+  return tokens;
+}
+
+function buildBlogPaginationHtml(
+  currentPage: number,
+  totalPages: number,
+  category?: string
+): string {
+  const parts: string[] = [];
+
+  if (currentPage > 1) {
+    const prevHref = escapeHtmlAttr(buildBlogListingHref(currentPage - 1, category));
+    parts.push(`<a href="${prevHref}" aria-label="Previous page">← Previous</a>`);
+  }
+
+  for (const token of getPaginationTokens(currentPage, totalPages)) {
+    if (token === 'ellipsis') {
+      parts.push('<span class="blog-pagination__ellipsis" aria-hidden="true">…</span>');
+    } else if (token === currentPage) {
+      parts.push(`<span class="is-current" aria-current="page">${token}</span>`);
+    } else {
+      const pageHref = escapeHtmlAttr(buildBlogListingHref(token, category));
+      parts.push(`<a href="${pageHref}">${token}</a>`);
+    }
+  }
+
+  if (currentPage < totalPages) {
+    const nextHref = escapeHtmlAttr(buildBlogListingHref(currentPage + 1, category));
+    parts.push(`<a href="${nextHref}" aria-label="Next page">Next →</a>`);
+  }
+
+  return parts.join('\n');
+}
+
 export async function getBlogPage(searchParams: {
   page?: string;
   category?: string;
 }): Promise<CompiledPage | null> {
-  let basePage: CompiledPage | null = null;
-  if (searchParams.category === 'Movers') {
-    basePage = await getPageBySlug('blog__category_Movers');
-  } else if (searchParams.page === '1' || searchParams.page === '2' || searchParams.page === '3') {
-    basePage = await getPageBySlug(`blog__page_${searchParams.page}`);
-  } else {
-    basePage = await getPageBySlug('blog');
-  }
-
+  const basePage = (await getPageBySlug('blog')) || (await getPageBySlug('blog__page_1'));
   if (!basePage) return null;
 
-  const allRoutes = await getAllRoutes(false);
+  const [snapshotP2, snapshotP3, allRoutes, dynamicPosts] = await Promise.all([
+    getPageBySlug('blog__page_2'),
+    getPageBySlug('blog__page_3'),
+    getAllRoutes(false),
+    getDynamicBlogPosts(),
+  ]);
+
+  const publishedSet = new Set(allRoutes.map((r) => r.route));
   const viewsByRoute = new Map<string, number>();
   for (const r of allRoutes) {
     viewsByRoute.set(r.route, r.viewCount ?? 0);
   }
 
+  const seededMap = new Map<string, BlogListItem>();
+  for (const html of [basePage.contentHtml, snapshotP2?.contentHtml || '', snapshotP3?.contentHtml || '']) {
+    if (!html) continue;
+    for (const item of extractSeededBlogItems(html)) {
+      if (!seededMap.has(item.route)) {
+        seededMap.set(item.route, item);
+      }
+    }
+  }
+
+  const dynamicByRoute = new Map<string, CompiledPage>();
+  for (const post of dynamicPosts) {
+    dynamicByRoute.set(post.route, post);
+  }
+
+  const newPosts: BlogListItem[] = [];
+  for (const post of dynamicPosts) {
+    if (seededMap.has(post.route)) continue;
+    const meta = post.seo?.blogMeta;
+    const rawOgImage = post.seo?.openGraph?.['og:image'];
+    const fallbackOgImage = Array.isArray(rawOgImage) ? rawOgImage[0] : rawOgImage;
+    newPosts.push({
+      route: post.route,
+      title: meta?.title || post.seo?.title || post.slug,
+      excerpt: meta?.excerpt || post.seo?.description || '',
+      featuredImage: meta?.featuredImage || fallbackOgImage || '',
+      category: meta?.blogCategory || 'Movers',
+      readTime: meta?.readTime || '3 min read',
+      publishedDate: meta?.publishedDate || post.lastmod || '',
+      viewCount: viewsByRoute.get(post.route) ?? post.viewCount ?? 0,
+    });
+  }
+
+  const seededItems: BlogListItem[] = [];
+  for (const item of seededMap.values()) {
+    if (publishedSet.size > 0 && !publishedSet.has(item.route)) {
+      continue;
+    }
+    const edited = dynamicByRoute.get(item.route);
+    const meta = edited?.seo?.blogMeta;
+    seededItems.push({
+      route: item.route,
+      title: meta?.title || item.title,
+      excerpt: meta?.excerpt || item.excerpt,
+      featuredImage: meta?.featuredImage || item.featuredImage,
+      category: meta?.blogCategory || item.category,
+      readTime: meta?.readTime || item.readTime,
+      publishedDate: meta?.publishedDate || item.publishedDate,
+      viewCount: viewsByRoute.get(item.route) ?? edited?.viewCount ?? 0,
+    });
+  }
+
+  const allPosts = [...newPosts, ...seededItems];
+
+  // Collect distinct categories cleanly
+  const categoryMap = new Map<string, string>();
+  for (const post of allPosts) {
+    const cleanCat = (post.category || '').trim();
+    if (!cleanCat) continue;
+    const lower = cleanCat.toLowerCase();
+    if (!categoryMap.has(lower)) {
+      categoryMap.set(lower, cleanCat);
+    }
+  }
+
+  const requestedCategoryRaw = (searchParams.category || '').trim();
+  const requestedCategoryLower = requestedCategoryRaw.toLowerCase();
+  const activeCategory =
+    requestedCategoryRaw && requestedCategoryLower !== 'all'
+      ? categoryMap.get(requestedCategoryLower) || requestedCategoryRaw
+      : '';
+
+  const filteredPosts = activeCategory
+    ? allPosts.filter((p) => p.category.toLowerCase() === activeCategory.toLowerCase())
+    : allPosts;
+
+  const PAGE_SIZE = 9;
+  const totalPosts = filteredPosts.length;
+  const totalPages = Math.max(1, Math.ceil(totalPosts / PAGE_SIZE));
+  const parsedPage = Number.parseInt(searchParams.page || '1', 10);
+  const currentPage =
+    Number.isFinite(parsedPage) && parsedPage >= 1 ? Math.min(parsedPage, totalPages) : 1;
+
+  const startIndex = (currentPage - 1) * PAGE_SIZE;
+  const pageItems = filteredPosts.slice(startIndex, startIndex + PAGE_SIZE);
+
   const $ = cheerio.load(basePage.contentHtml, null, false);
 
-  // Inject dynamic view counts into existing cards on /blog/
-  $('.blog-featured, .blog-card').each((_, card) => {
-    const href = $(card).find('a[href]').first().attr('href') || '';
-    if (!href) return;
-    const norm = href.endsWith('/') ? href : `${href}/`;
-    const views = viewsByRoute.get(norm) ?? 0;
-    const metaEl = $(card).find('.blog-card__meta').first();
-    if (metaEl.length && metaEl.find('.blog-view-count').length === 0) {
-      metaEl.append(
-        `<span class="blog-view-count">${views} ${views === 1 ? 'view' : 'views'}</span>`
+  // Update hero practical guides count
+  const statsStrong = $('.blog-hero__stats strong').first();
+  if (statsStrong.length) {
+    statsStrong.text(String(totalPosts));
+  }
+
+  // Rebuild category navigation dynamically
+  const categoryNav = $('.blog-category-nav').first();
+  if (categoryNav.length) {
+    const navLinks: string[] = [
+      `<a class="${activeCategory ? '' : 'is-active'}" href="/blog/">All</a>`,
+    ];
+    for (const catName of categoryMap.values()) {
+      const isCurrentCat = activeCategory.toLowerCase() === catName.toLowerCase();
+      const catHref = escapeHtmlAttr(buildBlogListingHref(1, catName));
+      navLinks.push(
+        `<a class="${isCurrentCat ? 'is-active' : ''}" href="${catHref}">${escapeHtmlAttr(catName)}</a>`
       );
     }
-  });
+    categoryNav.html(navLinks.join('\n'));
+  }
 
-  // On page 1 / default / category views, prepend any newly published blog posts
-  const isFirstPage = !searchParams.page || searchParams.page === '1';
-  if (isFirstPage) {
-    const dynamicPosts = await getDynamicBlogPosts();
-    const extraPosts = dynamicPosts.filter((post) => {
-      if (!post.seo?.blogMeta) return false;
-      if (basePage!.contentHtml.includes(`href="${post.route}"`)) return false;
-      if (searchParams.category) {
-        const cat = (post.seo.blogMeta.blogCategory || 'Movers').toLowerCase();
-        return cat === searchParams.category.toLowerCase();
-      }
-      return true;
-    });
+  const listingContainer = $('.blog-listing .home-container').first();
+  const toolbarEl = $('.blog-listing__toolbar').first();
+  $('.blog-featured, .blog-empty').remove();
 
-    if (extraPosts.length > 0) {
-      const grid = $('.blog-grid').first();
-      if (grid.length) {
-        const cardsHtml = extraPosts
-          .map((post) => {
-            const meta = post.seo.blogMeta!;
-            return buildBlogCardHtml({
-              route: post.route,
-              title: meta.title || post.seo.title,
-              excerpt: meta.excerpt || post.seo.description,
-              featuredImage: meta.featuredImage,
-              category: meta.blogCategory || 'Movers',
-              readTime: meta.readTime || '3 min read',
-              publishedDate: meta.publishedDate || post.lastmod || '',
-              viewCount: post.viewCount ?? 0,
-            });
-          })
-          .join('\n');
-        grid.prepend(cardsHtml);
+  const existingGrid = $('.blog-grid').first();
+  const existingPagination = $('.blog-pagination').first();
+
+  if (pageItems.length === 0) {
+    existingGrid.remove();
+    existingPagination.remove();
+    const emptyMarkup = `<div class="blog-empty">
+      <h2>No articles found</h2>
+      <p>There are no published guides in this category right now.</p>
+      <a href="/blog/">View all articles</a>
+    </div>`;
+    if (toolbarEl.length) {
+      toolbarEl.after(emptyMarkup);
+    } else {
+      listingContainer.append(emptyMarkup);
+    }
+  } else {
+    let cardsForGrid = pageItems;
+    if (currentPage === 1) {
+      const featuredHtml = buildBlogFeaturedHtml(pageItems[0]);
+      if (toolbarEl.length) {
+        toolbarEl.after(featuredHtml);
+      } else {
+        listingContainer.prepend(featuredHtml);
       }
+      cardsForGrid = pageItems.slice(1);
+    }
+
+    if (cardsForGrid.length > 0) {
+      const cardsMarkup = cardsForGrid.map((item) => buildBlogCardHtml(item)).join('\n');
+      if (existingGrid.length) {
+        existingGrid.html(cardsMarkup);
+      } else {
+        const gridMarkup = `<div class="blog-grid">${cardsMarkup}</div>`;
+        const anchor = $('.blog-featured').first();
+        if (anchor.length) {
+          anchor.after(gridMarkup);
+        } else if (toolbarEl.length) {
+          toolbarEl.after(gridMarkup);
+        } else {
+          listingContainer.append(gridMarkup);
+        }
+      }
+    } else {
+      existingGrid.remove();
+    }
+
+    if (totalPages > 1) {
+      const paginationHtml = buildBlogPaginationHtml(
+        currentPage,
+        totalPages,
+        activeCategory || undefined
+      );
+      if (existingPagination.length) {
+        existingPagination.html(paginationHtml);
+      } else {
+        listingContainer.append(
+          `<nav class="blog-pagination" aria-label="Blog pagination">${paginationHtml}</nav>`
+        );
+      }
+    } else {
+      existingPagination.remove();
     }
   }
 

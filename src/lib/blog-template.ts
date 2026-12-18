@@ -116,6 +116,48 @@ export function buildBlogPostHtml(input: BlogPostInput): string {
 </main>`;
 }
 
+export function buildBlogFeaturedHtml(input: {
+  route: string;
+  title: string;
+  excerpt: string;
+  featuredImage?: string;
+  category?: string;
+  readTime?: string;
+  publishedDate?: string;
+  viewCount?: number;
+}): string {
+  const safeRoute = escapeHtml(input.route);
+  const safeTitle = escapeHtml(input.title);
+  const safeExcerpt = escapeHtml(input.excerpt);
+  const safeCategory = escapeHtml(input.category || 'Movers');
+  const safeReadTime = escapeHtml(input.readTime || '3 min read');
+  const safeDate = escapeHtml(input.publishedDate || '');
+  const views = input.viewCount ?? 0;
+
+  const imageMarkup = input.featuredImage
+    ? `<img src="${escapeHtml(input.featuredImage)}" alt="${safeTitle}">`
+    : `<img src="/images/hero/hero-moving-truck.png" alt="${safeTitle}">`;
+
+  return `<article class="blog-featured">
+    <a class="blog-featured__image" href="${safeRoute}">
+        ${imageMarkup}
+    </a>
+    <div class="blog-featured__body">
+        <div class="blog-card__meta">
+            <span>Featured guide</span>
+            <span>${safeCategory}</span>
+            <span class="blog-view-count">${views} ${views === 1 ? 'view' : 'views'}</span>
+        </div>
+        <h3><a href="${safeRoute}">${safeTitle}</a></h3>
+        <p>${safeExcerpt}</p>
+        <div class="blog-featured__footer">
+            <span>${safeReadTime}${safeDate ? ` · ${safeDate}` : ''}</span>
+            <a class="blog-card__link" href="${safeRoute}">Open guide <span aria-hidden="true">↗</span></a>
+        </div>
+    </div>
+</article>`;
+}
+
 export function buildBlogCardHtml(input: {
   route: string;
   title: string;

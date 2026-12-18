@@ -208,7 +208,7 @@ img {
 
 .main-navigation {
     position: relative;
-    z-index: 20;
+    z-index: 40;
     background: var(--color-white);
     border-bottom: 1px solid var(--color-border);
 }
@@ -278,7 +278,8 @@ img {
 .nav-link:hover,
 .nav-link.is-active,
 .nav-item.is-active > .nav-trigger,
-.nav-item:focus-within > .nav-trigger {
+.nav-item--has-dropdown[data-open="true"] > .nav-trigger,
+.nav-item > .nav-trigger:focus-visible {
     color: var(--color-red);
 }
 
@@ -301,16 +302,17 @@ img {
     transition: transform var(--transition-fast);
 }
 
-.nav-item--has-dropdown:hover > .nav-trigger .nav-trigger__chevron,
-.nav-item--has-dropdown:focus-within > .nav-trigger .nav-trigger__chevron,
-.nav-item--has-dropdown[data-open] > .nav-trigger .nav-trigger__chevron {
+.nav-item--has-dropdown[data-open="true"] > .nav-trigger .nav-trigger__chevron,
+.nav-list:not(:has([data-open="true"])) .nav-item--has-dropdown:hover > .nav-trigger .nav-trigger__chevron,
+.nav-list:not(:has([data-open="true"])) .nav-item--has-dropdown:has(> .nav-trigger:focus-visible) > .nav-trigger .nav-trigger__chevron {
     transform: rotate(180deg);
 }
 
 .dropdown-menu {
     position: absolute;
-    top: calc(100% + 1px);
+    top: 100%;
     left: 0;
+    z-index: 60;
     width: 286px;
     padding: 19px;
     visibility: hidden;
@@ -332,9 +334,9 @@ img {
     width: 360px;
 }
 
-.nav-item--has-dropdown:hover > .dropdown-menu,
-.nav-item--has-dropdown:focus-within > .dropdown-menu,
-.nav-item--has-dropdown[data-open] > .dropdown-menu {
+.nav-item--has-dropdown[data-open="true"] > .dropdown-menu,
+.nav-list:not(:has([data-open="true"])) .nav-item--has-dropdown:hover > .dropdown-menu,
+.nav-list:not(:has([data-open="true"])) .nav-item--has-dropdown:has(> .nav-trigger:focus-visible) > .dropdown-menu {
     visibility: visible;
     opacity: 1;
     pointer-events: auto;
