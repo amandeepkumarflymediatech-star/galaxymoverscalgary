@@ -143,7 +143,7 @@
     "hasPageCss": false,
     "hasPageJs": false,
     "category": "blog-post",
-    "viewCount": 1
+    "viewCount": 2
   },
   {
     "route": "/calgary-to-brampton-movers/",
@@ -252,7 +252,7 @@
     "hasPageCss": false,
     "hasPageJs": false,
     "category": "blog-post",
-    "viewCount": 1
+    "viewCount": 2
   },
   {
     "route": "/edmonton-to-kelowna-movers/",
@@ -298,7 +298,7 @@
     "hasPageCss": false,
     "hasPageJs": false,
     "category": "blog-post",
-    "viewCount": 1
+    "viewCount": 4
   },
   {
     "route": "/floor-plan-before-moving-how-doorway-stairwell-measurements-help-in-quick-moves/",
@@ -308,7 +308,7 @@
     "hasPageCss": false,
     "hasPageJs": false,
     "category": "blog-post",
-    "viewCount": 1
+    "viewCount": 2
   },
   {
     "route": "/furniture-transportation/",
@@ -372,7 +372,8 @@
     "title": "Safe Relocation of Commercial Gym Equipment by Experts",
     "hasPageCss": false,
     "hasPageJs": false,
-    "category": "blog-post"
+    "category": "blog-post",
+    "viewCount": 1
   },
   {
     "route": "/how-does-eco-friendly-junk-removal-benefit-the-environment/",
@@ -390,7 +391,8 @@
     "title": "How Professionals Safely Move Washers and Dryers",
     "hasPageCss": false,
     "hasPageJs": false,
-    "category": "blog-post"
+    "category": "blog-post",
+    "viewCount": 1
   },
   {
     "route": "/how-to-design-the-most-effective-checklist-for-a-stress-free-residential-move/",
