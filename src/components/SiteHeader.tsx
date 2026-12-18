@@ -304,13 +304,32 @@ export default function SiteHeader() {
                     className="nav-item nav-item--has-dropdown"
                     data-nav-dropdown=""
                     data-open={isOpen ? 'true' : undefined}
+                    onMouseEnter={() => {
+                      if (
+                        document.activeElement instanceof HTMLElement &&
+                        navRef.current?.contains(document.activeElement)
+                      ) {
+                        document.activeElement.blur();
+                      }
+                      setOpenDropdown(group.id);
+                    }}
+                    onMouseLeave={() => {
+                      setOpenDropdown((prev) => (prev === group.id ? null : prev));
+                    }}
                   >
                     <button
                       className={`nav-link nav-trigger${hasActiveChild ? ' is-active' : ''}`}
                       type="button"
                       aria-expanded={isOpen}
                       aria-controls={`desktop-dropdown-${group.id}`}
-                      onClick={() => setOpenDropdown(isOpen ? null : group.id)}
+                      onClick={(event) => {
+                        if (isOpen) {
+                          event.currentTarget.blur();
+                          setOpenDropdown(null);
+                        } else {
+                          setOpenDropdown(group.id);
+                        }
+                      }}
                     >
                       {group.label}{' '}
                       <svg

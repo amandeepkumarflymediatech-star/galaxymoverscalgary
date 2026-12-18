@@ -226,6 +226,7 @@ html.christmas-theme .nav-link::after {
 }
 
 html.christmas-theme .dropdown-menu {
+  z-index: 60;
   border-color: var(--xmas-frost-border);
   box-shadow: 0 20px 44px rgba(5, 30, 24, 0.16);
 }
