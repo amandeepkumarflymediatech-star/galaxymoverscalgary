@@ -83,6 +83,12 @@
   color: rgba(255, 255, 255, 0.85);
 }
 
+.blog-post-page .blog-post__header .blog-card__meta time.blog-post__date {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 0.62rem;
+  font-weight: 500;
+}
+
 /* Dynamic Admin-Managed FAQ Section */
 .dynamic-faq-section {
   padding: 40px 0;

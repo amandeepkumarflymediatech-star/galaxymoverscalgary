@@ -1,6 +1,12 @@
 import { revalidatePath } from 'next/cache';
 import { NextResponse } from 'next/server';
 import { getAdminSession } from '@/lib/admin-auth';
+import {
+  formatBlogDate,
+  resolveBlogDates,
+  toIsoDateString,
+  upsertBlogPostingDatesInJsonLd,
+} from '@/lib/blog-dates';
 import { buildBlogPostHtml, extractBlogMetaFromHtml } from '@/lib/blog-template';
 import {
   deletePageRecord,
@@ -25,12 +31,21 @@ export async function GET(_request: Request, { params }: RouteParams) {
     return NextResponse.json({ ok: false, error: 'Page not found.' }, { status: 404 });
   }
 
-  if (page.category === 'blog-post' && !page.seo.blogMeta) {
-    page.seo.blogMeta = extractBlogMetaFromHtml(
-      page.contentHtml,
-      page.seo.title,
-      page.seo.description
-    );
+  if (page.category === 'blog-post') {
+    const baseMeta =
+      page.seo.blogMeta ||
+      extractBlogMetaFromHtml(page.contentHtml, page.seo.title, page.seo.description);
+    const resolved = resolveBlogDates({
+      publishedDate: baseMeta.publishedDate,
+      updatedDate: baseMeta.updatedDate,
+      lastmod: page.lastmod,
+      jsonLd: page.seo.jsonLd,
+    });
+    page.seo.blogMeta = {
+      ...baseMeta,
+      publishedDate: resolved.publishedIso || baseMeta.publishedDate || '',
+      updatedDate: resolved.updatedIso || baseMeta.updatedDate || '',
+    };
   }
 
   return NextResponse.json({ ok: true, page });
@@ -57,6 +72,39 @@ export async function PUT(request: Request, { params }: RouteParams) {
       rebuildBlogHtml?: boolean;
     };
 
+    const today = new Date().toISOString().slice(0, 10);
+    const rawJsonLd = body.seo?.jsonLd ?? existing.seo.jsonLd;
+    const rawBlogMeta = body.seo?.blogMeta
+      ? { ...(existing.seo.blogMeta || {}), ...body.seo.blogMeta }
+      : existing.seo.blogMeta;
+
+    const existingDates = resolveBlogDates({
+      publishedDate: existing.seo.blogMeta?.publishedDate,
+      updatedDate: existing.seo.blogMeta?.updatedDate,
+      lastmod: existing.lastmod,
+      jsonLd: existing.seo.jsonLd,
+    });
+
+    const publishedIso =
+      toIsoDateString(body.seo?.blogMeta?.publishedDate) ||
+      existingDates.publishedIso ||
+      today;
+    const publishedLabel = formatBlogDate(publishedIso);
+    const updatedLabel = formatBlogDate(today);
+
+    const syncedJsonLd =
+      (body.category || existing.category) === 'blog-post'
+        ? upsertBlogPostingDatesInJsonLd(rawJsonLd, publishedIso, today)
+        : rawJsonLd;
+
+    const finalBlogMeta = rawBlogMeta
+      ? {
+          ...rawBlogMeta,
+          publishedDate: publishedLabel,
+          updatedDate: updatedLabel,
+        }
+      : rawBlogMeta;
+
     const mergedSeo: PageSeo = {
       ...existing.seo,
       ...(body.seo || {}),
@@ -68,10 +116,8 @@ export async function PUT(request: Request, { params }: RouteParams) {
         ...(existing.seo.twitter || {}),
         ...(body.seo?.twitter || {}),
       },
-      jsonLd: body.seo?.jsonLd ?? existing.seo.jsonLd,
-      blogMeta: body.seo?.blogMeta
-        ? { ...(existing.seo.blogMeta || {}), ...body.seo.blogMeta }
-        : existing.seo.blogMeta,
+      jsonLd: syncedJsonLd,
+      blogMeta: finalBlogMeta,
     };
 
     let nextContentHtml =
@@ -86,7 +132,8 @@ export async function PUT(request: Request, { params }: RouteParams) {
         featuredImage: mergedSeo.blogMeta.featuredImage || '',
         excerpt: mergedSeo.blogMeta.excerpt || '',
         bodyHtml: mergedSeo.blogMeta.bodyHtml || '',
-        publishedDate: mergedSeo.blogMeta.publishedDate || '',
+        publishedDate: mergedSeo.blogMeta.publishedDate || publishedLabel,
+        updatedDate: mergedSeo.blogMeta.updatedDate || updatedLabel,
         faqItems: mergedSeo.blogMeta.faqItems,
         faqHeading: mergedSeo.blogMeta.faqHeading,
         showFaqSection: mergedSeo.blogMeta.showFaqSection,
@@ -97,7 +144,7 @@ export async function PUT(request: Request, { params }: RouteParams) {
       route: existing.route,
       slug: existing.slug,
       url: existing.url,
-      lastmod: new Date().toISOString().slice(0, 10),
+      lastmod: today,
       category: body.category || existing.category,
       isPublished: body.isPublished !== undefined ? body.isPublished : existing.isPublished,
       seo: mergedSeo,

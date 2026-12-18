@@ -6,6 +6,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import Pagination from '@/components/admin/Pagination';
 import FaqSectionEditor from '@/components/admin/FaqSectionEditor';
 import ImageUploadField from '@/components/admin/ImageUploadField';
+import { formatBlogDate, toIsoDateString } from '@/lib/blog-dates';
 import { extractFaqFromJsonLd, upsertFaqIntoJsonLd, type FaqItem } from '@/lib/faq';
 import type { CompiledPage, RouteSummary } from '@/lib/pages';
 
@@ -20,6 +21,8 @@ interface BlogFormState {
   slug: string;
   blogCategory: string;
   readTime: string;
+  publishedDate: string;
+  updatedDate: string;
   featuredImage: string;
   excerpt: string;
   bodyHtml: string;
@@ -47,6 +50,8 @@ const EMPTY_BLOG: BlogFormState = {
   slug: '',
   blogCategory: 'Movers',
   readTime: '3 min read',
+  publishedDate: '',
+  updatedDate: '',
   featuredImage: '',
   excerpt: '',
   bodyHtml: '<p>Write your moving guide content here...</p>',
@@ -125,6 +130,8 @@ function BlogsManagerInner() {
         slug: p.slug,
         blogCategory: bm.blogCategory || 'Movers',
         readTime: bm.readTime || '3 min read',
+        publishedDate: toIsoDateString(bm.publishedDate || p.lastmod || ''),
+        updatedDate: toIsoDateString(bm.updatedDate || p.lastmod || ''),
         featuredImage: bm.featuredImage || '',
         excerpt: bm.excerpt || p.seo.description || '',
         bodyHtml: bm.bodyHtml || p.contentHtml || '',
@@ -159,7 +166,8 @@ function BlogsManagerInner() {
 
   useEffect(() => {
     if (searchParams.get('new') === '1') {
-      setForm(EMPTY_BLOG);
+      const todayIso = new Date().toISOString().slice(0, 10);
+      setForm({ ...EMPTY_BLOG, publishedDate: todayIso, updatedDate: todayIso });
       setEditorTab('content');
       setBodyMode('ckeditor');
       setMode('form');
@@ -262,11 +270,7 @@ function BlogsManagerInner() {
           faqItems: form.faqItems.filter((f) => f.question.trim() && f.answer.trim()),
           faqHeading: form.faqHeading.trim() || 'Frequently Asked Questions',
           showFaqSection: form.showFaqSection,
-          publishedDate: new Date().toLocaleDateString('en-US', {
-            month: 'short',
-            day: 'numeric',
-            year: 'numeric',
-          }),
+          publishedDate: form.publishedDate || new Date().toISOString().slice(0, 10),
         },
       };
 
@@ -378,7 +382,8 @@ function BlogsManagerInner() {
                 <button
                   className="adm-btn adm-btn--primary"
                   onClick={() => {
-                    setForm(EMPTY_BLOG);
+                    const todayIso = new Date().toISOString().slice(0, 10);
+                    setForm({ ...EMPTY_BLOG, publishedDate: todayIso, updatedDate: todayIso });
                     setEditorTab('content');
                     setBodyMode('ckeditor');
                     setMode('form');
@@ -393,10 +398,11 @@ function BlogsManagerInner() {
               <table className="adm-table adm-table--responsive">
                 <thead>
                   <tr>
-                    <th style={{ width: '32%' }}>Title</th>
-                    <th style={{ width: '27%' }}>Route</th>
-                    <th style={{ width: '9%' }}>Views</th>
-                    <th style={{ width: '9%' }}>Status</th>
+                    <th style={{ width: '28%' }}>Title</th>
+                    <th style={{ width: '23%' }}>Route</th>
+                    <th style={{ width: '8%' }}>Views</th>
+                    <th style={{ width: '8%' }}>Status</th>
+                    <th style={{ width: '10%' }}>Posted</th>
                     <th style={{ width: '10%' }}>Updated</th>
                     <th style={{ width: '13%' }}>Actions</th>
                   </tr>
@@ -428,7 +434,12 @@ function BlogsManagerInner() {
                           {post.isPublished === false ? 'Draft' : 'Live'}
                         </span>
                       </td>
-                      <td data-label="Updated">{post.lastmod || '—'}</td>
+                      <td data-label="Posted">
+                        {post.publishedDate ? formatBlogDate(post.publishedDate) : '—'}
+                      </td>
+                      <td data-label="Updated">
+                        {post.lastmod ? formatBlogDate(post.lastmod) : '—'}
+                      </td>
                       <td data-label="Actions">
                         <div className="adm-actions">
                           <button
@@ -588,15 +599,29 @@ function BlogsManagerInner() {
                     />
                   </div>
                   <div className="adm-field">
-                    <label>Excerpt / Short Summary</label>
+                    <label>
+                      Posted Date{form.updatedDate ? ` · Updated ${formatBlogDate(form.updatedDate)}` : ''}
+                    </label>
                     <input
+                      type="date"
                       className="adm-input"
-                      value={form.excerpt}
+                      value={form.publishedDate}
                       onChange={(e) =>
-                        setForm((prev) => ({ ...prev, excerpt: e.target.value }))
+                        setForm((prev) => ({ ...prev, publishedDate: e.target.value }))
                       }
                     />
                   </div>
+                </div>
+
+                <div className="adm-field">
+                  <label>Excerpt / Short Summary</label>
+                  <input
+                    className="adm-input"
+                    value={form.excerpt}
+                    onChange={(e) =>
+                      setForm((prev) => ({ ...prev, excerpt: e.target.value }))
+                    }
+                  />
                 </div>
 
                 {/* Featured Image URL + Local Upload Option */}

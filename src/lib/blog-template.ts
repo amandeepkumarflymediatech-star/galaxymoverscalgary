@@ -1,4 +1,5 @@
 import * as cheerio from 'cheerio';
+import { formatBlogDate, toIsoDateString } from '@/lib/blog-dates';
 import { buildFaqSectionHtml, type FaqItem } from '@/lib/faq';
 
 function escapeHtml(text: string): string {
@@ -19,6 +20,7 @@ export interface BlogPostInput {
   excerpt: string;
   bodyHtml: string;
   publishedDate?: string;
+  updatedDate?: string;
   faqItems?: FaqItem[];
   faqHeading?: string;
   showFaqSection?: boolean;
@@ -47,6 +49,18 @@ export function extractBlogMetaFromHtml(
   const readTimeRaw = metaSpans[1] || '3 min read';
   const [readTimePart, datePart] = readTimeRaw.split('·').map((s) => s.trim());
 
+  const postedEl = $('.blog-post__date:not(.is-updated)').first();
+  const updatedEl = $('.blog-post__date.is-updated').first();
+  const extractedPosted =
+    postedEl.attr('datetime') ||
+    postedEl.text().replace(/^Posted:\s*/i, '').trim() ||
+    datePart ||
+    '';
+  const extractedUpdated =
+    updatedEl.attr('datetime') ||
+    updatedEl.text().replace(/^Updated:\s*/i, '').trim() ||
+    '';
+
   const featuredImage =
     $('.blog-post__featured-image').first().attr('src') ||
     $('.blog-post__main img').first().attr('src') ||
@@ -59,7 +73,8 @@ export function extractBlogMetaFromHtml(
     title: h1,
     blogCategory,
     readTime: readTimePart || '3 min read',
-    publishedDate: datePart || '',
+    publishedDate: extractedPosted,
+    updatedDate: extractedUpdated,
     featuredImage,
     excerpt,
     bodyHtml,
@@ -71,7 +86,18 @@ export function buildBlogPostHtml(input: BlogPostInput): string {
   const safeCategory = escapeHtml(input.category || 'Moving tips');
   const safeReadTime = escapeHtml(input.readTime || '3 min read');
   const safeExcerpt = escapeHtml(input.excerpt || '');
-  const safeDate = input.publishedDate ? escapeHtml(input.publishedDate) : '';
+  const pubIso = toIsoDateString(input.publishedDate);
+  const pubLabel = formatBlogDate(input.publishedDate);
+  const updIso = toIsoDateString(input.updatedDate);
+  const updLabel = formatBlogDate(input.updatedDate);
+
+  const postedTimeHtml = pubLabel
+    ? `<time class="blog-post__date"${pubIso ? ` datetime="${escapeHtml(pubIso)}"` : ''}>Posted: ${escapeHtml(pubLabel)}</time>`
+    : '';
+  const updatedTimeHtml = updLabel
+    ? `<time class="blog-post__date is-updated"${updIso ? ` datetime="${escapeHtml(updIso)}"` : ''}>Updated: ${escapeHtml(updLabel)}</time>`
+    : '';
+
   const imageBlock = input.featuredImage
     ? `<img class="blog-post__featured-image" src="${escapeHtml(input.featuredImage)}" alt="${safeTitle}">`
     : '';
@@ -88,7 +114,9 @@ export function buildBlogPostHtml(input: BlogPostInput): string {
                 <p class="blog-post__label">Practical moving guide</p>
                 <div class="blog-card__meta">
                     <span>${safeCategory}</span>
-                    <span>${safeReadTime}${safeDate ? ` · ${safeDate}` : ''}</span>
+                    <span>${safeReadTime}</span>
+                    ${postedTimeHtml}
+                    ${updatedTimeHtml}
                 </div>
                 <h1>${safeTitle}</h1>
                 ${safeExcerpt ? `<p class="blog-post__excerpt">${safeExcerpt}</p>` : ''}
@@ -124,6 +152,7 @@ export function buildBlogFeaturedHtml(input: {
   category?: string;
   readTime?: string;
   publishedDate?: string;
+  updatedDate?: string;
   viewCount?: number;
 }): string {
   const safeRoute = escapeHtml(input.route);
@@ -131,8 +160,23 @@ export function buildBlogFeaturedHtml(input: {
   const safeExcerpt = escapeHtml(input.excerpt);
   const safeCategory = escapeHtml(input.category || 'Movers');
   const safeReadTime = escapeHtml(input.readTime || '3 min read');
-  const safeDate = escapeHtml(input.publishedDate || '');
+  const pubIso = toIsoDateString(input.publishedDate);
+  const pubLabel = formatBlogDate(input.publishedDate);
+  const updIso = toIsoDateString(input.updatedDate);
+  const updLabel = formatBlogDate(input.updatedDate);
   const views = input.viewCount ?? 0;
+
+  const dateSegments: string[] = [`<span>${safeReadTime}</span>`];
+  if (pubLabel) {
+    dateSegments.push(
+      `<span class="blog-date-pill">Posted <time${pubIso ? ` datetime="${escapeHtml(pubIso)}"` : ''}>${escapeHtml(pubLabel)}</time></span>`
+    );
+  }
+  if (updLabel) {
+    dateSegments.push(
+      `<span class="blog-date-pill is-updated">Updated <time${updIso ? ` datetime="${escapeHtml(updIso)}"` : ''}>${escapeHtml(updLabel)}</time></span>`
+    );
+  }
 
   const imageMarkup = input.featuredImage
     ? `<img src="${escapeHtml(input.featuredImage)}" alt="${safeTitle}">`
@@ -151,7 +195,9 @@ export function buildBlogFeaturedHtml(input: {
         <h3><a href="${safeRoute}">${safeTitle}</a></h3>
         <p>${safeExcerpt}</p>
         <div class="blog-featured__footer">
-            <span>${safeReadTime}${safeDate ? ` · ${safeDate}` : ''}</span>
+            <div class="blog-featured__dates">
+                ${dateSegments.join('\n                ')}
+            </div>
             <a class="blog-card__link" href="${safeRoute}">Open guide <span aria-hidden="true">↗</span></a>
         </div>
     </div>
@@ -166,6 +212,7 @@ export function buildBlogCardHtml(input: {
   category?: string;
   readTime?: string;
   publishedDate?: string;
+  updatedDate?: string;
   viewCount?: number;
 }): string {
   const safeRoute = escapeHtml(input.route);
@@ -173,8 +220,25 @@ export function buildBlogCardHtml(input: {
   const safeExcerpt = escapeHtml(input.excerpt);
   const safeCategory = escapeHtml(input.category || 'Movers');
   const safeReadTime = escapeHtml(input.readTime || '3 min read');
-  const safeDate = escapeHtml(input.publishedDate || '');
+  const pubIso = toIsoDateString(input.publishedDate);
+  const pubLabel = formatBlogDate(input.publishedDate);
+  const updIso = toIsoDateString(input.updatedDate);
+  const updLabel = formatBlogDate(input.updatedDate);
   const views = input.viewCount ?? 0;
+
+  const dateRows: string[] = [];
+  if (pubLabel) {
+    dateRows.push(
+      `<span><strong>Posted:</strong> <time${pubIso ? ` datetime="${escapeHtml(pubIso)}"` : ''}>${escapeHtml(pubLabel)}</time></span>`
+    );
+  }
+  if (updLabel) {
+    dateRows.push(
+      `<span><strong>Updated:</strong> <time${updIso ? ` datetime="${escapeHtml(updIso)}"` : ''}>${escapeHtml(updLabel)}</time></span>`
+    );
+  }
+  const datesBlock =
+    dateRows.length > 0 ? `<div class="blog-card__dates">${dateRows.join('')}</div>` : '';
 
   const imageMarkup = input.featuredImage
     ? `<img src="${escapeHtml(input.featuredImage)}" alt="${safeTitle}" loading="lazy">`
@@ -187,11 +251,12 @@ export function buildBlogCardHtml(input: {
     <div class="blog-card__body">
         <div class="blog-card__meta">
             <span>${safeCategory}</span>
-            <span>${safeReadTime}${safeDate ? ` · ${safeDate}` : ''}</span>
+            <span>${safeReadTime}</span>
             <span class="blog-view-count">${views} ${views === 1 ? 'view' : 'views'}</span>
         </div>
         <h3><a href="${safeRoute}">${safeTitle}</a></h3>
         <p>${safeExcerpt}</p>
+        ${datesBlock}
         <a class="blog-card__link" href="${safeRoute}">Read article <span aria-hidden="true">↗</span></a>
     </div>
 </article>`;
