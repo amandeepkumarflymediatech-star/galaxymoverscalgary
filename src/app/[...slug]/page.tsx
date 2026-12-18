@@ -2,7 +2,12 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import JsonLdScripts from '@/components/JsonLdScripts';
 import PageRenderer from '@/components/PageRenderer';
-import { buildNextMetadata, getAllStaticSlugs, getPageBySlug } from '@/lib/pages';
+import {
+  buildNextMetadata,
+  enrichBlogPostPage,
+  getAllStaticSlugs,
+  getPageBySlug,
+} from '@/lib/pages';
 
 interface DynamicPageProps {
   params: Promise<{
@@ -29,8 +34,9 @@ export async function generateMetadata({ params }: DynamicPageProps): Promise<Me
 
 export default async function DynamicPage({ params }: DynamicPageProps) {
   const { slug } = await params;
-  const page = await getPageBySlug(slug.join('/'));
-  if (!page) notFound();
+  const rawPage = await getPageBySlug(slug.join('/'));
+  if (!rawPage) notFound();
+  const page = enrichBlogPostPage(rawPage);
 
   return (
     <>

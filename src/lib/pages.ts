@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import * as cheerio from 'cheerio';
 import type { RowDataPacket } from 'mysql2';
 import { ensureMysqlSchema, getPool, isMysqlConfigured } from '@/lib/db';
+import { resolveBlogDates } from '@/lib/blog-dates';
 import { buildBlogCardHtml, buildBlogFeaturedHtml } from '@/lib/blog-template';
 
 export interface BlogMeta {
@@ -13,6 +14,7 @@ export interface BlogMeta {
   blogCategory?: string;
   readTime?: string;
   publishedDate?: string;
+  updatedDate?: string;
   bodyHtml?: string;
   faqItems?: Array<{ question: string; answer: string }>;
   faqHeading?: string;
@@ -65,6 +67,7 @@ export interface RouteSummary {
   route: string;
   slug: string;
   lastmod: string | null;
+  publishedDate?: string | null;
   title: string;
   category?: string;
   description?: string;
@@ -290,6 +293,7 @@ interface BlogListItem {
   category: string;
   readTime: string;
   publishedDate: string;
+  updatedDate: string;
   viewCount: number;
 }
 
@@ -369,6 +373,7 @@ function extractSeededBlogItems(html: string): BlogListItem[] {
       category,
       readTime,
       publishedDate,
+      updatedDate: '',
       viewCount: 0,
     });
   });
@@ -440,8 +445,10 @@ export async function getBlogPage(searchParams: {
 
   const publishedSet = new Set(allRoutes.map((r) => r.route));
   const viewsByRoute = new Map<string, number>();
+  const lastmodByRoute = new Map<string, string>();
   for (const r of allRoutes) {
     viewsByRoute.set(r.route, r.viewCount ?? 0);
+    lastmodByRoute.set(r.route, r.lastmod || '');
   }
 
   const seededMap = new Map<string, BlogListItem>();
@@ -465,6 +472,12 @@ export async function getBlogPage(searchParams: {
     const meta = post.seo?.blogMeta;
     const rawOgImage = post.seo?.openGraph?.['og:image'];
     const fallbackOgImage = Array.isArray(rawOgImage) ? rawOgImage[0] : rawOgImage;
+    const dates = resolveBlogDates({
+      publishedDate: meta?.publishedDate,
+      updatedDate: meta?.updatedDate,
+      lastmod: post.lastmod || lastmodByRoute.get(post.route),
+      jsonLd: post.seo?.jsonLd,
+    });
     newPosts.push({
       route: post.route,
       title: meta?.title || post.seo?.title || post.slug,
@@ -472,7 +485,8 @@ export async function getBlogPage(searchParams: {
       featuredImage: meta?.featuredImage || fallbackOgImage || '',
       category: meta?.blogCategory || 'Movers',
       readTime: meta?.readTime || '3 min read',
-      publishedDate: meta?.publishedDate || post.lastmod || '',
+      publishedDate: dates.publishedLabel || dates.publishedIso,
+      updatedDate: dates.updatedLabel || dates.updatedIso,
       viewCount: viewsByRoute.get(post.route) ?? post.viewCount ?? 0,
     });
   }
@@ -484,6 +498,12 @@ export async function getBlogPage(searchParams: {
     }
     const edited = dynamicByRoute.get(item.route);
     const meta = edited?.seo?.blogMeta;
+    const dates = resolveBlogDates({
+      publishedDate: meta?.publishedDate || item.publishedDate,
+      updatedDate: meta?.updatedDate,
+      lastmod: edited?.lastmod || lastmodByRoute.get(item.route),
+      jsonLd: edited?.seo?.jsonLd,
+    });
     seededItems.push({
       route: item.route,
       title: meta?.title || item.title,
@@ -491,7 +511,8 @@ export async function getBlogPage(searchParams: {
       featuredImage: meta?.featuredImage || item.featuredImage,
       category: meta?.blogCategory || item.category,
       readTime: meta?.readTime || item.readTime,
-      publishedDate: meta?.publishedDate || item.publishedDate,
+      publishedDate: dates.publishedLabel || dates.publishedIso,
+      updatedDate: dates.updatedLabel || dates.updatedIso,
       viewCount: viewsByRoute.get(item.route) ?? edited?.viewCount ?? 0,
     });
   }
@@ -764,6 +785,57 @@ export async function deletePageRecord(slug: string): Promise<{ storage: 'mysql'
   }
 
   return { storage: 'local' };
+}
+
+export function enrichBlogPostPage(page: CompiledPage): CompiledPage {
+  const looksLikeBlogPost =
+    page.category === 'blog-post' || page.contentHtml.includes('blog-post__header');
+  if (!looksLikeBlogPost) return page;
+
+  const { publishedIso, publishedLabel, updatedIso, updatedLabel } = resolveBlogDates({
+    publishedDate: page.seo?.blogMeta?.publishedDate,
+    updatedDate: page.seo?.blogMeta?.updatedDate,
+    lastmod: page.lastmod,
+    jsonLd: page.seo?.jsonLd,
+  });
+
+  if (!publishedLabel && !updatedLabel) return page;
+
+  const $ = cheerio.load(page.contentHtml, null, false);
+  const metaEl = $('.blog-post__header .blog-card__meta').first();
+  if (!metaEl.length) return page;
+
+  metaEl.find('.blog-post__date').remove();
+
+  // Strip inline "· Date" suffix from read-time span if we are rendering dedicated date pills
+  const readSpan = metaEl.find('span').eq(1);
+  if (readSpan.length && readSpan.text().includes('·')) {
+    readSpan.text(readSpan.text().split('·')[0].trim());
+  }
+
+  const dateNodes: string[] = [];
+  if (publishedLabel) {
+    dateNodes.push(
+      `<time class="blog-post__date"${publishedIso ? ` datetime="${escapeHtmlAttr(publishedIso)}"` : ''}>Posted: ${escapeHtmlAttr(publishedLabel)}</time>`
+    );
+  }
+  if (updatedLabel) {
+    dateNodes.push(
+      `<time class="blog-post__date is-updated"${updatedIso ? ` datetime="${escapeHtmlAttr(updatedIso)}"` : ''}>Updated: ${escapeHtmlAttr(updatedLabel)}</time>`
+    );
+  }
+
+  const viewBadge = metaEl.find('.blog-view-count').first();
+  if (viewBadge.length) {
+    viewBadge.before(dateNodes.join('\n'));
+  } else {
+    metaEl.append(dateNodes.join('\n'));
+  }
+
+  return {
+    ...page,
+    contentHtml: $.html(),
+  };
 }
 
 export function buildNextMetadata(page: CompiledPage): Metadata {

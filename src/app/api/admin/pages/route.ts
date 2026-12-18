@@ -1,6 +1,7 @@
 import { revalidatePath } from 'next/cache';
 import { NextResponse } from 'next/server';
 import { getAdminSession } from '@/lib/admin-auth';
+import { formatBlogDate, resolveBlogDates, toIsoDateString } from '@/lib/blog-dates';
 import { buildBlogPostHtml, slugify } from '@/lib/blog-template';
 import { extractFaqFromJsonLd } from '@/lib/faq';
 import { getAllRoutes, getPageBySlug, upsertPageRecord, type PageSeo } from '@/lib/pages';
@@ -41,16 +42,33 @@ export async function GET(request: Request) {
     return true;
   });
 
-  if (!includeFaqCount) {
+  const needDetails = includeFaqCount || category === 'blog-post';
+  if (!needDetails) {
     return NextResponse.json({ ok: true, pages: filtered });
   }
 
   const enriched = await Promise.all(
     filtered.map(async (item) => {
       const full = await getPageBySlug(item.slug, true);
-      const faqCount = full ? extractFaqFromJsonLd(full.seo?.jsonLd).length : 0;
-      const hasHtmlFaq = full ? /faq-item|faq-question|faq-list/i.test(full.contentHtml || '') : false;
-      return { ...item, faqCount, hasHtmlFaq };
+      const dates = full
+        ? resolveBlogDates({
+            publishedDate: full.seo?.blogMeta?.publishedDate,
+            updatedDate: full.seo?.blogMeta?.updatedDate,
+            lastmod: full.lastmod,
+            jsonLd: full.seo?.jsonLd,
+          })
+        : null;
+      const faqCount =
+        includeFaqCount && full ? extractFaqFromJsonLd(full.seo?.jsonLd).length : 0;
+      const hasHtmlFaq =
+        includeFaqCount && full
+          ? /faq-item|faq-question|faq-list/i.test(full.contentHtml || '')
+          : false;
+      return {
+        ...item,
+        publishedDate: dates?.publishedIso || item.lastmod || null,
+        ...(includeFaqCount ? { faqCount, hasHtmlFaq } : {}),
+      };
     })
   );
 
@@ -102,11 +120,9 @@ export async function POST(request: Request) {
     const route = `/${cleanSlug}/`;
     const canonical = body.seo?.canonical || `https://galaxymoverscalgary.ca${route}`;
     const today = new Date().toISOString().slice(0, 10);
-    const prettyDate = new Date().toLocaleDateString('en-US', {
-      month: 'short',
-      day: 'numeric',
-      year: 'numeric',
-    });
+    const requestedPublishedIso = toIsoDateString(body.seo?.blogMeta?.publishedDate) || today;
+    const publishedLabel = formatBlogDate(requestedPublishedIso);
+    const updatedLabel = formatBlogDate(today);
 
     const isBlog = body.mode !== 'page';
     const contentHtml = isBlog
@@ -118,7 +134,8 @@ export async function POST(request: Request) {
           featuredImage: body.featuredImage || '',
           excerpt: body.excerpt || '',
           bodyHtml: body.bodyHtml || '',
-          publishedDate: prettyDate,
+          publishedDate: publishedLabel,
+          updatedDate: updatedLabel,
           faqItems: body.seo?.blogMeta?.faqItems,
           faqHeading: body.seo?.blogMeta?.faqHeading,
           showFaqSection: body.seo?.blogMeta?.showFaqSection,
@@ -142,7 +159,7 @@ export async function POST(request: Request) {
       description: metaDesc,
       url: canonical,
       image: ogImage,
-      datePublished: today,
+      datePublished: requestedPublishedIso,
       dateModified: today,
       publisher: {
         '@type': 'Organization',
@@ -203,7 +220,8 @@ export async function POST(request: Request) {
               featuredImage: body.featuredImage || '',
               blogCategory: body.blogCategory || 'Movers',
               readTime: body.readTime || '3 min read',
-              publishedDate: prettyDate,
+              publishedDate: publishedLabel,
+              updatedDate: updatedLabel,
               bodyHtml: body.bodyHtml || '',
               faqItems: body.seo?.blogMeta?.faqItems || [],
               faqHeading: body.seo?.blogMeta?.faqHeading || 'Frequently Asked Questions',
