@@ -351,6 +351,7 @@ html.christmas-theme :is(
   .contact-page-title,
   .blog-hero,
   .quote-hero,
+  .not-found-hero,
   .house-hero,
   .appliance-hero,
   .piano-hero,
@@ -423,9 +424,49 @@ html.christmas-theme :is(
   .claims-hero h1 span,
   .blog-hero h1 span,
   .blog-post__header h1 span,
-  .quote-hero h1 span
+  .quote-hero h1 span,
+  .not-found-hero h1 span
 ) {
   color: var(--xmas-gold-light);
+}
+
+html.christmas-theme .not-found-kicker {
+  color: #fde68a;
+  background: rgba(196, 22, 28, 0.24);
+  border-color: rgba(231, 185, 76, 0.45);
+}
+
+html.christmas-theme .not-found-card {
+  background: rgba(6, 37, 29, 0.65);
+  border-color: rgba(253, 230, 138, 0.28);
+}
+
+html.christmas-theme .not-found-card__tree {
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  z-index: 2;
+  display: inline-flex;
+  width: 72px;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.35));
+}
+
+html.christmas-theme .not-found-links-heading h2,
+html.christmas-theme .not-found-link-card strong {
+  color: var(--xmas-pine);
+}
+
+html.christmas-theme .not-found-link-card {
+  border-color: var(--xmas-frost-border);
+}
+
+html.christmas-theme .not-found-link-card:hover,
+html.christmas-theme .not-found-link-card:focus-visible {
+  border-color: rgba(196, 22, 28, 0.45);
+}
+
+html.christmas-theme .not-found-link-card b {
+  color: var(--xmas-cranberry);
 }
 
 html.christmas-theme :is(
