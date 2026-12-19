@@ -5,6 +5,16 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  async rewrites() {
+    return {
+      afterFiles: [
+        {
+          source: "/images/uploads/:path*",
+          destination: "/api/uploads/:path*",
+        },
+      ],
+    };
+  },
   async headers() {
     return [
       {
