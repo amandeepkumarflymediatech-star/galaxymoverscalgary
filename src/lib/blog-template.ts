@@ -179,8 +179,8 @@ export function buildBlogFeaturedHtml(input: {
   }
 
   const imageMarkup = input.featuredImage
-    ? `<img src="${escapeHtml(input.featuredImage)}" alt="${safeTitle}">`
-    : `<img src="/images/hero/hero-moving-truck.png" alt="${safeTitle}">`;
+    ? `<img src="${escapeHtml(input.featuredImage)}" alt="${safeTitle}" width="1280" height="720" decoding="async" fetchpriority="high">`
+    : `<img src="/images/hero/hero-moving-truck.webp" alt="${safeTitle}" width="1024" height="1024" decoding="async" fetchpriority="high">`;
 
   return `<article class="blog-featured">
     <a class="blog-featured__image" href="${safeRoute}">
@@ -241,8 +241,8 @@ export function buildBlogCardHtml(input: {
     dateRows.length > 0 ? `<div class="blog-card__dates">${dateRows.join('')}</div>` : '';
 
   const imageMarkup = input.featuredImage
-    ? `<img src="${escapeHtml(input.featuredImage)}" alt="${safeTitle}" loading="lazy">`
-    : `<img src="/images/hero/hero-moving-truck.png" alt="${safeTitle}" loading="lazy">`;
+    ? `<img src="${escapeHtml(input.featuredImage)}" alt="${safeTitle}" width="1280" height="720" loading="lazy" decoding="async">`
+    : `<img src="/images/hero/hero-moving-truck.webp" alt="${safeTitle}" width="1024" height="1024" loading="lazy" decoding="async">`;
 
   return `<article class="blog-card">
     <a class="blog-card__image" href="${safeRoute}">

@@ -238,7 +238,7 @@ function BlogsManagerInner() {
         ? form.featuredImage.startsWith('http')
           ? form.featuredImage
           : `https://galaxymoverscalgary.ca${form.featuredImage}`
-        : 'https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png';
+        : 'https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.webp';
 
       const seoPayload = {
         title: form.metaTitle.trim() || `${form.title.trim()} | Galaxy Movers Calgary`,

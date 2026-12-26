@@ -23,8 +23,18 @@ interface SettingRow extends RowDataPacket {
 }
 
 const SETTINGS_FILE = path.join(process.cwd(), 'src', 'data', 'site-settings.json');
+const SETTINGS_TTL_MS = 60_000;
+
+declare global {
+  var __siteSettingsCache: { value: SiteScriptsSettings; expiresAt: number } | undefined;
+}
 
 export async function getSiteSettings(): Promise<SiteScriptsSettings> {
+  const cached = globalThis.__siteSettingsCache;
+  if (cached && cached.expiresAt > Date.now()) {
+    return cached.value;
+  }
+
   const defaults: SiteScriptsSettings = {
     header_scripts: '',
     footer_scripts: '',
@@ -45,6 +55,10 @@ export async function getSiteSettings(): Promise<SiteScriptsSettings> {
           if (row.setting_key === 'robots_txt') defaults.robots_txt = row.setting_value || '';
           if (row.setting_key === 'llms_txt') defaults.llms_txt = row.setting_value || '';
         }
+        globalThis.__siteSettingsCache = {
+          value: defaults,
+          expiresAt: Date.now() + SETTINGS_TTL_MS,
+        };
         return defaults;
       }
     } catch (err) {
@@ -55,12 +69,17 @@ export async function getSiteSettings(): Promise<SiteScriptsSettings> {
   try {
     const raw = await fs.readFile(SETTINGS_FILE, 'utf8');
     const parsed = JSON.parse(raw) as Partial<SiteScriptsSettings>;
-    return {
+    const resolved = {
       header_scripts: parsed.header_scripts || '',
       footer_scripts: parsed.footer_scripts || '',
       robots_txt: parsed.robots_txt || '',
       llms_txt: parsed.llms_txt || '',
     };
+    globalThis.__siteSettingsCache = {
+      value: resolved,
+      expiresAt: Date.now() + SETTINGS_TTL_MS,
+    };
+    return resolved;
   } catch {
     return defaults;
   }
@@ -69,12 +88,18 @@ export async function getSiteSettings(): Promise<SiteScriptsSettings> {
 export async function saveSiteSettings(
   partial: Partial<SiteScriptsSettings>
 ): Promise<{ storage: 'mysql' | 'local'; settings: SiteScriptsSettings }> {
+  globalThis.__siteSettingsCache = undefined;
   const current = await getSiteSettings();
   const merged: SiteScriptsSettings = {
     header_scripts: partial.header_scripts !== undefined ? partial.header_scripts : current.header_scripts,
     footer_scripts: partial.footer_scripts !== undefined ? partial.footer_scripts : current.footer_scripts,
     robots_txt: partial.robots_txt !== undefined ? partial.robots_txt : current.robots_txt,
     llms_txt: partial.llms_txt !== undefined ? partial.llms_txt : current.llms_txt,
+  };
+
+  globalThis.__siteSettingsCache = {
+    value: merged,
+    expiresAt: Date.now() + SETTINGS_TTL_MS,
   };
 
   try {

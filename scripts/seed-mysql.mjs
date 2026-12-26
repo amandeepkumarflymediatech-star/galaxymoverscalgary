@@ -41,6 +41,9 @@ function inferCategory(route) {
   if (route.startsWith('/movers-in-') || route === '/packers-and-movers-in-edmonton/' || route === '/long-distance-movers-in-red-deer/') {
     return 'location';
   }
+  if (route === '/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers/' || route === '/what-questions-should-you-ask-before-booking-interstate-movers/') {
+    return 'blog-post';
+  }
   if (route.endsWith('-movers/')) return 'corridor';
   if ([
     '/commercial-moving/',
@@ -127,8 +130,8 @@ async function main() {
   const upsertSql = `
     INSERT INTO pages (
       route, slug, url, lastmod, category, title, description, canonical, robots,
-      seo_json, page_css_json, page_js_json, inline_styles_json, has_turnstile, content_html
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      seo_json, page_css_json, page_js_json, inline_styles_json, has_turnstile, content_html, is_published
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     ON DUPLICATE KEY UPDATE
       url = VALUES(url),
       lastmod = VALUES(lastmod),
@@ -142,7 +145,8 @@ async function main() {
       page_js_json = VALUES(page_js_json),
       inline_styles_json = VALUES(inline_styles_json),
       has_turnstile = VALUES(has_turnstile),
-      content_html = VALUES(content_html)
+      content_html = VALUES(content_html),
+      is_published = VALUES(is_published)
   `;
 
   let count = 0;
@@ -153,7 +157,7 @@ async function main() {
       page.slug,
       page.url,
       page.lastmod || null,
-      inferCategory(page.route),
+      page.category || inferCategory(page.route),
       page.seo?.title || 'Galaxy Movers Calgary',
       page.seo?.description || null,
       page.seo?.canonical || null,
@@ -164,6 +168,7 @@ async function main() {
       JSON.stringify(page.inlineStyles || []),
       page.hasTurnstile ? 1 : 0,
       page.contentHtml || '',
+      page.isPublished === false ? 0 : 1,
     ]);
     count++;
   }

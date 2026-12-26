@@ -150,7 +150,7 @@ export async function POST(request: Request) {
         ? body.featuredImage.startsWith('http')
           ? body.featuredImage
           : `https://galaxymoverscalgary.ca${body.featuredImage}`
-        : 'https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.png');
+        : 'https://galaxymoverscalgary.ca/images/hero/hero-professional-mover.webp');
 
     const baseSchemaBlock: Record<string, unknown> = {
       '@context': 'https://schema.org',

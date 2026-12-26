@@ -52,7 +52,8 @@
     "hasPageCss": false,
     "hasPageJs": false,
     "category": "blog-post",
-    "viewCount": 1
+    "viewCount": 1,
+    "isPublished": false
   },
   {
     "route": "/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers/",
@@ -61,7 +62,7 @@
     "title": "Here’s Why Hiring Commercial Movers Is a Game-Changer",
     "hasPageCss": false,
     "hasPageJs": false,
-    "category": "corridor"
+    "category": "blog-post"
   },
   {
     "route": "/blog/",
@@ -1055,7 +1056,7 @@
     "title": "Questions Should You Ask Before Booking Interstate Movers",
     "hasPageCss": false,
     "hasPageJs": false,
-    "category": "corridor",
+    "category": "blog-post",
     "viewCount": 1
   },
   {
@@ -1083,7 +1084,8 @@
     "title": "Top Moving Services in Edmonton That Make Move Effortless",
     "hasPageCss": false,
     "hasPageJs": false,
-    "category": "blog-post"
+    "category": "blog-post",
+    "isPublished": false
   },
   {
     "route": "/which-services-are-provided-by-movers-for-stress-free-moving-in-edmonton-lets-find-out/",

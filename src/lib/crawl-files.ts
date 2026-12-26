@@ -1,4 +1,4 @@
-import { getAllRoutes, getPageBySlug, type RouteSummary } from '@/lib/pages';
+import { getAllPagesForCrawl, type CrawlPageRecord } from '@/lib/pages';
 import { getSiteSettings } from '@/lib/settings';
 
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://galaxymoverscalgary.ca').replace(/\/+$/, '');
@@ -35,15 +35,13 @@ export interface SitemapEntry {
 }
 
 export async function getDynamicSitemapEntries(): Promise<SitemapEntry[]> {
-  const routes = await getAllRoutes(false);
+  const pages = await getAllPagesForCrawl();
   const indexable: SitemapEntry[] = [];
 
-  for (const r of routes) {
-    if (r.route.includes('?') || r.route.startsWith('/admin')) continue;
+  for (const r of pages) {
+    if (r.route.includes('?') || r.route.startsWith('/admin') || !r.isPublished) continue;
 
-    // Respect per-page noindex directives from SEO settings
-    const page = await getPageBySlug(r.slug, false);
-    const robots = page?.seo?.robots?.toLowerCase() || 'index, follow';
+    const robots = (r.robots || 'index, follow').toLowerCase();
     if (robots.includes('noindex')) continue;
 
     let priority = 0.8;
@@ -77,7 +75,7 @@ export async function getDynamicSitemapEntries(): Promise<SitemapEntry[]> {
   return indexable;
 }
 
-function formatMdLink(r: RouteSummary): string {
+function formatMdLink(r: CrawlPageRecord): string {
   const title = (r.title || r.route).replace(/\s+/g, ' ').trim();
   const desc = (r.description || '').replace(/\s+/g, ' ').trim();
   return desc
@@ -86,10 +84,12 @@ function formatMdLink(r: RouteSummary): string {
 }
 
 export async function buildDefaultLlmsTxt(): Promise<string> {
-  const routes = await getAllRoutes(false);
-  const published = routes.filter((r) => !r.route.includes('?') && !r.route.startsWith('/admin'));
+  const pages = await getAllPagesForCrawl();
+  const published = pages.filter(
+    (r) => !r.route.includes('?') && !r.route.startsWith('/admin') && r.isPublished
+  );
 
-  const groups: Record<string, RouteSummary[]> = {
+  const groups: Record<string, CrawlPageRecord[]> = {
     core: [],
     residential: [],
     business: [],
@@ -101,22 +101,17 @@ export async function buildDefaultLlmsTxt(): Promise<string> {
   };
 
   for (const r of published) {
-    const page = await getPageBySlug(r.slug, false);
-    const robots = page?.seo?.robots?.toLowerCase() || 'index, follow';
+    const robots = (r.robots || 'index, follow').toLowerCase();
     if (robots.includes('noindex')) continue;
-    const enriched: RouteSummary = {
-      ...r,
-      description: page?.seo?.description || r.description || '',
-    };
 
-    if (r.category === 'core' || r.route === '/blog/') groups.core.push(enriched);
-    else if (r.category === 'residential') groups.residential.push(enriched);
-    else if (r.category === 'business') groups.business.push(enriched);
-    else if (r.category === 'long-distance') groups.longDistance.push(enriched);
-    else if (r.category === 'corridor') groups.corridor.push(enriched);
-    else if (r.category === 'location') groups.location.push(enriched);
-    else if (r.category === 'blog-post') groups.blog.push(enriched);
-    else if (r.category !== 'blog-index') groups.other.push(enriched);
+    if (r.category === 'core' || r.route === '/blog/') groups.core.push(r);
+    else if (r.category === 'residential') groups.residential.push(r);
+    else if (r.category === 'business') groups.business.push(r);
+    else if (r.category === 'long-distance') groups.longDistance.push(r);
+    else if (r.category === 'corridor') groups.corridor.push(r);
+    else if (r.category === 'location') groups.location.push(r);
+    else if (r.category === 'blog-post') groups.blog.push(r);
+    else if (r.category !== 'blog-index') groups.other.push(r);
   }
 
   const lines: string[] = [
@@ -133,7 +128,7 @@ export async function buildDefaultLlmsTxt(): Promise<string> {
     '',
   ];
 
-  const appendSection = (heading: string, items: RouteSummary[]) => {
+  const appendSection = (heading: string, items: CrawlPageRecord[]) => {
     if (items.length === 0) return;
     lines.push(`## ${heading}`, '');
     for (const item of items) {

@@ -2,6 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { NextResponse } from 'next/server';
+import sharp from 'sharp';
 import { getAdminSession } from '@/lib/admin-auth';
 
 const ALLOWED_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif']);
@@ -38,10 +39,27 @@ export async function POST(request: Request) {
 
     const rawFolder = formData.get('folder');
     const safeFolder = rawFolder === 'seo' ? 'seo' : 'blog';
-    const filename = `${crypto.randomBytes(12).toString('hex')}${ext}`;
     const uploadDir = path.join(process.cwd(), 'public', 'images', 'uploads', safeFolder);
     await fs.mkdir(uploadDir, { recursive: true });
-    await fs.writeFile(path.join(uploadDir, filename), bytes);
+
+    let outputBuffer: Buffer<ArrayBufferLike> = bytes;
+    let outputExt = ext;
+
+    if (ext !== '.gif') {
+      try {
+        outputBuffer = await sharp(bytes)
+          .rotate()
+          .resize({ width: 1600, height: 1600, fit: 'inside', withoutEnlargement: true })
+          .webp({ quality: 82, effort: 5 })
+          .toBuffer();
+        outputExt = '.webp';
+      } catch {
+        // Fall back to original buffer if sharp fails on an edge image
+      }
+    }
+
+    const filename = `${crypto.randomBytes(12).toString('hex')}${outputExt}`;
+    await fs.writeFile(path.join(uploadDir, filename), outputBuffer);
 
     return NextResponse.json({
       ok: true,
