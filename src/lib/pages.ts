@@ -108,6 +108,100 @@ interface RouteRow extends RowDataPacket {
 
 const PAGES_DIR = path.join(process.cwd(), 'src', 'data', 'pages');
 const ROUTES_FILE = path.join(process.cwd(), 'src', 'data', 'routes.json');
+const CRAWL_CACHE_TTL_MS = 60_000;
+
+export interface CrawlPageRecord {
+  route: string;
+  slug: string;
+  lastmod: string | null;
+  category: string;
+  title: string;
+  description: string;
+  robots: string;
+  isPublished: boolean;
+}
+
+declare global {
+  var __crawlPagesCache: { value: CrawlPageRecord[]; expiresAt: number } | undefined;
+  var __blogSeededCache: { value: Map<string, BlogListItem>; expiresAt: number } | undefined;
+}
+
+export function invalidatePageCaches() {
+  globalThis.__crawlPagesCache = undefined;
+  globalThis.__blogSeededCache = undefined;
+}
+
+export async function getAllPagesForCrawl(): Promise<CrawlPageRecord[]> {
+  const cached = globalThis.__crawlPagesCache;
+  if (cached && cached.expiresAt > Date.now()) {
+    return cached.value;
+  }
+
+  if (isMysqlConfigured()) {
+    try {
+      await ensureMysqlSchema();
+      const pool = getPool();
+      const [rows] = await pool.query<
+        Array<
+          {
+            route: string;
+            slug: string;
+            lastmod: string | null;
+            category: string;
+            title: string;
+            description: string | null;
+            robots: string | null;
+            is_published: number;
+          } & RowDataPacket
+        >
+      >(
+        `SELECT route, slug, lastmod, category, title, description, robots, is_published
+         FROM pages WHERE is_published = 1 ORDER BY route ASC`
+      );
+      if (rows.length > 0) {
+        const result: CrawlPageRecord[] = rows.map((r) => ({
+          route: r.route,
+          slug: r.slug,
+          lastmod: r.lastmod,
+          category: r.category,
+          title: r.title,
+          description: r.description || '',
+          robots: r.robots || 'index, follow',
+          isPublished: Boolean(r.is_published),
+        }));
+        globalThis.__crawlPagesCache = {
+          value: result,
+          expiresAt: Date.now() + CRAWL_CACHE_TTL_MS,
+        };
+        return result;
+      }
+    } catch (err) {
+      console.warn('[MySQL] Crawl query fallback:', (err as Error).message);
+    }
+  }
+
+  const routes = await getAllRoutes(false);
+  const result: CrawlPageRecord[] = [];
+  for (const r of routes) {
+    const p = await getPageBySlug(r.slug, false);
+    if (!p) continue;
+    result.push({
+      route: p.route,
+      slug: p.slug,
+      lastmod: p.lastmod,
+      category: p.category || r.category || 'general',
+      title: p.seo?.title || r.title,
+      description: p.seo?.description || r.description || '',
+      robots: p.seo?.robots || 'index, follow',
+      isPublished: p.isPublished !== false,
+    });
+  }
+  globalThis.__crawlPagesCache = {
+    value: result,
+    expiresAt: Date.now() + CRAWL_CACHE_TTL_MS,
+  };
+  return result;
+}
 
 function mapRowToPage(row: PageRow): CompiledPage {
   return {
@@ -436,9 +530,31 @@ export async function getBlogPage(searchParams: {
   const basePage = (await getPageBySlug('blog')) || (await getPageBySlug('blog__page_1'));
   if (!basePage) return null;
 
-  const [snapshotP2, snapshotP3, allRoutes, dynamicPosts] = await Promise.all([
-    getPageBySlug('blog__page_2'),
-    getPageBySlug('blog__page_3'),
+  const cachedSeeded = globalThis.__blogSeededCache;
+  let seededMap: Map<string, BlogListItem>;
+  if (cachedSeeded && cachedSeeded.expiresAt > Date.now()) {
+    seededMap = cachedSeeded.value;
+  } else {
+    const [snapshotP2, snapshotP3] = await Promise.all([
+      getPageBySlug('blog__page_2'),
+      getPageBySlug('blog__page_3'),
+    ]);
+    seededMap = new Map<string, BlogListItem>();
+    for (const html of [basePage.contentHtml, snapshotP2?.contentHtml || '', snapshotP3?.contentHtml || '']) {
+      if (!html) continue;
+      for (const item of extractSeededBlogItems(html)) {
+        if (!seededMap.has(item.route)) {
+          seededMap.set(item.route, item);
+        }
+      }
+    }
+    globalThis.__blogSeededCache = {
+      value: seededMap,
+      expiresAt: Date.now() + CRAWL_CACHE_TTL_MS,
+    };
+  }
+
+  const [allRoutes, dynamicPosts] = await Promise.all([
     getAllRoutes(false),
     getDynamicBlogPosts(),
   ]);
@@ -449,16 +565,6 @@ export async function getBlogPage(searchParams: {
   for (const r of allRoutes) {
     viewsByRoute.set(r.route, r.viewCount ?? 0);
     lastmodByRoute.set(r.route, r.lastmod || '');
-  }
-
-  const seededMap = new Map<string, BlogListItem>();
-  for (const html of [basePage.contentHtml, snapshotP2?.contentHtml || '', snapshotP3?.contentHtml || '']) {
-    if (!html) continue;
-    for (const item of extractSeededBlogItems(html)) {
-      if (!seededMap.has(item.route)) {
-        seededMap.set(item.route, item);
-      }
-    }
   }
 
   const dynamicByRoute = new Map<string, CompiledPage>();
@@ -758,9 +864,11 @@ export async function upsertPageRecord(input: {
         page.isPublished ? 1 : 0,
       ]
     );
+    invalidatePageCaches();
     return { storage: 'mysql', page };
   }
 
+  invalidatePageCaches();
   return { storage: 'local', page };
 }
 
@@ -781,9 +889,11 @@ export async function deletePageRecord(slug: string): Promise<{ storage: 'mysql'
     await ensureMysqlSchema();
     const pool = getPool();
     await pool.execute('DELETE FROM pages WHERE slug = ?', [safeSlug]);
+    invalidatePageCaches();
     return { storage: 'mysql' };
   }
 
+  invalidatePageCaches();
   return { storage: 'local' };
 }
 
@@ -836,6 +946,13 @@ export function enrichBlogPostPage(page: CompiledPage): CompiledPage {
     ...page,
     contentHtml: $.html(),
   };
+}
+
+export function extractHeroImageUrl(contentHtml: string): string | null {
+  if (!contentHtml) return null;
+  const match = contentHtml.match(/<img\b[^>]*\bsrc=["']([^"']+)["'][^>]*>/i);
+  if (!match || !match[1] || match[1].startsWith('data:')) return null;
+  return match[1];
 }
 
 export function buildNextMetadata(page: CompiledPage): Metadata {

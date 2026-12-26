@@ -1,4 +1,27 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
+
+const SECURITY_HEADERS = [
+  {
+    key: 'Strict-Transport-Security',
+    value: 'max-age=31536000; includeSubDomains; preload',
+  },
+  {
+    key: 'X-Content-Type-Options',
+    value: 'nosniff',
+  },
+  {
+    key: 'X-Frame-Options',
+    value: 'SAMEORIGIN',
+  },
+  {
+    key: 'Referrer-Policy',
+    value: 'strict-origin-when-cross-origin',
+  },
+  {
+    key: 'Permissions-Policy',
+    value: 'camera=(), microphone=(), geolocation=()',
+  },
+];
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
@@ -9,8 +32,8 @@ const nextConfig: NextConfig = {
     return {
       afterFiles: [
         {
-          source: "/images/uploads/:path*",
-          destination: "/api/uploads/:path*",
+          source: '/images/uploads/:path*',
+          destination: '/api/uploads/:path*',
         },
       ],
     };
@@ -18,11 +41,51 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: "/:path*.ARW",
+        source: '/:path*',
+        headers: SECURITY_HEADERS,
+      },
+      {
+        source: '/images/:path*',
         headers: [
           {
-            key: "Content-Type",
-            value: "image/jpeg",
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+      {
+        source: '/assets/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+      {
+        source: '/u%20can%20use%20imae/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+      {
+        source: '/css/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=604800, stale-while-revalidate=86400',
+          },
+        ],
+      },
+      {
+        source: '/js/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=604800, stale-while-revalidate=86400',
           },
         ],
       },

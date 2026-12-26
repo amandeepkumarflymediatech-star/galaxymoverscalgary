@@ -91,7 +91,7 @@ export default function NotFound() {
                 404
               </span>
               <img
-                src="/images/hero/hero-moving-truck.png"
+                src="/images/hero/hero-moving-truck.webp"
                 alt="Galaxy Movers Calgary moving truck"
                 width={520}
                 height={520}

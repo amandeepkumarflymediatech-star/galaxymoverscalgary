@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Inter, Manrope } from 'next/font/google';
 import Script from 'next/script';
 import GlobalScripts from '@/components/GlobalScripts';
 import ChristmasTheme from '@/components/ChristmasTheme';
@@ -6,8 +7,25 @@ import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import { getSiteSettings } from '@/lib/settings';
+import '../../public/css/style.css';
+import '../../public/css/responsive.css';
+import '../../public/css/blog.css';
 import './globals.css';
 import './christmas.css';
+
+const inter = Inter({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-inter',
+  display: 'swap',
+});
+
+const manrope = Manrope({
+  subsets: ['latin'],
+  weight: ['500', '600', '700'],
+  variable: '--font-manrope',
+  display: 'swap',
+});
 
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://galaxymoverscalgary.ca').replace(/\/+$/, '');
 const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || 'Galaxy Movers Calgary';
@@ -43,17 +61,8 @@ export default async function RootLayout({
   const siteSettings = await getSiteSettings();
 
   return (
-    <html lang="en-CA" suppressHydrationWarning>
+    <html lang="en-CA" className={`${inter.variable} ${manrope.variable}`} suppressHydrationWarning>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap"
-          rel="stylesheet"
-        />
-        <link rel="stylesheet" href="/css/style.css" />
-        <link rel="stylesheet" href="/css/responsive.css" />
-        <link rel="stylesheet" href="/css/blog.css" />
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{if(!location.pathname.startsWith('/admin')){var r=document.documentElement;r.classList.add('christmas-theme');if(localStorage.getItem('gm_christmas_motion_paused')==='1'){r.classList.add('christmas-motion-paused');}}}catch(e){}})();`,
@@ -72,9 +81,9 @@ export default async function RootLayout({
           <>
             <Script
               src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-              strategy="afterInteractive"
+              strategy="lazyOnload"
             />
-            <Script id="google-analytics" strategy="afterInteractive">
+            <Script id="google-analytics" strategy="lazyOnload">
               {`
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){dataLayer.push(arguments);}
@@ -84,10 +93,6 @@ export default async function RootLayout({
             </Script>
           </>
         )}
-        <Script
-          src="https://challenges.cloudflare.com/turnstile/v0/api.js"
-          strategy="afterInteractive"
-        />
         <GlobalScripts html={siteSettings.footer_scripts} placement="footer" />
       </body>
     </html>

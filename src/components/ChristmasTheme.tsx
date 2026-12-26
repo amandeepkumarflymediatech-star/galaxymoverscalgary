@@ -49,6 +49,8 @@ const STORAGE_KEY = 'gm_christmas_motion_paused';
 export default function ChristmasTheme() {
   const pathname = usePathname();
   const isAdmin = pathname?.startsWith('/admin');
+  const disableSnow =
+    pathname?.startsWith('/get-a-free-quote') || pathname?.startsWith('/contact-us');
   const [motionPaused, setMotionPaused] = useState(false);
 
   useEffect(() => {
@@ -117,27 +119,31 @@ export default function ChristmasTheme() {
         </div>
       </div>
 
-      <div className="xmas-snow" aria-hidden="true">
-        {SNOWFLAKES.map((flake) => (
-          <span
-            key={flake.id}
-            className="xmas-snowflake"
-            style={
-              {
-                left: flake.left,
-                width: `${flake.size}px`,
-                height: `${flake.size}px`,
-                opacity: flake.opacity,
-                '--xmas-fall-duration': flake.duration,
-                '--xmas-fall-delay': flake.delay,
-                '--xmas-sway': `${flake.sway}px`,
-              } as React.CSSProperties
-            }
-          />
-        ))}
-      </div>
+      {!disableSnow && (
+        <>
+          <div className="xmas-snow" aria-hidden="true">
+            {SNOWFLAKES.map((flake) => (
+              <span
+                key={flake.id}
+                className="xmas-snowflake"
+                style={
+                  {
+                    left: flake.left,
+                    width: `${flake.size}px`,
+                    height: `${flake.size}px`,
+                    opacity: flake.opacity,
+                    '--xmas-fall-duration': flake.duration,
+                    '--xmas-fall-delay': flake.delay,
+                    '--xmas-sway': `${flake.sway}px`,
+                  } as React.CSSProperties
+                }
+              />
+            ))}
+          </div>
 
-      <ChristmasTree className="xmas-tree--corner" />
+          <ChristmasTree className="xmas-tree--corner" />
+        </>
+      )}
     </>
   );
 }

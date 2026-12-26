@@ -130,7 +130,7 @@ html.christmas-theme body {
 .xmas-snow {
   position: fixed;
   inset: 0;
-  z-index: 9990;
+  z-index: 90;
   overflow: hidden;
   pointer-events: none;
 }
@@ -139,8 +139,7 @@ html.christmas-theme body {
   position: absolute;
   top: -24px;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #ffffff 0%, #dbeafe 65%, rgba(255, 255, 255, 0.15) 100%);
-  box-shadow: 0 0 6px rgba(255, 255, 255, 0.55);
+  background: radial-gradient(circle at 35% 35%, #ffffff 0%, #dbeafe 70%, rgba(255, 255, 255, 0.15) 100%);
   will-change: transform;
   opacity: 0;
 }
@@ -814,14 +813,43 @@ html.christmas-theme .site-footer::after {
 
 @media (max-width: 767px) {
   .xmas-ribbon__inner {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-    padding-block: 8px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 8px;
+    min-height: 34px;
+    padding-block: 5px;
   }
 
   .xmas-ribbon__text {
-    font-size: 0.74rem;
+    gap: 6px;
+    font-size: 0.7rem;
+    line-height: 1.25;
+    flex: 1 1 200px;
+  }
+
+  .xmas-ribbon__badge {
+    padding: 1px 7px;
+    font-size: 0.6rem;
+  }
+
+  .xmas-ribbon__actions {
+    gap: 6px;
+  }
+
+  .xmas-ribbon__cta,
+  .xmas-motion-toggle {
+    padding: 3px 8px;
+    font-size: 0.66rem;
+  }
+
+  .xmas-snow {
+    opacity: 0.55;
+  }
+
+  .xmas-snowflake:nth-child(n + 11) {
+    display: none;
   }
 
   .xmas-lights {

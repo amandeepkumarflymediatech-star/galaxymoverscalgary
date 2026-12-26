@@ -403,6 +403,123 @@
   }
 }
 
+/* Related Moving Guides Strip on Service Pages */
+.related-guides {
+  padding: 56px 0 68px;
+  background: #f5f7fb;
+  border-top: 1px solid #e2e8f0;
+}
+
+.related-guides__inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.related-guides__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-bottom: 24px;
+}
+
+.related-guides__eyebrow {
+  margin: 0 0 6px;
+  color: #c71111;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.related-guides__title {
+  margin: 0;
+  color: #071b4d;
+  font-family: Manrope, Inter, sans-serif;
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  line-height: 1.15;
+}
+
+.related-guides__all {
+  color: #c71111;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.related-guides__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.related-guide-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(7, 27, 77, 0.04);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.related-guide-card:hover,
+.related-guide-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(199, 17, 17, 0.45);
+  box-shadow: 0 14px 28px rgba(7, 27, 77, 0.08);
+}
+
+.related-guide-card strong {
+  color: #071b4d;
+  font-size: 1rem;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.related-guide-card span {
+  color: #c71111;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+html.christmas-theme .related-guides {
+  background: #f2f7fc;
+  border-top-color: var(--xmas-frost-border);
+}
+
+html.christmas-theme .related-guides__title,
+html.christmas-theme .related-guide-card strong {
+  color: var(--xmas-pine);
+}
+
+/* PageSpeed: Immediate Hero LCP Paint & Off-Screen Content Visibility */
+.home-hero .reveal,
+.home-hero .reveal--delay {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.site-footer,
+.related-guides,
+.dynamic-faq-section,
+.testimonials-section,
+.home-blog-section,
+.faq-section,
+.home-cta {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+
+
+
 @media (max-width: 560px) {
   .not-found-links-grid {
     grid-template-columns: 1fr;

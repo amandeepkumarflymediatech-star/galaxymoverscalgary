@@ -146,10 +146,11 @@ export default function PageRenderer({ page }: PageRendererProps) {
     root.addEventListener('submit', handleFormSubmit);
     cleanups.push(() => root.removeEventListener('submit', handleFormSubmit));
 
-    // 5. Scroll reveal animation
+    // 5. Scroll reveal animation (never delay above-the-fold hero content)
     const revealItems = root.querySelectorAll<HTMLElement>('.homepage .reveal');
     if ('IntersectionObserver' in window && revealItems.length) {
       revealItems.forEach((item) => {
+        if (item.closest('.home-hero')) return;
         item.style.animationPlayState = 'paused';
       });
       const revealObserver = new IntersectionObserver(
@@ -162,7 +163,11 @@ export default function PageRenderer({ page }: PageRendererProps) {
         },
         { threshold: 0.12 }
       );
-      revealItems.forEach((item) => revealObserver.observe(item));
+      revealItems.forEach((item) => {
+        if (!item.closest('.home-hero')) {
+          revealObserver.observe(item);
+        }
+      });
       cleanups.push(() => revealObserver.disconnect());
     }
 
@@ -420,21 +425,62 @@ export default function PageRenderer({ page }: PageRendererProps) {
       });
     }
 
-    // 9. Turnstile widget rendering on SPA navigation
+    // 9. Load & render Cloudflare Turnstile on-demand only on pages with a widget
     const configuredSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
-    if (page.hasTurnstile) {
-      root.querySelectorAll('.cf-turnstile').forEach((el) => {
-        if (configuredSiteKey) {
-          el.setAttribute('data-sitekey', configuredSiteKey);
-        }
-        if (window.turnstile && !el.hasChildNodes()) {
-          try {
-            window.turnstile?.render(el);
-          } catch {
-            // Turnstile might auto-render or fail in localhost
+    const turnstileNodes = Array.from(root.querySelectorAll<HTMLElement>('.cf-turnstile'));
+    if (page.hasTurnstile || turnstileNodes.length > 0) {
+      const renderAllTurnstiles = () => {
+        turnstileNodes.forEach((el) => {
+          if (configuredSiteKey) {
+            el.setAttribute('data-sitekey', configuredSiteKey);
           }
+          if (window.turnstile && !el.hasChildNodes()) {
+            try {
+              window.turnstile.render(el);
+            } catch {
+              // Ignore duplicate or local render errors
+            }
+          }
+        });
+      };
+
+      const ensureTurnstileLoaded = () => {
+        if (window.turnstile) {
+          renderAllTurnstiles();
+          return;
         }
-      });
+        const existingScript = document.querySelector<HTMLScriptElement>(
+          'script[data-gm-turnstile="1"]'
+        );
+        if (existingScript) {
+          existingScript.addEventListener('load', renderAllTurnstiles, { once: true });
+          return;
+        }
+        const script = document.createElement('script');
+        script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+        script.async = true;
+        script.defer = true;
+        script.dataset.gmTurnstile = '1';
+        script.addEventListener('load', renderAllTurnstiles, { once: true });
+        document.head.appendChild(script);
+      };
+
+      const firstWidget = turnstileNodes[0];
+      if (firstWidget && 'IntersectionObserver' in window) {
+        const tsObserver = new IntersectionObserver(
+          (entries, obs) => {
+            if (entries.some((e) => e.isIntersecting)) {
+              ensureTurnstileLoaded();
+              obs.disconnect();
+            }
+          },
+          { rootMargin: '250px' }
+        );
+        tsObserver.observe(firstWidget);
+        cleanups.push(() => tsObserver.disconnect());
+      } else {
+        ensureTurnstileLoaded();
+      }
     }
 
     // 10. Execute page-specific scripts (e.g., location/service carousels)

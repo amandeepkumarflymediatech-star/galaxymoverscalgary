@@ -33,7 +33,7 @@ body {
     margin: 0;
     color: var(--color-text);
     background: var(--color-white);
-    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     font-size: 16px;
     line-height: 1.5;
     overflow-x: hidden;
@@ -3619,7 +3619,7 @@ img {
 }
 
 .residential-feature__image {
-    background: url("/images/services/residential-home-move.jpg") center 55% / cover no-repeat;
+    background: url("/images/services/residential-home-move.webp") center 55% / cover no-repeat;
     transform: scale(1.02);
 }
 
@@ -5492,7 +5492,7 @@ img {
 .license-hero__mark small {
     margin-top: 7px;
     color: rgba(255, 255, 255, 0.74);
-    font-family: Inter, sans-serif;
+    font-family: var(--font-inter, Inter), sans-serif;
     font-size: 0.58rem;
     font-weight: 600;
 }
@@ -6445,7 +6445,7 @@ body.is-lightbox-open {
     max-width: 780px;
     margin: 14px 0 0;
     color: var(--color-white);
-    font-family: Manrope, Inter, sans-serif;
+    font-family: var(--font-manrope, Manrope), var(--font-inter, Inter), sans-serif;
     font-size: clamp(2.8rem, 6vw, 5.9rem);
     font-weight: 700;
     letter-spacing: -0.065em;
@@ -6475,7 +6475,7 @@ body.is-lightbox-open {
 
 .photo-gallery-hero__count strong {
     color: #f4b860;
-    font-family: Manrope, Inter, sans-serif;
+    font-family: var(--font-manrope, Manrope), var(--font-inter, Inter), sans-serif;
     font-size: 3.8rem;
     font-weight: 600;
     letter-spacing: -0.08em;
@@ -6506,7 +6506,7 @@ body.is-lightbox-open {
 .photo-gallery-section__heading h2 {
     margin: 14px 0 0;
     color: var(--color-navy);
-    font-family: Manrope, Inter, sans-serif;
+    font-family: var(--font-manrope, Manrope), var(--font-inter, Inter), sans-serif;
     font-size: clamp(2rem, 4vw, 3.7rem);
     letter-spacing: -0.055em;
     line-height: 1.02;
@@ -6824,8 +6824,8 @@ body.is-photo-gallery-lightbox-open {
     --service-blue: #1d5a9d;
     --service-red: #da0032;
     --service-muted: #657792;
-    --service-hero-image: url("/u%20can%20use%20imae/imgi_100_1_YU41RkJsI_0u1OoQNeIGOQ.jpg");
-    --service-detail-image: url("/u%20can%20use%20imae/imgi_20_GalaxyMoverscalgary-Work-rtit0nqyde5ogecwbz066y1h5qjtz0kfx90w6ei3uk.jpg");
+    --service-hero-image: url("/u%20can%20use%20imae/imgi_100_1_YU41RkJsI_0u1OoQNeIGOQ.webp");
+    --service-detail-image: url("/u%20can%20use%20imae/imgi_20_GalaxyMoverscalgary-Work-rtit0nqyde5ogecwbz066y1h5qjtz0kfx90w6ei3uk.webp");
     overflow: hidden;
     color: var(--service-ink);
     background: #fbfdff;
@@ -6836,11 +6836,11 @@ body.is-photo-gallery-lightbox-open {
 }
 
 .service-page--storage {
-    --service-hero-image: url("/u%20can%20use%20imae/imgi_100_1_YU41RkJsI_0u1OoQNeIGOQ.jpg");
+    --service-hero-image: url("/u%20can%20use%20imae/imgi_100_1_YU41RkJsI_0u1OoQNeIGOQ.webp");
 }
 
 .service-page--manpower {
-    --service-hero-image: url("/u%20can%20use%20imae/imgi_90_Calgary-galaxy-movers-work-1-1536x1152.jpg");
+    --service-hero-image: url("/u%20can%20use%20imae/imgi_90_Calgary-galaxy-movers-work-1-1536x1152.webp");
 }
 
 .service-page--appliances {
@@ -6852,7 +6852,7 @@ body.is-photo-gallery-lightbox-open {
 }
 
 .service-page--seniors {
-    --service-hero-image: url("/u%20can%20use%20imae/imgi_98_senior-moving.png");
+    --service-hero-image: url("/u%20can%20use%20imae/imgi_98_senior-moving.webp");
 }
 
 .service-page--student {
@@ -6865,7 +6865,7 @@ body.is-photo-gallery-lightbox-open {
 
 .service-page--junk {
     --service-hero-image: url("/u%20can%20use%20imae/imgi_91_How-To-Removals-Companies-Ease-The-Task-Of-Relocation.jpg");
-    --service-detail-image: url("/u%20can%20use%20imae/imgi_99_1708059691_Home-shifting.jpg");
+    --service-detail-image: url("/u%20can%20use%20imae/imgi_99_1708059691_Home-shifting.webp");
 }
 
 .service-page--antique {
@@ -7338,7 +7338,7 @@ body.is-photo-gallery-lightbox-open {
     padding: 18px;
     background:
         linear-gradient(145deg, rgba(7, 27, 67, 0.08), rgba(7, 27, 67, 0.48)),
-        url("/u%20can%20use%20imae/imgi_90_Calgary-galaxy-movers-work-1-1536x1152.jpg") center / cover;
+        url("/u%20can%20use%20imae/imgi_90_Calgary-galaxy-movers-work-1-1536x1152.webp") center / cover;
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 3px 48px 3px 48px;
     box-shadow: 18px 18px 0 rgba(218, 0, 50, 0.5);
@@ -7373,7 +7373,7 @@ body.is-photo-gallery-lightbox-open {
 .service-page--junk .service-detail-grid__visual {
     background:
         linear-gradient(145deg, rgba(8, 31, 75, 0.12), rgba(8, 31, 75, 0.56)),
-        url("/u%20can%20use%20imae/imgi_99_1708059691_Home-shifting.jpg") center / cover;
+        url("/u%20can%20use%20imae/imgi_99_1708059691_Home-shifting.webp") center / cover;
 }
 
 .service-page--junk .service-detail-grid__visual img {
