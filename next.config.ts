@@ -35,6 +35,18 @@ const nextConfig: NextConfig = {
           source: '/images/uploads/:path*',
           destination: '/api/uploads/:path*',
         },
+        {
+          source: '/images/:path*',
+          destination: '/api/fallback-image/images/:path*',
+        },
+        {
+          source: '/assets/:path*',
+          destination: '/api/fallback-image/assets/:path*',
+        },
+        {
+          source: '/u%20can%20use%20imae/:path*',
+          destination: '/api/fallback-image/u%20can%20use%20imae/:path*',
+        },
       ],
     };
   },
