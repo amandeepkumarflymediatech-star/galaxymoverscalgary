@@ -151,7 +151,12 @@ async function main() {
 
   let count = 0;
   for (const file of files) {
-    const page = JSON.parse(await fs.readFile(path.join(pagesDir, file), 'utf8'));
+    let page;
+    try {
+      page = JSON.parse(await fs.readFile(path.join(pagesDir, file), 'utf8'));
+    } catch (err) {
+      throw new Error(`Invalid JSON in src/data/pages/${file}: ${err.message}`);
+    }
     await conn.execute(upsertSql, [
       page.route,
       page.slug,
