@@ -122,7 +122,7 @@ export async function buildDefaultLlmsTxt(): Promise<string> {
     '- Website: https://galaxymoverscalgary.ca/',
     '- Phone: +1-403-618-9052 / +1-587-429-9052',
     '- Email: Info@galaxymoverscalgary.ca',
-    '- Address: 396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada',
+    '- Address: 396 Cornerstone Passage NE, Calgary, AB T3N 1G4, Canada',
     '- Hours: Open 24 Hours (Monday–Sunday)',
     `- Sitemap: ${SITE_URL}/sitemap.xml`,
     '',

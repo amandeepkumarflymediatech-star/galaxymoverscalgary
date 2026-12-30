@@ -184,6 +184,11 @@ async function main() {
     `INSERT IGNORE INTO site_settings (setting_key, setting_value)
      VALUES ('header_scripts', ''), ('footer_scripts', ''), ('robots_txt', ''), ('llms_txt', '')`
   );
+  await conn.execute(
+    `UPDATE site_settings
+     SET setting_value = REPLACE(REPLACE(setting_value, 'T3N 1G1', 'T3N 1G4'), 'T3N1G1', 'T3N1G4')
+     WHERE setting_value LIKE '%T3N%1G1%'`
+  );
   console.log('Initialized default site_settings rows.');
 
   await conn.end();

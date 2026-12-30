@@ -101,7 +101,7 @@ export default function SiteFooter() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                396 Cornerstone Passage NE, Calgary, AB T3N 1G1, Canada
+                396 Cornerstone Passage NE, Calgary, AB T3N 1G4, Canada
               </a>
             </div>
           </div>
